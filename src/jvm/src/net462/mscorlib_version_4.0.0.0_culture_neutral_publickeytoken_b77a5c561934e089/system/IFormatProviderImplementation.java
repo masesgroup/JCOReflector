@@ -157,10 +157,9 @@ public class IFormatProviderImplementation extends NetObject implements IFormatP
         java.lang.Object retObjectGetFormat = null;
         try {
             retObjectGetFormat = classInstance.Invoke("GetFormat", formatType == null ? null : formatType.getJCOInstance());
-            JCObject objGetFormat = (JCObject)retObjectGetFormat;
-            return new NetObject(objGetFormat);
+            return new NetObject(retObjectGetFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFormat != null ? retObjectGetFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFormat != null ? retObjectGetFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

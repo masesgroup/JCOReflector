@@ -214,10 +214,9 @@ public class TimerEventSubscription extends NetObject  {
         java.lang.Object retObjectExpiresAt = null;
         try {
             retObjectExpiresAt = classInstance.Get("ExpiresAt");
-            JCObject val = (JCObject)retObjectExpiresAt;
-            return new DateTime(val);
+            return new DateTime(retObjectExpiresAt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpiresAt != null ? retObjectExpiresAt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpiresAt != null ? retObjectExpiresAt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -236,10 +235,9 @@ public class TimerEventSubscription extends NetObject  {
         java.lang.Object retObjectSubscriptionId = null;
         try {
             retObjectSubscriptionId = classInstance.Get("SubscriptionId");
-            JCObject val = (JCObject)retObjectSubscriptionId;
-            return new Guid(val);
+            return new Guid(retObjectSubscriptionId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubscriptionId != null ? retObjectSubscriptionId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubscriptionId != null ? retObjectSubscriptionId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +256,9 @@ public class TimerEventSubscription extends NetObject  {
         java.lang.Object retObjectWorkflowInstanceId = null;
         try {
             retObjectWorkflowInstanceId = classInstance.Get("WorkflowInstanceId");
-            JCObject val = (JCObject)retObjectWorkflowInstanceId;
-            return new Guid(val);
+            return new Guid(retObjectWorkflowInstanceId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkflowInstanceId != null ? retObjectWorkflowInstanceId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkflowInstanceId != null ? retObjectWorkflowInstanceId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +277,9 @@ public class TimerEventSubscription extends NetObject  {
         java.lang.Object retObjectQueueName = null;
         try {
             retObjectQueueName = classInstance.Get("QueueName");
-            JCObject val = (JCObject)retObjectQueueName;
-            return new IComparableImplementation(val);
+            return new IComparableImplementation(retObjectQueueName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQueueName != null ? retObjectQueueName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQueueName != null ? retObjectQueueName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

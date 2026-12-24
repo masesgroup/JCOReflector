@@ -343,10 +343,9 @@ public class TaskbarItemInfo extends system.windows.Freezable  {
         java.lang.Object retObjectOverlay = null;
         try {
             retObjectOverlay = classInstance.Get("Overlay");
-            JCObject val = (JCObject)retObjectOverlay;
-            return new ImageSource(val);
+            return new ImageSource(retObjectOverlay);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOverlay != null ? retObjectOverlay.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOverlay != null ? retObjectOverlay.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -399,10 +398,9 @@ public class TaskbarItemInfo extends system.windows.Freezable  {
         java.lang.Object retObjectProgressState = null;
         try {
             retObjectProgressState = classInstance.Get("ProgressState");
-            JCObject val = (JCObject)retObjectProgressState;
-            return new TaskbarItemProgressState(val);
+            return new TaskbarItemProgressState(retObjectProgressState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProgressState != null ? retObjectProgressState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProgressState != null ? retObjectProgressState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -455,10 +453,9 @@ public class TaskbarItemInfo extends system.windows.Freezable  {
         java.lang.Object retObjectThumbButtonInfos = null;
         try {
             retObjectThumbButtonInfos = classInstance.Get("ThumbButtonInfos");
-            JCObject val = (JCObject)retObjectThumbButtonInfos;
-            return new ThumbButtonInfoCollection(val);
+            return new ThumbButtonInfoCollection(retObjectThumbButtonInfos);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectThumbButtonInfos != null ? retObjectThumbButtonInfos.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThumbButtonInfos != null ? retObjectThumbButtonInfos.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -511,10 +508,9 @@ public class TaskbarItemInfo extends system.windows.Freezable  {
         java.lang.Object retObjectThumbnailClipMargin = null;
         try {
             retObjectThumbnailClipMargin = classInstance.Get("ThumbnailClipMargin");
-            JCObject val = (JCObject)retObjectThumbnailClipMargin;
-            return new Thickness(val);
+            return new Thickness(retObjectThumbnailClipMargin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectThumbnailClipMargin != null ? retObjectThumbnailClipMargin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThumbnailClipMargin != null ? retObjectThumbnailClipMargin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

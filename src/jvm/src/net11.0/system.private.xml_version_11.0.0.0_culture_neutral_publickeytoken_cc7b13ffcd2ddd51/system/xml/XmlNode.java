@@ -270,10 +270,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectAppendChild = null;
         try {
             retObjectAppendChild = classInstance.Invoke("AppendChild", newChild == null ? null : newChild.getJCOInstance());
-            JCObject objAppendChild = (JCObject)retObjectAppendChild;
-            return new XmlNode(objAppendChild);
+            return new XmlNode(retObjectAppendChild);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAppendChild != null ? retObjectAppendChild.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAppendChild != null ? retObjectAppendChild.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -292,10 +291,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new XmlNode(objClone);
+            return new XmlNode(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -315,10 +313,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectCloneNode = null;
         try {
             retObjectCloneNode = classInstance.Invoke("CloneNode", deep);
-            JCObject objCloneNode = (JCObject)retObjectCloneNode;
-            return new XmlNode(objCloneNode);
+            return new XmlNode(retObjectCloneNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneNode != null ? retObjectCloneNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneNode != null ? retObjectCloneNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -347,10 +344,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectInsertAfter = null;
         try {
             retObjectInsertAfter = classInstance.Invoke("InsertAfter", newChild == null ? null : newChild.getJCOInstance(), refChild == null ? null : refChild.getJCOInstance());
-            JCObject objInsertAfter = (JCObject)retObjectInsertAfter;
-            return new XmlNode(objInsertAfter);
+            return new XmlNode(retObjectInsertAfter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInsertAfter != null ? retObjectInsertAfter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInsertAfter != null ? retObjectInsertAfter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -379,10 +375,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectInsertBefore = null;
         try {
             retObjectInsertBefore = classInstance.Invoke("InsertBefore", newChild == null ? null : newChild.getJCOInstance(), refChild == null ? null : refChild.getJCOInstance());
-            JCObject objInsertBefore = (JCObject)retObjectInsertBefore;
-            return new XmlNode(objInsertBefore);
+            return new XmlNode(retObjectInsertBefore);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInsertBefore != null ? retObjectInsertBefore.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInsertBefore != null ? retObjectInsertBefore.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -410,10 +405,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectPrependChild = null;
         try {
             retObjectPrependChild = classInstance.Invoke("PrependChild", newChild == null ? null : newChild.getJCOInstance());
-            JCObject objPrependChild = (JCObject)retObjectPrependChild;
-            return new XmlNode(objPrependChild);
+            return new XmlNode(retObjectPrependChild);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrependChild != null ? retObjectPrependChild.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrependChild != null ? retObjectPrependChild.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -441,10 +435,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectRemoveChild = null;
         try {
             retObjectRemoveChild = classInstance.Invoke("RemoveChild", oldChild == null ? null : oldChild.getJCOInstance());
-            JCObject objRemoveChild = (JCObject)retObjectRemoveChild;
-            return new XmlNode(objRemoveChild);
+            return new XmlNode(retObjectRemoveChild);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveChild != null ? retObjectRemoveChild.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveChild != null ? retObjectRemoveChild.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -473,10 +466,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectReplaceChild = null;
         try {
             retObjectReplaceChild = classInstance.Invoke("ReplaceChild", newChild == null ? null : newChild.getJCOInstance(), oldChild == null ? null : oldChild.getJCOInstance());
-            JCObject objReplaceChild = (JCObject)retObjectReplaceChild;
-            return new XmlNode(objReplaceChild);
+            return new XmlNode(retObjectReplaceChild);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReplaceChild != null ? retObjectReplaceChild.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReplaceChild != null ? retObjectReplaceChild.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -500,10 +492,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectSelectSingleNode = null;
         try {
             retObjectSelectSingleNode = classInstance.Invoke("SelectSingleNode", xpath, nsmgr == null ? null : nsmgr.getJCOInstance());
-            JCObject objSelectSingleNode = (JCObject)retObjectSelectSingleNode;
-            return new XmlNode(objSelectSingleNode);
+            return new XmlNode(retObjectSelectSingleNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectSingleNode != null ? retObjectSelectSingleNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectSingleNode != null ? retObjectSelectSingleNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -526,10 +517,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectSelectSingleNode = null;
         try {
             retObjectSelectSingleNode = classInstance.Invoke("SelectSingleNode", xpath);
-            JCObject objSelectSingleNode = (JCObject)retObjectSelectSingleNode;
-            return new XmlNode(objSelectSingleNode);
+            return new XmlNode(retObjectSelectSingleNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectSingleNode != null ? retObjectSelectSingleNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectSingleNode != null ? retObjectSelectSingleNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -553,10 +543,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectSelectNodes = null;
         try {
             retObjectSelectNodes = classInstance.Invoke("SelectNodes", xpath, nsmgr == null ? null : nsmgr.getJCOInstance());
-            JCObject objSelectNodes = (JCObject)retObjectSelectNodes;
-            return new XmlNodeList(objSelectNodes);
+            return new XmlNodeList(retObjectSelectNodes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectNodes != null ? retObjectSelectNodes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectNodes != null ? retObjectSelectNodes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -579,10 +568,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectSelectNodes = null;
         try {
             retObjectSelectNodes = classInstance.Invoke("SelectNodes", xpath);
-            JCObject objSelectNodes = (JCObject)retObjectSelectNodes;
-            return new XmlNodeList(objSelectNodes);
+            return new XmlNodeList(retObjectSelectNodes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectNodes != null ? retObjectSelectNodes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectNodes != null ? retObjectSelectNodes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -604,10 +592,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectCreateNavigator = null;
         try {
             retObjectCreateNavigator = classInstance.Invoke("CreateNavigator");
-            JCObject objCreateNavigator = (JCObject)retObjectCreateNavigator;
-            return new XPathNavigator(objCreateNavigator);
+            return new XPathNavigator(retObjectCreateNavigator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateNavigator != null ? retObjectCreateNavigator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateNavigator != null ? retObjectCreateNavigator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1061,10 +1048,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectSchemaInfo = null;
         try {
             retObjectSchemaInfo = classInstance.Get("SchemaInfo");
-            JCObject val = (JCObject)retObjectSchemaInfo;
-            return new IXmlSchemaInfoImplementation(val);
+            return new IXmlSchemaInfoImplementation(retObjectSchemaInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchemaInfo != null ? retObjectSchemaInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchemaInfo != null ? retObjectSchemaInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1083,10 +1069,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectAttributes = null;
         try {
             retObjectAttributes = classInstance.Get("Attributes");
-            JCObject val = (JCObject)retObjectAttributes;
-            return new XmlAttributeCollection(val);
+            return new XmlAttributeCollection(retObjectAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1105,10 +1090,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectOwnerDocument = null;
         try {
             retObjectOwnerDocument = classInstance.Get("OwnerDocument");
-            JCObject val = (JCObject)retObjectOwnerDocument;
-            return new XmlDocument(val);
+            return new XmlDocument(retObjectOwnerDocument);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOwnerDocument != null ? retObjectOwnerDocument.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOwnerDocument != null ? retObjectOwnerDocument.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1127,10 +1111,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectFirstChild = null;
         try {
             retObjectFirstChild = classInstance.Get("FirstChild");
-            JCObject val = (JCObject)retObjectFirstChild;
-            return new XmlNode(val);
+            return new XmlNode(retObjectFirstChild);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFirstChild != null ? retObjectFirstChild.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFirstChild != null ? retObjectFirstChild.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1149,10 +1132,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectLastChild = null;
         try {
             retObjectLastChild = classInstance.Get("LastChild");
-            JCObject val = (JCObject)retObjectLastChild;
-            return new XmlNode(val);
+            return new XmlNode(retObjectLastChild);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastChild != null ? retObjectLastChild.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastChild != null ? retObjectLastChild.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1171,10 +1153,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectNextSibling = null;
         try {
             retObjectNextSibling = classInstance.Get("NextSibling");
-            JCObject val = (JCObject)retObjectNextSibling;
-            return new XmlNode(val);
+            return new XmlNode(retObjectNextSibling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextSibling != null ? retObjectNextSibling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNextSibling != null ? retObjectNextSibling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1193,10 +1174,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectParentNode = null;
         try {
             retObjectParentNode = classInstance.Get("ParentNode");
-            JCObject val = (JCObject)retObjectParentNode;
-            return new XmlNode(val);
+            return new XmlNode(retObjectParentNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParentNode != null ? retObjectParentNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParentNode != null ? retObjectParentNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1215,10 +1195,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectPreviousSibling = null;
         try {
             retObjectPreviousSibling = classInstance.Get("PreviousSibling");
-            JCObject val = (JCObject)retObjectPreviousSibling;
-            return new XmlNode(val);
+            return new XmlNode(retObjectPreviousSibling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreviousSibling != null ? retObjectPreviousSibling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreviousSibling != null ? retObjectPreviousSibling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1237,10 +1216,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectPreviousText = null;
         try {
             retObjectPreviousText = classInstance.Get("PreviousText");
-            JCObject val = (JCObject)retObjectPreviousText;
-            return new XmlNode(val);
+            return new XmlNode(retObjectPreviousText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreviousText != null ? retObjectPreviousText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreviousText != null ? retObjectPreviousText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1259,10 +1237,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectChildNodes = null;
         try {
             retObjectChildNodes = classInstance.Get("ChildNodes");
-            JCObject val = (JCObject)retObjectChildNodes;
-            return new XmlNodeList(val);
+            return new XmlNodeList(retObjectChildNodes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChildNodes != null ? retObjectChildNodes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChildNodes != null ? retObjectChildNodes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1281,10 +1258,9 @@ public class XmlNode extends NetObjectEnumerable  {
         java.lang.Object retObjectNodeType = null;
         try {
             retObjectNodeType = classInstance.Get("NodeType");
-            JCObject val = (JCObject)retObjectNodeType;
-            return new XmlNodeType(val);
+            return new XmlNodeType(retObjectNodeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNodeType != null ? retObjectNodeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNodeType != null ? retObjectNodeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

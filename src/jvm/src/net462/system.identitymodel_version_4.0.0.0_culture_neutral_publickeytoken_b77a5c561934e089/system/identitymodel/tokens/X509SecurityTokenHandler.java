@@ -365,10 +365,9 @@ public class X509SecurityTokenHandler extends system.identitymodel.tokens.Securi
         java.lang.Object retObjectValidateToken = null;
         try {
             retObjectValidateToken = classInstance.Invoke("ValidateToken", token == null ? null : token.getJCOInstance());
-            JCObject objValidateToken = (JCObject)retObjectValidateToken;
-            return new ReadOnlyCollection_1(objValidateToken);
+            return new ReadOnlyCollection_1(retObjectValidateToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidateToken != null ? retObjectValidateToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidateToken != null ? retObjectValidateToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -399,10 +398,9 @@ public class X509SecurityTokenHandler extends system.identitymodel.tokens.Securi
         java.lang.Object retObjectReadKeyIdentifierClause = null;
         try {
             retObjectReadKeyIdentifierClause = classInstance.Invoke("ReadKeyIdentifierClause", reader == null ? null : reader.getJCOInstance());
-            JCObject objReadKeyIdentifierClause = (JCObject)retObjectReadKeyIdentifierClause;
-            return new SecurityKeyIdentifierClause(objReadKeyIdentifierClause);
+            return new SecurityKeyIdentifierClause(retObjectReadKeyIdentifierClause);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadKeyIdentifierClause != null ? retObjectReadKeyIdentifierClause.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadKeyIdentifierClause != null ? retObjectReadKeyIdentifierClause.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -442,10 +440,9 @@ public class X509SecurityTokenHandler extends system.identitymodel.tokens.Securi
         java.lang.Object retObjectReadToken = null;
         try {
             retObjectReadToken = classInstance.Invoke("ReadToken", reader == null ? null : reader.getJCOInstance());
-            JCObject objReadToken = (JCObject)retObjectReadToken;
-            return new SecurityToken(objReadToken);
+            return new SecurityToken(retObjectReadToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadToken != null ? retObjectReadToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadToken != null ? retObjectReadToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -671,10 +668,9 @@ public class X509SecurityTokenHandler extends system.identitymodel.tokens.Securi
         java.lang.Object retObjectCertificateValidator = null;
         try {
             retObjectCertificateValidator = classInstance.Get("CertificateValidator");
-            JCObject val = (JCObject)retObjectCertificateValidator;
-            return new X509CertificateValidator(val);
+            return new X509CertificateValidator(retObjectCertificateValidator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCertificateValidator != null ? retObjectCertificateValidator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCertificateValidator != null ? retObjectCertificateValidator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -710,10 +706,9 @@ public class X509SecurityTokenHandler extends system.identitymodel.tokens.Securi
         java.lang.Object retObjectX509NTAuthChainTrustValidator = null;
         try {
             retObjectX509NTAuthChainTrustValidator = classInstance.Get("X509NTAuthChainTrustValidator");
-            JCObject val = (JCObject)retObjectX509NTAuthChainTrustValidator;
-            return new X509NTAuthChainTrustValidator(val);
+            return new X509NTAuthChainTrustValidator(retObjectX509NTAuthChainTrustValidator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectX509NTAuthChainTrustValidator != null ? retObjectX509NTAuthChainTrustValidator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectX509NTAuthChainTrustValidator != null ? retObjectX509NTAuthChainTrustValidator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

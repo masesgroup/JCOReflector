@@ -225,10 +225,9 @@ public class ActiveDirectoryReplicationMetadata extends system.collections.Dicti
         java.lang.Object retObjectValues = null;
         try {
             retObjectValues = classInstance.Get("Values");
-            JCObject val = (JCObject)retObjectValues;
-            return new AttributeMetadataCollection(val);
+            return new AttributeMetadataCollection(retObjectValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -247,10 +246,9 @@ public class ActiveDirectoryReplicationMetadata extends system.collections.Dicti
         java.lang.Object retObjectAttributeNames = null;
         try {
             retObjectAttributeNames = classInstance.Get("AttributeNames");
-            JCObject val = (JCObject)retObjectAttributeNames;
-            return new ReadOnlyStringCollection(val);
+            return new ReadOnlyStringCollection(retObjectAttributeNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributeNames != null ? retObjectAttributeNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributeNames != null ? retObjectAttributeNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

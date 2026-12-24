@@ -337,10 +337,9 @@ public class SocketElement extends system.configuration.ConfigurationElement  {
         java.lang.Object retObjectIPProtectionLevel = null;
         try {
             retObjectIPProtectionLevel = classInstance.Get("IPProtectionLevel");
-            JCObject val = (JCObject)retObjectIPProtectionLevel;
-            return new IPProtectionLevel(val);
+            return new IPProtectionLevel(retObjectIPProtectionLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIPProtectionLevel != null ? retObjectIPProtectionLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIPProtectionLevel != null ? retObjectIPProtectionLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

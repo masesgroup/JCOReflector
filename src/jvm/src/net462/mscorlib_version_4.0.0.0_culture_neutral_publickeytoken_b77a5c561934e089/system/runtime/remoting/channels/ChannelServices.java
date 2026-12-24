@@ -191,10 +191,9 @@ public class ChannelServices extends NetObject  {
         java.lang.Object retObjectGetChannelSinkProperties = null;
         try {
             retObjectGetChannelSinkProperties = classType.Invoke("GetChannelSinkProperties", obj == null ? null : obj.getJCOInstance());
-            JCObject objGetChannelSinkProperties = (JCObject)retObjectGetChannelSinkProperties;
-            return new IDictionaryImplementation(objGetChannelSinkProperties);
+            return new IDictionaryImplementation(retObjectGetChannelSinkProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetChannelSinkProperties != null ? retObjectGetChannelSinkProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetChannelSinkProperties != null ? retObjectGetChannelSinkProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -221,10 +220,9 @@ public class ChannelServices extends NetObject  {
         java.lang.Object retObjectGetChannel = null;
         try {
             retObjectGetChannel = classType.Invoke("GetChannel", name);
-            JCObject objGetChannel = (JCObject)retObjectGetChannel;
-            return new IChannelImplementation(objGetChannel);
+            return new IChannelImplementation(retObjectGetChannel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetChannel != null ? retObjectGetChannel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetChannel != null ? retObjectGetChannel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +243,9 @@ public class ChannelServices extends NetObject  {
         java.lang.Object retObjectCreateServerChannelSinkChain = null;
         try {
             retObjectCreateServerChannelSinkChain = classType.Invoke("CreateServerChannelSinkChain", provider == null ? null : provider.getJCOInstance(), channel == null ? null : channel.getJCOInstance());
-            JCObject objCreateServerChannelSinkChain = (JCObject)retObjectCreateServerChannelSinkChain;
-            return new IServerChannelSinkImplementation(objCreateServerChannelSinkChain);
+            return new IServerChannelSinkImplementation(retObjectCreateServerChannelSinkChain);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateServerChannelSinkChain != null ? retObjectCreateServerChannelSinkChain.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateServerChannelSinkChain != null ? retObjectCreateServerChannelSinkChain.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -282,10 +279,9 @@ public class ChannelServices extends NetObject  {
         java.lang.Object retObjectDispatchMessage = null;
         try {
             retObjectDispatchMessage = classType.Invoke("DispatchMessage", sinkStack == null ? null : sinkStack.getJCOInstance(), msg == null ? null : msg.getJCOInstance(), replyMsg.getJCRefOut());
-            JCObject objDispatchMessage = (JCObject)retObjectDispatchMessage;
-            return new ServerProcessing(objDispatchMessage);
+            return new ServerProcessing(retObjectDispatchMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDispatchMessage != null ? retObjectDispatchMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDispatchMessage != null ? retObjectDispatchMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -317,10 +313,9 @@ public class ChannelServices extends NetObject  {
         java.lang.Object retObjectSyncDispatchMessage = null;
         try {
             retObjectSyncDispatchMessage = classType.Invoke("SyncDispatchMessage", msg == null ? null : msg.getJCOInstance());
-            JCObject objSyncDispatchMessage = (JCObject)retObjectSyncDispatchMessage;
-            return new IMessageImplementation(objSyncDispatchMessage);
+            return new IMessageImplementation(retObjectSyncDispatchMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSyncDispatchMessage != null ? retObjectSyncDispatchMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSyncDispatchMessage != null ? retObjectSyncDispatchMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -353,10 +348,9 @@ public class ChannelServices extends NetObject  {
         java.lang.Object retObjectAsyncDispatchMessage = null;
         try {
             retObjectAsyncDispatchMessage = classType.Invoke("AsyncDispatchMessage", msg == null ? null : msg.getJCOInstance(), replySink == null ? null : replySink.getJCOInstance());
-            JCObject objAsyncDispatchMessage = (JCObject)retObjectAsyncDispatchMessage;
-            return new IMessageCtrlImplementation(objAsyncDispatchMessage);
+            return new IMessageCtrlImplementation(retObjectAsyncDispatchMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsyncDispatchMessage != null ? retObjectAsyncDispatchMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsyncDispatchMessage != null ? retObjectAsyncDispatchMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

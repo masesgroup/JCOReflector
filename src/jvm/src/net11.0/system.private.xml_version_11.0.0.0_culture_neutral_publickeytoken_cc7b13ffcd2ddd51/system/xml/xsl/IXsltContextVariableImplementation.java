@@ -159,10 +159,9 @@ public class IXsltContextVariableImplementation extends NetObject implements IXs
         java.lang.Object retObjectEvaluate = null;
         try {
             retObjectEvaluate = classInstance.Invoke("Evaluate", xsltContext == null ? null : xsltContext.getJCOInstance());
-            JCObject objEvaluate = (JCObject)retObjectEvaluate;
-            return new NetObject(objEvaluate);
+            return new NetObject(retObjectEvaluate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEvaluate != null ? retObjectEvaluate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEvaluate != null ? retObjectEvaluate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -227,10 +226,9 @@ public class IXsltContextVariableImplementation extends NetObject implements IXs
         java.lang.Object retObjectVariableType = null;
         try {
             retObjectVariableType = classInstance.Get("VariableType");
-            JCObject val = (JCObject)retObjectVariableType;
-            return new XPathResultType(val);
+            return new XPathResultType(retObjectVariableType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVariableType != null ? retObjectVariableType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVariableType != null ? retObjectVariableType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

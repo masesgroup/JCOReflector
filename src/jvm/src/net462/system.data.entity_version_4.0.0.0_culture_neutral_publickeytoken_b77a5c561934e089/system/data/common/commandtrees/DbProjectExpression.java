@@ -194,10 +194,9 @@ public class DbProjectExpression extends system.data.common.commandtrees.DbExpre
         java.lang.Object retObjectProjection = null;
         try {
             retObjectProjection = classInstance.Get("Projection");
-            JCObject val = (JCObject)retObjectProjection;
-            return new DbExpression(val);
+            return new DbExpression(retObjectProjection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProjection != null ? retObjectProjection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProjection != null ? retObjectProjection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class DbProjectExpression extends system.data.common.commandtrees.DbExpre
         java.lang.Object retObjectInput = null;
         try {
             retObjectInput = classInstance.Get("Input");
-            JCObject val = (JCObject)retObjectInput;
-            return new DbExpressionBinding(val);
+            return new DbExpressionBinding(retObjectInput);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInput != null ? retObjectInput.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInput != null ? retObjectInput.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

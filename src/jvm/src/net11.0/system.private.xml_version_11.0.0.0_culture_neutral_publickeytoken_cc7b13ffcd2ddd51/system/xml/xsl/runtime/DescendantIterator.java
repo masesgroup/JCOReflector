@@ -216,10 +216,9 @@ public class DescendantIterator extends system.ValueType  {
         java.lang.Object retObjectCurrent = null;
         try {
             retObjectCurrent = classInstance.Get("Current");
-            JCObject val = (JCObject)retObjectCurrent;
-            return new XPathNavigator(val);
+            return new XPathNavigator(retObjectCurrent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrent != null ? retObjectCurrent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrent != null ? retObjectCurrent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

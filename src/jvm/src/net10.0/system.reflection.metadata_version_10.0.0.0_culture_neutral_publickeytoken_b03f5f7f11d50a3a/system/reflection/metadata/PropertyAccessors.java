@@ -176,10 +176,9 @@ public class PropertyAccessors extends system.ValueType  {
         java.lang.Object retObjectOthers = null;
         try {
             retObjectOthers = classInstance.Get("Others");
-            JCObject val = (JCObject)retObjectOthers;
-            return new ImmutableArray_1(val);
+            return new ImmutableArray_1(retObjectOthers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOthers != null ? retObjectOthers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOthers != null ? retObjectOthers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -198,10 +197,9 @@ public class PropertyAccessors extends system.ValueType  {
         java.lang.Object retObjectGetter = null;
         try {
             retObjectGetter = classInstance.Get("Getter");
-            JCObject val = (JCObject)retObjectGetter;
-            return new MethodDefinitionHandle(val);
+            return new MethodDefinitionHandle(retObjectGetter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetter != null ? retObjectGetter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetter != null ? retObjectGetter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -220,10 +218,9 @@ public class PropertyAccessors extends system.ValueType  {
         java.lang.Object retObjectSetter = null;
         try {
             retObjectSetter = classInstance.Get("Setter");
-            JCObject val = (JCObject)retObjectSetter;
-            return new MethodDefinitionHandle(val);
+            return new MethodDefinitionHandle(retObjectSetter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetter != null ? retObjectSetter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetter != null ? retObjectSetter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

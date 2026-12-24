@@ -208,10 +208,9 @@ public class XmlSchemaInference extends NetObject  {
         java.lang.Object retObjectInferSchema = null;
         try {
             retObjectInferSchema = classInstance.Invoke("InferSchema", instanceDocument == null ? null : instanceDocument.getJCOInstance(), schemas == null ? null : schemas.getJCOInstance());
-            JCObject objInferSchema = (JCObject)retObjectInferSchema;
-            return new XmlSchemaSet(objInferSchema);
+            return new XmlSchemaSet(retObjectInferSchema);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInferSchema != null ? retObjectInferSchema.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInferSchema != null ? retObjectInferSchema.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -247,10 +246,9 @@ public class XmlSchemaInference extends NetObject  {
         java.lang.Object retObjectInferSchema = null;
         try {
             retObjectInferSchema = classInstance.Invoke("InferSchema", instanceDocument == null ? null : instanceDocument.getJCOInstance());
-            JCObject objInferSchema = (JCObject)retObjectInferSchema;
-            return new XmlSchemaSet(objInferSchema);
+            return new XmlSchemaSet(retObjectInferSchema);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInferSchema != null ? retObjectInferSchema.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInferSchema != null ? retObjectInferSchema.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

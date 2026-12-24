@@ -183,10 +183,9 @@ public class GenericWebPart extends system.web.ui.webcontrols.webparts.WebPart  
         java.lang.Object retObjectCreateEditorParts = null;
         try {
             retObjectCreateEditorParts = classInstance.Invoke("CreateEditorParts");
-            JCObject objCreateEditorParts = (JCObject)retObjectCreateEditorParts;
-            return new EditorPartCollection(objCreateEditorParts);
+            return new EditorPartCollection(retObjectCreateEditorParts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateEditorParts != null ? retObjectCreateEditorParts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateEditorParts != null ? retObjectCreateEditorParts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -209,10 +208,9 @@ public class GenericWebPart extends system.web.ui.webcontrols.webparts.WebPart  
         java.lang.Object retObjectChildControl = null;
         try {
             retObjectChildControl = classInstance.Get("ChildControl");
-            JCObject val = (JCObject)retObjectChildControl;
-            return new Control(val);
+            return new Control(retObjectChildControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChildControl != null ? retObjectChildControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChildControl != null ? retObjectChildControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

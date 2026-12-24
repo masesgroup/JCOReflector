@@ -193,10 +193,9 @@ public class JsonDocument extends NetObject implements AutoCloseable {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", utf8Json == null ? null : utf8Json.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objParse = (JCObject)retObjectParse;
-            return new JsonDocument(objParse);
+            return new JsonDocument(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +229,9 @@ public class JsonDocument extends NetObject implements AutoCloseable {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", utf8Json == null ? null : utf8Json.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objParse = (JCObject)retObjectParse;
-            return new JsonDocument(objParse);
+            return new JsonDocument(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -267,10 +265,9 @@ public class JsonDocument extends NetObject implements AutoCloseable {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", utf8Json == null ? null : utf8Json.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objParse = (JCObject)retObjectParse;
-            return new JsonDocument(objParse);
+            return new JsonDocument(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -303,10 +300,9 @@ public class JsonDocument extends NetObject implements AutoCloseable {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", json, options == null ? null : options.getJCOInstance());
-            JCObject objParse = (JCObject)retObjectParse;
-            return new JsonDocument(objParse);
+            return new JsonDocument(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -337,10 +333,9 @@ public class JsonDocument extends NetObject implements AutoCloseable {
         java.lang.Object retObjectParseAsync = null;
         try {
             retObjectParseAsync = classType.Invoke("ParseAsync", utf8Json == null ? null : utf8Json.getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objParseAsync = (JCObject)retObjectParseAsync;
-            return new Task_1(objParseAsync);
+            return new Task_1(retObjectParseAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParseAsync != null ? retObjectParseAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParseAsync != null ? retObjectParseAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -428,10 +423,9 @@ public class JsonDocument extends NetObject implements AutoCloseable {
         java.lang.Object retObjectRootElement = null;
         try {
             retObjectRootElement = classInstance.Get("RootElement");
-            JCObject val = (JCObject)retObjectRootElement;
-            return new JsonElement(val);
+            return new JsonElement(retObjectRootElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRootElement != null ? retObjectRootElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRootElement != null ? retObjectRootElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

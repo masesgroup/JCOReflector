@@ -169,10 +169,9 @@ public class StreamSecurityUpgradeAcceptor extends system.servicemodel.channels.
         java.lang.Object retObjectGetRemoteSecurity = null;
         try {
             retObjectGetRemoteSecurity = classInstance.Invoke("GetRemoteSecurity");
-            JCObject objGetRemoteSecurity = (JCObject)retObjectGetRemoteSecurity;
-            return new SecurityMessageProperty(objGetRemoteSecurity);
+            return new SecurityMessageProperty(retObjectGetRemoteSecurity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRemoteSecurity != null ? retObjectGetRemoteSecurity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRemoteSecurity != null ? retObjectGetRemoteSecurity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

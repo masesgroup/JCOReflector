@@ -313,10 +313,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectEndResumeBookmark = null;
         try {
             retObjectEndResumeBookmark = classInstance.Invoke("EndResumeBookmark", result == null ? null : result.getJCOInstance());
-            JCObject objEndResumeBookmark = (JCObject)retObjectEndResumeBookmark;
-            return new BookmarkResumptionResult(objEndResumeBookmark);
+            return new BookmarkResumptionResult(retObjectEndResumeBookmark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndResumeBookmark != null ? retObjectEndResumeBookmark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndResumeBookmark != null ? retObjectEndResumeBookmark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -347,10 +346,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectResumeBookmark = null;
         try {
             retObjectResumeBookmark = classInstance.Invoke("ResumeBookmark", bookmark == null ? null : bookmark.getJCOInstance(), value == null ? null : value.getJCOInstance());
-            JCObject objResumeBookmark = (JCObject)retObjectResumeBookmark;
-            return new BookmarkResumptionResult(objResumeBookmark);
+            return new BookmarkResumptionResult(retObjectResumeBookmark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResumeBookmark != null ? retObjectResumeBookmark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResumeBookmark != null ? retObjectResumeBookmark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -382,10 +380,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectResumeBookmark = null;
         try {
             retObjectResumeBookmark = classInstance.Invoke("ResumeBookmark", bookmark == null ? null : bookmark.getJCOInstance(), value == null ? null : value.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance());
-            JCObject objResumeBookmark = (JCObject)retObjectResumeBookmark;
-            return new BookmarkResumptionResult(objResumeBookmark);
+            return new BookmarkResumptionResult(retObjectResumeBookmark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResumeBookmark != null ? retObjectResumeBookmark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResumeBookmark != null ? retObjectResumeBookmark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -413,10 +410,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectResumeBookmark = null;
         try {
             retObjectResumeBookmark = classInstance.Invoke("ResumeBookmark", bookmarkName, value == null ? null : value.getJCOInstance());
-            JCObject objResumeBookmark = (JCObject)retObjectResumeBookmark;
-            return new BookmarkResumptionResult(objResumeBookmark);
+            return new BookmarkResumptionResult(retObjectResumeBookmark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResumeBookmark != null ? retObjectResumeBookmark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResumeBookmark != null ? retObjectResumeBookmark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -446,10 +442,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectResumeBookmark = null;
         try {
             retObjectResumeBookmark = classInstance.Invoke("ResumeBookmark", bookmarkName, value == null ? null : value.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance());
-            JCObject objResumeBookmark = (JCObject)retObjectResumeBookmark;
-            return new BookmarkResumptionResult(objResumeBookmark);
+            return new BookmarkResumptionResult(retObjectResumeBookmark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResumeBookmark != null ? retObjectResumeBookmark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResumeBookmark != null ? retObjectResumeBookmark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -489,10 +484,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectEndGetInstance = null;
         try {
             retObjectEndGetInstance = classType.Invoke("EndGetInstance", asyncResult == null ? null : asyncResult.getJCOInstance());
-            JCObject objEndGetInstance = (JCObject)retObjectEndGetInstance;
-            return new WorkflowApplicationInstance(objEndGetInstance);
+            return new WorkflowApplicationInstance(retObjectEndGetInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndGetInstance != null ? retObjectEndGetInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndGetInstance != null ? retObjectEndGetInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -532,10 +526,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectEndGetRunnableInstance = null;
         try {
             retObjectEndGetRunnableInstance = classType.Invoke("EndGetRunnableInstance", asyncResult == null ? null : asyncResult.getJCOInstance());
-            JCObject objEndGetRunnableInstance = (JCObject)retObjectEndGetRunnableInstance;
-            return new WorkflowApplicationInstance(objEndGetRunnableInstance);
+            return new WorkflowApplicationInstance(retObjectEndGetRunnableInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndGetRunnableInstance != null ? retObjectEndGetRunnableInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndGetRunnableInstance != null ? retObjectEndGetRunnableInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -573,10 +566,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectGetInstance = null;
         try {
             retObjectGetInstance = classType.Invoke("GetInstance", instanceId == null ? null : instanceId.getJCOInstance(), instanceStore == null ? null : instanceStore.getJCOInstance());
-            JCObject objGetInstance = (JCObject)retObjectGetInstance;
-            return new WorkflowApplicationInstance(objGetInstance);
+            return new WorkflowApplicationInstance(retObjectGetInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInstance != null ? retObjectGetInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInstance != null ? retObjectGetInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -615,10 +607,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectGetInstance = null;
         try {
             retObjectGetInstance = classType.Invoke("GetInstance", instanceId == null ? null : instanceId.getJCOInstance(), instanceStore == null ? null : instanceStore.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance());
-            JCObject objGetInstance = (JCObject)retObjectGetInstance;
-            return new WorkflowApplicationInstance(objGetInstance);
+            return new WorkflowApplicationInstance(retObjectGetInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInstance != null ? retObjectGetInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInstance != null ? retObjectGetInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -653,10 +644,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectGetRunnableInstance = null;
         try {
             retObjectGetRunnableInstance = classType.Invoke("GetRunnableInstance", instanceStore == null ? null : instanceStore.getJCOInstance());
-            JCObject objGetRunnableInstance = (JCObject)retObjectGetRunnableInstance;
-            return new WorkflowApplicationInstance(objGetRunnableInstance);
+            return new WorkflowApplicationInstance(retObjectGetRunnableInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRunnableInstance != null ? retObjectGetRunnableInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRunnableInstance != null ? retObjectGetRunnableInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -694,10 +684,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectGetRunnableInstance = null;
         try {
             retObjectGetRunnableInstance = classType.Invoke("GetRunnableInstance", instanceStore == null ? null : instanceStore.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance());
-            JCObject objGetRunnableInstance = (JCObject)retObjectGetRunnableInstance;
-            return new WorkflowApplicationInstance(objGetRunnableInstance);
+            return new WorkflowApplicationInstance(retObjectGetRunnableInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRunnableInstance != null ? retObjectGetRunnableInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRunnableInstance != null ? retObjectGetRunnableInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -728,10 +717,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectGetBookmarks = null;
         try {
             retObjectGetBookmarks = classInstance.Invoke("GetBookmarks");
-            JCObject objGetBookmarks = (JCObject)retObjectGetBookmarks;
-            return new ReadOnlyCollection_1(objGetBookmarks);
+            return new ReadOnlyCollection_1(retObjectGetBookmarks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBookmarks != null ? retObjectGetBookmarks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBookmarks != null ? retObjectGetBookmarks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -762,10 +750,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectGetBookmarks = null;
         try {
             retObjectGetBookmarks = classInstance.Invoke("GetBookmarks", timeout == null ? null : timeout.getJCOInstance());
-            JCObject objGetBookmarks = (JCObject)retObjectGetBookmarks;
-            return new ReadOnlyCollection_1(objGetBookmarks);
+            return new ReadOnlyCollection_1(retObjectGetBookmarks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBookmarks != null ? retObjectGetBookmarks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBookmarks != null ? retObjectGetBookmarks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -797,10 +784,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginCancel = null;
         try {
             retObjectBeginCancel = classInstance.Invoke("BeginCancel", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginCancel = (JCObject)retObjectBeginCancel;
-            return new IAsyncResultImplementation(objBeginCancel);
+            return new IAsyncResultImplementation(retObjectBeginCancel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginCancel != null ? retObjectBeginCancel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginCancel != null ? retObjectBeginCancel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -833,10 +819,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginCancel = null;
         try {
             retObjectBeginCancel = classInstance.Invoke("BeginCancel", timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginCancel = (JCObject)retObjectBeginCancel;
-            return new IAsyncResultImplementation(objBeginCancel);
+            return new IAsyncResultImplementation(retObjectBeginCancel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginCancel != null ? retObjectBeginCancel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginCancel != null ? retObjectBeginCancel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -884,10 +869,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginCreateDefaultInstanceOwner = null;
         try {
             retObjectBeginCreateDefaultInstanceOwner = classType.Invoke("BeginCreateDefaultInstanceOwner", instanceStore == null ? null : instanceStore.getJCOInstance(), definitionIdentity == null ? null : definitionIdentity.getJCOInstance(), identityFilter == null ? null : identityFilter.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginCreateDefaultInstanceOwner = (JCObject)retObjectBeginCreateDefaultInstanceOwner;
-            return new IAsyncResultImplementation(objBeginCreateDefaultInstanceOwner);
+            return new IAsyncResultImplementation(retObjectBeginCreateDefaultInstanceOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginCreateDefaultInstanceOwner != null ? retObjectBeginCreateDefaultInstanceOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginCreateDefaultInstanceOwner != null ? retObjectBeginCreateDefaultInstanceOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -933,10 +917,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginCreateDefaultInstanceOwner = null;
         try {
             retObjectBeginCreateDefaultInstanceOwner = classType.Invoke("BeginCreateDefaultInstanceOwner", instanceStore == null ? null : instanceStore.getJCOInstance(), definitionIdentity == null ? null : definitionIdentity.getJCOInstance(), identityFilter == null ? null : identityFilter.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginCreateDefaultInstanceOwner = (JCObject)retObjectBeginCreateDefaultInstanceOwner;
-            return new IAsyncResultImplementation(objBeginCreateDefaultInstanceOwner);
+            return new IAsyncResultImplementation(retObjectBeginCreateDefaultInstanceOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginCreateDefaultInstanceOwner != null ? retObjectBeginCreateDefaultInstanceOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginCreateDefaultInstanceOwner != null ? retObjectBeginCreateDefaultInstanceOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -980,10 +963,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginDeleteDefaultInstanceOwner = null;
         try {
             retObjectBeginDeleteDefaultInstanceOwner = classType.Invoke("BeginDeleteDefaultInstanceOwner", instanceStore == null ? null : instanceStore.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginDeleteDefaultInstanceOwner = (JCObject)retObjectBeginDeleteDefaultInstanceOwner;
-            return new IAsyncResultImplementation(objBeginDeleteDefaultInstanceOwner);
+            return new IAsyncResultImplementation(retObjectBeginDeleteDefaultInstanceOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginDeleteDefaultInstanceOwner != null ? retObjectBeginDeleteDefaultInstanceOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginDeleteDefaultInstanceOwner != null ? retObjectBeginDeleteDefaultInstanceOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1027,10 +1009,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginDeleteDefaultInstanceOwner = null;
         try {
             retObjectBeginDeleteDefaultInstanceOwner = classType.Invoke("BeginDeleteDefaultInstanceOwner", instanceStore == null ? null : instanceStore.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginDeleteDefaultInstanceOwner = (JCObject)retObjectBeginDeleteDefaultInstanceOwner;
-            return new IAsyncResultImplementation(objBeginDeleteDefaultInstanceOwner);
+            return new IAsyncResultImplementation(retObjectBeginDeleteDefaultInstanceOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginDeleteDefaultInstanceOwner != null ? retObjectBeginDeleteDefaultInstanceOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginDeleteDefaultInstanceOwner != null ? retObjectBeginDeleteDefaultInstanceOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1069,10 +1050,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginGetInstance = null;
         try {
             retObjectBeginGetInstance = classType.Invoke("BeginGetInstance", instanceId == null ? null : instanceId.getJCOInstance(), instanceStore == null ? null : instanceStore.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginGetInstance = (JCObject)retObjectBeginGetInstance;
-            return new IAsyncResultImplementation(objBeginGetInstance);
+            return new IAsyncResultImplementation(retObjectBeginGetInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginGetInstance != null ? retObjectBeginGetInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginGetInstance != null ? retObjectBeginGetInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1107,10 +1087,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginGetInstance = null;
         try {
             retObjectBeginGetInstance = classType.Invoke("BeginGetInstance", instanceId == null ? null : instanceId.getJCOInstance(), instanceStore == null ? null : instanceStore.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginGetInstance = (JCObject)retObjectBeginGetInstance;
-            return new IAsyncResultImplementation(objBeginGetInstance);
+            return new IAsyncResultImplementation(retObjectBeginGetInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginGetInstance != null ? retObjectBeginGetInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginGetInstance != null ? retObjectBeginGetInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1146,10 +1125,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginGetRunnableInstance = null;
         try {
             retObjectBeginGetRunnableInstance = classType.Invoke("BeginGetRunnableInstance", instanceStore == null ? null : instanceStore.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginGetRunnableInstance = (JCObject)retObjectBeginGetRunnableInstance;
-            return new IAsyncResultImplementation(objBeginGetRunnableInstance);
+            return new IAsyncResultImplementation(retObjectBeginGetRunnableInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginGetRunnableInstance != null ? retObjectBeginGetRunnableInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginGetRunnableInstance != null ? retObjectBeginGetRunnableInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1184,10 +1162,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginGetRunnableInstance = null;
         try {
             retObjectBeginGetRunnableInstance = classType.Invoke("BeginGetRunnableInstance", instanceStore == null ? null : instanceStore.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginGetRunnableInstance = (JCObject)retObjectBeginGetRunnableInstance;
-            return new IAsyncResultImplementation(objBeginGetRunnableInstance);
+            return new IAsyncResultImplementation(retObjectBeginGetRunnableInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginGetRunnableInstance != null ? retObjectBeginGetRunnableInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginGetRunnableInstance != null ? retObjectBeginGetRunnableInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1226,10 +1203,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginLoad = null;
         try {
             retObjectBeginLoad = classInstance.Invoke("BeginLoad", instance == null ? null : instance.getJCOInstance(), updateMap == null ? null : updateMap.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginLoad = (JCObject)retObjectBeginLoad;
-            return new IAsyncResultImplementation(objBeginLoad);
+            return new IAsyncResultImplementation(retObjectBeginLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginLoad != null ? retObjectBeginLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginLoad != null ? retObjectBeginLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1269,10 +1245,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginLoad = null;
         try {
             retObjectBeginLoad = classInstance.Invoke("BeginLoad", instance == null ? null : instance.getJCOInstance(), updateMap == null ? null : updateMap.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginLoad = (JCObject)retObjectBeginLoad;
-            return new IAsyncResultImplementation(objBeginLoad);
+            return new IAsyncResultImplementation(retObjectBeginLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginLoad != null ? retObjectBeginLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginLoad != null ? retObjectBeginLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1310,10 +1285,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginLoad = null;
         try {
             retObjectBeginLoad = classInstance.Invoke("BeginLoad", instance == null ? null : instance.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginLoad = (JCObject)retObjectBeginLoad;
-            return new IAsyncResultImplementation(objBeginLoad);
+            return new IAsyncResultImplementation(retObjectBeginLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginLoad != null ? retObjectBeginLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginLoad != null ? retObjectBeginLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1352,10 +1326,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginLoad = null;
         try {
             retObjectBeginLoad = classInstance.Invoke("BeginLoad", instance == null ? null : instance.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginLoad = (JCObject)retObjectBeginLoad;
-            return new IAsyncResultImplementation(objBeginLoad);
+            return new IAsyncResultImplementation(retObjectBeginLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginLoad != null ? retObjectBeginLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginLoad != null ? retObjectBeginLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1393,10 +1366,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginLoad = null;
         try {
             retObjectBeginLoad = classInstance.Invoke("BeginLoad", instanceId == null ? null : instanceId.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginLoad = (JCObject)retObjectBeginLoad;
-            return new IAsyncResultImplementation(objBeginLoad);
+            return new IAsyncResultImplementation(retObjectBeginLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginLoad != null ? retObjectBeginLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginLoad != null ? retObjectBeginLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1434,10 +1406,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginLoad = null;
         try {
             retObjectBeginLoad = classInstance.Invoke("BeginLoad", instanceId == null ? null : instanceId.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginLoad = (JCObject)retObjectBeginLoad;
-            return new IAsyncResultImplementation(objBeginLoad);
+            return new IAsyncResultImplementation(retObjectBeginLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginLoad != null ? retObjectBeginLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginLoad != null ? retObjectBeginLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1474,10 +1445,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginLoadRunnableInstance = null;
         try {
             retObjectBeginLoadRunnableInstance = classInstance.Invoke("BeginLoadRunnableInstance", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginLoadRunnableInstance = (JCObject)retObjectBeginLoadRunnableInstance;
-            return new IAsyncResultImplementation(objBeginLoadRunnableInstance);
+            return new IAsyncResultImplementation(retObjectBeginLoadRunnableInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginLoadRunnableInstance != null ? retObjectBeginLoadRunnableInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginLoadRunnableInstance != null ? retObjectBeginLoadRunnableInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1515,10 +1485,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginLoadRunnableInstance = null;
         try {
             retObjectBeginLoadRunnableInstance = classInstance.Invoke("BeginLoadRunnableInstance", timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginLoadRunnableInstance = (JCObject)retObjectBeginLoadRunnableInstance;
-            return new IAsyncResultImplementation(objBeginLoadRunnableInstance);
+            return new IAsyncResultImplementation(retObjectBeginLoadRunnableInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginLoadRunnableInstance != null ? retObjectBeginLoadRunnableInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginLoadRunnableInstance != null ? retObjectBeginLoadRunnableInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1555,10 +1524,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginPersist = null;
         try {
             retObjectBeginPersist = classInstance.Invoke("BeginPersist", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginPersist = (JCObject)retObjectBeginPersist;
-            return new IAsyncResultImplementation(objBeginPersist);
+            return new IAsyncResultImplementation(retObjectBeginPersist);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginPersist != null ? retObjectBeginPersist.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginPersist != null ? retObjectBeginPersist.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1605,10 +1573,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginPersist = null;
         try {
             retObjectBeginPersist = classInstance.Invoke("BeginPersist", timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginPersist = (JCObject)retObjectBeginPersist;
-            return new IAsyncResultImplementation(objBeginPersist);
+            return new IAsyncResultImplementation(retObjectBeginPersist);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginPersist != null ? retObjectBeginPersist.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginPersist != null ? retObjectBeginPersist.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1640,10 +1607,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginResumeBookmark = null;
         try {
             retObjectBeginResumeBookmark = classInstance.Invoke("BeginResumeBookmark", bookmark == null ? null : bookmark.getJCOInstance(), value == null ? null : value.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginResumeBookmark = (JCObject)retObjectBeginResumeBookmark;
-            return new IAsyncResultImplementation(objBeginResumeBookmark);
+            return new IAsyncResultImplementation(retObjectBeginResumeBookmark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginResumeBookmark != null ? retObjectBeginResumeBookmark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginResumeBookmark != null ? retObjectBeginResumeBookmark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1683,10 +1649,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginResumeBookmark = null;
         try {
             retObjectBeginResumeBookmark = classInstance.Invoke("BeginResumeBookmark", bookmark == null ? null : bookmark.getJCOInstance(), value == null ? null : value.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginResumeBookmark = (JCObject)retObjectBeginResumeBookmark;
-            return new IAsyncResultImplementation(objBeginResumeBookmark);
+            return new IAsyncResultImplementation(retObjectBeginResumeBookmark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginResumeBookmark != null ? retObjectBeginResumeBookmark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginResumeBookmark != null ? retObjectBeginResumeBookmark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1716,10 +1681,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginResumeBookmark = null;
         try {
             retObjectBeginResumeBookmark = classInstance.Invoke("BeginResumeBookmark", bookmarkName, value == null ? null : value.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginResumeBookmark = (JCObject)retObjectBeginResumeBookmark;
-            return new IAsyncResultImplementation(objBeginResumeBookmark);
+            return new IAsyncResultImplementation(retObjectBeginResumeBookmark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginResumeBookmark != null ? retObjectBeginResumeBookmark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginResumeBookmark != null ? retObjectBeginResumeBookmark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1750,10 +1714,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginResumeBookmark = null;
         try {
             retObjectBeginResumeBookmark = classInstance.Invoke("BeginResumeBookmark", bookmarkName, value == null ? null : value.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginResumeBookmark = (JCObject)retObjectBeginResumeBookmark;
-            return new IAsyncResultImplementation(objBeginResumeBookmark);
+            return new IAsyncResultImplementation(retObjectBeginResumeBookmark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginResumeBookmark != null ? retObjectBeginResumeBookmark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginResumeBookmark != null ? retObjectBeginResumeBookmark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1784,10 +1747,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginRun = null;
         try {
             retObjectBeginRun = classInstance.Invoke("BeginRun", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginRun = (JCObject)retObjectBeginRun;
-            return new IAsyncResultImplementation(objBeginRun);
+            return new IAsyncResultImplementation(retObjectBeginRun);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginRun != null ? retObjectBeginRun.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginRun != null ? retObjectBeginRun.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1820,10 +1782,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginRun = null;
         try {
             retObjectBeginRun = classInstance.Invoke("BeginRun", timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginRun = (JCObject)retObjectBeginRun;
-            return new IAsyncResultImplementation(objBeginRun);
+            return new IAsyncResultImplementation(retObjectBeginRun);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginRun != null ? retObjectBeginRun.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginRun != null ? retObjectBeginRun.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1854,10 +1815,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginTerminate = null;
         try {
             retObjectBeginTerminate = classInstance.Invoke("BeginTerminate", reason == null ? null : reason.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginTerminate = (JCObject)retObjectBeginTerminate;
-            return new IAsyncResultImplementation(objBeginTerminate);
+            return new IAsyncResultImplementation(retObjectBeginTerminate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginTerminate != null ? retObjectBeginTerminate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginTerminate != null ? retObjectBeginTerminate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1888,10 +1848,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginTerminate = null;
         try {
             retObjectBeginTerminate = classInstance.Invoke("BeginTerminate", reason == null ? null : reason.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginTerminate = (JCObject)retObjectBeginTerminate;
-            return new IAsyncResultImplementation(objBeginTerminate);
+            return new IAsyncResultImplementation(retObjectBeginTerminate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginTerminate != null ? retObjectBeginTerminate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginTerminate != null ? retObjectBeginTerminate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1922,10 +1881,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginTerminate = null;
         try {
             retObjectBeginTerminate = classInstance.Invoke("BeginTerminate", reason, callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginTerminate = (JCObject)retObjectBeginTerminate;
-            return new IAsyncResultImplementation(objBeginTerminate);
+            return new IAsyncResultImplementation(retObjectBeginTerminate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginTerminate != null ? retObjectBeginTerminate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginTerminate != null ? retObjectBeginTerminate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1955,10 +1913,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginTerminate = null;
         try {
             retObjectBeginTerminate = classInstance.Invoke("BeginTerminate", reason, timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginTerminate = (JCObject)retObjectBeginTerminate;
-            return new IAsyncResultImplementation(objBeginTerminate);
+            return new IAsyncResultImplementation(retObjectBeginTerminate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginTerminate != null ? retObjectBeginTerminate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginTerminate != null ? retObjectBeginTerminate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1995,10 +1952,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginUnload = null;
         try {
             retObjectBeginUnload = classInstance.Invoke("BeginUnload", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginUnload = (JCObject)retObjectBeginUnload;
-            return new IAsyncResultImplementation(objBeginUnload);
+            return new IAsyncResultImplementation(retObjectBeginUnload);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginUnload != null ? retObjectBeginUnload.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginUnload != null ? retObjectBeginUnload.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2045,10 +2001,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectBeginUnload = null;
         try {
             retObjectBeginUnload = classInstance.Invoke("BeginUnload", timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginUnload = (JCObject)retObjectBeginUnload;
-            return new IAsyncResultImplementation(objBeginUnload);
+            return new IAsyncResultImplementation(retObjectBeginUnload);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginUnload != null ? retObjectBeginUnload.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginUnload != null ? retObjectBeginUnload.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3446,10 +3401,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectExtensions = null;
         try {
             retObjectExtensions = classInstance.Get("Extensions");
-            JCObject val = (JCObject)retObjectExtensions;
-            return new WorkflowInstanceExtensionManager(val);
+            return new WorkflowInstanceExtensionManager(retObjectExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtensions != null ? retObjectExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtensions != null ? retObjectExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3564,10 +3518,9 @@ public class WorkflowApplication extends system.activities.hosting.WorkflowInsta
         java.lang.Object retObjectInstanceStore = null;
         try {
             retObjectInstanceStore = classInstance.Get("InstanceStore");
-            JCObject val = (JCObject)retObjectInstanceStore;
-            return new InstanceStore(val);
+            return new InstanceStore(retObjectInstanceStore);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstanceStore != null ? retObjectInstanceStore.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstanceStore != null ? retObjectInstanceStore.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -253,10 +253,9 @@ public class CookieContainer extends NetObject  {
         java.lang.Object retObjectGetAllCookies = null;
         try {
             retObjectGetAllCookies = classInstance.Invoke("GetAllCookies");
-            JCObject objGetAllCookies = (JCObject)retObjectGetAllCookies;
-            return new CookieCollection(objGetAllCookies);
+            return new CookieCollection(retObjectGetAllCookies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAllCookies != null ? retObjectGetAllCookies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAllCookies != null ? retObjectGetAllCookies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -288,10 +287,9 @@ public class CookieContainer extends NetObject  {
         java.lang.Object retObjectGetCookies = null;
         try {
             retObjectGetCookies = classInstance.Invoke("GetCookies", uri == null ? null : uri.getJCOInstance());
-            JCObject objGetCookies = (JCObject)retObjectGetCookies;
-            return new CookieCollection(objGetCookies);
+            return new CookieCollection(retObjectGetCookies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCookies != null ? retObjectGetCookies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCookies != null ? retObjectGetCookies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

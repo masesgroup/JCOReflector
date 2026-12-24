@@ -201,10 +201,9 @@ public class JsonObjectCreationHandlingAttribute extends system.text.json.serial
         java.lang.Object retObjectHandling = null;
         try {
             retObjectHandling = classInstance.Get("Handling");
-            JCObject val = (JCObject)retObjectHandling;
-            return new JsonObjectCreationHandling(val);
+            return new JsonObjectCreationHandling(retObjectHandling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHandling != null ? retObjectHandling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHandling != null ? retObjectHandling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

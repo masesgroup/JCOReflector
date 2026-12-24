@@ -228,10 +228,9 @@ public class UpdateInfo extends NetObject  {
         java.lang.Object retObjectClientId = null;
         try {
             retObjectClientId = classInstance.Get("ClientId");
-            JCObject val = (JCObject)retObjectClientId;
-            return new Guid(val);
+            return new Guid(retObjectClientId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientId != null ? retObjectClientId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientId != null ? retObjectClientId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -250,10 +249,9 @@ public class UpdateInfo extends NetObject  {
         java.lang.Object retObjectRegistrationId = null;
         try {
             retObjectRegistrationId = classInstance.Get("RegistrationId");
-            JCObject val = (JCObject)retObjectRegistrationId;
-            return new Guid(val);
+            return new Guid(retObjectRegistrationId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegistrationId != null ? retObjectRegistrationId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegistrationId != null ? retObjectRegistrationId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -272,10 +270,9 @@ public class UpdateInfo extends NetObject  {
         java.lang.Object retObjectNodeAddress = null;
         try {
             retObjectNodeAddress = classInstance.Get("NodeAddress");
-            JCObject val = (JCObject)retObjectNodeAddress;
-            return new PeerNodeAddress(val);
+            return new PeerNodeAddress(retObjectNodeAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNodeAddress != null ? retObjectNodeAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNodeAddress != null ? retObjectNodeAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

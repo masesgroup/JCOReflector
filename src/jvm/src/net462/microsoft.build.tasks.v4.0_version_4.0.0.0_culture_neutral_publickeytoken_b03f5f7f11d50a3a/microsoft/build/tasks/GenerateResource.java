@@ -507,10 +507,9 @@ public class GenerateResource extends microsoft.build.tasks.TaskExtension  {
         java.lang.Object retObjectStateFile = null;
         try {
             retObjectStateFile = classInstance.Get("StateFile");
-            JCObject val = (JCObject)retObjectStateFile;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectStateFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStateFile != null ? retObjectStateFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStateFile != null ? retObjectStateFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

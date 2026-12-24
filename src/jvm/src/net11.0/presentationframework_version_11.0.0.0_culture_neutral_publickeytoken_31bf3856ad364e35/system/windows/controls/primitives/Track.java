@@ -702,10 +702,9 @@ public class Track extends system.windows.FrameworkElement  {
         java.lang.Object retObjectOrientation = null;
         try {
             retObjectOrientation = classInstance.Get("Orientation");
-            JCObject val = (JCObject)retObjectOrientation;
-            return new Orientation(val);
+            return new Orientation(retObjectOrientation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrientation != null ? retObjectOrientation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrientation != null ? retObjectOrientation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -750,10 +749,9 @@ public class Track extends system.windows.FrameworkElement  {
         java.lang.Object retObjectDecreaseRepeatButton = null;
         try {
             retObjectDecreaseRepeatButton = classInstance.Get("DecreaseRepeatButton");
-            JCObject val = (JCObject)retObjectDecreaseRepeatButton;
-            return new RepeatButton(val);
+            return new RepeatButton(retObjectDecreaseRepeatButton);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecreaseRepeatButton != null ? retObjectDecreaseRepeatButton.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecreaseRepeatButton != null ? retObjectDecreaseRepeatButton.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -804,10 +802,9 @@ public class Track extends system.windows.FrameworkElement  {
         java.lang.Object retObjectIncreaseRepeatButton = null;
         try {
             retObjectIncreaseRepeatButton = classInstance.Get("IncreaseRepeatButton");
-            JCObject val = (JCObject)retObjectIncreaseRepeatButton;
-            return new RepeatButton(val);
+            return new RepeatButton(retObjectIncreaseRepeatButton);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIncreaseRepeatButton != null ? retObjectIncreaseRepeatButton.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIncreaseRepeatButton != null ? retObjectIncreaseRepeatButton.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -858,10 +855,9 @@ public class Track extends system.windows.FrameworkElement  {
         java.lang.Object retObjectThumb = null;
         try {
             retObjectThumb = classInstance.Get("Thumb");
-            JCObject val = (JCObject)retObjectThumb;
-            return new Thumb(val);
+            return new Thumb(retObjectThumb);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectThumb != null ? retObjectThumb.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThumb != null ? retObjectThumb.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

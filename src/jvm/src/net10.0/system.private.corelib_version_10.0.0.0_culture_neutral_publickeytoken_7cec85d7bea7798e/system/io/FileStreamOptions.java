@@ -339,10 +339,9 @@ public class FileStreamOptions extends NetObject  {
         java.lang.Object retObjectAccess = null;
         try {
             retObjectAccess = classInstance.Get("Access");
-            JCObject val = (JCObject)retObjectAccess;
-            return new FileAccess(val);
+            return new FileAccess(retObjectAccess);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccess != null ? retObjectAccess.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccess != null ? retObjectAccess.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -387,10 +386,9 @@ public class FileStreamOptions extends NetObject  {
         java.lang.Object retObjectMode = null;
         try {
             retObjectMode = classInstance.Get("Mode");
-            JCObject val = (JCObject)retObjectMode;
-            return new FileMode(val);
+            return new FileMode(retObjectMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -435,10 +433,9 @@ public class FileStreamOptions extends NetObject  {
         java.lang.Object retObjectOptions = null;
         try {
             retObjectOptions = classInstance.Get("Options");
-            JCObject val = (JCObject)retObjectOptions;
-            return new FileOptions(val);
+            return new FileOptions(retObjectOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -483,10 +480,9 @@ public class FileStreamOptions extends NetObject  {
         java.lang.Object retObjectShare = null;
         try {
             retObjectShare = classInstance.Get("Share");
-            JCObject val = (JCObject)retObjectShare;
-            return new FileShare(val);
+            return new FileShare(retObjectShare);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShare != null ? retObjectShare.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShare != null ? retObjectShare.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -531,10 +527,9 @@ public class FileStreamOptions extends NetObject  {
         java.lang.Object retObjectUnixCreateMode = null;
         try {
             retObjectUnixCreateMode = classInstance.Get("UnixCreateMode");
-            JCObject val = (JCObject)retObjectUnixCreateMode;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectUnixCreateMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnixCreateMode != null ? retObjectUnixCreateMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnixCreateMode != null ? retObjectUnixCreateMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -178,10 +178,9 @@ public class RuntimeReflectionExtensions extends NetObject  {
         java.lang.Object retObjectGetRuntimeEvents = null;
         try {
             retObjectGetRuntimeEvents = classType.Invoke("GetRuntimeEvents", type == null ? null : type.getJCOInstance());
-            JCObject objGetRuntimeEvents = (JCObject)retObjectGetRuntimeEvents;
-            return new IEnumerable_1Implementation(objGetRuntimeEvents);
+            return new IEnumerable_1Implementation(retObjectGetRuntimeEvents);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRuntimeEvents != null ? retObjectGetRuntimeEvents.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRuntimeEvents != null ? retObjectGetRuntimeEvents.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -203,10 +202,9 @@ public class RuntimeReflectionExtensions extends NetObject  {
         java.lang.Object retObjectGetRuntimeFields = null;
         try {
             retObjectGetRuntimeFields = classType.Invoke("GetRuntimeFields", type == null ? null : type.getJCOInstance());
-            JCObject objGetRuntimeFields = (JCObject)retObjectGetRuntimeFields;
-            return new IEnumerable_1Implementation(objGetRuntimeFields);
+            return new IEnumerable_1Implementation(retObjectGetRuntimeFields);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRuntimeFields != null ? retObjectGetRuntimeFields.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRuntimeFields != null ? retObjectGetRuntimeFields.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -228,10 +226,9 @@ public class RuntimeReflectionExtensions extends NetObject  {
         java.lang.Object retObjectGetRuntimeMethods = null;
         try {
             retObjectGetRuntimeMethods = classType.Invoke("GetRuntimeMethods", type == null ? null : type.getJCOInstance());
-            JCObject objGetRuntimeMethods = (JCObject)retObjectGetRuntimeMethods;
-            return new IEnumerable_1Implementation(objGetRuntimeMethods);
+            return new IEnumerable_1Implementation(retObjectGetRuntimeMethods);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRuntimeMethods != null ? retObjectGetRuntimeMethods.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRuntimeMethods != null ? retObjectGetRuntimeMethods.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +250,9 @@ public class RuntimeReflectionExtensions extends NetObject  {
         java.lang.Object retObjectGetRuntimeProperties = null;
         try {
             retObjectGetRuntimeProperties = classType.Invoke("GetRuntimeProperties", type == null ? null : type.getJCOInstance());
-            JCObject objGetRuntimeProperties = (JCObject)retObjectGetRuntimeProperties;
-            return new IEnumerable_1Implementation(objGetRuntimeProperties);
+            return new IEnumerable_1Implementation(retObjectGetRuntimeProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRuntimeProperties != null ? retObjectGetRuntimeProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRuntimeProperties != null ? retObjectGetRuntimeProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -279,10 +275,9 @@ public class RuntimeReflectionExtensions extends NetObject  {
         java.lang.Object retObjectGetRuntimeEvent = null;
         try {
             retObjectGetRuntimeEvent = classType.Invoke("GetRuntimeEvent", type == null ? null : type.getJCOInstance(), name);
-            JCObject objGetRuntimeEvent = (JCObject)retObjectGetRuntimeEvent;
-            return new EventInfo(objGetRuntimeEvent);
+            return new EventInfo(retObjectGetRuntimeEvent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRuntimeEvent != null ? retObjectGetRuntimeEvent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRuntimeEvent != null ? retObjectGetRuntimeEvent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -305,10 +300,9 @@ public class RuntimeReflectionExtensions extends NetObject  {
         java.lang.Object retObjectGetRuntimeField = null;
         try {
             retObjectGetRuntimeField = classType.Invoke("GetRuntimeField", type == null ? null : type.getJCOInstance(), name);
-            JCObject objGetRuntimeField = (JCObject)retObjectGetRuntimeField;
-            return new FieldInfo(objGetRuntimeField);
+            return new FieldInfo(retObjectGetRuntimeField);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRuntimeField != null ? retObjectGetRuntimeField.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRuntimeField != null ? retObjectGetRuntimeField.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -332,10 +326,9 @@ public class RuntimeReflectionExtensions extends NetObject  {
         java.lang.Object retObjectGetRuntimeInterfaceMap = null;
         try {
             retObjectGetRuntimeInterfaceMap = classType.Invoke("GetRuntimeInterfaceMap", typeInfo == null ? null : typeInfo.getJCOInstance(), interfaceType == null ? null : interfaceType.getJCOInstance());
-            JCObject objGetRuntimeInterfaceMap = (JCObject)retObjectGetRuntimeInterfaceMap;
-            return new InterfaceMapping(objGetRuntimeInterfaceMap);
+            return new InterfaceMapping(retObjectGetRuntimeInterfaceMap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRuntimeInterfaceMap != null ? retObjectGetRuntimeInterfaceMap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRuntimeInterfaceMap != null ? retObjectGetRuntimeInterfaceMap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -357,10 +350,9 @@ public class RuntimeReflectionExtensions extends NetObject  {
         java.lang.Object retObjectGetRuntimeBaseDefinition = null;
         try {
             retObjectGetRuntimeBaseDefinition = classType.Invoke("GetRuntimeBaseDefinition", method == null ? null : method.getJCOInstance());
-            JCObject objGetRuntimeBaseDefinition = (JCObject)retObjectGetRuntimeBaseDefinition;
-            return new MethodInfo(objGetRuntimeBaseDefinition);
+            return new MethodInfo(retObjectGetRuntimeBaseDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRuntimeBaseDefinition != null ? retObjectGetRuntimeBaseDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRuntimeBaseDefinition != null ? retObjectGetRuntimeBaseDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -384,10 +376,9 @@ public class RuntimeReflectionExtensions extends NetObject  {
         java.lang.Object retObjectGetRuntimeMethod = null;
         try {
             retObjectGetRuntimeMethod = classType.Invoke("GetRuntimeMethod", type == null ? null : type.getJCOInstance(), name, toObjectFromArray(parameters));
-            JCObject objGetRuntimeMethod = (JCObject)retObjectGetRuntimeMethod;
-            return new MethodInfo(objGetRuntimeMethod);
+            return new MethodInfo(retObjectGetRuntimeMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRuntimeMethod != null ? retObjectGetRuntimeMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRuntimeMethod != null ? retObjectGetRuntimeMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -410,10 +401,9 @@ public class RuntimeReflectionExtensions extends NetObject  {
         java.lang.Object retObjectGetRuntimeProperty = null;
         try {
             retObjectGetRuntimeProperty = classType.Invoke("GetRuntimeProperty", type == null ? null : type.getJCOInstance(), name);
-            JCObject objGetRuntimeProperty = (JCObject)retObjectGetRuntimeProperty;
-            return new PropertyInfo(objGetRuntimeProperty);
+            return new PropertyInfo(retObjectGetRuntimeProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRuntimeProperty != null ? retObjectGetRuntimeProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRuntimeProperty != null ? retObjectGetRuntimeProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

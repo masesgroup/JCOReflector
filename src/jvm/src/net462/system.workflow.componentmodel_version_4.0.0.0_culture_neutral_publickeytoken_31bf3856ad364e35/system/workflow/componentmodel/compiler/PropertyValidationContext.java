@@ -214,10 +214,9 @@ public class PropertyValidationContext extends NetObject  {
         java.lang.Object retObjectProperty = null;
         try {
             retObjectProperty = classInstance.Get("Property");
-            JCObject val = (JCObject)retObjectProperty;
-            return new NetObject(val);
+            return new NetObject(retObjectProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperty != null ? retObjectProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperty != null ? retObjectProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -236,10 +235,9 @@ public class PropertyValidationContext extends NetObject  {
         java.lang.Object retObjectPropertyOwner = null;
         try {
             retObjectPropertyOwner = classInstance.Get("PropertyOwner");
-            JCObject val = (JCObject)retObjectPropertyOwner;
-            return new NetObject(val);
+            return new NetObject(retObjectPropertyOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertyOwner != null ? retObjectPropertyOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertyOwner != null ? retObjectPropertyOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

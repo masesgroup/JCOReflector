@@ -186,10 +186,9 @@ public class HttpContent extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCopyToAsync = null;
         try {
             retObjectCopyToAsync = classInstance.Invoke("CopyToAsync", stream == null ? null : stream.getJCOInstance());
-            JCObject objCopyToAsync = (JCObject)retObjectCopyToAsync;
-            return new Task(objCopyToAsync);
+            return new Task(retObjectCopyToAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopyToAsync != null ? retObjectCopyToAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopyToAsync != null ? retObjectCopyToAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -225,10 +224,9 @@ public class HttpContent extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCopyToAsync = null;
         try {
             retObjectCopyToAsync = classInstance.Invoke("CopyToAsync", stream == null ? null : stream.getJCOInstance(), context == null ? null : context.getJCOInstance());
-            JCObject objCopyToAsync = (JCObject)retObjectCopyToAsync;
-            return new Task(objCopyToAsync);
+            return new Task(retObjectCopyToAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopyToAsync != null ? retObjectCopyToAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopyToAsync != null ? retObjectCopyToAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -259,10 +257,9 @@ public class HttpContent extends NetObject implements AutoCloseable {
         java.lang.Object retObjectLoadIntoBufferAsync = null;
         try {
             retObjectLoadIntoBufferAsync = classInstance.Invoke("LoadIntoBufferAsync");
-            JCObject objLoadIntoBufferAsync = (JCObject)retObjectLoadIntoBufferAsync;
-            return new Task(objLoadIntoBufferAsync);
+            return new Task(retObjectLoadIntoBufferAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadIntoBufferAsync != null ? retObjectLoadIntoBufferAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadIntoBufferAsync != null ? retObjectLoadIntoBufferAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -296,10 +293,9 @@ public class HttpContent extends NetObject implements AutoCloseable {
         java.lang.Object retObjectLoadIntoBufferAsync = null;
         try {
             retObjectLoadIntoBufferAsync = classInstance.Invoke("LoadIntoBufferAsync", maxBufferSize);
-            JCObject objLoadIntoBufferAsync = (JCObject)retObjectLoadIntoBufferAsync;
-            return new Task(objLoadIntoBufferAsync);
+            return new Task(retObjectLoadIntoBufferAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadIntoBufferAsync != null ? retObjectLoadIntoBufferAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadIntoBufferAsync != null ? retObjectLoadIntoBufferAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -330,10 +326,9 @@ public class HttpContent extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadAsByteArrayAsync = null;
         try {
             retObjectReadAsByteArrayAsync = classInstance.Invoke("ReadAsByteArrayAsync");
-            JCObject objReadAsByteArrayAsync = (JCObject)retObjectReadAsByteArrayAsync;
-            return new Task_1(objReadAsByteArrayAsync);
+            return new Task_1(retObjectReadAsByteArrayAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadAsByteArrayAsync != null ? retObjectReadAsByteArrayAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadAsByteArrayAsync != null ? retObjectReadAsByteArrayAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -362,10 +357,9 @@ public class HttpContent extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadAsStreamAsync = null;
         try {
             retObjectReadAsStreamAsync = classInstance.Invoke("ReadAsStreamAsync");
-            JCObject objReadAsStreamAsync = (JCObject)retObjectReadAsStreamAsync;
-            return new Task_1(objReadAsStreamAsync);
+            return new Task_1(retObjectReadAsStreamAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadAsStreamAsync != null ? retObjectReadAsStreamAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadAsStreamAsync != null ? retObjectReadAsStreamAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -396,10 +390,9 @@ public class HttpContent extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadAsStringAsync = null;
         try {
             retObjectReadAsStringAsync = classInstance.Invoke("ReadAsStringAsync");
-            JCObject objReadAsStringAsync = (JCObject)retObjectReadAsStringAsync;
-            return new Task_1(objReadAsStringAsync);
+            return new Task_1(retObjectReadAsStringAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadAsStringAsync != null ? retObjectReadAsStringAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadAsStringAsync != null ? retObjectReadAsStringAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -461,10 +454,9 @@ public class HttpContent extends NetObject implements AutoCloseable {
         java.lang.Object retObjectHeaders = null;
         try {
             retObjectHeaders = classInstance.Get("Headers");
-            JCObject val = (JCObject)retObjectHeaders;
-            return new HttpContentHeaders(val);
+            return new HttpContentHeaders(retObjectHeaders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaders != null ? retObjectHeaders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaders != null ? retObjectHeaders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -182,10 +182,9 @@ public class InkCanvasSelectionChangingEventArgs extends system.componentmodel.C
         java.lang.Object retObjectGetSelectedElements = null;
         try {
             retObjectGetSelectedElements = classInstance.Invoke("GetSelectedElements");
-            JCObject objGetSelectedElements = (JCObject)retObjectGetSelectedElements;
-            return new ReadOnlyCollection_1(objGetSelectedElements);
+            return new ReadOnlyCollection_1(retObjectGetSelectedElements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSelectedElements != null ? retObjectGetSelectedElements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSelectedElements != null ? retObjectGetSelectedElements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -215,10 +214,9 @@ public class InkCanvasSelectionChangingEventArgs extends system.componentmodel.C
         java.lang.Object retObjectGetSelectedStrokes = null;
         try {
             retObjectGetSelectedStrokes = classInstance.Invoke("GetSelectedStrokes");
-            JCObject objGetSelectedStrokes = (JCObject)retObjectGetSelectedStrokes;
-            return new StrokeCollection(objGetSelectedStrokes);
+            return new StrokeCollection(retObjectGetSelectedStrokes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSelectedStrokes != null ? retObjectGetSelectedStrokes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSelectedStrokes != null ? retObjectGetSelectedStrokes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -45,7 +45,6 @@ import microsoft.visualbasic.TabInfo;
 import system.DateTime;
 import microsoft.visualbasic.OpenAccess;
 import microsoft.visualbasic.OpenShare;
-import system.Single;
 import system.Array;
 import system.Decimal;
 import system.ValueType;
@@ -520,10 +519,9 @@ public class FileSystem extends NetObject  {
         java.lang.Object retObjectGetAttr = null;
         try {
             retObjectGetAttr = classType.Invoke("GetAttr", PathName);
-            JCObject objGetAttr = (JCObject)retObjectGetAttr;
-            return new FileAttribute(objGetAttr);
+            return new FileAttribute(retObjectGetAttr);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAttr != null ? retObjectGetAttr.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAttr != null ? retObjectGetAttr.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -551,10 +549,9 @@ public class FileSystem extends NetObject  {
         java.lang.Object retObjectFileAttr = null;
         try {
             retObjectFileAttr = classType.Invoke("FileAttr", FileNumber);
-            JCObject objFileAttr = (JCObject)retObjectFileAttr;
-            return new OpenMode(objFileAttr);
+            return new OpenMode(retObjectFileAttr);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFileAttr != null ? retObjectFileAttr.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFileAttr != null ? retObjectFileAttr.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -574,10 +571,9 @@ public class FileSystem extends NetObject  {
         java.lang.Object retObjectSPC = null;
         try {
             retObjectSPC = classType.Invoke("SPC", Count);
-            JCObject objSPC = (JCObject)retObjectSPC;
-            return new SpcInfo(objSPC);
+            return new SpcInfo(retObjectSPC);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSPC != null ? retObjectSPC.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSPC != null ? retObjectSPC.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -596,10 +592,9 @@ public class FileSystem extends NetObject  {
         java.lang.Object retObjectTAB = null;
         try {
             retObjectTAB = classType.Invoke("TAB");
-            JCObject objTAB = (JCObject)retObjectTAB;
-            return new TabInfo(objTAB);
+            return new TabInfo(retObjectTAB);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTAB != null ? retObjectTAB.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTAB != null ? retObjectTAB.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -619,10 +614,9 @@ public class FileSystem extends NetObject  {
         java.lang.Object retObjectTAB = null;
         try {
             retObjectTAB = classType.Invoke("TAB", Column);
-            JCObject objTAB = (JCObject)retObjectTAB;
-            return new TabInfo(objTAB);
+            return new TabInfo(retObjectTAB);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTAB != null ? retObjectTAB.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTAB != null ? retObjectTAB.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -656,10 +650,9 @@ public class FileSystem extends NetObject  {
         java.lang.Object retObjectFileDateTime = null;
         try {
             retObjectFileDateTime = classType.Invoke("FileDateTime", PathName);
-            JCObject objFileDateTime = (JCObject)retObjectFileDateTime;
-            return new DateTime(objFileDateTime);
+            return new DateTime(retObjectFileDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFileDateTime != null ? retObjectFileDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFileDateTime != null ? retObjectFileDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1361,7 +1354,7 @@ public class FileSystem extends NetObject  {
      * Invokes the .NET member FilePut.
      *
      * @param FileNumber the argument of type {@code int}
-     * @param Value the argument of type {@code Single}
+     * @param Value the argument of type {@code float}
      * @param RecordNumber the argument of type {@code long}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -1381,11 +1374,11 @@ public class FileSystem extends NetObject  {
      * @throws system.ArrayTypeMismatchException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.VisualBasic.FileSystem.FilePut" target="_top">.NET documentation</a>
      */
-    public static void FilePut(int FileNumber, Single Value, long RecordNumber) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.InvalidOperationException, system.ObjectDisposedException, system.OutOfMemoryException, system.runtime.interopservices.ExternalException, system.FormatException, system.security.SecurityException, system.IndexOutOfRangeException, system.RankException, system.ArrayTypeMismatchException {
+    public static void FilePut(int FileNumber, float Value, long RecordNumber) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.InvalidOperationException, system.ObjectDisposedException, system.OutOfMemoryException, system.runtime.interopservices.ExternalException, system.FormatException, system.security.SecurityException, system.IndexOutOfRangeException, system.RankException, system.ArrayTypeMismatchException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("FilePut", FileNumber, Value == null ? null : Value.getJCOInstance(), RecordNumber);
+            classType.Invoke("FilePut", FileNumber, Value, RecordNumber);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

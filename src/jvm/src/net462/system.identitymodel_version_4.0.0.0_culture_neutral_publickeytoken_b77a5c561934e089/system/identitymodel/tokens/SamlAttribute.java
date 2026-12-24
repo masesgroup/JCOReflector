@@ -270,10 +270,9 @@ public class SamlAttribute extends NetObject  {
         java.lang.Object retObjectExtractClaims = null;
         try {
             retObjectExtractClaims = classInstance.Invoke("ExtractClaims");
-            JCObject objExtractClaims = (JCObject)retObjectExtractClaims;
-            return new ReadOnlyCollection_1(objExtractClaims);
+            return new ReadOnlyCollection_1(retObjectExtractClaims);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtractClaims != null ? retObjectExtractClaims.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtractClaims != null ? retObjectExtractClaims.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -401,10 +400,9 @@ public class SamlAttribute extends NetObject  {
         java.lang.Object retObjectAttributeValues = null;
         try {
             retObjectAttributeValues = classInstance.Get("AttributeValues");
-            JCObject val = (JCObject)retObjectAttributeValues;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectAttributeValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributeValues != null ? retObjectAttributeValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributeValues != null ? retObjectAttributeValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

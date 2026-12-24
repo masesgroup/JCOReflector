@@ -206,10 +206,9 @@ public class DpapiProtectedConfigurationProvider extends system.configuration.Pr
         java.lang.Object retObjectDecrypt = null;
         try {
             retObjectDecrypt = classInstance.Invoke("Decrypt", encryptedNode == null ? null : encryptedNode.getJCOInstance());
-            JCObject objDecrypt = (JCObject)retObjectDecrypt;
-            return new XmlNode(objDecrypt);
+            return new XmlNode(retObjectDecrypt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecrypt != null ? retObjectDecrypt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecrypt != null ? retObjectDecrypt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +244,9 @@ public class DpapiProtectedConfigurationProvider extends system.configuration.Pr
         java.lang.Object retObjectEncrypt = null;
         try {
             retObjectEncrypt = classInstance.Invoke("Encrypt", node == null ? null : node.getJCOInstance());
-            JCObject objEncrypt = (JCObject)retObjectEncrypt;
-            return new XmlNode(objEncrypt);
+            return new XmlNode(retObjectEncrypt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncrypt != null ? retObjectEncrypt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncrypt != null ? retObjectEncrypt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

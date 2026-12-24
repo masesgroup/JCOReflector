@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.drawing.drawing2d.CustomLineCap;
-import system.Single;
 
 
 /**
@@ -156,8 +155,8 @@ public class AdjustableArrowCap extends system.drawing.drawing2d.CustomLineCap  
     /**
      * Initializes a new instance by invoking the .NET constructor.
      *
-     * @param width the argument of type {@code Single}
-     * @param height the argument of type {@code Single}
+     * @param width the argument of type {@code float}
+     * @param height the argument of type {@code float}
      * @param isFilled the argument of type {@code boolean}
      * @throws Throwable if the .NET constructor fails
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -172,11 +171,11 @@ public class AdjustableArrowCap extends system.drawing.drawing2d.CustomLineCap  
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.AdjustableArrowCap.-ctor" target="_top">.NET documentation</a>
      */
-    public AdjustableArrowCap(Single width, Single height, boolean isFilled) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
+    public AdjustableArrowCap(float width, float height, boolean isFilled) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(width == null ? null : width.getJCOInstance(), height == null ? null : height.getJCOInstance(), isFilled));
+            setJCOInstance((JCObject)classType.NewObject(width, height, isFilled));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -185,8 +184,8 @@ public class AdjustableArrowCap extends system.drawing.drawing2d.CustomLineCap  
     /**
      * Initializes a new instance by invoking the .NET constructor.
      *
-     * @param width the argument of type {@code Single}
-     * @param height the argument of type {@code Single}
+     * @param width the argument of type {@code float}
+     * @param height the argument of type {@code float}
      * @throws Throwable if the .NET constructor fails
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -198,11 +197,11 @@ public class AdjustableArrowCap extends system.drawing.drawing2d.CustomLineCap  
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.AdjustableArrowCap.-ctor" target="_top">.NET documentation</a>
      */
-    public AdjustableArrowCap(Single width, Single height) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
+    public AdjustableArrowCap(float width, float height) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(width == null ? null : width.getJCOInstance(), height == null ? null : height.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(width, height));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -292,16 +291,41 @@ public class AdjustableArrowCap extends system.drawing.drawing2d.CustomLineCap  
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.AdjustableArrowCap.Height" target="_top">.NET documentation</a>
      */
-    public Single getHeight() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
+    public float getHeight() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectHeight = null;
         try {
             retObjectHeight = classInstance.Get("Height");
-            JCObject val = (JCObject)retObjectHeight;
-            return new Single(val);
+            return (float)retObjectHeight;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeight != null ? retObjectHeight.getClass() : "null"), cce);
+            boolean reportHeightError = true;
+            java.lang.String retObjectHeight_ToString = retObjectHeight == null ? "null" : retObjectHeight.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectHeight != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectHeightClass = retObjectHeight.getClass();
+                    // java.lang.reflect.Method retObjectHeightMethod = retObjectHeightClass.getMethod("floatValue");
+                    // return (float)retObjectHeightMethod.invoke(retObjectHeight);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectHeightNumber = java.text.NumberFormat.getInstance().parse(retObjectHeight_ToString);
+                    return retObjectHeightNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportHeightError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectHeight != null ? retObjectHeight.getClass() : "null", retObjectHeight_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportHeightError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -324,11 +348,11 @@ public class AdjustableArrowCap extends system.drawing.drawing2d.CustomLineCap  
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.AdjustableArrowCap.Height" target="_top">.NET documentation</a>
      */
-    public void setHeight(Single Height) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
+    public void setHeight(float Height) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Set("Height", Height == null ? null : Height.getJCOInstance());
+            classInstance.Set("Height", Height);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -351,16 +375,41 @@ public class AdjustableArrowCap extends system.drawing.drawing2d.CustomLineCap  
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.AdjustableArrowCap.MiddleInset" target="_top">.NET documentation</a>
      */
-    public Single getMiddleInset() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
+    public float getMiddleInset() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectMiddleInset = null;
         try {
             retObjectMiddleInset = classInstance.Get("MiddleInset");
-            JCObject val = (JCObject)retObjectMiddleInset;
-            return new Single(val);
+            return (float)retObjectMiddleInset;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMiddleInset != null ? retObjectMiddleInset.getClass() : "null"), cce);
+            boolean reportMiddleInsetError = true;
+            java.lang.String retObjectMiddleInset_ToString = retObjectMiddleInset == null ? "null" : retObjectMiddleInset.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectMiddleInset != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectMiddleInsetClass = retObjectMiddleInset.getClass();
+                    // java.lang.reflect.Method retObjectMiddleInsetMethod = retObjectMiddleInsetClass.getMethod("floatValue");
+                    // return (float)retObjectMiddleInsetMethod.invoke(retObjectMiddleInset);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectMiddleInsetNumber = java.text.NumberFormat.getInstance().parse(retObjectMiddleInset_ToString);
+                    return retObjectMiddleInsetNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportMiddleInsetError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectMiddleInset != null ? retObjectMiddleInset.getClass() : "null", retObjectMiddleInset_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportMiddleInsetError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -383,11 +432,11 @@ public class AdjustableArrowCap extends system.drawing.drawing2d.CustomLineCap  
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.AdjustableArrowCap.MiddleInset" target="_top">.NET documentation</a>
      */
-    public void setMiddleInset(Single MiddleInset) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
+    public void setMiddleInset(float MiddleInset) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Set("MiddleInset", MiddleInset == null ? null : MiddleInset.getJCOInstance());
+            classInstance.Set("MiddleInset", MiddleInset);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -410,16 +459,41 @@ public class AdjustableArrowCap extends system.drawing.drawing2d.CustomLineCap  
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.AdjustableArrowCap.Width" target="_top">.NET documentation</a>
      */
-    public Single getWidth() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
+    public float getWidth() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectWidth = null;
         try {
             retObjectWidth = classInstance.Get("Width");
-            JCObject val = (JCObject)retObjectWidth;
-            return new Single(val);
+            return (float)retObjectWidth;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWidth != null ? retObjectWidth.getClass() : "null"), cce);
+            boolean reportWidthError = true;
+            java.lang.String retObjectWidth_ToString = retObjectWidth == null ? "null" : retObjectWidth.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectWidth != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectWidthClass = retObjectWidth.getClass();
+                    // java.lang.reflect.Method retObjectWidthMethod = retObjectWidthClass.getMethod("floatValue");
+                    // return (float)retObjectWidthMethod.invoke(retObjectWidth);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectWidthNumber = java.text.NumberFormat.getInstance().parse(retObjectWidth_ToString);
+                    return retObjectWidthNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportWidthError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectWidth != null ? retObjectWidth.getClass() : "null", retObjectWidth_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportWidthError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -442,11 +516,11 @@ public class AdjustableArrowCap extends system.drawing.drawing2d.CustomLineCap  
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.AdjustableArrowCap.Width" target="_top">.NET documentation</a>
      */
-    public void setWidth(Single Width) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
+    public void setWidth(float Width) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Set("Width", Width == null ? null : Width.getJCOInstance());
+            classInstance.Set("Width", Width);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -180,10 +180,9 @@ public class WsdlContractConversionContext extends NetObject  {
         java.lang.Object retObjectGetFaultDescription = null;
         try {
             retObjectGetFaultDescription = classInstance.Invoke("GetFaultDescription", operationFault == null ? null : operationFault.getJCOInstance());
-            JCObject objGetFaultDescription = (JCObject)retObjectGetFaultDescription;
-            return new FaultDescription(objGetFaultDescription);
+            return new FaultDescription(retObjectGetFaultDescription);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFaultDescription != null ? retObjectGetFaultDescription.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFaultDescription != null ? retObjectGetFaultDescription.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -205,10 +204,9 @@ public class WsdlContractConversionContext extends NetObject  {
         java.lang.Object retObjectGetMessageDescription = null;
         try {
             retObjectGetMessageDescription = classInstance.Invoke("GetMessageDescription", operationMessage == null ? null : operationMessage.getJCOInstance());
-            JCObject objGetMessageDescription = (JCObject)retObjectGetMessageDescription;
-            return new MessageDescription(objGetMessageDescription);
+            return new MessageDescription(retObjectGetMessageDescription);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMessageDescription != null ? retObjectGetMessageDescription.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMessageDescription != null ? retObjectGetMessageDescription.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +228,9 @@ public class WsdlContractConversionContext extends NetObject  {
         java.lang.Object retObjectGetOperationDescription = null;
         try {
             retObjectGetOperationDescription = classInstance.Invoke("GetOperationDescription", operation == null ? null : operation.getJCOInstance());
-            JCObject objGetOperationDescription = (JCObject)retObjectGetOperationDescription;
-            return new OperationDescription(objGetOperationDescription);
+            return new OperationDescription(retObjectGetOperationDescription);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOperationDescription != null ? retObjectGetOperationDescription.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOperationDescription != null ? retObjectGetOperationDescription.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -255,10 +252,9 @@ public class WsdlContractConversionContext extends NetObject  {
         java.lang.Object retObjectGetOperation = null;
         try {
             retObjectGetOperation = classInstance.Invoke("GetOperation", operation == null ? null : operation.getJCOInstance());
-            JCObject objGetOperation = (JCObject)retObjectGetOperation;
-            return new Operation(objGetOperation);
+            return new Operation(retObjectGetOperation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOperation != null ? retObjectGetOperation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOperation != null ? retObjectGetOperation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +276,9 @@ public class WsdlContractConversionContext extends NetObject  {
         java.lang.Object retObjectGetOperationFault = null;
         try {
             retObjectGetOperationFault = classInstance.Invoke("GetOperationFault", fault == null ? null : fault.getJCOInstance());
-            JCObject objGetOperationFault = (JCObject)retObjectGetOperationFault;
-            return new OperationFault(objGetOperationFault);
+            return new OperationFault(retObjectGetOperationFault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOperationFault != null ? retObjectGetOperationFault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOperationFault != null ? retObjectGetOperationFault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -305,10 +300,9 @@ public class WsdlContractConversionContext extends NetObject  {
         java.lang.Object retObjectGetOperationMessage = null;
         try {
             retObjectGetOperationMessage = classInstance.Invoke("GetOperationMessage", message == null ? null : message.getJCOInstance());
-            JCObject objGetOperationMessage = (JCObject)retObjectGetOperationMessage;
-            return new OperationMessage(objGetOperationMessage);
+            return new OperationMessage(retObjectGetOperationMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOperationMessage != null ? retObjectGetOperationMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOperationMessage != null ? retObjectGetOperationMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -331,10 +325,9 @@ public class WsdlContractConversionContext extends NetObject  {
         java.lang.Object retObjectContract = null;
         try {
             retObjectContract = classInstance.Get("Contract");
-            JCObject val = (JCObject)retObjectContract;
-            return new ContractDescription(val);
+            return new ContractDescription(retObjectContract);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContract != null ? retObjectContract.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContract != null ? retObjectContract.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -353,10 +346,9 @@ public class WsdlContractConversionContext extends NetObject  {
         java.lang.Object retObjectWsdlPortType = null;
         try {
             retObjectWsdlPortType = classInstance.Get("WsdlPortType");
-            JCObject val = (JCObject)retObjectWsdlPortType;
-            return new PortType(val);
+            return new PortType(retObjectWsdlPortType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWsdlPortType != null ? retObjectWsdlPortType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWsdlPortType != null ? retObjectWsdlPortType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

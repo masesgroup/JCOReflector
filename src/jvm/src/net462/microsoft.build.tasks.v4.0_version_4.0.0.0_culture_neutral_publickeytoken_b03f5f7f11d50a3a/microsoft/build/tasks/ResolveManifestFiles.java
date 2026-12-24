@@ -261,10 +261,9 @@ public class ResolveManifestFiles extends microsoft.build.tasks.TaskExtension  {
         java.lang.Object retObjectDeploymentManifestEntryPoint = null;
         try {
             retObjectDeploymentManifestEntryPoint = classInstance.Get("DeploymentManifestEntryPoint");
-            JCObject val = (JCObject)retObjectDeploymentManifestEntryPoint;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectDeploymentManifestEntryPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeploymentManifestEntryPoint != null ? retObjectDeploymentManifestEntryPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeploymentManifestEntryPoint != null ? retObjectDeploymentManifestEntryPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -300,10 +299,9 @@ public class ResolveManifestFiles extends microsoft.build.tasks.TaskExtension  {
         java.lang.Object retObjectEntryPoint = null;
         try {
             retObjectEntryPoint = classInstance.Get("EntryPoint");
-            JCObject val = (JCObject)retObjectEntryPoint;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectEntryPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEntryPoint != null ? retObjectEntryPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEntryPoint != null ? retObjectEntryPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -339,10 +337,9 @@ public class ResolveManifestFiles extends microsoft.build.tasks.TaskExtension  {
         java.lang.Object retObjectOutputDeploymentManifestEntryPoint = null;
         try {
             retObjectOutputDeploymentManifestEntryPoint = classInstance.Get("OutputDeploymentManifestEntryPoint");
-            JCObject val = (JCObject)retObjectOutputDeploymentManifestEntryPoint;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectOutputDeploymentManifestEntryPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutputDeploymentManifestEntryPoint != null ? retObjectOutputDeploymentManifestEntryPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutputDeploymentManifestEntryPoint != null ? retObjectOutputDeploymentManifestEntryPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -378,10 +375,9 @@ public class ResolveManifestFiles extends microsoft.build.tasks.TaskExtension  {
         java.lang.Object retObjectOutputEntryPoint = null;
         try {
             retObjectOutputEntryPoint = classInstance.Get("OutputEntryPoint");
-            JCObject val = (JCObject)retObjectOutputEntryPoint;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectOutputEntryPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutputEntryPoint != null ? retObjectOutputEntryPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutputEntryPoint != null ? retObjectOutputEntryPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

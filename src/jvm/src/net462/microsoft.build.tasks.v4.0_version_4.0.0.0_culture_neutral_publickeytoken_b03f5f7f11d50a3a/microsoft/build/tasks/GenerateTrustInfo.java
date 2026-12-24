@@ -230,10 +230,9 @@ public class GenerateTrustInfo extends microsoft.build.tasks.TaskExtension  {
         java.lang.Object retObjectBaseManifest = null;
         try {
             retObjectBaseManifest = classInstance.Get("BaseManifest");
-            JCObject val = (JCObject)retObjectBaseManifest;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectBaseManifest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaseManifest != null ? retObjectBaseManifest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaseManifest != null ? retObjectBaseManifest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +268,9 @@ public class GenerateTrustInfo extends microsoft.build.tasks.TaskExtension  {
         java.lang.Object retObjectTrustInfoFile = null;
         try {
             retObjectTrustInfoFile = classInstance.Get("TrustInfoFile");
-            JCObject val = (JCObject)retObjectTrustInfoFile;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectTrustInfoFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrustInfoFile != null ? retObjectTrustInfoFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrustInfoFile != null ? retObjectTrustInfoFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

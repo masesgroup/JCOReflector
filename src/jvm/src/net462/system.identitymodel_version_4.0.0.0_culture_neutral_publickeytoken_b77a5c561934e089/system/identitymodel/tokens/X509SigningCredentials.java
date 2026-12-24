@@ -292,10 +292,9 @@ public class X509SigningCredentials extends system.identitymodel.tokens.SigningC
         java.lang.Object retObjectCertificate = null;
         try {
             retObjectCertificate = classInstance.Get("Certificate");
-            JCObject val = (JCObject)retObjectCertificate;
-            return new X509Certificate2(val);
+            return new X509Certificate2(retObjectCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCertificate != null ? retObjectCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCertificate != null ? retObjectCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

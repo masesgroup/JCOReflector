@@ -302,10 +302,9 @@ public class DataRowCollection extends system.data.InternalDataCollectionBase  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", (java.lang.Object)toObjectFromArray(values));
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new DataRow(objAdd);
+            return new DataRow(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -333,10 +332,9 @@ public class DataRowCollection extends system.data.InternalDataCollectionBase  {
         java.lang.Object retObjectFind = null;
         try {
             retObjectFind = classInstance.Invoke("Find", key == null ? null : key.getJCOInstance());
-            JCObject objFind = (JCObject)retObjectFind;
-            return new DataRow(objFind);
+            return new DataRow(retObjectFind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -364,10 +362,9 @@ public class DataRowCollection extends system.data.InternalDataCollectionBase  {
         java.lang.Object retObjectFind = null;
         try {
             retObjectFind = classInstance.Invoke("Find", (java.lang.Object)toObjectFromArray(keys));
-            JCObject objFind = (JCObject)retObjectFind;
-            return new DataRow(objFind);
+            return new DataRow(retObjectFind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

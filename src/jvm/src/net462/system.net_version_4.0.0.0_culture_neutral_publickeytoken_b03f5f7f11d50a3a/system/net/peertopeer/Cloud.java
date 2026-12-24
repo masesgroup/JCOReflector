@@ -213,10 +213,9 @@ public class Cloud extends NetObject  {
         java.lang.Object retObjectGetCloudByName = null;
         try {
             retObjectGetCloudByName = classType.Invoke("GetCloudByName", cloudName);
-            JCObject objGetCloudByName = (JCObject)retObjectGetCloudByName;
-            return new Cloud(objGetCloudByName);
+            return new Cloud(retObjectGetCloudByName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCloudByName != null ? retObjectGetCloudByName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCloudByName != null ? retObjectGetCloudByName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -244,10 +243,9 @@ public class Cloud extends NetObject  {
         java.lang.Object retObjectGetAvailableClouds = null;
         try {
             retObjectGetAvailableClouds = classType.Invoke("GetAvailableClouds");
-            JCObject objGetAvailableClouds = (JCObject)retObjectGetAvailableClouds;
-            return new CloudCollection(objGetAvailableClouds);
+            return new CloudCollection(retObjectGetAvailableClouds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAvailableClouds != null ? retObjectGetAvailableClouds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAvailableClouds != null ? retObjectGetAvailableClouds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -340,10 +338,9 @@ public class Cloud extends NetObject  {
         java.lang.Object retObjectGlobal = null;
         try {
             retObjectGlobal = classType.Get("Global");
-            JCObject val = (JCObject)retObjectGlobal;
-            return new Cloud(val);
+            return new Cloud(retObjectGlobal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGlobal != null ? retObjectGlobal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGlobal != null ? retObjectGlobal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -362,10 +359,9 @@ public class Cloud extends NetObject  {
         java.lang.Object retObjectScope = null;
         try {
             retObjectScope = classInstance.Get("Scope");
-            JCObject val = (JCObject)retObjectScope;
-            return new PnrpScope(val);
+            return new PnrpScope(retObjectScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScope != null ? retObjectScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScope != null ? retObjectScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

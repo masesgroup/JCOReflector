@@ -209,10 +209,9 @@ public class PriorityBindingExpression extends system.windows.data.BindingExpres
         java.lang.Object retObjectBindingExpressions = null;
         try {
             retObjectBindingExpressions = classInstance.Get("BindingExpressions");
-            JCObject val = (JCObject)retObjectBindingExpressions;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectBindingExpressions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBindingExpressions != null ? retObjectBindingExpressions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBindingExpressions != null ? retObjectBindingExpressions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -231,10 +230,9 @@ public class PriorityBindingExpression extends system.windows.data.BindingExpres
         java.lang.Object retObjectActiveBindingExpression = null;
         try {
             retObjectActiveBindingExpression = classInstance.Get("ActiveBindingExpression");
-            JCObject val = (JCObject)retObjectActiveBindingExpression;
-            return new BindingExpressionBase(val);
+            return new BindingExpressionBase(retObjectActiveBindingExpression);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActiveBindingExpression != null ? retObjectActiveBindingExpression.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActiveBindingExpression != null ? retObjectActiveBindingExpression.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +251,9 @@ public class PriorityBindingExpression extends system.windows.data.BindingExpres
         java.lang.Object retObjectParentPriorityBinding = null;
         try {
             retObjectParentPriorityBinding = classInstance.Get("ParentPriorityBinding");
-            JCObject val = (JCObject)retObjectParentPriorityBinding;
-            return new PriorityBinding(val);
+            return new PriorityBinding(retObjectParentPriorityBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParentPriorityBinding != null ? retObjectParentPriorityBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParentPriorityBinding != null ? retObjectParentPriorityBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -314,10 +314,9 @@ public class ObjectSecurity extends NetObject  {
         java.lang.Object retObjectAccessRuleFactory = null;
         try {
             retObjectAccessRuleFactory = classInstance.Invoke("AccessRuleFactory", identityReference == null ? null : identityReference.getJCOInstance(), accessMask, isInherited, inheritanceFlags == null ? null : inheritanceFlags.getJCOInstance(), propagationFlags == null ? null : propagationFlags.getJCOInstance(), type == null ? null : type.getJCOInstance());
-            JCObject objAccessRuleFactory = (JCObject)retObjectAccessRuleFactory;
-            return new AccessRule(objAccessRuleFactory);
+            return new AccessRule(retObjectAccessRuleFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccessRuleFactory != null ? retObjectAccessRuleFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccessRuleFactory != null ? retObjectAccessRuleFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -342,10 +341,9 @@ public class ObjectSecurity extends NetObject  {
         java.lang.Object retObjectAuditRuleFactory = null;
         try {
             retObjectAuditRuleFactory = classInstance.Invoke("AuditRuleFactory", identityReference == null ? null : identityReference.getJCOInstance(), accessMask, isInherited, inheritanceFlags == null ? null : inheritanceFlags.getJCOInstance(), propagationFlags == null ? null : propagationFlags.getJCOInstance(), flags == null ? null : flags.getJCOInstance());
-            JCObject objAuditRuleFactory = (JCObject)retObjectAuditRuleFactory;
-            return new AuditRule(objAuditRuleFactory);
+            return new AuditRule(retObjectAuditRuleFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuditRuleFactory != null ? retObjectAuditRuleFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuditRuleFactory != null ? retObjectAuditRuleFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -373,10 +371,9 @@ public class ObjectSecurity extends NetObject  {
         java.lang.Object retObjectGetGroup = null;
         try {
             retObjectGetGroup = classInstance.Invoke("GetGroup", targetType == null ? null : targetType.getJCOInstance());
-            JCObject objGetGroup = (JCObject)retObjectGetGroup;
-            return new IdentityReference(objGetGroup);
+            return new IdentityReference(retObjectGetGroup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGroup != null ? retObjectGetGroup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGroup != null ? retObjectGetGroup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -404,10 +401,9 @@ public class ObjectSecurity extends NetObject  {
         java.lang.Object retObjectGetOwner = null;
         try {
             retObjectGetOwner = classInstance.Invoke("GetOwner", targetType == null ? null : targetType.getJCOInstance());
-            JCObject objGetOwner = (JCObject)retObjectGetOwner;
-            return new IdentityReference(objGetOwner);
+            return new IdentityReference(retObjectGetOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOwner != null ? retObjectGetOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOwner != null ? retObjectGetOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -937,10 +933,9 @@ public class ObjectSecurity extends NetObject  {
         java.lang.Object retObjectAccessRightType = null;
         try {
             retObjectAccessRightType = classInstance.Get("AccessRightType");
-            JCObject val = (JCObject)retObjectAccessRightType;
-            return new NetType(val);
+            return new NetType(retObjectAccessRightType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccessRightType != null ? retObjectAccessRightType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccessRightType != null ? retObjectAccessRightType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -959,10 +954,9 @@ public class ObjectSecurity extends NetObject  {
         java.lang.Object retObjectAccessRuleType = null;
         try {
             retObjectAccessRuleType = classInstance.Get("AccessRuleType");
-            JCObject val = (JCObject)retObjectAccessRuleType;
-            return new NetType(val);
+            return new NetType(retObjectAccessRuleType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccessRuleType != null ? retObjectAccessRuleType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccessRuleType != null ? retObjectAccessRuleType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -981,10 +975,9 @@ public class ObjectSecurity extends NetObject  {
         java.lang.Object retObjectAuditRuleType = null;
         try {
             retObjectAuditRuleType = classInstance.Get("AuditRuleType");
-            JCObject val = (JCObject)retObjectAuditRuleType;
-            return new NetType(val);
+            return new NetType(retObjectAuditRuleType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuditRuleType != null ? retObjectAuditRuleType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuditRuleType != null ? retObjectAuditRuleType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

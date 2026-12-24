@@ -162,10 +162,9 @@ public class ITableMappingImplementation extends NetObject implements ITableMapp
         java.lang.Object retObjectColumnMappings = null;
         try {
             retObjectColumnMappings = classInstance.Get("ColumnMappings");
-            JCObject val = (JCObject)retObjectColumnMappings;
-            return new IColumnMappingCollectionImplementation(val);
+            return new IColumnMappingCollectionImplementation(retObjectColumnMappings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumnMappings != null ? retObjectColumnMappings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumnMappings != null ? retObjectColumnMappings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

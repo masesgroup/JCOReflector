@@ -220,10 +220,9 @@ public class WorkflowInvoker extends NetObject  {
         java.lang.Object retObjectEndInvoke = null;
         try {
             retObjectEndInvoke = classInstance.Invoke("EndInvoke", result == null ? null : result.getJCOInstance());
-            JCObject objEndInvoke = (JCObject)retObjectEndInvoke;
-            return new IDictionary_2Implementation(objEndInvoke);
+            return new IDictionary_2Implementation(retObjectEndInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndInvoke != null ? retObjectEndInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndInvoke != null ? retObjectEndInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -259,10 +258,9 @@ public class WorkflowInvoker extends NetObject  {
         java.lang.Object retObjectInvoke = null;
         try {
             retObjectInvoke = classInstance.Invoke("Invoke");
-            JCObject objInvoke = (JCObject)retObjectInvoke;
-            return new IDictionary_2Implementation(objInvoke);
+            return new IDictionary_2Implementation(retObjectInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -298,10 +296,9 @@ public class WorkflowInvoker extends NetObject  {
         java.lang.Object retObjectInvoke = null;
         try {
             retObjectInvoke = classType.Invoke("Invoke", workflow == null ? null : workflow.getJCOInstance());
-            JCObject objInvoke = (JCObject)retObjectInvoke;
-            return new IDictionary_2Implementation(objInvoke);
+            return new IDictionary_2Implementation(retObjectInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -339,10 +336,9 @@ public class WorkflowInvoker extends NetObject  {
         java.lang.Object retObjectInvoke = null;
         try {
             retObjectInvoke = classType.Invoke("Invoke", workflow == null ? null : workflow.getJCOInstance(), inputs == null ? null : inputs.getJCOInstance());
-            JCObject objInvoke = (JCObject)retObjectInvoke;
-            return new IDictionary_2Implementation(objInvoke);
+            return new IDictionary_2Implementation(retObjectInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -381,10 +377,9 @@ public class WorkflowInvoker extends NetObject  {
         java.lang.Object retObjectInvoke = null;
         try {
             retObjectInvoke = classType.Invoke("Invoke", workflow == null ? null : workflow.getJCOInstance(), inputs == null ? null : inputs.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance());
-            JCObject objInvoke = (JCObject)retObjectInvoke;
-            return new IDictionary_2Implementation(objInvoke);
+            return new IDictionary_2Implementation(retObjectInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -422,10 +417,9 @@ public class WorkflowInvoker extends NetObject  {
         java.lang.Object retObjectInvoke = null;
         try {
             retObjectInvoke = classType.Invoke("Invoke", workflow == null ? null : workflow.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance());
-            JCObject objInvoke = (JCObject)retObjectInvoke;
-            return new IDictionary_2Implementation(objInvoke);
+            return new IDictionary_2Implementation(retObjectInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -462,10 +456,9 @@ public class WorkflowInvoker extends NetObject  {
         java.lang.Object retObjectInvoke = null;
         try {
             retObjectInvoke = classInstance.Invoke("Invoke", inputs == null ? null : inputs.getJCOInstance());
-            JCObject objInvoke = (JCObject)retObjectInvoke;
-            return new IDictionary_2Implementation(objInvoke);
+            return new IDictionary_2Implementation(retObjectInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -505,10 +498,9 @@ public class WorkflowInvoker extends NetObject  {
         java.lang.Object retObjectInvoke = null;
         try {
             retObjectInvoke = classInstance.Invoke("Invoke", inputs == null ? null : inputs.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance());
-            JCObject objInvoke = (JCObject)retObjectInvoke;
-            return new IDictionary_2Implementation(objInvoke);
+            return new IDictionary_2Implementation(retObjectInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -547,10 +539,9 @@ public class WorkflowInvoker extends NetObject  {
         java.lang.Object retObjectInvoke = null;
         try {
             retObjectInvoke = classInstance.Invoke("Invoke", timeout == null ? null : timeout.getJCOInstance());
-            JCObject objInvoke = (JCObject)retObjectInvoke;
-            return new IDictionary_2Implementation(objInvoke);
+            return new IDictionary_2Implementation(retObjectInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -581,10 +572,9 @@ public class WorkflowInvoker extends NetObject  {
         java.lang.Object retObjectBeginInvoke = null;
         try {
             retObjectBeginInvoke = classInstance.Invoke("BeginInvoke", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginInvoke = (JCObject)retObjectBeginInvoke;
-            return new IAsyncResultImplementation(objBeginInvoke);
+            return new IAsyncResultImplementation(retObjectBeginInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginInvoke != null ? retObjectBeginInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginInvoke != null ? retObjectBeginInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -614,10 +604,9 @@ public class WorkflowInvoker extends NetObject  {
         java.lang.Object retObjectBeginInvoke = null;
         try {
             retObjectBeginInvoke = classInstance.Invoke("BeginInvoke", inputs == null ? null : inputs.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginInvoke = (JCObject)retObjectBeginInvoke;
-            return new IAsyncResultImplementation(objBeginInvoke);
+            return new IAsyncResultImplementation(retObjectBeginInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginInvoke != null ? retObjectBeginInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginInvoke != null ? retObjectBeginInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -650,10 +639,9 @@ public class WorkflowInvoker extends NetObject  {
         java.lang.Object retObjectBeginInvoke = null;
         try {
             retObjectBeginInvoke = classInstance.Invoke("BeginInvoke", inputs == null ? null : inputs.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginInvoke = (JCObject)retObjectBeginInvoke;
-            return new IAsyncResultImplementation(objBeginInvoke);
+            return new IAsyncResultImplementation(retObjectBeginInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginInvoke != null ? retObjectBeginInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginInvoke != null ? retObjectBeginInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -685,10 +673,9 @@ public class WorkflowInvoker extends NetObject  {
         java.lang.Object retObjectBeginInvoke = null;
         try {
             retObjectBeginInvoke = classInstance.Invoke("BeginInvoke", timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginInvoke = (JCObject)retObjectBeginInvoke;
-            return new IAsyncResultImplementation(objBeginInvoke);
+            return new IAsyncResultImplementation(retObjectBeginInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginInvoke != null ? retObjectBeginInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginInvoke != null ? retObjectBeginInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -951,10 +938,9 @@ public class WorkflowInvoker extends NetObject  {
         java.lang.Object retObjectExtensions = null;
         try {
             retObjectExtensions = classInstance.Get("Extensions");
-            JCObject val = (JCObject)retObjectExtensions;
-            return new WorkflowInstanceExtensionManager(val);
+            return new WorkflowInstanceExtensionManager(retObjectExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtensions != null ? retObjectExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtensions != null ? retObjectExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

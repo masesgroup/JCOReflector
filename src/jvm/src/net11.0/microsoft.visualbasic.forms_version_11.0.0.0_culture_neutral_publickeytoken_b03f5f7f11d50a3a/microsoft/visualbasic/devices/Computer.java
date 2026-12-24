@@ -191,10 +191,9 @@ public class Computer extends microsoft.visualbasic.devices.ServerComputer  {
         java.lang.Object retObjectAudio = null;
         try {
             retObjectAudio = classInstance.Get("Audio");
-            JCObject val = (JCObject)retObjectAudio;
-            return new Audio(val);
+            return new Audio(retObjectAudio);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAudio != null ? retObjectAudio.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAudio != null ? retObjectAudio.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -213,10 +212,9 @@ public class Computer extends microsoft.visualbasic.devices.ServerComputer  {
         java.lang.Object retObjectKeyboard = null;
         try {
             retObjectKeyboard = classInstance.Get("Keyboard");
-            JCObject val = (JCObject)retObjectKeyboard;
-            return new Keyboard(val);
+            return new Keyboard(retObjectKeyboard);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyboard != null ? retObjectKeyboard.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyboard != null ? retObjectKeyboard.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -235,10 +233,9 @@ public class Computer extends microsoft.visualbasic.devices.ServerComputer  {
         java.lang.Object retObjectMouse = null;
         try {
             retObjectMouse = classInstance.Get("Mouse");
-            JCObject val = (JCObject)retObjectMouse;
-            return new Mouse(val);
+            return new Mouse(retObjectMouse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMouse != null ? retObjectMouse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMouse != null ? retObjectMouse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -257,10 +254,9 @@ public class Computer extends microsoft.visualbasic.devices.ServerComputer  {
         java.lang.Object retObjectClipboard = null;
         try {
             retObjectClipboard = classInstance.Get("Clipboard");
-            JCObject val = (JCObject)retObjectClipboard;
-            return new ClipboardProxy(val);
+            return new ClipboardProxy(retObjectClipboard);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClipboard != null ? retObjectClipboard.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClipboard != null ? retObjectClipboard.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -295,10 +291,9 @@ public class Computer extends microsoft.visualbasic.devices.ServerComputer  {
         java.lang.Object retObjectScreen = null;
         try {
             retObjectScreen = classInstance.Get("Screen");
-            JCObject val = (JCObject)retObjectScreen;
-            return new Screen(val);
+            return new Screen(retObjectScreen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScreen != null ? retObjectScreen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScreen != null ? retObjectScreen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

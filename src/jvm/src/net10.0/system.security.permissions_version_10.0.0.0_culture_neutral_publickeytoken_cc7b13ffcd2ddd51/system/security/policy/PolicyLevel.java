@@ -183,10 +183,9 @@ public class PolicyLevel extends NetObject  {
         java.lang.Object retObjectChangeNamedPermissionSet = null;
         try {
             retObjectChangeNamedPermissionSet = classInstance.Invoke("ChangeNamedPermissionSet", name, pSet == null ? null : pSet.getJCOInstance());
-            JCObject objChangeNamedPermissionSet = (JCObject)retObjectChangeNamedPermissionSet;
-            return new NamedPermissionSet(objChangeNamedPermissionSet);
+            return new NamedPermissionSet(retObjectChangeNamedPermissionSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChangeNamedPermissionSet != null ? retObjectChangeNamedPermissionSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChangeNamedPermissionSet != null ? retObjectChangeNamedPermissionSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -206,10 +205,9 @@ public class PolicyLevel extends NetObject  {
         java.lang.Object retObjectGetNamedPermissionSet = null;
         try {
             retObjectGetNamedPermissionSet = classInstance.Invoke("GetNamedPermissionSet", name);
-            JCObject objGetNamedPermissionSet = (JCObject)retObjectGetNamedPermissionSet;
-            return new NamedPermissionSet(objGetNamedPermissionSet);
+            return new NamedPermissionSet(retObjectGetNamedPermissionSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNamedPermissionSet != null ? retObjectGetNamedPermissionSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNamedPermissionSet != null ? retObjectGetNamedPermissionSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -229,10 +227,9 @@ public class PolicyLevel extends NetObject  {
         java.lang.Object retObjectRemoveNamedPermissionSet = null;
         try {
             retObjectRemoveNamedPermissionSet = classInstance.Invoke("RemoveNamedPermissionSet", permSet == null ? null : permSet.getJCOInstance());
-            JCObject objRemoveNamedPermissionSet = (JCObject)retObjectRemoveNamedPermissionSet;
-            return new NamedPermissionSet(objRemoveNamedPermissionSet);
+            return new NamedPermissionSet(retObjectRemoveNamedPermissionSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveNamedPermissionSet != null ? retObjectRemoveNamedPermissionSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveNamedPermissionSet != null ? retObjectRemoveNamedPermissionSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -252,10 +249,9 @@ public class PolicyLevel extends NetObject  {
         java.lang.Object retObjectRemoveNamedPermissionSet = null;
         try {
             retObjectRemoveNamedPermissionSet = classInstance.Invoke("RemoveNamedPermissionSet", name);
-            JCObject objRemoveNamedPermissionSet = (JCObject)retObjectRemoveNamedPermissionSet;
-            return new NamedPermissionSet(objRemoveNamedPermissionSet);
+            return new NamedPermissionSet(retObjectRemoveNamedPermissionSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveNamedPermissionSet != null ? retObjectRemoveNamedPermissionSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveNamedPermissionSet != null ? retObjectRemoveNamedPermissionSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -275,10 +271,9 @@ public class PolicyLevel extends NetObject  {
         java.lang.Object retObjectResolveMatchingCodeGroups = null;
         try {
             retObjectResolveMatchingCodeGroups = classInstance.Invoke("ResolveMatchingCodeGroups", evidence == null ? null : evidence.getJCOInstance());
-            JCObject objResolveMatchingCodeGroups = (JCObject)retObjectResolveMatchingCodeGroups;
-            return new CodeGroup(objResolveMatchingCodeGroups);
+            return new CodeGroup(retObjectResolveMatchingCodeGroups);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveMatchingCodeGroups != null ? retObjectResolveMatchingCodeGroups.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveMatchingCodeGroups != null ? retObjectResolveMatchingCodeGroups.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -297,10 +292,9 @@ public class PolicyLevel extends NetObject  {
         java.lang.Object retObjectCreateAppDomainLevel = null;
         try {
             retObjectCreateAppDomainLevel = classType.Invoke("CreateAppDomainLevel");
-            JCObject objCreateAppDomainLevel = (JCObject)retObjectCreateAppDomainLevel;
-            return new PolicyLevel(objCreateAppDomainLevel);
+            return new PolicyLevel(retObjectCreateAppDomainLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateAppDomainLevel != null ? retObjectCreateAppDomainLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAppDomainLevel != null ? retObjectCreateAppDomainLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -320,10 +314,9 @@ public class PolicyLevel extends NetObject  {
         java.lang.Object retObjectResolve = null;
         try {
             retObjectResolve = classInstance.Invoke("Resolve", evidence == null ? null : evidence.getJCOInstance());
-            JCObject objResolve = (JCObject)retObjectResolve;
-            return new PolicyStatement(objResolve);
+            return new PolicyStatement(retObjectResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -342,10 +335,9 @@ public class PolicyLevel extends NetObject  {
         java.lang.Object retObjectToXml = null;
         try {
             retObjectToXml = classInstance.Invoke("ToXml");
-            JCObject objToXml = (JCObject)retObjectToXml;
-            return new SecurityElement(objToXml);
+            return new SecurityElement(retObjectToXml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToXml != null ? retObjectToXml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToXml != null ? retObjectToXml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -502,10 +494,9 @@ public class PolicyLevel extends NetObject  {
         java.lang.Object retObjectFullTrustAssemblies = null;
         try {
             retObjectFullTrustAssemblies = classInstance.Get("FullTrustAssemblies");
-            JCObject val = (JCObject)retObjectFullTrustAssemblies;
-            return new IListImplementation(val);
+            return new IListImplementation(retObjectFullTrustAssemblies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFullTrustAssemblies != null ? retObjectFullTrustAssemblies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFullTrustAssemblies != null ? retObjectFullTrustAssemblies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -524,10 +515,9 @@ public class PolicyLevel extends NetObject  {
         java.lang.Object retObjectNamedPermissionSets = null;
         try {
             retObjectNamedPermissionSets = classInstance.Get("NamedPermissionSets");
-            JCObject val = (JCObject)retObjectNamedPermissionSets;
-            return new IListImplementation(val);
+            return new IListImplementation(retObjectNamedPermissionSets);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNamedPermissionSets != null ? retObjectNamedPermissionSets.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNamedPermissionSets != null ? retObjectNamedPermissionSets.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -546,10 +536,9 @@ public class PolicyLevel extends NetObject  {
         java.lang.Object retObjectRootCodeGroup = null;
         try {
             retObjectRootCodeGroup = classInstance.Get("RootCodeGroup");
-            JCObject val = (JCObject)retObjectRootCodeGroup;
-            return new CodeGroup(val);
+            return new CodeGroup(retObjectRootCodeGroup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRootCodeGroup != null ? retObjectRootCodeGroup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRootCodeGroup != null ? retObjectRootCodeGroup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -585,10 +574,9 @@ public class PolicyLevel extends NetObject  {
         java.lang.Object retObjectType = null;
         try {
             retObjectType = classInstance.Get("Type");
-            JCObject val = (JCObject)retObjectType;
-            return new PolicyLevelType(val);
+            return new PolicyLevelType(retObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectType != null ? retObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectType != null ? retObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

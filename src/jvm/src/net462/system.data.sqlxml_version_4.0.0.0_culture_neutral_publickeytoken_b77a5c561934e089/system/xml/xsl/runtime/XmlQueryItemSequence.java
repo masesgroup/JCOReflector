@@ -220,10 +220,9 @@ public class XmlQueryItemSequence extends system.xml.xsl.runtime.XmlQuerySequenc
         java.lang.Object retObjectCreateOrReuse = null;
         try {
             retObjectCreateOrReuse = classType.Invoke("CreateOrReuse", seq == null ? null : seq.getJCOInstance());
-            JCObject objCreateOrReuse = (JCObject)retObjectCreateOrReuse;
-            return new XmlQueryItemSequence(objCreateOrReuse);
+            return new XmlQueryItemSequence(retObjectCreateOrReuse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateOrReuse != null ? retObjectCreateOrReuse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateOrReuse != null ? retObjectCreateOrReuse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +244,9 @@ public class XmlQueryItemSequence extends system.xml.xsl.runtime.XmlQuerySequenc
         java.lang.Object retObjectCreateOrReuse = null;
         try {
             retObjectCreateOrReuse = classType.Invoke("CreateOrReuse", seq == null ? null : seq.getJCOInstance(), item == null ? null : item.getJCOInstance());
-            JCObject objCreateOrReuse = (JCObject)retObjectCreateOrReuse;
-            return new XmlQueryItemSequence(objCreateOrReuse);
+            return new XmlQueryItemSequence(retObjectCreateOrReuse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateOrReuse != null ? retObjectCreateOrReuse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateOrReuse != null ? retObjectCreateOrReuse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

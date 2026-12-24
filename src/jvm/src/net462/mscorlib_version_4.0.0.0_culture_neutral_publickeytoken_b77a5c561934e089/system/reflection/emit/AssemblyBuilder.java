@@ -224,10 +224,9 @@ public class AssemblyBuilder extends system.reflection.Assembly  {
         java.lang.Object retObjectGetCustomAttributesData = null;
         try {
             retObjectGetCustomAttributesData = classInstance.Invoke("GetCustomAttributesData");
-            JCObject objGetCustomAttributesData = (JCObject)retObjectGetCustomAttributesData;
-            return new IList_1Implementation(objGetCustomAttributesData);
+            return new IList_1Implementation(retObjectGetCustomAttributesData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCustomAttributesData != null ? retObjectGetCustomAttributesData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCustomAttributesData != null ? retObjectGetCustomAttributesData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +247,9 @@ public class AssemblyBuilder extends system.reflection.Assembly  {
         java.lang.Object retObjectGetFile = null;
         try {
             retObjectGetFile = classInstance.Invoke("GetFile", name);
-            JCObject objGetFile = (JCObject)retObjectGetFile;
-            return new FileStream(objGetFile);
+            return new FileStream(retObjectGetFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFile != null ? retObjectGetFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFile != null ? retObjectGetFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -302,10 +300,9 @@ public class AssemblyBuilder extends system.reflection.Assembly  {
         java.lang.Object retObjectGetManifestResourceStream = null;
         try {
             retObjectGetManifestResourceStream = classInstance.Invoke("GetManifestResourceStream", name);
-            JCObject objGetManifestResourceStream = (JCObject)retObjectGetManifestResourceStream;
-            return new Stream(objGetManifestResourceStream);
+            return new Stream(retObjectGetManifestResourceStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetManifestResourceStream != null ? retObjectGetManifestResourceStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetManifestResourceStream != null ? retObjectGetManifestResourceStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -327,10 +324,9 @@ public class AssemblyBuilder extends system.reflection.Assembly  {
         java.lang.Object retObjectGetManifestResourceStream = null;
         try {
             retObjectGetManifestResourceStream = classInstance.Invoke("GetManifestResourceStream", type == null ? null : type.getJCOInstance(), name);
-            JCObject objGetManifestResourceStream = (JCObject)retObjectGetManifestResourceStream;
-            return new Stream(objGetManifestResourceStream);
+            return new Stream(retObjectGetManifestResourceStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetManifestResourceStream != null ? retObjectGetManifestResourceStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetManifestResourceStream != null ? retObjectGetManifestResourceStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -421,10 +417,9 @@ public class AssemblyBuilder extends system.reflection.Assembly  {
         java.lang.Object retObjectGetSatelliteAssembly = null;
         try {
             retObjectGetSatelliteAssembly = classInstance.Invoke("GetSatelliteAssembly", culture == null ? null : culture.getJCOInstance());
-            JCObject objGetSatelliteAssembly = (JCObject)retObjectGetSatelliteAssembly;
-            return new Assembly(objGetSatelliteAssembly);
+            return new Assembly(retObjectGetSatelliteAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSatelliteAssembly != null ? retObjectGetSatelliteAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSatelliteAssembly != null ? retObjectGetSatelliteAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -455,10 +450,9 @@ public class AssemblyBuilder extends system.reflection.Assembly  {
         java.lang.Object retObjectGetSatelliteAssembly = null;
         try {
             retObjectGetSatelliteAssembly = classInstance.Invoke("GetSatelliteAssembly", culture == null ? null : culture.getJCOInstance(), version == null ? null : version.getJCOInstance());
-            JCObject objGetSatelliteAssembly = (JCObject)retObjectGetSatelliteAssembly;
-            return new Assembly(objGetSatelliteAssembly);
+            return new Assembly(retObjectGetSatelliteAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSatelliteAssembly != null ? retObjectGetSatelliteAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSatelliteAssembly != null ? retObjectGetSatelliteAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -479,10 +473,9 @@ public class AssemblyBuilder extends system.reflection.Assembly  {
         java.lang.Object retObjectGetName = null;
         try {
             retObjectGetName = classInstance.Invoke("GetName", copiedName);
-            JCObject objGetName = (JCObject)retObjectGetName;
-            return new AssemblyName(objGetName);
+            return new AssemblyName(retObjectGetName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetName != null ? retObjectGetName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetName != null ? retObjectGetName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -548,10 +541,9 @@ public class AssemblyBuilder extends system.reflection.Assembly  {
         java.lang.Object retObjectDefineDynamicAssembly = null;
         try {
             retObjectDefineDynamicAssembly = classType.Invoke("DefineDynamicAssembly", name == null ? null : name.getJCOInstance(), access == null ? null : access.getJCOInstance());
-            JCObject objDefineDynamicAssembly = (JCObject)retObjectDefineDynamicAssembly;
-            return new AssemblyBuilder(objDefineDynamicAssembly);
+            return new AssemblyBuilder(retObjectDefineDynamicAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineDynamicAssembly != null ? retObjectDefineDynamicAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineDynamicAssembly != null ? retObjectDefineDynamicAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -589,10 +581,9 @@ public class AssemblyBuilder extends system.reflection.Assembly  {
         java.lang.Object retObjectDefineDynamicAssembly = null;
         try {
             retObjectDefineDynamicAssembly = classType.Invoke("DefineDynamicAssembly", name == null ? null : name.getJCOInstance(), access == null ? null : access.getJCOInstance(), assemblyAttributes == null ? null : assemblyAttributes.getJCOInstance());
-            JCObject objDefineDynamicAssembly = (JCObject)retObjectDefineDynamicAssembly;
-            return new AssemblyBuilder(objDefineDynamicAssembly);
+            return new AssemblyBuilder(retObjectDefineDynamicAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineDynamicAssembly != null ? retObjectDefineDynamicAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineDynamicAssembly != null ? retObjectDefineDynamicAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -623,10 +614,9 @@ public class AssemblyBuilder extends system.reflection.Assembly  {
         java.lang.Object retObjectDefineDynamicModule = null;
         try {
             retObjectDefineDynamicModule = classInstance.Invoke("DefineDynamicModule", name);
-            JCObject objDefineDynamicModule = (JCObject)retObjectDefineDynamicModule;
-            return new ModuleBuilder(objDefineDynamicModule);
+            return new ModuleBuilder(retObjectDefineDynamicModule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineDynamicModule != null ? retObjectDefineDynamicModule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineDynamicModule != null ? retObjectDefineDynamicModule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -658,10 +648,9 @@ public class AssemblyBuilder extends system.reflection.Assembly  {
         java.lang.Object retObjectDefineDynamicModule = null;
         try {
             retObjectDefineDynamicModule = classInstance.Invoke("DefineDynamicModule", name, emitSymbolInfo);
-            JCObject objDefineDynamicModule = (JCObject)retObjectDefineDynamicModule;
-            return new ModuleBuilder(objDefineDynamicModule);
+            return new ModuleBuilder(retObjectDefineDynamicModule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineDynamicModule != null ? retObjectDefineDynamicModule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineDynamicModule != null ? retObjectDefineDynamicModule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -692,10 +681,9 @@ public class AssemblyBuilder extends system.reflection.Assembly  {
         java.lang.Object retObjectDefineDynamicModule = null;
         try {
             retObjectDefineDynamicModule = classInstance.Invoke("DefineDynamicModule", name, fileName);
-            JCObject objDefineDynamicModule = (JCObject)retObjectDefineDynamicModule;
-            return new ModuleBuilder(objDefineDynamicModule);
+            return new ModuleBuilder(retObjectDefineDynamicModule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineDynamicModule != null ? retObjectDefineDynamicModule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineDynamicModule != null ? retObjectDefineDynamicModule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -727,10 +715,9 @@ public class AssemblyBuilder extends system.reflection.Assembly  {
         java.lang.Object retObjectDefineDynamicModule = null;
         try {
             retObjectDefineDynamicModule = classInstance.Invoke("DefineDynamicModule", name, fileName, emitSymbolInfo);
-            JCObject objDefineDynamicModule = (JCObject)retObjectDefineDynamicModule;
-            return new ModuleBuilder(objDefineDynamicModule);
+            return new ModuleBuilder(retObjectDefineDynamicModule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineDynamicModule != null ? retObjectDefineDynamicModule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineDynamicModule != null ? retObjectDefineDynamicModule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -754,10 +741,9 @@ public class AssemblyBuilder extends system.reflection.Assembly  {
         java.lang.Object retObjectGetDynamicModule = null;
         try {
             retObjectGetDynamicModule = classInstance.Invoke("GetDynamicModule", name);
-            JCObject objGetDynamicModule = (JCObject)retObjectGetDynamicModule;
-            return new ModuleBuilder(objGetDynamicModule);
+            return new ModuleBuilder(retObjectGetDynamicModule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDynamicModule != null ? retObjectGetDynamicModule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDynamicModule != null ? retObjectGetDynamicModule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -778,10 +764,9 @@ public class AssemblyBuilder extends system.reflection.Assembly  {
         java.lang.Object retObjectGetManifestResourceInfo = null;
         try {
             retObjectGetManifestResourceInfo = classInstance.Invoke("GetManifestResourceInfo", resourceName);
-            JCObject objGetManifestResourceInfo = (JCObject)retObjectGetManifestResourceInfo;
-            return new ManifestResourceInfo(objGetManifestResourceInfo);
+            return new ManifestResourceInfo(retObjectGetManifestResourceInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetManifestResourceInfo != null ? retObjectGetManifestResourceInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetManifestResourceInfo != null ? retObjectGetManifestResourceInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -802,10 +787,9 @@ public class AssemblyBuilder extends system.reflection.Assembly  {
         java.lang.Object retObjectGetModule = null;
         try {
             retObjectGetModule = classInstance.Invoke("GetModule", name);
-            JCObject objGetModule = (JCObject)retObjectGetModule;
-            return new Module(objGetModule);
+            return new Module(retObjectGetModule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetModule != null ? retObjectGetModule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetModule != null ? retObjectGetModule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -903,10 +887,9 @@ public class AssemblyBuilder extends system.reflection.Assembly  {
         java.lang.Object retObjectDefineResource = null;
         try {
             retObjectDefineResource = classInstance.Invoke("DefineResource", name, description, fileName);
-            JCObject objDefineResource = (JCObject)retObjectDefineResource;
-            return new IResourceWriterImplementation(objDefineResource);
+            return new IResourceWriterImplementation(retObjectDefineResource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineResource != null ? retObjectDefineResource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineResource != null ? retObjectDefineResource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -946,10 +929,9 @@ public class AssemblyBuilder extends system.reflection.Assembly  {
         java.lang.Object retObjectDefineResource = null;
         try {
             retObjectDefineResource = classInstance.Invoke("DefineResource", name, description, fileName, attribute == null ? null : attribute.getJCOInstance());
-            JCObject objDefineResource = (JCObject)retObjectDefineResource;
-            return new IResourceWriterImplementation(objDefineResource);
+            return new IResourceWriterImplementation(retObjectDefineResource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineResource != null ? retObjectDefineResource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineResource != null ? retObjectDefineResource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1003,10 +985,9 @@ public class AssemblyBuilder extends system.reflection.Assembly  {
         java.lang.Object retObjectGetType = null;
         try {
             retObjectGetType = classInstance.Invoke("GetType", name, throwOnError, ignoreCase);
-            JCObject objGetType = (JCObject)retObjectGetType;
-            return new NetType(objGetType);
+            return new NetType(retObjectGetType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetType != null ? retObjectGetType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetType != null ? retObjectGetType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

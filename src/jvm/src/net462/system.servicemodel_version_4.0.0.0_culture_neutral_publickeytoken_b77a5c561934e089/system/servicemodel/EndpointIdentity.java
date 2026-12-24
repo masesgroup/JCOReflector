@@ -184,10 +184,9 @@ public class EndpointIdentity extends NetObject  {
         java.lang.Object retObjectCreateDnsIdentity = null;
         try {
             retObjectCreateDnsIdentity = classType.Invoke("CreateDnsIdentity", dnsName);
-            JCObject objCreateDnsIdentity = (JCObject)retObjectCreateDnsIdentity;
-            return new EndpointIdentity(objCreateDnsIdentity);
+            return new EndpointIdentity(retObjectCreateDnsIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDnsIdentity != null ? retObjectCreateDnsIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDnsIdentity != null ? retObjectCreateDnsIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +218,9 @@ public class EndpointIdentity extends NetObject  {
         java.lang.Object retObjectCreateIdentity = null;
         try {
             retObjectCreateIdentity = classType.Invoke("CreateIdentity", identity == null ? null : identity.getJCOInstance());
-            JCObject objCreateIdentity = (JCObject)retObjectCreateIdentity;
-            return new EndpointIdentity(objCreateIdentity);
+            return new EndpointIdentity(retObjectCreateIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateIdentity != null ? retObjectCreateIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateIdentity != null ? retObjectCreateIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -260,10 +258,9 @@ public class EndpointIdentity extends NetObject  {
         java.lang.Object retObjectCreateRsaIdentity = null;
         try {
             retObjectCreateRsaIdentity = classType.Invoke("CreateRsaIdentity", certificate == null ? null : certificate.getJCOInstance());
-            JCObject objCreateRsaIdentity = (JCObject)retObjectCreateRsaIdentity;
-            return new EndpointIdentity(objCreateRsaIdentity);
+            return new EndpointIdentity(retObjectCreateRsaIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateRsaIdentity != null ? retObjectCreateRsaIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRsaIdentity != null ? retObjectCreateRsaIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -300,10 +297,9 @@ public class EndpointIdentity extends NetObject  {
         java.lang.Object retObjectCreateRsaIdentity = null;
         try {
             retObjectCreateRsaIdentity = classType.Invoke("CreateRsaIdentity", publicKey);
-            JCObject objCreateRsaIdentity = (JCObject)retObjectCreateRsaIdentity;
-            return new EndpointIdentity(objCreateRsaIdentity);
+            return new EndpointIdentity(retObjectCreateRsaIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateRsaIdentity != null ? retObjectCreateRsaIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRsaIdentity != null ? retObjectCreateRsaIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -335,10 +331,9 @@ public class EndpointIdentity extends NetObject  {
         java.lang.Object retObjectCreateSpnIdentity = null;
         try {
             retObjectCreateSpnIdentity = classType.Invoke("CreateSpnIdentity", spnName);
-            JCObject objCreateSpnIdentity = (JCObject)retObjectCreateSpnIdentity;
-            return new EndpointIdentity(objCreateSpnIdentity);
+            return new EndpointIdentity(retObjectCreateSpnIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSpnIdentity != null ? retObjectCreateSpnIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSpnIdentity != null ? retObjectCreateSpnIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -370,10 +365,9 @@ public class EndpointIdentity extends NetObject  {
         java.lang.Object retObjectCreateUpnIdentity = null;
         try {
             retObjectCreateUpnIdentity = classType.Invoke("CreateUpnIdentity", upnName);
-            JCObject objCreateUpnIdentity = (JCObject)retObjectCreateUpnIdentity;
-            return new EndpointIdentity(objCreateUpnIdentity);
+            return new EndpointIdentity(retObjectCreateUpnIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateUpnIdentity != null ? retObjectCreateUpnIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUpnIdentity != null ? retObjectCreateUpnIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -406,10 +400,9 @@ public class EndpointIdentity extends NetObject  {
         java.lang.Object retObjectCreateX509CertificateIdentity = null;
         try {
             retObjectCreateX509CertificateIdentity = classType.Invoke("CreateX509CertificateIdentity", certificate == null ? null : certificate.getJCOInstance());
-            JCObject objCreateX509CertificateIdentity = (JCObject)retObjectCreateX509CertificateIdentity;
-            return new EndpointIdentity(objCreateX509CertificateIdentity);
+            return new EndpointIdentity(retObjectCreateX509CertificateIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateX509CertificateIdentity != null ? retObjectCreateX509CertificateIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateX509CertificateIdentity != null ? retObjectCreateX509CertificateIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -443,10 +436,9 @@ public class EndpointIdentity extends NetObject  {
         java.lang.Object retObjectCreateX509CertificateIdentity = null;
         try {
             retObjectCreateX509CertificateIdentity = classType.Invoke("CreateX509CertificateIdentity", primaryCertificate == null ? null : primaryCertificate.getJCOInstance(), supportingCertificates == null ? null : supportingCertificates.getJCOInstance());
-            JCObject objCreateX509CertificateIdentity = (JCObject)retObjectCreateX509CertificateIdentity;
-            return new EndpointIdentity(objCreateX509CertificateIdentity);
+            return new EndpointIdentity(retObjectCreateX509CertificateIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateX509CertificateIdentity != null ? retObjectCreateX509CertificateIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateX509CertificateIdentity != null ? retObjectCreateX509CertificateIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -469,10 +461,9 @@ public class EndpointIdentity extends NetObject  {
         java.lang.Object retObjectIdentityClaim = null;
         try {
             retObjectIdentityClaim = classInstance.Get("IdentityClaim");
-            JCObject val = (JCObject)retObjectIdentityClaim;
-            return new Claim(val);
+            return new Claim(retObjectIdentityClaim);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIdentityClaim != null ? retObjectIdentityClaim.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIdentityClaim != null ? retObjectIdentityClaim.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

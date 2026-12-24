@@ -239,10 +239,9 @@ public class SocketException extends system.componentmodel.Win32Exception {
         java.lang.Object retObjectSocketErrorCode = null;
         try {
             retObjectSocketErrorCode = classInstance.Get("SocketErrorCode");
-            JCObject val = (JCObject)retObjectSocketErrorCode;
-            return new SocketError(val);
+            return new SocketError(retObjectSocketErrorCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSocketErrorCode != null ? retObjectSocketErrorCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSocketErrorCode != null ? retObjectSocketErrorCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

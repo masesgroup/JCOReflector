@@ -263,10 +263,9 @@ public class XmlDsigC14NTransform extends system.security.cryptography.xml.Trans
         java.lang.Object retObjectGetOutput = null;
         try {
             retObjectGetOutput = classInstance.Invoke("GetOutput");
-            JCObject objGetOutput = (JCObject)retObjectGetOutput;
-            return new NetObject(objGetOutput);
+            return new NetObject(retObjectGetOutput);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOutput != null ? retObjectGetOutput.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOutput != null ? retObjectGetOutput.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -304,10 +303,9 @@ public class XmlDsigC14NTransform extends system.security.cryptography.xml.Trans
         java.lang.Object retObjectGetOutput = null;
         try {
             retObjectGetOutput = classInstance.Invoke("GetOutput", type == null ? null : type.getJCOInstance());
-            JCObject objGetOutput = (JCObject)retObjectGetOutput;
-            return new NetObject(objGetOutput);
+            return new NetObject(retObjectGetOutput);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOutput != null ? retObjectGetOutput.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOutput != null ? retObjectGetOutput.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

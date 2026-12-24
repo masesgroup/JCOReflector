@@ -212,10 +212,9 @@ public class Directory extends NetObject  {
         java.lang.Object retObjectEnumerateDirectories = null;
         try {
             retObjectEnumerateDirectories = classType.Invoke("EnumerateDirectories", path);
-            JCObject objEnumerateDirectories = (JCObject)retObjectEnumerateDirectories;
-            return new IEnumerable_1Implementation(objEnumerateDirectories);
+            return new IEnumerable_1Implementation(retObjectEnumerateDirectories);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnumerateDirectories != null ? retObjectEnumerateDirectories.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnumerateDirectories != null ? retObjectEnumerateDirectories.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -244,10 +243,9 @@ public class Directory extends NetObject  {
         java.lang.Object retObjectEnumerateDirectories = null;
         try {
             retObjectEnumerateDirectories = classType.Invoke("EnumerateDirectories", path, searchPattern);
-            JCObject objEnumerateDirectories = (JCObject)retObjectEnumerateDirectories;
-            return new IEnumerable_1Implementation(objEnumerateDirectories);
+            return new IEnumerable_1Implementation(retObjectEnumerateDirectories);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnumerateDirectories != null ? retObjectEnumerateDirectories.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnumerateDirectories != null ? retObjectEnumerateDirectories.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -277,10 +275,9 @@ public class Directory extends NetObject  {
         java.lang.Object retObjectEnumerateDirectories = null;
         try {
             retObjectEnumerateDirectories = classType.Invoke("EnumerateDirectories", path, searchPattern, searchOption == null ? null : searchOption.getJCOInstance());
-            JCObject objEnumerateDirectories = (JCObject)retObjectEnumerateDirectories;
-            return new IEnumerable_1Implementation(objEnumerateDirectories);
+            return new IEnumerable_1Implementation(retObjectEnumerateDirectories);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnumerateDirectories != null ? retObjectEnumerateDirectories.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnumerateDirectories != null ? retObjectEnumerateDirectories.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -308,10 +305,9 @@ public class Directory extends NetObject  {
         java.lang.Object retObjectEnumerateFiles = null;
         try {
             retObjectEnumerateFiles = classType.Invoke("EnumerateFiles", path);
-            JCObject objEnumerateFiles = (JCObject)retObjectEnumerateFiles;
-            return new IEnumerable_1Implementation(objEnumerateFiles);
+            return new IEnumerable_1Implementation(retObjectEnumerateFiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnumerateFiles != null ? retObjectEnumerateFiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnumerateFiles != null ? retObjectEnumerateFiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -340,10 +336,9 @@ public class Directory extends NetObject  {
         java.lang.Object retObjectEnumerateFiles = null;
         try {
             retObjectEnumerateFiles = classType.Invoke("EnumerateFiles", path, searchPattern);
-            JCObject objEnumerateFiles = (JCObject)retObjectEnumerateFiles;
-            return new IEnumerable_1Implementation(objEnumerateFiles);
+            return new IEnumerable_1Implementation(retObjectEnumerateFiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnumerateFiles != null ? retObjectEnumerateFiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnumerateFiles != null ? retObjectEnumerateFiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -373,10 +368,9 @@ public class Directory extends NetObject  {
         java.lang.Object retObjectEnumerateFiles = null;
         try {
             retObjectEnumerateFiles = classType.Invoke("EnumerateFiles", path, searchPattern, searchOption == null ? null : searchOption.getJCOInstance());
-            JCObject objEnumerateFiles = (JCObject)retObjectEnumerateFiles;
-            return new IEnumerable_1Implementation(objEnumerateFiles);
+            return new IEnumerable_1Implementation(retObjectEnumerateFiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnumerateFiles != null ? retObjectEnumerateFiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnumerateFiles != null ? retObjectEnumerateFiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -404,10 +398,9 @@ public class Directory extends NetObject  {
         java.lang.Object retObjectEnumerateFileSystemEntries = null;
         try {
             retObjectEnumerateFileSystemEntries = classType.Invoke("EnumerateFileSystemEntries", path);
-            JCObject objEnumerateFileSystemEntries = (JCObject)retObjectEnumerateFileSystemEntries;
-            return new IEnumerable_1Implementation(objEnumerateFileSystemEntries);
+            return new IEnumerable_1Implementation(retObjectEnumerateFileSystemEntries);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnumerateFileSystemEntries != null ? retObjectEnumerateFileSystemEntries.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnumerateFileSystemEntries != null ? retObjectEnumerateFileSystemEntries.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -436,10 +429,9 @@ public class Directory extends NetObject  {
         java.lang.Object retObjectEnumerateFileSystemEntries = null;
         try {
             retObjectEnumerateFileSystemEntries = classType.Invoke("EnumerateFileSystemEntries", path, searchPattern);
-            JCObject objEnumerateFileSystemEntries = (JCObject)retObjectEnumerateFileSystemEntries;
-            return new IEnumerable_1Implementation(objEnumerateFileSystemEntries);
+            return new IEnumerable_1Implementation(retObjectEnumerateFileSystemEntries);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnumerateFileSystemEntries != null ? retObjectEnumerateFileSystemEntries.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnumerateFileSystemEntries != null ? retObjectEnumerateFileSystemEntries.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -469,10 +461,9 @@ public class Directory extends NetObject  {
         java.lang.Object retObjectEnumerateFileSystemEntries = null;
         try {
             retObjectEnumerateFileSystemEntries = classType.Invoke("EnumerateFileSystemEntries", path, searchPattern, searchOption == null ? null : searchOption.getJCOInstance());
-            JCObject objEnumerateFileSystemEntries = (JCObject)retObjectEnumerateFileSystemEntries;
-            return new IEnumerable_1Implementation(objEnumerateFileSystemEntries);
+            return new IEnumerable_1Implementation(retObjectEnumerateFileSystemEntries);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnumerateFileSystemEntries != null ? retObjectEnumerateFileSystemEntries.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnumerateFileSystemEntries != null ? retObjectEnumerateFileSystemEntries.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -501,10 +492,9 @@ public class Directory extends NetObject  {
         java.lang.Object retObjectGetCreationTime = null;
         try {
             retObjectGetCreationTime = classType.Invoke("GetCreationTime", path);
-            JCObject objGetCreationTime = (JCObject)retObjectGetCreationTime;
-            return new DateTime(objGetCreationTime);
+            return new DateTime(retObjectGetCreationTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCreationTime != null ? retObjectGetCreationTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCreationTime != null ? retObjectGetCreationTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -532,10 +522,9 @@ public class Directory extends NetObject  {
         java.lang.Object retObjectGetCreationTimeUtc = null;
         try {
             retObjectGetCreationTimeUtc = classType.Invoke("GetCreationTimeUtc", path);
-            JCObject objGetCreationTimeUtc = (JCObject)retObjectGetCreationTimeUtc;
-            return new DateTime(objGetCreationTimeUtc);
+            return new DateTime(retObjectGetCreationTimeUtc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCreationTimeUtc != null ? retObjectGetCreationTimeUtc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCreationTimeUtc != null ? retObjectGetCreationTimeUtc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -564,10 +553,9 @@ public class Directory extends NetObject  {
         java.lang.Object retObjectGetLastAccessTime = null;
         try {
             retObjectGetLastAccessTime = classType.Invoke("GetLastAccessTime", path);
-            JCObject objGetLastAccessTime = (JCObject)retObjectGetLastAccessTime;
-            return new DateTime(objGetLastAccessTime);
+            return new DateTime(retObjectGetLastAccessTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLastAccessTime != null ? retObjectGetLastAccessTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLastAccessTime != null ? retObjectGetLastAccessTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -595,10 +583,9 @@ public class Directory extends NetObject  {
         java.lang.Object retObjectGetLastAccessTimeUtc = null;
         try {
             retObjectGetLastAccessTimeUtc = classType.Invoke("GetLastAccessTimeUtc", path);
-            JCObject objGetLastAccessTimeUtc = (JCObject)retObjectGetLastAccessTimeUtc;
-            return new DateTime(objGetLastAccessTimeUtc);
+            return new DateTime(retObjectGetLastAccessTimeUtc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLastAccessTimeUtc != null ? retObjectGetLastAccessTimeUtc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLastAccessTimeUtc != null ? retObjectGetLastAccessTimeUtc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -627,10 +614,9 @@ public class Directory extends NetObject  {
         java.lang.Object retObjectGetLastWriteTime = null;
         try {
             retObjectGetLastWriteTime = classType.Invoke("GetLastWriteTime", path);
-            JCObject objGetLastWriteTime = (JCObject)retObjectGetLastWriteTime;
-            return new DateTime(objGetLastWriteTime);
+            return new DateTime(retObjectGetLastWriteTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLastWriteTime != null ? retObjectGetLastWriteTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLastWriteTime != null ? retObjectGetLastWriteTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -658,10 +644,9 @@ public class Directory extends NetObject  {
         java.lang.Object retObjectGetLastWriteTimeUtc = null;
         try {
             retObjectGetLastWriteTimeUtc = classType.Invoke("GetLastWriteTimeUtc", path);
-            JCObject objGetLastWriteTimeUtc = (JCObject)retObjectGetLastWriteTimeUtc;
-            return new DateTime(objGetLastWriteTimeUtc);
+            return new DateTime(retObjectGetLastWriteTimeUtc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLastWriteTimeUtc != null ? retObjectGetLastWriteTimeUtc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLastWriteTimeUtc != null ? retObjectGetLastWriteTimeUtc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -689,10 +674,9 @@ public class Directory extends NetObject  {
         java.lang.Object retObjectCreateDirectory = null;
         try {
             retObjectCreateDirectory = classType.Invoke("CreateDirectory", path);
-            JCObject objCreateDirectory = (JCObject)retObjectCreateDirectory;
-            return new DirectoryInfo(objCreateDirectory);
+            return new DirectoryInfo(retObjectCreateDirectory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDirectory != null ? retObjectCreateDirectory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDirectory != null ? retObjectCreateDirectory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -725,10 +709,9 @@ public class Directory extends NetObject  {
         java.lang.Object retObjectCreateDirectory = null;
         try {
             retObjectCreateDirectory = classType.Invoke("CreateDirectory", path, directorySecurity == null ? null : directorySecurity.getJCOInstance());
-            JCObject objCreateDirectory = (JCObject)retObjectCreateDirectory;
-            return new DirectoryInfo(objCreateDirectory);
+            return new DirectoryInfo(retObjectCreateDirectory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDirectory != null ? retObjectCreateDirectory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDirectory != null ? retObjectCreateDirectory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -761,10 +744,9 @@ public class Directory extends NetObject  {
         java.lang.Object retObjectGetParent = null;
         try {
             retObjectGetParent = classType.Invoke("GetParent", path);
-            JCObject objGetParent = (JCObject)retObjectGetParent;
-            return new DirectoryInfo(objGetParent);
+            return new DirectoryInfo(retObjectGetParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetParent != null ? retObjectGetParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetParent != null ? retObjectGetParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -800,10 +782,9 @@ public class Directory extends NetObject  {
         java.lang.Object retObjectGetAccessControl = null;
         try {
             retObjectGetAccessControl = classType.Invoke("GetAccessControl", path);
-            JCObject objGetAccessControl = (JCObject)retObjectGetAccessControl;
-            return new DirectorySecurity(objGetAccessControl);
+            return new DirectorySecurity(retObjectGetAccessControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -840,10 +821,9 @@ public class Directory extends NetObject  {
         java.lang.Object retObjectGetAccessControl = null;
         try {
             retObjectGetAccessControl = classType.Invoke("GetAccessControl", path, includeSections == null ? null : includeSections.getJCOInstance());
-            JCObject objGetAccessControl = (JCObject)retObjectGetAccessControl;
-            return new DirectorySecurity(objGetAccessControl);
+            return new DirectorySecurity(retObjectGetAccessControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

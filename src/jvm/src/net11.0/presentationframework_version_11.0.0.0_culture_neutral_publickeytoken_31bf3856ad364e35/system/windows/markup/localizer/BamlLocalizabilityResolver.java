@@ -216,10 +216,9 @@ public class BamlLocalizabilityResolver extends NetObject  {
         java.lang.Object retObjectGetPropertyLocalizability = null;
         try {
             retObjectGetPropertyLocalizability = classInstance.Invoke("GetPropertyLocalizability", assembly, className, property);
-            JCObject objGetPropertyLocalizability = (JCObject)retObjectGetPropertyLocalizability;
-            return new LocalizabilityAttribute(objGetPropertyLocalizability);
+            return new LocalizabilityAttribute(retObjectGetPropertyLocalizability);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPropertyLocalizability != null ? retObjectGetPropertyLocalizability.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPropertyLocalizability != null ? retObjectGetPropertyLocalizability.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -240,10 +239,9 @@ public class BamlLocalizabilityResolver extends NetObject  {
         java.lang.Object retObjectGetElementLocalizability = null;
         try {
             retObjectGetElementLocalizability = classInstance.Invoke("GetElementLocalizability", assembly, className);
-            JCObject objGetElementLocalizability = (JCObject)retObjectGetElementLocalizability;
-            return new ElementLocalizability(objGetElementLocalizability);
+            return new ElementLocalizability(retObjectGetElementLocalizability);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetElementLocalizability != null ? retObjectGetElementLocalizability.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetElementLocalizability != null ? retObjectGetElementLocalizability.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

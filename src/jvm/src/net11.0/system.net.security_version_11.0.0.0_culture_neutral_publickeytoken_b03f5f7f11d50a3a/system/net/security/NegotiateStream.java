@@ -499,10 +499,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginAuthenticateAsClient = null;
         try {
             retObjectBeginAuthenticateAsClient = classInstance.Invoke("BeginAuthenticateAsClient", asyncCallback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginAuthenticateAsClient = (JCObject)retObjectBeginAuthenticateAsClient;
-            return new IAsyncResultImplementation(objBeginAuthenticateAsClient);
+            return new IAsyncResultImplementation(retObjectBeginAuthenticateAsClient);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginAuthenticateAsClient != null ? retObjectBeginAuthenticateAsClient.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginAuthenticateAsClient != null ? retObjectBeginAuthenticateAsClient.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -543,10 +542,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginAuthenticateAsClient = null;
         try {
             retObjectBeginAuthenticateAsClient = classInstance.Invoke("BeginAuthenticateAsClient", credential == null ? null : credential.getJCOInstance(), binding == null ? null : binding.getJCOInstance(), targetName, asyncCallback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginAuthenticateAsClient = (JCObject)retObjectBeginAuthenticateAsClient;
-            return new IAsyncResultImplementation(objBeginAuthenticateAsClient);
+            return new IAsyncResultImplementation(retObjectBeginAuthenticateAsClient);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginAuthenticateAsClient != null ? retObjectBeginAuthenticateAsClient.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginAuthenticateAsClient != null ? retObjectBeginAuthenticateAsClient.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -590,10 +588,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginAuthenticateAsClient = null;
         try {
             retObjectBeginAuthenticateAsClient = classInstance.Invoke("BeginAuthenticateAsClient", credential == null ? null : credential.getJCOInstance(), binding == null ? null : binding.getJCOInstance(), targetName, requiredProtectionLevel == null ? null : requiredProtectionLevel.getJCOInstance(), allowedImpersonationLevel == null ? null : allowedImpersonationLevel.getJCOInstance(), asyncCallback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginAuthenticateAsClient = (JCObject)retObjectBeginAuthenticateAsClient;
-            return new IAsyncResultImplementation(objBeginAuthenticateAsClient);
+            return new IAsyncResultImplementation(retObjectBeginAuthenticateAsClient);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginAuthenticateAsClient != null ? retObjectBeginAuthenticateAsClient.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginAuthenticateAsClient != null ? retObjectBeginAuthenticateAsClient.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -633,10 +630,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginAuthenticateAsClient = null;
         try {
             retObjectBeginAuthenticateAsClient = classInstance.Invoke("BeginAuthenticateAsClient", credential == null ? null : credential.getJCOInstance(), targetName, asyncCallback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginAuthenticateAsClient = (JCObject)retObjectBeginAuthenticateAsClient;
-            return new IAsyncResultImplementation(objBeginAuthenticateAsClient);
+            return new IAsyncResultImplementation(retObjectBeginAuthenticateAsClient);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginAuthenticateAsClient != null ? retObjectBeginAuthenticateAsClient.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginAuthenticateAsClient != null ? retObjectBeginAuthenticateAsClient.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -678,10 +674,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginAuthenticateAsClient = null;
         try {
             retObjectBeginAuthenticateAsClient = classInstance.Invoke("BeginAuthenticateAsClient", credential == null ? null : credential.getJCOInstance(), targetName, requiredProtectionLevel == null ? null : requiredProtectionLevel.getJCOInstance(), allowedImpersonationLevel == null ? null : allowedImpersonationLevel.getJCOInstance(), asyncCallback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginAuthenticateAsClient = (JCObject)retObjectBeginAuthenticateAsClient;
-            return new IAsyncResultImplementation(objBeginAuthenticateAsClient);
+            return new IAsyncResultImplementation(retObjectBeginAuthenticateAsClient);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginAuthenticateAsClient != null ? retObjectBeginAuthenticateAsClient.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginAuthenticateAsClient != null ? retObjectBeginAuthenticateAsClient.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -719,10 +714,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginAuthenticateAsServer = null;
         try {
             retObjectBeginAuthenticateAsServer = classInstance.Invoke("BeginAuthenticateAsServer", asyncCallback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginAuthenticateAsServer = (JCObject)retObjectBeginAuthenticateAsServer;
-            return new IAsyncResultImplementation(objBeginAuthenticateAsServer);
+            return new IAsyncResultImplementation(retObjectBeginAuthenticateAsServer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginAuthenticateAsServer != null ? retObjectBeginAuthenticateAsServer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginAuthenticateAsServer != null ? retObjectBeginAuthenticateAsServer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -763,10 +757,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginAuthenticateAsServer = null;
         try {
             retObjectBeginAuthenticateAsServer = classInstance.Invoke("BeginAuthenticateAsServer", credential == null ? null : credential.getJCOInstance(), requiredProtectionLevel == null ? null : requiredProtectionLevel.getJCOInstance(), requiredImpersonationLevel == null ? null : requiredImpersonationLevel.getJCOInstance(), asyncCallback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginAuthenticateAsServer = (JCObject)retObjectBeginAuthenticateAsServer;
-            return new IAsyncResultImplementation(objBeginAuthenticateAsServer);
+            return new IAsyncResultImplementation(retObjectBeginAuthenticateAsServer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginAuthenticateAsServer != null ? retObjectBeginAuthenticateAsServer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginAuthenticateAsServer != null ? retObjectBeginAuthenticateAsServer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -809,10 +802,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginAuthenticateAsServer = null;
         try {
             retObjectBeginAuthenticateAsServer = classInstance.Invoke("BeginAuthenticateAsServer", credential == null ? null : credential.getJCOInstance(), policy == null ? null : policy.getJCOInstance(), requiredProtectionLevel == null ? null : requiredProtectionLevel.getJCOInstance(), requiredImpersonationLevel == null ? null : requiredImpersonationLevel.getJCOInstance(), asyncCallback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginAuthenticateAsServer = (JCObject)retObjectBeginAuthenticateAsServer;
-            return new IAsyncResultImplementation(objBeginAuthenticateAsServer);
+            return new IAsyncResultImplementation(retObjectBeginAuthenticateAsServer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginAuthenticateAsServer != null ? retObjectBeginAuthenticateAsServer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginAuthenticateAsServer != null ? retObjectBeginAuthenticateAsServer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -851,10 +843,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginAuthenticateAsServer = null;
         try {
             retObjectBeginAuthenticateAsServer = classInstance.Invoke("BeginAuthenticateAsServer", policy == null ? null : policy.getJCOInstance(), asyncCallback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginAuthenticateAsServer = (JCObject)retObjectBeginAuthenticateAsServer;
-            return new IAsyncResultImplementation(objBeginAuthenticateAsServer);
+            return new IAsyncResultImplementation(retObjectBeginAuthenticateAsServer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginAuthenticateAsServer != null ? retObjectBeginAuthenticateAsServer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginAuthenticateAsServer != null ? retObjectBeginAuthenticateAsServer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -891,10 +882,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginRead = null;
         try {
             retObjectBeginRead = classInstance.Invoke("BeginRead", buffer, offset, count, asyncCallback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginRead = (JCObject)retObjectBeginRead;
-            return new IAsyncResultImplementation(objBeginRead);
+            return new IAsyncResultImplementation(retObjectBeginRead);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginRead != null ? retObjectBeginRead.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginRead != null ? retObjectBeginRead.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -931,10 +921,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginRead = null;
         try {
             retObjectBeginRead = classInstance.Invoke("BeginRead", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3, dupParam4 == null ? null : dupParam4.getJCOInstance());
-            JCObject objBeginRead = (JCObject)retObjectBeginRead;
-            return new IAsyncResultImplementation(objBeginRead);
+            return new IAsyncResultImplementation(retObjectBeginRead);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginRead != null ? retObjectBeginRead.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginRead != null ? retObjectBeginRead.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -971,10 +960,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginWrite = null;
         try {
             retObjectBeginWrite = classInstance.Invoke("BeginWrite", buffer, offset, count, asyncCallback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginWrite = (JCObject)retObjectBeginWrite;
-            return new IAsyncResultImplementation(objBeginWrite);
+            return new IAsyncResultImplementation(retObjectBeginWrite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginWrite != null ? retObjectBeginWrite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginWrite != null ? retObjectBeginWrite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1011,10 +999,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginWrite = null;
         try {
             retObjectBeginWrite = classInstance.Invoke("BeginWrite", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3, dupParam4 == null ? null : dupParam4.getJCOInstance());
-            JCObject objBeginWrite = (JCObject)retObjectBeginWrite;
-            return new IAsyncResultImplementation(objBeginWrite);
+            return new IAsyncResultImplementation(retObjectBeginWrite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginWrite != null ? retObjectBeginWrite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginWrite != null ? retObjectBeginWrite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1050,10 +1037,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectAuthenticateAsClientAsync = null;
         try {
             retObjectAuthenticateAsClientAsync = classInstance.Invoke("AuthenticateAsClientAsync");
-            JCObject objAuthenticateAsClientAsync = (JCObject)retObjectAuthenticateAsClientAsync;
-            return new Task(objAuthenticateAsClientAsync);
+            return new Task(retObjectAuthenticateAsClientAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticateAsClientAsync != null ? retObjectAuthenticateAsClientAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticateAsClientAsync != null ? retObjectAuthenticateAsClientAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1097,10 +1083,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectAuthenticateAsClientAsync = null;
         try {
             retObjectAuthenticateAsClientAsync = classInstance.Invoke("AuthenticateAsClientAsync", credential == null ? null : credential.getJCOInstance(), binding == null ? null : binding.getJCOInstance(), targetName, requiredProtectionLevel == null ? null : requiredProtectionLevel.getJCOInstance(), allowedImpersonationLevel == null ? null : allowedImpersonationLevel.getJCOInstance());
-            JCObject objAuthenticateAsClientAsync = (JCObject)retObjectAuthenticateAsClientAsync;
-            return new Task(objAuthenticateAsClientAsync);
+            return new Task(retObjectAuthenticateAsClientAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticateAsClientAsync != null ? retObjectAuthenticateAsClientAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticateAsClientAsync != null ? retObjectAuthenticateAsClientAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1139,10 +1124,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectAuthenticateAsClientAsync = null;
         try {
             retObjectAuthenticateAsClientAsync = classInstance.Invoke("AuthenticateAsClientAsync", credential == null ? null : credential.getJCOInstance(), binding == null ? null : binding.getJCOInstance(), targetName);
-            JCObject objAuthenticateAsClientAsync = (JCObject)retObjectAuthenticateAsClientAsync;
-            return new Task(objAuthenticateAsClientAsync);
+            return new Task(retObjectAuthenticateAsClientAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticateAsClientAsync != null ? retObjectAuthenticateAsClientAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticateAsClientAsync != null ? retObjectAuthenticateAsClientAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1182,10 +1166,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectAuthenticateAsClientAsync = null;
         try {
             retObjectAuthenticateAsClientAsync = classInstance.Invoke("AuthenticateAsClientAsync", credential == null ? null : credential.getJCOInstance(), targetName, requiredProtectionLevel == null ? null : requiredProtectionLevel.getJCOInstance(), allowedImpersonationLevel == null ? null : allowedImpersonationLevel.getJCOInstance());
-            JCObject objAuthenticateAsClientAsync = (JCObject)retObjectAuthenticateAsClientAsync;
-            return new Task(objAuthenticateAsClientAsync);
+            return new Task(retObjectAuthenticateAsClientAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticateAsClientAsync != null ? retObjectAuthenticateAsClientAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticateAsClientAsync != null ? retObjectAuthenticateAsClientAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1223,10 +1206,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectAuthenticateAsClientAsync = null;
         try {
             retObjectAuthenticateAsClientAsync = classInstance.Invoke("AuthenticateAsClientAsync", credential == null ? null : credential.getJCOInstance(), targetName);
-            JCObject objAuthenticateAsClientAsync = (JCObject)retObjectAuthenticateAsClientAsync;
-            return new Task(objAuthenticateAsClientAsync);
+            return new Task(retObjectAuthenticateAsClientAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticateAsClientAsync != null ? retObjectAuthenticateAsClientAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticateAsClientAsync != null ? retObjectAuthenticateAsClientAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1262,10 +1244,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectAuthenticateAsServerAsync = null;
         try {
             retObjectAuthenticateAsServerAsync = classInstance.Invoke("AuthenticateAsServerAsync");
-            JCObject objAuthenticateAsServerAsync = (JCObject)retObjectAuthenticateAsServerAsync;
-            return new Task(objAuthenticateAsServerAsync);
+            return new Task(retObjectAuthenticateAsServerAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticateAsServerAsync != null ? retObjectAuthenticateAsServerAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticateAsServerAsync != null ? retObjectAuthenticateAsServerAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1304,10 +1285,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectAuthenticateAsServerAsync = null;
         try {
             retObjectAuthenticateAsServerAsync = classInstance.Invoke("AuthenticateAsServerAsync", credential == null ? null : credential.getJCOInstance(), requiredProtectionLevel == null ? null : requiredProtectionLevel.getJCOInstance(), requiredImpersonationLevel == null ? null : requiredImpersonationLevel.getJCOInstance());
-            JCObject objAuthenticateAsServerAsync = (JCObject)retObjectAuthenticateAsServerAsync;
-            return new Task(objAuthenticateAsServerAsync);
+            return new Task(retObjectAuthenticateAsServerAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticateAsServerAsync != null ? retObjectAuthenticateAsServerAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticateAsServerAsync != null ? retObjectAuthenticateAsServerAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1349,10 +1329,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectAuthenticateAsServerAsync = null;
         try {
             retObjectAuthenticateAsServerAsync = classInstance.Invoke("AuthenticateAsServerAsync", credential == null ? null : credential.getJCOInstance(), policy == null ? null : policy.getJCOInstance(), requiredProtectionLevel == null ? null : requiredProtectionLevel.getJCOInstance(), requiredImpersonationLevel == null ? null : requiredImpersonationLevel.getJCOInstance());
-            JCObject objAuthenticateAsServerAsync = (JCObject)retObjectAuthenticateAsServerAsync;
-            return new Task(objAuthenticateAsServerAsync);
+            return new Task(retObjectAuthenticateAsServerAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticateAsServerAsync != null ? retObjectAuthenticateAsServerAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticateAsServerAsync != null ? retObjectAuthenticateAsServerAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1389,10 +1368,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectAuthenticateAsServerAsync = null;
         try {
             retObjectAuthenticateAsServerAsync = classInstance.Invoke("AuthenticateAsServerAsync", policy == null ? null : policy.getJCOInstance());
-            JCObject objAuthenticateAsServerAsync = (JCObject)retObjectAuthenticateAsServerAsync;
-            return new Task(objAuthenticateAsServerAsync);
+            return new Task(retObjectAuthenticateAsServerAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticateAsServerAsync != null ? retObjectAuthenticateAsServerAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticateAsServerAsync != null ? retObjectAuthenticateAsServerAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1420,10 +1398,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectFlushAsync = null;
         try {
             retObjectFlushAsync = classInstance.Invoke("FlushAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objFlushAsync = (JCObject)retObjectFlushAsync;
-            return new Task(objFlushAsync);
+            return new Task(retObjectFlushAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlushAsync != null ? retObjectFlushAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlushAsync != null ? retObjectFlushAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1460,10 +1437,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectWriteAsync = null;
         try {
             retObjectWriteAsync = classInstance.Invoke("WriteAsync", buffer, offset, count, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objWriteAsync = (JCObject)retObjectWriteAsync;
-            return new Task(objWriteAsync);
+            return new Task(retObjectWriteAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1500,10 +1476,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectWriteAsync = null;
         try {
             retObjectWriteAsync = classInstance.Invoke("WriteAsync", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3 == null ? null : dupParam3.getJCOInstance());
-            JCObject objWriteAsync = (JCObject)retObjectWriteAsync;
-            return new Task(objWriteAsync);
+            return new Task(retObjectWriteAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1540,10 +1515,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectReadAsync = null;
         try {
             retObjectReadAsync = classInstance.Invoke("ReadAsync", buffer, offset, count, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReadAsync = (JCObject)retObjectReadAsync;
-            return new Task_1(objReadAsync);
+            return new Task_1(retObjectReadAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1580,10 +1554,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectReadAsync = null;
         try {
             retObjectReadAsync = classInstance.Invoke("ReadAsync", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3 == null ? null : dupParam3.getJCOInstance());
-            JCObject objReadAsync = (JCObject)retObjectReadAsync;
-            return new Task_1(objReadAsync);
+            return new Task_1(retObjectReadAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1616,10 +1589,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectDisposeAsync = null;
         try {
             retObjectDisposeAsync = classInstance.Invoke("DisposeAsync");
-            JCObject objDisposeAsync = (JCObject)retObjectDisposeAsync;
-            return new ValueTask(objDisposeAsync);
+            return new ValueTask(retObjectDisposeAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisposeAsync != null ? retObjectDisposeAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisposeAsync != null ? retObjectDisposeAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1655,10 +1627,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectWriteAsync = null;
         try {
             retObjectWriteAsync = classInstance.Invoke("WriteAsync", buffer == null ? null : buffer.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objWriteAsync = (JCObject)retObjectWriteAsync;
-            return new ValueTask(objWriteAsync);
+            return new ValueTask(retObjectWriteAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1694,10 +1665,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectReadAsync = null;
         try {
             retObjectReadAsync = classInstance.Invoke("ReadAsync", buffer == null ? null : buffer.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReadAsync = (JCObject)retObjectReadAsync;
-            return new ValueTask_1(objReadAsync);
+            return new ValueTask_1(retObjectReadAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2228,10 +2198,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectRemoteIdentity = null;
         try {
             retObjectRemoteIdentity = classInstance.Get("RemoteIdentity");
-            JCObject val = (JCObject)retObjectRemoteIdentity;
-            return new IIdentityImplementation(val);
+            return new IIdentityImplementation(retObjectRemoteIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoteIdentity != null ? retObjectRemoteIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoteIdentity != null ? retObjectRemoteIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2257,10 +2226,9 @@ public class NegotiateStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectImpersonationLevel = null;
         try {
             retObjectImpersonationLevel = classInstance.Get("ImpersonationLevel");
-            JCObject val = (JCObject)retObjectImpersonationLevel;
-            return new TokenImpersonationLevel(val);
+            return new TokenImpersonationLevel(retObjectImpersonationLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImpersonationLevel != null ? retObjectImpersonationLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImpersonationLevel != null ? retObjectImpersonationLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

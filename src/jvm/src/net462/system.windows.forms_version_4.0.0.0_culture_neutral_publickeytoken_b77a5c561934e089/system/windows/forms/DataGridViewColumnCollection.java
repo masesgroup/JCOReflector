@@ -568,10 +568,9 @@ public class DataGridViewColumnCollection extends system.windows.forms.BaseColle
         java.lang.Object retObjectGetFirstColumn = null;
         try {
             retObjectGetFirstColumn = classInstance.Invoke("GetFirstColumn", includeFilter == null ? null : includeFilter.getJCOInstance());
-            JCObject objGetFirstColumn = (JCObject)retObjectGetFirstColumn;
-            return new DataGridViewColumn(objGetFirstColumn);
+            return new DataGridViewColumn(retObjectGetFirstColumn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFirstColumn != null ? retObjectGetFirstColumn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFirstColumn != null ? retObjectGetFirstColumn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -604,10 +603,9 @@ public class DataGridViewColumnCollection extends system.windows.forms.BaseColle
         java.lang.Object retObjectGetFirstColumn = null;
         try {
             retObjectGetFirstColumn = classInstance.Invoke("GetFirstColumn", includeFilter == null ? null : includeFilter.getJCOInstance(), excludeFilter == null ? null : excludeFilter.getJCOInstance());
-            JCObject objGetFirstColumn = (JCObject)retObjectGetFirstColumn;
-            return new DataGridViewColumn(objGetFirstColumn);
+            return new DataGridViewColumn(retObjectGetFirstColumn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFirstColumn != null ? retObjectGetFirstColumn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFirstColumn != null ? retObjectGetFirstColumn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -641,10 +639,9 @@ public class DataGridViewColumnCollection extends system.windows.forms.BaseColle
         java.lang.Object retObjectGetLastColumn = null;
         try {
             retObjectGetLastColumn = classInstance.Invoke("GetLastColumn", includeFilter == null ? null : includeFilter.getJCOInstance(), excludeFilter == null ? null : excludeFilter.getJCOInstance());
-            JCObject objGetLastColumn = (JCObject)retObjectGetLastColumn;
-            return new DataGridViewColumn(objGetLastColumn);
+            return new DataGridViewColumn(retObjectGetLastColumn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLastColumn != null ? retObjectGetLastColumn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLastColumn != null ? retObjectGetLastColumn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -679,10 +676,9 @@ public class DataGridViewColumnCollection extends system.windows.forms.BaseColle
         java.lang.Object retObjectGetNextColumn = null;
         try {
             retObjectGetNextColumn = classInstance.Invoke("GetNextColumn", dataGridViewColumnStart == null ? null : dataGridViewColumnStart.getJCOInstance(), includeFilter == null ? null : includeFilter.getJCOInstance(), excludeFilter == null ? null : excludeFilter.getJCOInstance());
-            JCObject objGetNextColumn = (JCObject)retObjectGetNextColumn;
-            return new DataGridViewColumn(objGetNextColumn);
+            return new DataGridViewColumn(retObjectGetNextColumn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNextColumn != null ? retObjectGetNextColumn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNextColumn != null ? retObjectGetNextColumn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -717,10 +713,9 @@ public class DataGridViewColumnCollection extends system.windows.forms.BaseColle
         java.lang.Object retObjectGetPreviousColumn = null;
         try {
             retObjectGetPreviousColumn = classInstance.Invoke("GetPreviousColumn", dataGridViewColumnStart == null ? null : dataGridViewColumnStart.getJCOInstance(), includeFilter == null ? null : includeFilter.getJCOInstance(), excludeFilter == null ? null : excludeFilter.getJCOInstance());
-            JCObject objGetPreviousColumn = (JCObject)retObjectGetPreviousColumn;
-            return new DataGridViewColumn(objGetPreviousColumn);
+            return new DataGridViewColumn(retObjectGetPreviousColumn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPreviousColumn != null ? retObjectGetPreviousColumn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPreviousColumn != null ? retObjectGetPreviousColumn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

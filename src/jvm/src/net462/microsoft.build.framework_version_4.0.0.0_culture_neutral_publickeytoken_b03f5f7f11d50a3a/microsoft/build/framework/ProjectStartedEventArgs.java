@@ -357,10 +357,9 @@ public class ProjectStartedEventArgs extends microsoft.build.framework.BuildStat
         java.lang.Object retObjectParentProjectBuildEventContext = null;
         try {
             retObjectParentProjectBuildEventContext = classInstance.Get("ParentProjectBuildEventContext");
-            JCObject val = (JCObject)retObjectParentProjectBuildEventContext;
-            return new BuildEventContext(val);
+            return new BuildEventContext(retObjectParentProjectBuildEventContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParentProjectBuildEventContext != null ? retObjectParentProjectBuildEventContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParentProjectBuildEventContext != null ? retObjectParentProjectBuildEventContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -379,10 +378,9 @@ public class ProjectStartedEventArgs extends microsoft.build.framework.BuildStat
         java.lang.Object retObjectGlobalProperties = null;
         try {
             retObjectGlobalProperties = classInstance.Get("GlobalProperties");
-            JCObject val = (JCObject)retObjectGlobalProperties;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectGlobalProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGlobalProperties != null ? retObjectGlobalProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGlobalProperties != null ? retObjectGlobalProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -418,10 +416,9 @@ public class ProjectStartedEventArgs extends microsoft.build.framework.BuildStat
         java.lang.Object retObjectItems = null;
         try {
             retObjectItems = classInstance.Get("Items");
-            JCObject val = (JCObject)retObjectItems;
-            return new IEnumerableImplementation(val);
+            return new IEnumerableImplementation(retObjectItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -440,10 +437,9 @@ public class ProjectStartedEventArgs extends microsoft.build.framework.BuildStat
         java.lang.Object retObjectProperties = null;
         try {
             retObjectProperties = classInstance.Get("Properties");
-            JCObject val = (JCObject)retObjectProperties;
-            return new IEnumerableImplementation(val);
+            return new IEnumerableImplementation(retObjectProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

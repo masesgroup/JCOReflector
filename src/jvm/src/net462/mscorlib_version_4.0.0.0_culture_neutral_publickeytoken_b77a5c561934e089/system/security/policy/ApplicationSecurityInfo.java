@@ -199,10 +199,9 @@ public class ApplicationSecurityInfo extends NetObject  {
         java.lang.Object retObjectApplicationId = null;
         try {
             retObjectApplicationId = classInstance.Get("ApplicationId");
-            JCObject val = (JCObject)retObjectApplicationId;
-            return new ApplicationId(val);
+            return new ApplicationId(retObjectApplicationId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplicationId != null ? retObjectApplicationId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplicationId != null ? retObjectApplicationId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +242,9 @@ public class ApplicationSecurityInfo extends NetObject  {
         java.lang.Object retObjectDeploymentId = null;
         try {
             retObjectDeploymentId = classInstance.Get("DeploymentId");
-            JCObject val = (JCObject)retObjectDeploymentId;
-            return new ApplicationId(val);
+            return new ApplicationId(retObjectDeploymentId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeploymentId != null ? retObjectDeploymentId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeploymentId != null ? retObjectDeploymentId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -301,10 +299,9 @@ public class ApplicationSecurityInfo extends NetObject  {
         java.lang.Object retObjectDefaultRequestSet = null;
         try {
             retObjectDefaultRequestSet = classInstance.Get("DefaultRequestSet");
-            JCObject val = (JCObject)retObjectDefaultRequestSet;
-            return new PermissionSet(val);
+            return new PermissionSet(retObjectDefaultRequestSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultRequestSet != null ? retObjectDefaultRequestSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultRequestSet != null ? retObjectDefaultRequestSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -353,10 +350,9 @@ public class ApplicationSecurityInfo extends NetObject  {
         java.lang.Object retObjectApplicationEvidence = null;
         try {
             retObjectApplicationEvidence = classInstance.Get("ApplicationEvidence");
-            JCObject val = (JCObject)retObjectApplicationEvidence;
-            return new Evidence(val);
+            return new Evidence(retObjectApplicationEvidence);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplicationEvidence != null ? retObjectApplicationEvidence.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplicationEvidence != null ? retObjectApplicationEvidence.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

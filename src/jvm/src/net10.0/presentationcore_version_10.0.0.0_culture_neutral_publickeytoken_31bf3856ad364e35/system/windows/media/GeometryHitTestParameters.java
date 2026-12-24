@@ -212,10 +212,9 @@ public class GeometryHitTestParameters extends system.windows.media.HitTestParam
         java.lang.Object retObjectHitGeometry = null;
         try {
             retObjectHitGeometry = classInstance.Get("HitGeometry");
-            JCObject val = (JCObject)retObjectHitGeometry;
-            return new Geometry(val);
+            return new Geometry(retObjectHitGeometry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHitGeometry != null ? retObjectHitGeometry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHitGeometry != null ? retObjectHitGeometry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

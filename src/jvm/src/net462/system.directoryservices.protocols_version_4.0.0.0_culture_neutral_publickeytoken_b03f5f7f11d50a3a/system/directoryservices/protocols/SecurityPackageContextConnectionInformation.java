@@ -364,10 +364,9 @@ public class SecurityPackageContextConnectionInformation extends NetObject  {
         java.lang.Object retObjectProtocol = null;
         try {
             retObjectProtocol = classInstance.Get("Protocol");
-            JCObject val = (JCObject)retObjectProtocol;
-            return new SecurityProtocol(val);
+            return new SecurityProtocol(retObjectProtocol);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProtocol != null ? retObjectProtocol.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProtocol != null ? retObjectProtocol.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -386,10 +385,9 @@ public class SecurityPackageContextConnectionInformation extends NetObject  {
         java.lang.Object retObjectAlgorithmIdentifier = null;
         try {
             retObjectAlgorithmIdentifier = classInstance.Get("AlgorithmIdentifier");
-            JCObject val = (JCObject)retObjectAlgorithmIdentifier;
-            return new CipherAlgorithmType(val);
+            return new CipherAlgorithmType(retObjectAlgorithmIdentifier);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlgorithmIdentifier != null ? retObjectAlgorithmIdentifier.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlgorithmIdentifier != null ? retObjectAlgorithmIdentifier.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -408,10 +406,9 @@ public class SecurityPackageContextConnectionInformation extends NetObject  {
         java.lang.Object retObjectHash = null;
         try {
             retObjectHash = classInstance.Get("Hash");
-            JCObject val = (JCObject)retObjectHash;
-            return new HashAlgorithmType(val);
+            return new HashAlgorithmType(retObjectHash);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHash != null ? retObjectHash.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHash != null ? retObjectHash.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

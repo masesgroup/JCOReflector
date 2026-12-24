@@ -524,10 +524,9 @@ public class TypePresenter extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectContext = null;
         try {
             retObjectContext = classInstance.Get("Context");
-            JCObject val = (JCObject)retObjectContext;
-            return new EditingContext(val);
+            return new EditingContext(retObjectContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContext != null ? retObjectContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContext != null ? retObjectContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -571,10 +570,9 @@ public class TypePresenter extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectItems = null;
         try {
             retObjectItems = classInstance.Get("Items");
-            JCObject val = (JCObject)retObjectItems;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -595,10 +593,9 @@ public class TypePresenter extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectDefaultMostRecentlyUsedTypes = null;
         try {
             retObjectDefaultMostRecentlyUsedTypes = classType.Get("DefaultMostRecentlyUsedTypes");
-            JCObject val = (JCObject)retObjectDefaultMostRecentlyUsedTypes;
-            return new ObservableCollection_1(val);
+            return new ObservableCollection_1(retObjectDefaultMostRecentlyUsedTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultMostRecentlyUsedTypes != null ? retObjectDefaultMostRecentlyUsedTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultMostRecentlyUsedTypes != null ? retObjectDefaultMostRecentlyUsedTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -625,10 +622,9 @@ public class TypePresenter extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectMostRecentlyUsedTypes = null;
         try {
             retObjectMostRecentlyUsedTypes = classInstance.Get("MostRecentlyUsedTypes");
-            JCObject val = (JCObject)retObjectMostRecentlyUsedTypes;
-            return new ObservableCollection_1(val);
+            return new ObservableCollection_1(retObjectMostRecentlyUsedTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMostRecentlyUsedTypes != null ? retObjectMostRecentlyUsedTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMostRecentlyUsedTypes != null ? retObjectMostRecentlyUsedTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -875,10 +871,9 @@ public class TypePresenter extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectType = null;
         try {
             retObjectType = classInstance.Get("Type");
-            JCObject val = (JCObject)retObjectType;
-            return new NetType(val);
+            return new NetType(retObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectType != null ? retObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectType != null ? retObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

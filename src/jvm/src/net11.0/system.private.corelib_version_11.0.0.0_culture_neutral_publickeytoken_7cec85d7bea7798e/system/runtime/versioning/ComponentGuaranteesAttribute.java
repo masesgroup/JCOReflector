@@ -192,10 +192,9 @@ public class ComponentGuaranteesAttribute extends system.Attribute  {
         java.lang.Object retObjectGuarantees = null;
         try {
             retObjectGuarantees = classInstance.Get("Guarantees");
-            JCObject val = (JCObject)retObjectGuarantees;
-            return new ComponentGuaranteesOptions(val);
+            return new ComponentGuaranteesOptions(retObjectGuarantees);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGuarantees != null ? retObjectGuarantees.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGuarantees != null ? retObjectGuarantees.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

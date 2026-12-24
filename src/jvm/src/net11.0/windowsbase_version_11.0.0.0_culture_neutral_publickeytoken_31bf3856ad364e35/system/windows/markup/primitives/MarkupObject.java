@@ -194,10 +194,9 @@ public class MarkupObject extends NetObject  {
         java.lang.Object retObjectProperties = null;
         try {
             retObjectProperties = classInstance.Get("Properties");
-            JCObject val = (JCObject)retObjectProperties;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class MarkupObject extends NetObject  {
         java.lang.Object retObjectAttributes = null;
         try {
             retObjectAttributes = classInstance.Get("Attributes");
-            JCObject val = (JCObject)retObjectAttributes;
-            return new AttributeCollection(val);
+            return new AttributeCollection(retObjectAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -238,10 +236,9 @@ public class MarkupObject extends NetObject  {
         java.lang.Object retObjectInstance = null;
         try {
             retObjectInstance = classInstance.Get("Instance");
-            JCObject val = (JCObject)retObjectInstance;
-            return new NetObject(val);
+            return new NetObject(retObjectInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstance != null ? retObjectInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstance != null ? retObjectInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -260,10 +257,9 @@ public class MarkupObject extends NetObject  {
         java.lang.Object retObjectObjectType = null;
         try {
             retObjectObjectType = classInstance.Get("ObjectType");
-            JCObject val = (JCObject)retObjectObjectType;
-            return new NetType(val);
+            return new NetType(retObjectObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectObjectType != null ? retObjectObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectObjectType != null ? retObjectObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

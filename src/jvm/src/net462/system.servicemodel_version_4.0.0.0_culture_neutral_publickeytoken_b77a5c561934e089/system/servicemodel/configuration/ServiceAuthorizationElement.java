@@ -392,10 +392,9 @@ public class ServiceAuthorizationElement extends system.servicemodel.configurati
         java.lang.Object retObjectAuthorizationPolicies = null;
         try {
             retObjectAuthorizationPolicies = classInstance.Get("AuthorizationPolicies");
-            JCObject val = (JCObject)retObjectAuthorizationPolicies;
-            return new AuthorizationPolicyTypeElementCollection(val);
+            return new AuthorizationPolicyTypeElementCollection(retObjectAuthorizationPolicies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthorizationPolicies != null ? retObjectAuthorizationPolicies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthorizationPolicies != null ? retObjectAuthorizationPolicies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -431,10 +430,9 @@ public class ServiceAuthorizationElement extends system.servicemodel.configurati
         java.lang.Object retObjectPrincipalPermissionMode = null;
         try {
             retObjectPrincipalPermissionMode = classInstance.Get("PrincipalPermissionMode");
-            JCObject val = (JCObject)retObjectPrincipalPermissionMode;
-            return new PrincipalPermissionMode(val);
+            return new PrincipalPermissionMode(retObjectPrincipalPermissionMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrincipalPermissionMode != null ? retObjectPrincipalPermissionMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrincipalPermissionMode != null ? retObjectPrincipalPermissionMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

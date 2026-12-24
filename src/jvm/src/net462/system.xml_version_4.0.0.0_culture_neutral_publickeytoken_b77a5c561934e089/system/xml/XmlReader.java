@@ -38,7 +38,6 @@ import org.mases.jcobridge.netreflection.*;
 import java.util.ArrayList;
 
 // Import section
-import system.Single;
 import system.DateTime;
 import system.DateTimeOffset;
 import system.Decimal;
@@ -1900,16 +1899,41 @@ public class XmlReader extends NetObject implements AutoCloseable {
      * @throws system.xml.XmlException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Xml.XmlReader.ReadContentAsFloat" target="_top">.NET documentation</a>
      */
-    public Single ReadContentAsFloat() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.NullReferenceException, system.FormatException, system.OverflowException, system.xml.XmlException {
+    public float ReadContentAsFloat() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.NullReferenceException, system.FormatException, system.OverflowException, system.xml.XmlException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectReadContentAsFloat = null;
         try {
             retObjectReadContentAsFloat = classInstance.Invoke("ReadContentAsFloat");
-            JCObject objReadContentAsFloat = (JCObject)retObjectReadContentAsFloat;
-            return new Single(objReadContentAsFloat);
+            return (float)retObjectReadContentAsFloat;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadContentAsFloat != null ? retObjectReadContentAsFloat.getClass() : "null"), cce);
+            boolean reportReadContentAsFloatError = true;
+            java.lang.String retObjectReadContentAsFloat_ToString = retObjectReadContentAsFloat == null ? "null" : retObjectReadContentAsFloat.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectReadContentAsFloat != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectReadContentAsFloatClass = retObjectReadContentAsFloat.getClass();
+                    // java.lang.reflect.Method retObjectReadContentAsFloatMethod = retObjectReadContentAsFloatClass.getMethod("floatValue");
+                    // return (float)retObjectReadContentAsFloatMethod.invoke(retObjectReadContentAsFloat);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectReadContentAsFloatNumber = java.text.NumberFormat.getInstance().parse(retObjectReadContentAsFloat_ToString);
+                    return retObjectReadContentAsFloatNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportReadContentAsFloatError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectReadContentAsFloat != null ? retObjectReadContentAsFloat.getClass() : "null", retObjectReadContentAsFloat_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportReadContentAsFloatError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1933,16 +1957,41 @@ public class XmlReader extends NetObject implements AutoCloseable {
      * @throws system.OverflowException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Xml.XmlReader.ReadElementContentAsFloat" target="_top">.NET documentation</a>
      */
-    public Single ReadElementContentAsFloat() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.FormatException, system.xml.XmlException, system.NullReferenceException, system.OverflowException {
+    public float ReadElementContentAsFloat() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.FormatException, system.xml.XmlException, system.NullReferenceException, system.OverflowException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectReadElementContentAsFloat = null;
         try {
             retObjectReadElementContentAsFloat = classInstance.Invoke("ReadElementContentAsFloat");
-            JCObject objReadElementContentAsFloat = (JCObject)retObjectReadElementContentAsFloat;
-            return new Single(objReadElementContentAsFloat);
+            return (float)retObjectReadElementContentAsFloat;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAsFloat != null ? retObjectReadElementContentAsFloat.getClass() : "null"), cce);
+            boolean reportReadElementContentAsFloatError = true;
+            java.lang.String retObjectReadElementContentAsFloat_ToString = retObjectReadElementContentAsFloat == null ? "null" : retObjectReadElementContentAsFloat.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectReadElementContentAsFloat != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectReadElementContentAsFloatClass = retObjectReadElementContentAsFloat.getClass();
+                    // java.lang.reflect.Method retObjectReadElementContentAsFloatMethod = retObjectReadElementContentAsFloatClass.getMethod("floatValue");
+                    // return (float)retObjectReadElementContentAsFloatMethod.invoke(retObjectReadElementContentAsFloat);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectReadElementContentAsFloatNumber = java.text.NumberFormat.getInstance().parse(retObjectReadElementContentAsFloat_ToString);
+                    return retObjectReadElementContentAsFloatNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportReadElementContentAsFloatError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectReadElementContentAsFloat != null ? retObjectReadElementContentAsFloat.getClass() : "null", retObjectReadElementContentAsFloat_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportReadElementContentAsFloatError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1970,16 +2019,41 @@ public class XmlReader extends NetObject implements AutoCloseable {
      * @throws system.OverflowException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Xml.XmlReader.ReadElementContentAsFloat" target="_top">.NET documentation</a>
      */
-    public Single ReadElementContentAsFloat(java.lang.String localName, java.lang.String namespaceURI) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.xml.XmlException, system.NullReferenceException, system.FormatException, system.OverflowException {
+    public float ReadElementContentAsFloat(java.lang.String localName, java.lang.String namespaceURI) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.xml.XmlException, system.NullReferenceException, system.FormatException, system.OverflowException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectReadElementContentAsFloat = null;
         try {
             retObjectReadElementContentAsFloat = classInstance.Invoke("ReadElementContentAsFloat", localName, namespaceURI);
-            JCObject objReadElementContentAsFloat = (JCObject)retObjectReadElementContentAsFloat;
-            return new Single(objReadElementContentAsFloat);
+            return (float)retObjectReadElementContentAsFloat;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAsFloat != null ? retObjectReadElementContentAsFloat.getClass() : "null"), cce);
+            boolean reportReadElementContentAsFloatError = true;
+            java.lang.String retObjectReadElementContentAsFloat_ToString = retObjectReadElementContentAsFloat == null ? "null" : retObjectReadElementContentAsFloat.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectReadElementContentAsFloat != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectReadElementContentAsFloatClass = retObjectReadElementContentAsFloat.getClass();
+                    // java.lang.reflect.Method retObjectReadElementContentAsFloatMethod = retObjectReadElementContentAsFloatClass.getMethod("floatValue");
+                    // return (float)retObjectReadElementContentAsFloatMethod.invoke(retObjectReadElementContentAsFloat);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectReadElementContentAsFloatNumber = java.text.NumberFormat.getInstance().parse(retObjectReadElementContentAsFloat_ToString);
+                    return retObjectReadElementContentAsFloatNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportReadElementContentAsFloatError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectReadElementContentAsFloat != null ? retObjectReadElementContentAsFloat.getClass() : "null", retObjectReadElementContentAsFloat_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportReadElementContentAsFloatError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2011,10 +2085,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadContentAsDateTime = null;
         try {
             retObjectReadContentAsDateTime = classInstance.Invoke("ReadContentAsDateTime");
-            JCObject objReadContentAsDateTime = (JCObject)retObjectReadContentAsDateTime;
-            return new DateTime(objReadContentAsDateTime);
+            return new DateTime(retObjectReadContentAsDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadContentAsDateTime != null ? retObjectReadContentAsDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadContentAsDateTime != null ? retObjectReadContentAsDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2043,10 +2116,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadElementContentAsDateTime = null;
         try {
             retObjectReadElementContentAsDateTime = classInstance.Invoke("ReadElementContentAsDateTime");
-            JCObject objReadElementContentAsDateTime = (JCObject)retObjectReadElementContentAsDateTime;
-            return new DateTime(objReadElementContentAsDateTime);
+            return new DateTime(retObjectReadElementContentAsDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAsDateTime != null ? retObjectReadElementContentAsDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementContentAsDateTime != null ? retObjectReadElementContentAsDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2079,10 +2151,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadElementContentAsDateTime = null;
         try {
             retObjectReadElementContentAsDateTime = classInstance.Invoke("ReadElementContentAsDateTime", localName, namespaceURI);
-            JCObject objReadElementContentAsDateTime = (JCObject)retObjectReadElementContentAsDateTime;
-            return new DateTime(objReadElementContentAsDateTime);
+            return new DateTime(retObjectReadElementContentAsDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAsDateTime != null ? retObjectReadElementContentAsDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementContentAsDateTime != null ? retObjectReadElementContentAsDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2114,10 +2185,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadContentAsDateTimeOffset = null;
         try {
             retObjectReadContentAsDateTimeOffset = classInstance.Invoke("ReadContentAsDateTimeOffset");
-            JCObject objReadContentAsDateTimeOffset = (JCObject)retObjectReadContentAsDateTimeOffset;
-            return new DateTimeOffset(objReadContentAsDateTimeOffset);
+            return new DateTimeOffset(retObjectReadContentAsDateTimeOffset);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadContentAsDateTimeOffset != null ? retObjectReadContentAsDateTimeOffset.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadContentAsDateTimeOffset != null ? retObjectReadContentAsDateTimeOffset.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2148,10 +2218,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadContentAsDecimal = null;
         try {
             retObjectReadContentAsDecimal = classInstance.Invoke("ReadContentAsDecimal");
-            JCObject objReadContentAsDecimal = (JCObject)retObjectReadContentAsDecimal;
-            return new Decimal(objReadContentAsDecimal);
+            return new Decimal(retObjectReadContentAsDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadContentAsDecimal != null ? retObjectReadContentAsDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadContentAsDecimal != null ? retObjectReadContentAsDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2180,10 +2249,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadElementContentAsDecimal = null;
         try {
             retObjectReadElementContentAsDecimal = classInstance.Invoke("ReadElementContentAsDecimal");
-            JCObject objReadElementContentAsDecimal = (JCObject)retObjectReadElementContentAsDecimal;
-            return new Decimal(objReadElementContentAsDecimal);
+            return new Decimal(retObjectReadElementContentAsDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAsDecimal != null ? retObjectReadElementContentAsDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementContentAsDecimal != null ? retObjectReadElementContentAsDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2216,10 +2284,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadElementContentAsDecimal = null;
         try {
             retObjectReadElementContentAsDecimal = classInstance.Invoke("ReadElementContentAsDecimal", localName, namespaceURI);
-            JCObject objReadElementContentAsDecimal = (JCObject)retObjectReadElementContentAsDecimal;
-            return new Decimal(objReadElementContentAsDecimal);
+            return new Decimal(retObjectReadElementContentAsDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAsDecimal != null ? retObjectReadElementContentAsDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementContentAsDecimal != null ? retObjectReadElementContentAsDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2250,10 +2317,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadContentAs = null;
         try {
             retObjectReadContentAs = classInstance.Invoke("ReadContentAs", returnType == null ? null : returnType.getJCOInstance(), namespaceResolver == null ? null : namespaceResolver.getJCOInstance());
-            JCObject objReadContentAs = (JCObject)retObjectReadContentAs;
-            return new NetObject(objReadContentAs);
+            return new NetObject(retObjectReadContentAs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadContentAs != null ? retObjectReadContentAs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadContentAs != null ? retObjectReadContentAs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2281,10 +2347,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadContentAsObject = null;
         try {
             retObjectReadContentAsObject = classInstance.Invoke("ReadContentAsObject");
-            JCObject objReadContentAsObject = (JCObject)retObjectReadContentAsObject;
-            return new NetObject(objReadContentAsObject);
+            return new NetObject(retObjectReadContentAsObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadContentAsObject != null ? retObjectReadContentAsObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadContentAsObject != null ? retObjectReadContentAsObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2314,10 +2379,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadElementContentAs = null;
         try {
             retObjectReadElementContentAs = classInstance.Invoke("ReadElementContentAs", returnType == null ? null : returnType.getJCOInstance(), namespaceResolver == null ? null : namespaceResolver.getJCOInstance());
-            JCObject objReadElementContentAs = (JCObject)retObjectReadElementContentAs;
-            return new NetObject(objReadElementContentAs);
+            return new NetObject(retObjectReadElementContentAs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAs != null ? retObjectReadElementContentAs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementContentAs != null ? retObjectReadElementContentAs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2350,10 +2414,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadElementContentAs = null;
         try {
             retObjectReadElementContentAs = classInstance.Invoke("ReadElementContentAs", returnType == null ? null : returnType.getJCOInstance(), namespaceResolver == null ? null : namespaceResolver.getJCOInstance(), localName, namespaceURI);
-            JCObject objReadElementContentAs = (JCObject)retObjectReadElementContentAs;
-            return new NetObject(objReadElementContentAs);
+            return new NetObject(retObjectReadElementContentAs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAs != null ? retObjectReadElementContentAs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementContentAs != null ? retObjectReadElementContentAs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2381,10 +2444,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadElementContentAsObject = null;
         try {
             retObjectReadElementContentAsObject = classInstance.Invoke("ReadElementContentAsObject");
-            JCObject objReadElementContentAsObject = (JCObject)retObjectReadElementContentAsObject;
-            return new NetObject(objReadElementContentAsObject);
+            return new NetObject(retObjectReadElementContentAsObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAsObject != null ? retObjectReadElementContentAsObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementContentAsObject != null ? retObjectReadElementContentAsObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2415,10 +2477,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadElementContentAsObject = null;
         try {
             retObjectReadElementContentAsObject = classInstance.Invoke("ReadElementContentAsObject", localName, namespaceURI);
-            JCObject objReadElementContentAsObject = (JCObject)retObjectReadElementContentAsObject;
-            return new NetObject(objReadElementContentAsObject);
+            return new NetObject(retObjectReadElementContentAsObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAsObject != null ? retObjectReadElementContentAsObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementContentAsObject != null ? retObjectReadElementContentAsObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2813,10 +2874,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSkipAsync = null;
         try {
             retObjectSkipAsync = classInstance.Invoke("SkipAsync");
-            JCObject objSkipAsync = (JCObject)retObjectSkipAsync;
-            return new Task(objSkipAsync);
+            return new Task(retObjectSkipAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSkipAsync != null ? retObjectSkipAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSkipAsync != null ? retObjectSkipAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2836,10 +2896,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadAsync = null;
         try {
             retObjectReadAsync = classInstance.Invoke("ReadAsync");
-            JCObject objReadAsync = (JCObject)retObjectReadAsync;
-            return new Task_1(objReadAsync);
+            return new Task_1(retObjectReadAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2873,10 +2932,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadContentAsBase64Async = null;
         try {
             retObjectReadContentAsBase64Async = classInstance.Invoke("ReadContentAsBase64Async", buffer, index, count);
-            JCObject objReadContentAsBase64Async = (JCObject)retObjectReadContentAsBase64Async;
-            return new Task_1(objReadContentAsBase64Async);
+            return new Task_1(retObjectReadContentAsBase64Async);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadContentAsBase64Async != null ? retObjectReadContentAsBase64Async.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadContentAsBase64Async != null ? retObjectReadContentAsBase64Async.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2910,10 +2968,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadContentAsBase64Async = null;
         try {
             retObjectReadContentAsBase64Async = classInstance.Invoke("ReadContentAsBase64Async", dupParam0.getJCRefOut(), dupParam1, dupParam2);
-            JCObject objReadContentAsBase64Async = (JCObject)retObjectReadContentAsBase64Async;
-            return new Task_1(objReadContentAsBase64Async);
+            return new Task_1(retObjectReadContentAsBase64Async);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadContentAsBase64Async != null ? retObjectReadContentAsBase64Async.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadContentAsBase64Async != null ? retObjectReadContentAsBase64Async.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2947,10 +3004,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadContentAsBinHexAsync = null;
         try {
             retObjectReadContentAsBinHexAsync = classInstance.Invoke("ReadContentAsBinHexAsync", buffer, index, count);
-            JCObject objReadContentAsBinHexAsync = (JCObject)retObjectReadContentAsBinHexAsync;
-            return new Task_1(objReadContentAsBinHexAsync);
+            return new Task_1(retObjectReadContentAsBinHexAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadContentAsBinHexAsync != null ? retObjectReadContentAsBinHexAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadContentAsBinHexAsync != null ? retObjectReadContentAsBinHexAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2984,10 +3040,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadContentAsBinHexAsync = null;
         try {
             retObjectReadContentAsBinHexAsync = classInstance.Invoke("ReadContentAsBinHexAsync", dupParam0.getJCRefOut(), dupParam1, dupParam2);
-            JCObject objReadContentAsBinHexAsync = (JCObject)retObjectReadContentAsBinHexAsync;
-            return new Task_1(objReadContentAsBinHexAsync);
+            return new Task_1(retObjectReadContentAsBinHexAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadContentAsBinHexAsync != null ? retObjectReadContentAsBinHexAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadContentAsBinHexAsync != null ? retObjectReadContentAsBinHexAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3021,10 +3076,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadElementContentAsBase64Async = null;
         try {
             retObjectReadElementContentAsBase64Async = classInstance.Invoke("ReadElementContentAsBase64Async", buffer, index, count);
-            JCObject objReadElementContentAsBase64Async = (JCObject)retObjectReadElementContentAsBase64Async;
-            return new Task_1(objReadElementContentAsBase64Async);
+            return new Task_1(retObjectReadElementContentAsBase64Async);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAsBase64Async != null ? retObjectReadElementContentAsBase64Async.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementContentAsBase64Async != null ? retObjectReadElementContentAsBase64Async.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3058,10 +3112,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadElementContentAsBase64Async = null;
         try {
             retObjectReadElementContentAsBase64Async = classInstance.Invoke("ReadElementContentAsBase64Async", dupParam0.getJCRefOut(), dupParam1, dupParam2);
-            JCObject objReadElementContentAsBase64Async = (JCObject)retObjectReadElementContentAsBase64Async;
-            return new Task_1(objReadElementContentAsBase64Async);
+            return new Task_1(retObjectReadElementContentAsBase64Async);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAsBase64Async != null ? retObjectReadElementContentAsBase64Async.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementContentAsBase64Async != null ? retObjectReadElementContentAsBase64Async.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3095,10 +3148,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadElementContentAsBinHexAsync = null;
         try {
             retObjectReadElementContentAsBinHexAsync = classInstance.Invoke("ReadElementContentAsBinHexAsync", buffer, index, count);
-            JCObject objReadElementContentAsBinHexAsync = (JCObject)retObjectReadElementContentAsBinHexAsync;
-            return new Task_1(objReadElementContentAsBinHexAsync);
+            return new Task_1(retObjectReadElementContentAsBinHexAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAsBinHexAsync != null ? retObjectReadElementContentAsBinHexAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementContentAsBinHexAsync != null ? retObjectReadElementContentAsBinHexAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3132,10 +3184,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadElementContentAsBinHexAsync = null;
         try {
             retObjectReadElementContentAsBinHexAsync = classInstance.Invoke("ReadElementContentAsBinHexAsync", dupParam0.getJCRefOut(), dupParam1, dupParam2);
-            JCObject objReadElementContentAsBinHexAsync = (JCObject)retObjectReadElementContentAsBinHexAsync;
-            return new Task_1(objReadElementContentAsBinHexAsync);
+            return new Task_1(retObjectReadElementContentAsBinHexAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAsBinHexAsync != null ? retObjectReadElementContentAsBinHexAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementContentAsBinHexAsync != null ? retObjectReadElementContentAsBinHexAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3168,10 +3219,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadValueChunkAsync = null;
         try {
             retObjectReadValueChunkAsync = classInstance.Invoke("ReadValueChunkAsync", buffer, index, count);
-            JCObject objReadValueChunkAsync = (JCObject)retObjectReadValueChunkAsync;
-            return new Task_1(objReadValueChunkAsync);
+            return new Task_1(retObjectReadValueChunkAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadValueChunkAsync != null ? retObjectReadValueChunkAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadValueChunkAsync != null ? retObjectReadValueChunkAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3204,10 +3254,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadValueChunkAsync = null;
         try {
             retObjectReadValueChunkAsync = classInstance.Invoke("ReadValueChunkAsync", dupParam0.getJCRefOut(), dupParam1, dupParam2);
-            JCObject objReadValueChunkAsync = (JCObject)retObjectReadValueChunkAsync;
-            return new Task_1(objReadValueChunkAsync);
+            return new Task_1(retObjectReadValueChunkAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadValueChunkAsync != null ? retObjectReadValueChunkAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadValueChunkAsync != null ? retObjectReadValueChunkAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3234,10 +3283,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadContentAsAsync = null;
         try {
             retObjectReadContentAsAsync = classInstance.Invoke("ReadContentAsAsync", returnType == null ? null : returnType.getJCOInstance(), namespaceResolver == null ? null : namespaceResolver.getJCOInstance());
-            JCObject objReadContentAsAsync = (JCObject)retObjectReadContentAsAsync;
-            return new Task_1(objReadContentAsAsync);
+            return new Task_1(retObjectReadContentAsAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadContentAsAsync != null ? retObjectReadContentAsAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadContentAsAsync != null ? retObjectReadContentAsAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3262,10 +3310,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadContentAsObjectAsync = null;
         try {
             retObjectReadContentAsObjectAsync = classInstance.Invoke("ReadContentAsObjectAsync");
-            JCObject objReadContentAsObjectAsync = (JCObject)retObjectReadContentAsObjectAsync;
-            return new Task_1(objReadContentAsObjectAsync);
+            return new Task_1(retObjectReadContentAsObjectAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadContentAsObjectAsync != null ? retObjectReadContentAsObjectAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadContentAsObjectAsync != null ? retObjectReadContentAsObjectAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3292,10 +3339,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadElementContentAsAsync = null;
         try {
             retObjectReadElementContentAsAsync = classInstance.Invoke("ReadElementContentAsAsync", returnType == null ? null : returnType.getJCOInstance(), namespaceResolver == null ? null : namespaceResolver.getJCOInstance());
-            JCObject objReadElementContentAsAsync = (JCObject)retObjectReadElementContentAsAsync;
-            return new Task_1(objReadElementContentAsAsync);
+            return new Task_1(retObjectReadElementContentAsAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAsAsync != null ? retObjectReadElementContentAsAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementContentAsAsync != null ? retObjectReadElementContentAsAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3320,10 +3366,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadElementContentAsObjectAsync = null;
         try {
             retObjectReadElementContentAsObjectAsync = classInstance.Invoke("ReadElementContentAsObjectAsync");
-            JCObject objReadElementContentAsObjectAsync = (JCObject)retObjectReadElementContentAsObjectAsync;
-            return new Task_1(objReadElementContentAsObjectAsync);
+            return new Task_1(retObjectReadElementContentAsObjectAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAsObjectAsync != null ? retObjectReadElementContentAsObjectAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementContentAsObjectAsync != null ? retObjectReadElementContentAsObjectAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3343,10 +3388,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetValueAsync = null;
         try {
             retObjectGetValueAsync = classInstance.Invoke("GetValueAsync");
-            JCObject objGetValueAsync = (JCObject)retObjectGetValueAsync;
-            return new Task_1(objGetValueAsync);
+            return new Task_1(retObjectGetValueAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValueAsync != null ? retObjectGetValueAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValueAsync != null ? retObjectGetValueAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3376,10 +3420,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadContentAsStringAsync = null;
         try {
             retObjectReadContentAsStringAsync = classInstance.Invoke("ReadContentAsStringAsync");
-            JCObject objReadContentAsStringAsync = (JCObject)retObjectReadContentAsStringAsync;
-            return new Task_1(objReadContentAsStringAsync);
+            return new Task_1(retObjectReadContentAsStringAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadContentAsStringAsync != null ? retObjectReadContentAsStringAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadContentAsStringAsync != null ? retObjectReadContentAsStringAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3404,10 +3447,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadElementContentAsStringAsync = null;
         try {
             retObjectReadElementContentAsStringAsync = classInstance.Invoke("ReadElementContentAsStringAsync");
-            JCObject objReadElementContentAsStringAsync = (JCObject)retObjectReadElementContentAsStringAsync;
-            return new Task_1(objReadElementContentAsStringAsync);
+            return new Task_1(retObjectReadElementContentAsStringAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAsStringAsync != null ? retObjectReadElementContentAsStringAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementContentAsStringAsync != null ? retObjectReadElementContentAsStringAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3432,10 +3474,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadInnerXmlAsync = null;
         try {
             retObjectReadInnerXmlAsync = classInstance.Invoke("ReadInnerXmlAsync");
-            JCObject objReadInnerXmlAsync = (JCObject)retObjectReadInnerXmlAsync;
-            return new Task_1(objReadInnerXmlAsync);
+            return new Task_1(retObjectReadInnerXmlAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadInnerXmlAsync != null ? retObjectReadInnerXmlAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadInnerXmlAsync != null ? retObjectReadInnerXmlAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3460,10 +3501,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadOuterXmlAsync = null;
         try {
             retObjectReadOuterXmlAsync = classInstance.Invoke("ReadOuterXmlAsync");
-            JCObject objReadOuterXmlAsync = (JCObject)retObjectReadOuterXmlAsync;
-            return new Task_1(objReadOuterXmlAsync);
+            return new Task_1(retObjectReadOuterXmlAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadOuterXmlAsync != null ? retObjectReadOuterXmlAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadOuterXmlAsync != null ? retObjectReadOuterXmlAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3488,10 +3528,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectMoveToContentAsync = null;
         try {
             retObjectMoveToContentAsync = classInstance.Invoke("MoveToContentAsync");
-            JCObject objMoveToContentAsync = (JCObject)retObjectMoveToContentAsync;
-            return new Task_1(objMoveToContentAsync);
+            return new Task_1(retObjectMoveToContentAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMoveToContentAsync != null ? retObjectMoveToContentAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMoveToContentAsync != null ? retObjectMoveToContentAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3510,10 +3549,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectMoveToContent = null;
         try {
             retObjectMoveToContent = classInstance.Invoke("MoveToContent");
-            JCObject objMoveToContent = (JCObject)retObjectMoveToContent;
-            return new XmlNodeType(objMoveToContent);
+            return new XmlNodeType(retObjectMoveToContent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMoveToContent != null ? retObjectMoveToContent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMoveToContent != null ? retObjectMoveToContent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3549,10 +3587,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", input == null ? null : input.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new XmlReader(objCreate);
+            return new XmlReader(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3589,10 +3626,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", input == null ? null : input.getJCOInstance(), settings == null ? null : settings.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new XmlReader(objCreate);
+            return new XmlReader(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3632,10 +3668,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", input == null ? null : input.getJCOInstance(), settings == null ? null : settings.getJCOInstance(), baseUri);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new XmlReader(objCreate);
+            return new XmlReader(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3675,10 +3710,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", input == null ? null : input.getJCOInstance(), settings == null ? null : settings.getJCOInstance(), inputContext == null ? null : inputContext.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new XmlReader(objCreate);
+            return new XmlReader(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3713,10 +3747,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", input == null ? null : input.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new XmlReader(objCreate);
+            return new XmlReader(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3752,10 +3785,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", input == null ? null : input.getJCOInstance(), settings == null ? null : settings.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new XmlReader(objCreate);
+            return new XmlReader(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3794,10 +3826,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", input == null ? null : input.getJCOInstance(), settings == null ? null : settings.getJCOInstance(), baseUri);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new XmlReader(objCreate);
+            return new XmlReader(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3836,10 +3867,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", input == null ? null : input.getJCOInstance(), settings == null ? null : settings.getJCOInstance(), inputContext == null ? null : inputContext.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new XmlReader(objCreate);
+            return new XmlReader(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3878,10 +3908,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", inputUri);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new XmlReader(objCreate);
+            return new XmlReader(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3921,10 +3950,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", inputUri, settings == null ? null : settings.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new XmlReader(objCreate);
+            return new XmlReader(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3973,10 +4001,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", inputUri, settings == null ? null : settings.getJCOInstance(), inputContext == null ? null : inputContext.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new XmlReader(objCreate);
+            return new XmlReader(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4012,10 +4039,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", reader == null ? null : reader.getJCOInstance(), settings == null ? null : settings.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new XmlReader(objCreate);
+            return new XmlReader(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4045,10 +4071,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadSubtree = null;
         try {
             retObjectReadSubtree = classInstance.Invoke("ReadSubtree");
-            JCObject objReadSubtree = (JCObject)retObjectReadSubtree;
-            return new XmlReader(objReadSubtree);
+            return new XmlReader(retObjectReadSubtree);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadSubtree != null ? retObjectReadSubtree.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadSubtree != null ? retObjectReadSubtree.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4700,10 +4725,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectValueType = null;
         try {
             retObjectValueType = classInstance.Get("ValueType");
-            JCObject val = (JCObject)retObjectValueType;
-            return new NetType(val);
+            return new NetType(retObjectValueType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValueType != null ? retObjectValueType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValueType != null ? retObjectValueType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4722,10 +4746,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadState = null;
         try {
             retObjectReadState = classInstance.Get("ReadState");
-            JCObject val = (JCObject)retObjectReadState;
-            return new ReadState(val);
+            return new ReadState(retObjectReadState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadState != null ? retObjectReadState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadState != null ? retObjectReadState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4744,10 +4767,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSchemaInfo = null;
         try {
             retObjectSchemaInfo = classInstance.Get("SchemaInfo");
-            JCObject val = (JCObject)retObjectSchemaInfo;
-            return new IXmlSchemaInfoImplementation(val);
+            return new IXmlSchemaInfoImplementation(retObjectSchemaInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchemaInfo != null ? retObjectSchemaInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchemaInfo != null ? retObjectSchemaInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4766,10 +4788,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectNameTable = null;
         try {
             retObjectNameTable = classInstance.Get("NameTable");
-            JCObject val = (JCObject)retObjectNameTable;
-            return new XmlNameTable(val);
+            return new XmlNameTable(retObjectNameTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNameTable != null ? retObjectNameTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNameTable != null ? retObjectNameTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4788,10 +4809,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectNodeType = null;
         try {
             retObjectNodeType = classInstance.Get("NodeType");
-            JCObject val = (JCObject)retObjectNodeType;
-            return new XmlNodeType(val);
+            return new XmlNodeType(retObjectNodeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNodeType != null ? retObjectNodeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNodeType != null ? retObjectNodeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4810,10 +4830,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSettings = null;
         try {
             retObjectSettings = classInstance.Get("Settings");
-            JCObject val = (JCObject)retObjectSettings;
-            return new XmlReaderSettings(val);
+            return new XmlReaderSettings(retObjectSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSettings != null ? retObjectSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSettings != null ? retObjectSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4832,10 +4851,9 @@ public class XmlReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectXmlSpace = null;
         try {
             retObjectXmlSpace = classInstance.Get("XmlSpace");
-            JCObject val = (JCObject)retObjectXmlSpace;
-            return new XmlSpace(val);
+            return new XmlSpace(retObjectXmlSpace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlSpace != null ? retObjectXmlSpace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlSpace != null ? retObjectXmlSpace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

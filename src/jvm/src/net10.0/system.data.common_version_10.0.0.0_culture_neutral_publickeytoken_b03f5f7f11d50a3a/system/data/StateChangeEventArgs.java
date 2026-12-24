@@ -193,10 +193,9 @@ public class StateChangeEventArgs extends system.EventArgs  {
         java.lang.Object retObjectCurrentState = null;
         try {
             retObjectCurrentState = classInstance.Get("CurrentState");
-            JCObject val = (JCObject)retObjectCurrentState;
-            return new ConnectionState(val);
+            return new ConnectionState(retObjectCurrentState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentState != null ? retObjectCurrentState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentState != null ? retObjectCurrentState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -215,10 +214,9 @@ public class StateChangeEventArgs extends system.EventArgs  {
         java.lang.Object retObjectOriginalState = null;
         try {
             retObjectOriginalState = classInstance.Get("OriginalState");
-            JCObject val = (JCObject)retObjectOriginalState;
-            return new ConnectionState(val);
+            return new ConnectionState(retObjectOriginalState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOriginalState != null ? retObjectOriginalState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOriginalState != null ? retObjectOriginalState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

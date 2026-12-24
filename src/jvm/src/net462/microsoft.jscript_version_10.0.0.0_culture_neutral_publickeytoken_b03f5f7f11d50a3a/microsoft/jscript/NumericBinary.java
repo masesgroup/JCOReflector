@@ -207,10 +207,9 @@ public class NumericBinary extends microsoft.jscript.BinaryOp  {
         java.lang.Object retObjectDoOp = null;
         try {
             retObjectDoOp = classType.Invoke("DoOp", v1 == null ? null : v1.getJCOInstance(), v2 == null ? null : v2.getJCOInstance(), operatorTok == null ? null : operatorTok.getJCOInstance());
-            JCObject objDoOp = (JCObject)retObjectDoOp;
-            return new NetObject(objDoOp);
+            return new NetObject(retObjectDoOp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDoOp != null ? retObjectDoOp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDoOp != null ? retObjectDoOp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -247,10 +246,9 @@ public class NumericBinary extends microsoft.jscript.BinaryOp  {
         java.lang.Object retObjectEvaluateNumericBinary = null;
         try {
             retObjectEvaluateNumericBinary = classInstance.Invoke("EvaluateNumericBinary", v1 == null ? null : v1.getJCOInstance(), v2 == null ? null : v2.getJCOInstance());
-            JCObject objEvaluateNumericBinary = (JCObject)retObjectEvaluateNumericBinary;
-            return new NetObject(objEvaluateNumericBinary);
+            return new NetObject(retObjectEvaluateNumericBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEvaluateNumericBinary != null ? retObjectEvaluateNumericBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEvaluateNumericBinary != null ? retObjectEvaluateNumericBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

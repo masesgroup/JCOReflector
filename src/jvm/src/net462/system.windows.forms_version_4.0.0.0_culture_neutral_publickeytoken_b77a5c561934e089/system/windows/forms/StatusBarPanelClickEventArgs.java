@@ -197,10 +197,9 @@ public class StatusBarPanelClickEventArgs extends system.windows.forms.MouseEven
         java.lang.Object retObjectStatusBarPanel = null;
         try {
             retObjectStatusBarPanel = classInstance.Get("StatusBarPanel");
-            JCObject val = (JCObject)retObjectStatusBarPanel;
-            return new StatusBarPanel(val);
+            return new StatusBarPanel(retObjectStatusBarPanel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStatusBarPanel != null ? retObjectStatusBarPanel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStatusBarPanel != null ? retObjectStatusBarPanel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

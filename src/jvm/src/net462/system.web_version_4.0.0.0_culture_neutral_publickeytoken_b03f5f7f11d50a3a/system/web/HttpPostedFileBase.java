@@ -239,10 +239,9 @@ public class HttpPostedFileBase extends NetObject  {
         java.lang.Object retObjectInputStream = null;
         try {
             retObjectInputStream = classInstance.Get("InputStream");
-            JCObject val = (JCObject)retObjectInputStream;
-            return new Stream(val);
+            return new Stream(retObjectInputStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInputStream != null ? retObjectInputStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInputStream != null ? retObjectInputStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

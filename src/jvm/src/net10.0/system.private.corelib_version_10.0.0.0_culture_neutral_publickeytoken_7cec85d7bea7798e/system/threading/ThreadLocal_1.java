@@ -384,10 +384,9 @@ public class ThreadLocal_1<T extends IJCOBridgeReflected> extends NetObject impl
         java.lang.Object retObjectValues = null;
         try {
             retObjectValues = classInstance.Get("Values");
-            JCObject val = (JCObject)retObjectValues;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

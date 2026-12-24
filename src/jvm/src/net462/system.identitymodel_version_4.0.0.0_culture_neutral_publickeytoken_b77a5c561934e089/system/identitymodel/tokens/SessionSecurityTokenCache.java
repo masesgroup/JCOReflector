@@ -176,10 +176,9 @@ public class SessionSecurityTokenCache extends NetObject  {
         java.lang.Object retObjectGetAll = null;
         try {
             retObjectGetAll = classInstance.Invoke("GetAll", endpointId, contextId == null ? null : contextId.getJCOInstance());
-            JCObject objGetAll = (JCObject)retObjectGetAll;
-            return new IEnumerable_1Implementation(objGetAll);
+            return new IEnumerable_1Implementation(retObjectGetAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAll != null ? retObjectGetAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAll != null ? retObjectGetAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -199,10 +198,9 @@ public class SessionSecurityTokenCache extends NetObject  {
         java.lang.Object retObjectGet = null;
         try {
             retObjectGet = classInstance.Invoke("Get", key == null ? null : key.getJCOInstance());
-            JCObject objGet = (JCObject)retObjectGet;
-            return new SessionSecurityToken(objGet);
+            return new SessionSecurityToken(retObjectGet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

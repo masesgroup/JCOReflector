@@ -265,10 +265,9 @@ public class SequenceDesignerAccessibleObject extends system.workflow.componentm
         java.lang.Object retObjectGetChild = null;
         try {
             retObjectGetChild = classInstance.Invoke("GetChild", index);
-            JCObject objGetChild = (JCObject)retObjectGetChild;
-            return new AccessibleObject(objGetChild);
+            return new AccessibleObject(retObjectGetChild);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetChild != null ? retObjectGetChild.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetChild != null ? retObjectGetChild.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -292,10 +291,9 @@ public class SequenceDesignerAccessibleObject extends system.workflow.componentm
         java.lang.Object retObjectNavigate = null;
         try {
             retObjectNavigate = classInstance.Invoke("Navigate", navdir == null ? null : navdir.getJCOInstance());
-            JCObject objNavigate = (JCObject)retObjectNavigate;
-            return new AccessibleObject(objNavigate);
+            return new AccessibleObject(retObjectNavigate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNavigate != null ? retObjectNavigate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNavigate != null ? retObjectNavigate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

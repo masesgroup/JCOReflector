@@ -161,10 +161,9 @@ public class IContributeEnvoySinkImplementation extends NetObject implements ICo
         java.lang.Object retObjectGetEnvoySink = null;
         try {
             retObjectGetEnvoySink = classInstance.Invoke("GetEnvoySink", obj == null ? null : obj.getJCOInstance(), nextSink == null ? null : nextSink.getJCOInstance());
-            JCObject objGetEnvoySink = (JCObject)retObjectGetEnvoySink;
-            return new IMessageSinkImplementation(objGetEnvoySink);
+            return new IMessageSinkImplementation(retObjectGetEnvoySink);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEnvoySink != null ? retObjectGetEnvoySink.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEnvoySink != null ? retObjectGetEnvoySink.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

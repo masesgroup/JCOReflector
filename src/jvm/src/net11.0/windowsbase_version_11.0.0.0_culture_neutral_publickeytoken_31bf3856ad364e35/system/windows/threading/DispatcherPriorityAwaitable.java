@@ -171,10 +171,9 @@ public class DispatcherPriorityAwaitable extends system.ValueType  {
         java.lang.Object retObjectGetAwaiter = null;
         try {
             retObjectGetAwaiter = classInstance.Invoke("GetAwaiter");
-            JCObject objGetAwaiter = (JCObject)retObjectGetAwaiter;
-            return new DispatcherPriorityAwaiter(objGetAwaiter);
+            return new DispatcherPriorityAwaiter(retObjectGetAwaiter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAwaiter != null ? retObjectGetAwaiter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAwaiter != null ? retObjectGetAwaiter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

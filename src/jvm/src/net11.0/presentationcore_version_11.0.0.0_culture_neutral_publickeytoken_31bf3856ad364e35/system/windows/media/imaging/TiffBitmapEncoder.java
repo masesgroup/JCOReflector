@@ -194,10 +194,9 @@ public class TiffBitmapEncoder extends system.windows.media.imaging.BitmapEncode
         java.lang.Object retObjectCompression = null;
         try {
             retObjectCompression = classInstance.Get("Compression");
-            JCObject val = (JCObject)retObjectCompression;
-            return new TiffCompressOption(val);
+            return new TiffCompressOption(retObjectCompression);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompression != null ? retObjectCompression.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompression != null ? retObjectCompression.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

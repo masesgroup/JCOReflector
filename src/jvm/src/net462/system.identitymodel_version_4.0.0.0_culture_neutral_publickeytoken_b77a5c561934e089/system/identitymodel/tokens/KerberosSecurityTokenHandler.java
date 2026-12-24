@@ -199,10 +199,9 @@ public class KerberosSecurityTokenHandler extends system.identitymodel.tokens.Se
         java.lang.Object retObjectValidateToken = null;
         try {
             retObjectValidateToken = classInstance.Invoke("ValidateToken", token == null ? null : token.getJCOInstance());
-            JCObject objValidateToken = (JCObject)retObjectValidateToken;
-            return new ReadOnlyCollection_1(objValidateToken);
+            return new ReadOnlyCollection_1(retObjectValidateToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidateToken != null ? retObjectValidateToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidateToken != null ? retObjectValidateToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

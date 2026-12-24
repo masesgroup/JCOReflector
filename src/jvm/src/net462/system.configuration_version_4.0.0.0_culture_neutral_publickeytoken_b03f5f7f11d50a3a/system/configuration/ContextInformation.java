@@ -183,10 +183,9 @@ public class ContextInformation extends NetObject  {
         java.lang.Object retObjectGetSection = null;
         try {
             retObjectGetSection = classInstance.Invoke("GetSection", sectionName);
-            JCObject objGetSection = (JCObject)retObjectGetSection;
-            return new NetObject(objGetSection);
+            return new NetObject(retObjectGetSection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSection != null ? retObjectGetSection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSection != null ? retObjectGetSection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +229,9 @@ public class ContextInformation extends NetObject  {
         java.lang.Object retObjectHostingContext = null;
         try {
             retObjectHostingContext = classInstance.Get("HostingContext");
-            JCObject val = (JCObject)retObjectHostingContext;
-            return new NetObject(val);
+            return new NetObject(retObjectHostingContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHostingContext != null ? retObjectHostingContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHostingContext != null ? retObjectHostingContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

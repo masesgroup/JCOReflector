@@ -250,10 +250,9 @@ public class BitmapImage extends system.windows.media.imaging.BitmapSource  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new BitmapImage(objClone);
+            return new BitmapImage(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -278,10 +277,9 @@ public class BitmapImage extends system.windows.media.imaging.BitmapSource  {
         java.lang.Object retObjectCloneCurrentValue = null;
         try {
             retObjectCloneCurrentValue = classInstance.Invoke("CloneCurrentValue");
-            JCObject objCloneCurrentValue = (JCObject)retObjectCloneCurrentValue;
-            return new BitmapImage(objCloneCurrentValue);
+            return new BitmapImage(retObjectCloneCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -518,10 +516,9 @@ public class BitmapImage extends system.windows.media.imaging.BitmapSource  {
         java.lang.Object retObjectStreamSource = null;
         try {
             retObjectStreamSource = classInstance.Get("StreamSource");
-            JCObject val = (JCObject)retObjectStreamSource;
-            return new Stream(val);
+            return new Stream(retObjectStreamSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStreamSource != null ? retObjectStreamSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStreamSource != null ? retObjectStreamSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -573,10 +570,9 @@ public class BitmapImage extends system.windows.media.imaging.BitmapSource  {
         java.lang.Object retObjectUriCachePolicy = null;
         try {
             retObjectUriCachePolicy = classInstance.Get("UriCachePolicy");
-            JCObject val = (JCObject)retObjectUriCachePolicy;
-            return new RequestCachePolicy(val);
+            return new RequestCachePolicy(retObjectUriCachePolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUriCachePolicy != null ? retObjectUriCachePolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUriCachePolicy != null ? retObjectUriCachePolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -626,10 +622,9 @@ public class BitmapImage extends system.windows.media.imaging.BitmapSource  {
         java.lang.Object retObjectBaseUri = null;
         try {
             retObjectBaseUri = classInstance.Get("BaseUri");
-            JCObject val = (JCObject)retObjectBaseUri;
-            return new Uri(val);
+            return new Uri(retObjectBaseUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaseUri != null ? retObjectBaseUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaseUri != null ? retObjectBaseUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -680,10 +675,9 @@ public class BitmapImage extends system.windows.media.imaging.BitmapSource  {
         java.lang.Object retObjectUriSource = null;
         try {
             retObjectUriSource = classInstance.Get("UriSource");
-            JCObject val = (JCObject)retObjectUriSource;
-            return new Uri(val);
+            return new Uri(retObjectUriSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUriSource != null ? retObjectUriSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUriSource != null ? retObjectUriSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -735,10 +729,9 @@ public class BitmapImage extends system.windows.media.imaging.BitmapSource  {
         java.lang.Object retObjectSourceRect = null;
         try {
             retObjectSourceRect = classInstance.Get("SourceRect");
-            JCObject val = (JCObject)retObjectSourceRect;
-            return new Int32Rect(val);
+            return new Int32Rect(retObjectSourceRect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSourceRect != null ? retObjectSourceRect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSourceRect != null ? retObjectSourceRect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -790,10 +783,9 @@ public class BitmapImage extends system.windows.media.imaging.BitmapSource  {
         java.lang.Object retObjectCacheOption = null;
         try {
             retObjectCacheOption = classInstance.Get("CacheOption");
-            JCObject val = (JCObject)retObjectCacheOption;
-            return new BitmapCacheOption(val);
+            return new BitmapCacheOption(retObjectCacheOption);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCacheOption != null ? retObjectCacheOption.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCacheOption != null ? retObjectCacheOption.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -845,10 +837,9 @@ public class BitmapImage extends system.windows.media.imaging.BitmapSource  {
         java.lang.Object retObjectCreateOptions = null;
         try {
             retObjectCreateOptions = classInstance.Get("CreateOptions");
-            JCObject val = (JCObject)retObjectCreateOptions;
-            return new BitmapCreateOptions(val);
+            return new BitmapCreateOptions(retObjectCreateOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateOptions != null ? retObjectCreateOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateOptions != null ? retObjectCreateOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -900,10 +891,9 @@ public class BitmapImage extends system.windows.media.imaging.BitmapSource  {
         java.lang.Object retObjectRotation = null;
         try {
             retObjectRotation = classInstance.Get("Rotation");
-            JCObject val = (JCObject)retObjectRotation;
-            return new Rotation(val);
+            return new Rotation(retObjectRotation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRotation != null ? retObjectRotation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRotation != null ? retObjectRotation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

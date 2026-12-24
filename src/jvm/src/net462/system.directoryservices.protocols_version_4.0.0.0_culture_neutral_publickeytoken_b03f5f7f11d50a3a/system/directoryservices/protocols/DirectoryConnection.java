@@ -174,10 +174,9 @@ public class DirectoryConnection extends NetObject  {
         java.lang.Object retObjectSendRequest = null;
         try {
             retObjectSendRequest = classInstance.Invoke("SendRequest", request == null ? null : request.getJCOInstance());
-            JCObject objSendRequest = (JCObject)retObjectSendRequest;
-            return new DirectoryResponse(objSendRequest);
+            return new DirectoryResponse(retObjectSendRequest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendRequest != null ? retObjectSendRequest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendRequest != null ? retObjectSendRequest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -200,10 +199,9 @@ public class DirectoryConnection extends NetObject  {
         java.lang.Object retObjectDirectory = null;
         try {
             retObjectDirectory = classInstance.Get("Directory");
-            JCObject val = (JCObject)retObjectDirectory;
-            return new DirectoryIdentifier(val);
+            return new DirectoryIdentifier(retObjectDirectory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDirectory != null ? retObjectDirectory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDirectory != null ? retObjectDirectory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +246,9 @@ public class DirectoryConnection extends NetObject  {
         java.lang.Object retObjectClientCertificates = null;
         try {
             retObjectClientCertificates = classInstance.Get("ClientCertificates");
-            JCObject val = (JCObject)retObjectClientCertificates;
-            return new X509CertificateCollection(val);
+            return new X509CertificateCollection(retObjectClientCertificates);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientCertificates != null ? retObjectClientCertificates.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientCertificates != null ? retObjectClientCertificates.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -270,10 +267,9 @@ public class DirectoryConnection extends NetObject  {
         java.lang.Object retObjectTimeout = null;
         try {
             retObjectTimeout = classInstance.Get("Timeout");
-            JCObject val = (JCObject)retObjectTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimeout != null ? retObjectTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimeout != null ? retObjectTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

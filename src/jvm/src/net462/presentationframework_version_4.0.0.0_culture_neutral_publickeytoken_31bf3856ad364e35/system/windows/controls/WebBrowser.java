@@ -221,10 +221,9 @@ public class WebBrowser extends system.windows.interop.ActiveXHost  {
         java.lang.Object retObjectInvokeScript = null;
         try {
             retObjectInvokeScript = classInstance.Invoke("InvokeScript", scriptName);
-            JCObject objInvokeScript = (JCObject)retObjectInvokeScript;
-            return new NetObject(objInvokeScript);
+            return new NetObject(retObjectInvokeScript);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvokeScript != null ? retObjectInvokeScript.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvokeScript != null ? retObjectInvokeScript.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -262,10 +261,9 @@ public class WebBrowser extends system.windows.interop.ActiveXHost  {
         java.lang.Object retObjectInvokeScript = null;
         try {
             retObjectInvokeScript = classInstance.Invoke("InvokeScript", scriptName, toObjectFromArray(args));
-            JCObject objInvokeScript = (JCObject)retObjectInvokeScript;
-            return new NetObject(objInvokeScript);
+            return new NetObject(retObjectInvokeScript);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvokeScript != null ? retObjectInvokeScript.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvokeScript != null ? retObjectInvokeScript.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -742,10 +740,9 @@ public class WebBrowser extends system.windows.interop.ActiveXHost  {
         java.lang.Object retObjectDocument = null;
         try {
             retObjectDocument = classInstance.Get("Document");
-            JCObject val = (JCObject)retObjectDocument;
-            return new NetObject(val);
+            return new NetObject(retObjectDocument);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocument != null ? retObjectDocument.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocument != null ? retObjectDocument.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -771,10 +768,9 @@ public class WebBrowser extends system.windows.interop.ActiveXHost  {
         java.lang.Object retObjectObjectForScripting = null;
         try {
             retObjectObjectForScripting = classInstance.Get("ObjectForScripting");
-            JCObject val = (JCObject)retObjectObjectForScripting;
-            return new NetObject(val);
+            return new NetObject(retObjectObjectForScripting);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectObjectForScripting != null ? retObjectObjectForScripting.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectObjectForScripting != null ? retObjectObjectForScripting.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -835,10 +831,9 @@ public class WebBrowser extends system.windows.interop.ActiveXHost  {
         java.lang.Object retObjectSource = null;
         try {
             retObjectSource = classInstance.Get("Source");
-            JCObject val = (JCObject)retObjectSource;
-            return new Uri(val);
+            return new Uri(retObjectSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSource != null ? retObjectSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSource != null ? retObjectSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

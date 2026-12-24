@@ -246,10 +246,9 @@ public class X509SecurityTokenParameters extends system.servicemodel.security.to
         java.lang.Object retObjectX509ReferenceStyle = null;
         try {
             retObjectX509ReferenceStyle = classInstance.Get("X509ReferenceStyle");
-            JCObject val = (JCObject)retObjectX509ReferenceStyle;
-            return new X509KeyIdentifierClauseType(val);
+            return new X509KeyIdentifierClauseType(retObjectX509ReferenceStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectX509ReferenceStyle != null ? retObjectX509ReferenceStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectX509ReferenceStyle != null ? retObjectX509ReferenceStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

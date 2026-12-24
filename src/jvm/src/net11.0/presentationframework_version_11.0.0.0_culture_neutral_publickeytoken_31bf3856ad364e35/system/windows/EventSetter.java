@@ -233,10 +233,9 @@ public class EventSetter extends system.windows.SetterBase  {
         java.lang.Object retObjectEvent = null;
         try {
             retObjectEvent = classInstance.Get("Event");
-            JCObject val = (JCObject)retObjectEvent;
-            return new RoutedEvent(val);
+            return new RoutedEvent(retObjectEvent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEvent != null ? retObjectEvent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEvent != null ? retObjectEvent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

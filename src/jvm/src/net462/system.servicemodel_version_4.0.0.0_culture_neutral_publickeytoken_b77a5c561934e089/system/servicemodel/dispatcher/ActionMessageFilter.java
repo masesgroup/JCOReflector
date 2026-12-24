@@ -276,10 +276,9 @@ public class ActionMessageFilter extends system.servicemodel.dispatcher.MessageF
         java.lang.Object retObjectActions = null;
         try {
             retObjectActions = classInstance.Get("Actions");
-            JCObject val = (JCObject)retObjectActions;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectActions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActions != null ? retObjectActions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActions != null ? retObjectActions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -38,7 +38,6 @@ import org.mases.jcobridge.netreflection.*;
 import java.util.ArrayList;
 
 // Import section
-import system.Single;
 import system.windows.forms.BatteryChargeStatus;
 import system.windows.forms.PowerLineStatus;
 
@@ -264,16 +263,41 @@ public class PowerStatus extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Forms.PowerStatus.BatteryLifePercent" target="_top">.NET documentation</a>
      */
-    public Single getBatteryLifePercent() throws Throwable {
+    public float getBatteryLifePercent() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectBatteryLifePercent = null;
         try {
             retObjectBatteryLifePercent = classInstance.Get("BatteryLifePercent");
-            JCObject val = (JCObject)retObjectBatteryLifePercent;
-            return new Single(val);
+            return (float)retObjectBatteryLifePercent;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBatteryLifePercent != null ? retObjectBatteryLifePercent.getClass() : "null"), cce);
+            boolean reportBatteryLifePercentError = true;
+            java.lang.String retObjectBatteryLifePercent_ToString = retObjectBatteryLifePercent == null ? "null" : retObjectBatteryLifePercent.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectBatteryLifePercent != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectBatteryLifePercentClass = retObjectBatteryLifePercent.getClass();
+                    // java.lang.reflect.Method retObjectBatteryLifePercentMethod = retObjectBatteryLifePercentClass.getMethod("floatValue");
+                    // return (float)retObjectBatteryLifePercentMethod.invoke(retObjectBatteryLifePercent);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectBatteryLifePercentNumber = java.text.NumberFormat.getInstance().parse(retObjectBatteryLifePercent_ToString);
+                    return retObjectBatteryLifePercentNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportBatteryLifePercentError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectBatteryLifePercent != null ? retObjectBatteryLifePercent.getClass() : "null", retObjectBatteryLifePercent_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportBatteryLifePercentError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -292,10 +316,9 @@ public class PowerStatus extends NetObject  {
         java.lang.Object retObjectBatteryChargeStatus = null;
         try {
             retObjectBatteryChargeStatus = classInstance.Get("BatteryChargeStatus");
-            JCObject val = (JCObject)retObjectBatteryChargeStatus;
-            return new BatteryChargeStatus(val);
+            return new BatteryChargeStatus(retObjectBatteryChargeStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBatteryChargeStatus != null ? retObjectBatteryChargeStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBatteryChargeStatus != null ? retObjectBatteryChargeStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -314,10 +337,9 @@ public class PowerStatus extends NetObject  {
         java.lang.Object retObjectPowerLineStatus = null;
         try {
             retObjectPowerLineStatus = classInstance.Get("PowerLineStatus");
-            JCObject val = (JCObject)retObjectPowerLineStatus;
-            return new PowerLineStatus(val);
+            return new PowerLineStatus(retObjectPowerLineStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPowerLineStatus != null ? retObjectPowerLineStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPowerLineStatus != null ? retObjectPowerLineStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -400,10 +400,9 @@ public class TextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectAutoCompleteMode = null;
         try {
             retObjectAutoCompleteMode = classInstance.Get("AutoCompleteMode");
-            JCObject val = (JCObject)retObjectAutoCompleteMode;
-            return new AutoCompleteMode(val);
+            return new AutoCompleteMode(retObjectAutoCompleteMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoCompleteMode != null ? retObjectAutoCompleteMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoCompleteMode != null ? retObjectAutoCompleteMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -464,10 +463,9 @@ public class TextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectAutoCompleteSource = null;
         try {
             retObjectAutoCompleteSource = classInstance.Get("AutoCompleteSource");
-            JCObject val = (JCObject)retObjectAutoCompleteSource;
-            return new AutoCompleteSource(val);
+            return new AutoCompleteSource(retObjectAutoCompleteSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoCompleteSource != null ? retObjectAutoCompleteSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoCompleteSource != null ? retObjectAutoCompleteSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -545,10 +543,9 @@ public class TextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectAutoCompleteCustomSource = null;
         try {
             retObjectAutoCompleteCustomSource = classInstance.Get("AutoCompleteCustomSource");
-            JCObject val = (JCObject)retObjectAutoCompleteCustomSource;
-            return new AutoCompleteStringCollection(val);
+            return new AutoCompleteStringCollection(retObjectAutoCompleteCustomSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoCompleteCustomSource != null ? retObjectAutoCompleteCustomSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoCompleteCustomSource != null ? retObjectAutoCompleteCustomSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -601,10 +598,9 @@ public class TextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectCharacterCasing = null;
         try {
             retObjectCharacterCasing = classInstance.Get("CharacterCasing");
-            JCObject val = (JCObject)retObjectCharacterCasing;
-            return new CharacterCasing(val);
+            return new CharacterCasing(retObjectCharacterCasing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCharacterCasing != null ? retObjectCharacterCasing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCharacterCasing != null ? retObjectCharacterCasing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -666,10 +662,9 @@ public class TextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectTextAlign = null;
         try {
             retObjectTextAlign = classInstance.Get("TextAlign");
-            JCObject val = (JCObject)retObjectTextAlign;
-            return new HorizontalAlignment(val);
+            return new HorizontalAlignment(retObjectTextAlign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextAlign != null ? retObjectTextAlign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextAlign != null ? retObjectTextAlign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -731,10 +726,9 @@ public class TextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectScrollBars = null;
         try {
             retObjectScrollBars = classInstance.Get("ScrollBars");
-            JCObject val = (JCObject)retObjectScrollBars;
-            return new ScrollBars(val);
+            return new ScrollBars(retObjectScrollBars);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScrollBars != null ? retObjectScrollBars.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScrollBars != null ? retObjectScrollBars.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

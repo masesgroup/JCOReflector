@@ -218,10 +218,9 @@ public class SpellCheck extends NetObject  {
         java.lang.Object retObjectGetCustomDictionaries = null;
         try {
             retObjectGetCustomDictionaries = classType.Invoke("GetCustomDictionaries", textBoxBase == null ? null : textBoxBase.getJCOInstance());
-            JCObject objGetCustomDictionaries = (JCObject)retObjectGetCustomDictionaries;
-            return new IListImplementation(objGetCustomDictionaries);
+            return new IListImplementation(retObjectGetCustomDictionaries);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCustomDictionaries != null ? retObjectGetCustomDictionaries.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCustomDictionaries != null ? retObjectGetCustomDictionaries.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -363,10 +362,9 @@ public class SpellCheck extends NetObject  {
         java.lang.Object retObjectCustomDictionaries = null;
         try {
             retObjectCustomDictionaries = classInstance.Get("CustomDictionaries");
-            JCObject val = (JCObject)retObjectCustomDictionaries;
-            return new IListImplementation(val);
+            return new IListImplementation(retObjectCustomDictionaries);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCustomDictionaries != null ? retObjectCustomDictionaries.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCustomDictionaries != null ? retObjectCustomDictionaries.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -393,10 +391,9 @@ public class SpellCheck extends NetObject  {
         java.lang.Object retObjectSpellingReform = null;
         try {
             retObjectSpellingReform = classInstance.Get("SpellingReform");
-            JCObject val = (JCObject)retObjectSpellingReform;
-            return new SpellingReform(val);
+            return new SpellingReform(retObjectSpellingReform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSpellingReform != null ? retObjectSpellingReform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSpellingReform != null ? retObjectSpellingReform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

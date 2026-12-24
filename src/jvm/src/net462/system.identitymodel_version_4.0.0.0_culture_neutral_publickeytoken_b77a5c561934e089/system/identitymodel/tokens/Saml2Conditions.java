@@ -228,10 +228,9 @@ public class Saml2Conditions extends NetObject  {
         java.lang.Object retObjectAudienceRestrictions = null;
         try {
             retObjectAudienceRestrictions = classInstance.Get("AudienceRestrictions");
-            JCObject val = (JCObject)retObjectAudienceRestrictions;
-            return new Collection_1(val);
+            return new Collection_1(retObjectAudienceRestrictions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAudienceRestrictions != null ? retObjectAudienceRestrictions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAudienceRestrictions != null ? retObjectAudienceRestrictions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -250,10 +249,9 @@ public class Saml2Conditions extends NetObject  {
         java.lang.Object retObjectProxyRestriction = null;
         try {
             retObjectProxyRestriction = classInstance.Get("ProxyRestriction");
-            JCObject val = (JCObject)retObjectProxyRestriction;
-            return new Saml2ProxyRestriction(val);
+            return new Saml2ProxyRestriction(retObjectProxyRestriction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProxyRestriction != null ? retObjectProxyRestriction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProxyRestriction != null ? retObjectProxyRestriction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -289,10 +287,9 @@ public class Saml2Conditions extends NetObject  {
         java.lang.Object retObjectNotBefore = null;
         try {
             retObjectNotBefore = classInstance.Get("NotBefore");
-            JCObject val = (JCObject)retObjectNotBefore;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectNotBefore);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNotBefore != null ? retObjectNotBefore.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNotBefore != null ? retObjectNotBefore.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -341,10 +338,9 @@ public class Saml2Conditions extends NetObject  {
         java.lang.Object retObjectNotOnOrAfter = null;
         try {
             retObjectNotOnOrAfter = classInstance.Get("NotOnOrAfter");
-            JCObject val = (JCObject)retObjectNotOnOrAfter;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectNotOnOrAfter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNotOnOrAfter != null ? retObjectNotOnOrAfter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNotOnOrAfter != null ? retObjectNotOnOrAfter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

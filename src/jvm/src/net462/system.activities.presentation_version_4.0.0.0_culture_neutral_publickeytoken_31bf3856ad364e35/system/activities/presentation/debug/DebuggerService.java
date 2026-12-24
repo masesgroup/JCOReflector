@@ -212,10 +212,9 @@ public class DebuggerService extends NetObject  {
         java.lang.Object retObjectGetExactLocation = null;
         try {
             retObjectGetExactLocation = classInstance.Invoke("GetExactLocation", approximateLocation == null ? null : approximateLocation.getJCOInstance());
-            JCObject objGetExactLocation = (JCObject)retObjectGetExactLocation;
-            return new SourceLocation(objGetExactLocation);
+            return new SourceLocation(retObjectGetExactLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetExactLocation != null ? retObjectGetExactLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetExactLocation != null ? retObjectGetExactLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -240,10 +239,9 @@ public class DebuggerService extends NetObject  {
         java.lang.Object retObjectGetBreakpointLocations = null;
         try {
             retObjectGetBreakpointLocations = classInstance.Invoke("GetBreakpointLocations");
-            JCObject objGetBreakpointLocations = (JCObject)retObjectGetBreakpointLocations;
-            return new IDictionary_2Implementation(objGetBreakpointLocations);
+            return new IDictionary_2Implementation(retObjectGetBreakpointLocations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBreakpointLocations != null ? retObjectGetBreakpointLocations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBreakpointLocations != null ? retObjectGetBreakpointLocations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -488,10 +486,9 @@ public class DebuggerService extends NetObject  {
         java.lang.Object retObjectCurrentContext = null;
         try {
             retObjectCurrentContext = classInstance.Get("CurrentContext");
-            JCObject val = (JCObject)retObjectCurrentContext;
-            return new SourceLocation(val);
+            return new SourceLocation(retObjectCurrentContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentContext != null ? retObjectCurrentContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentContext != null ? retObjectCurrentContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -532,10 +529,9 @@ public class DebuggerService extends NetObject  {
         java.lang.Object retObjectCurrentLocation = null;
         try {
             retObjectCurrentLocation = classInstance.Get("CurrentLocation");
-            JCObject val = (JCObject)retObjectCurrentLocation;
-            return new SourceLocation(val);
+            return new SourceLocation(retObjectCurrentLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentLocation != null ? retObjectCurrentLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentLocation != null ? retObjectCurrentLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -594,10 +590,9 @@ public class DebuggerService extends NetObject  {
         java.lang.Object retObjectSelectedLocation = null;
         try {
             retObjectSelectedLocation = classInstance.Get("SelectedLocation");
-            JCObject val = (JCObject)retObjectSelectedLocation;
-            return new SourceLocation(val);
+            return new SourceLocation(retObjectSelectedLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedLocation != null ? retObjectSelectedLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedLocation != null ? retObjectSelectedLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

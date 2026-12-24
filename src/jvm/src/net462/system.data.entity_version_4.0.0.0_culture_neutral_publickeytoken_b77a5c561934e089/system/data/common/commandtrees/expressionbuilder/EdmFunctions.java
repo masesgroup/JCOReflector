@@ -180,10 +180,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectContains = null;
         try {
             retObjectContains = classType.Invoke("Contains", searchedString == null ? null : searchedString.getJCOInstance(), searchedForString == null ? null : searchedForString.getJCOInstance());
-            JCObject objContains = (JCObject)retObjectContains;
-            return new DbExpression(objContains);
+            return new DbExpression(retObjectContains);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContains != null ? retObjectContains.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContains != null ? retObjectContains.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -212,10 +211,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectAbs = null;
         try {
             retObjectAbs = classType.Invoke("Abs", value == null ? null : value.getJCOInstance());
-            JCObject objAbs = (JCObject)retObjectAbs;
-            return new DbFunctionExpression(objAbs);
+            return new DbFunctionExpression(retObjectAbs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAbs != null ? retObjectAbs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAbs != null ? retObjectAbs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +243,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectAddDays = null;
         try {
             retObjectAddDays = classType.Invoke("AddDays", dateValue == null ? null : dateValue.getJCOInstance(), addValue == null ? null : addValue.getJCOInstance());
-            JCObject objAddDays = (JCObject)retObjectAddDays;
-            return new DbFunctionExpression(objAddDays);
+            return new DbFunctionExpression(retObjectAddDays);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddDays != null ? retObjectAddDays.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddDays != null ? retObjectAddDays.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -278,10 +275,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectAddHours = null;
         try {
             retObjectAddHours = classType.Invoke("AddHours", timeValue == null ? null : timeValue.getJCOInstance(), addValue == null ? null : addValue.getJCOInstance());
-            JCObject objAddHours = (JCObject)retObjectAddHours;
-            return new DbFunctionExpression(objAddHours);
+            return new DbFunctionExpression(retObjectAddHours);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddHours != null ? retObjectAddHours.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddHours != null ? retObjectAddHours.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -311,10 +307,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectAddMicroseconds = null;
         try {
             retObjectAddMicroseconds = classType.Invoke("AddMicroseconds", timeValue == null ? null : timeValue.getJCOInstance(), addValue == null ? null : addValue.getJCOInstance());
-            JCObject objAddMicroseconds = (JCObject)retObjectAddMicroseconds;
-            return new DbFunctionExpression(objAddMicroseconds);
+            return new DbFunctionExpression(retObjectAddMicroseconds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddMicroseconds != null ? retObjectAddMicroseconds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddMicroseconds != null ? retObjectAddMicroseconds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -344,10 +339,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectAddMilliseconds = null;
         try {
             retObjectAddMilliseconds = classType.Invoke("AddMilliseconds", timeValue == null ? null : timeValue.getJCOInstance(), addValue == null ? null : addValue.getJCOInstance());
-            JCObject objAddMilliseconds = (JCObject)retObjectAddMilliseconds;
-            return new DbFunctionExpression(objAddMilliseconds);
+            return new DbFunctionExpression(retObjectAddMilliseconds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddMilliseconds != null ? retObjectAddMilliseconds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddMilliseconds != null ? retObjectAddMilliseconds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -377,10 +371,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectAddMinutes = null;
         try {
             retObjectAddMinutes = classType.Invoke("AddMinutes", timeValue == null ? null : timeValue.getJCOInstance(), addValue == null ? null : addValue.getJCOInstance());
-            JCObject objAddMinutes = (JCObject)retObjectAddMinutes;
-            return new DbFunctionExpression(objAddMinutes);
+            return new DbFunctionExpression(retObjectAddMinutes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddMinutes != null ? retObjectAddMinutes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddMinutes != null ? retObjectAddMinutes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -410,10 +403,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectAddMonths = null;
         try {
             retObjectAddMonths = classType.Invoke("AddMonths", dateValue == null ? null : dateValue.getJCOInstance(), addValue == null ? null : addValue.getJCOInstance());
-            JCObject objAddMonths = (JCObject)retObjectAddMonths;
-            return new DbFunctionExpression(objAddMonths);
+            return new DbFunctionExpression(retObjectAddMonths);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddMonths != null ? retObjectAddMonths.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddMonths != null ? retObjectAddMonths.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -443,10 +435,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectAddNanoseconds = null;
         try {
             retObjectAddNanoseconds = classType.Invoke("AddNanoseconds", timeValue == null ? null : timeValue.getJCOInstance(), addValue == null ? null : addValue.getJCOInstance());
-            JCObject objAddNanoseconds = (JCObject)retObjectAddNanoseconds;
-            return new DbFunctionExpression(objAddNanoseconds);
+            return new DbFunctionExpression(retObjectAddNanoseconds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddNanoseconds != null ? retObjectAddNanoseconds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddNanoseconds != null ? retObjectAddNanoseconds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -476,10 +467,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectAddSeconds = null;
         try {
             retObjectAddSeconds = classType.Invoke("AddSeconds", timeValue == null ? null : timeValue.getJCOInstance(), addValue == null ? null : addValue.getJCOInstance());
-            JCObject objAddSeconds = (JCObject)retObjectAddSeconds;
-            return new DbFunctionExpression(objAddSeconds);
+            return new DbFunctionExpression(retObjectAddSeconds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddSeconds != null ? retObjectAddSeconds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddSeconds != null ? retObjectAddSeconds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -509,10 +499,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectAddYears = null;
         try {
             retObjectAddYears = classType.Invoke("AddYears", dateValue == null ? null : dateValue.getJCOInstance(), addValue == null ? null : addValue.getJCOInstance());
-            JCObject objAddYears = (JCObject)retObjectAddYears;
-            return new DbFunctionExpression(objAddYears);
+            return new DbFunctionExpression(retObjectAddYears);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddYears != null ? retObjectAddYears.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddYears != null ? retObjectAddYears.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -541,10 +530,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectAverage = null;
         try {
             retObjectAverage = classType.Invoke("Average", collection == null ? null : collection.getJCOInstance());
-            JCObject objAverage = (JCObject)retObjectAverage;
-            return new DbFunctionExpression(objAverage);
+            return new DbFunctionExpression(retObjectAverage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAverage != null ? retObjectAverage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAverage != null ? retObjectAverage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -574,10 +562,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectBitwiseAnd = null;
         try {
             retObjectBitwiseAnd = classType.Invoke("BitwiseAnd", value1 == null ? null : value1.getJCOInstance(), value2 == null ? null : value2.getJCOInstance());
-            JCObject objBitwiseAnd = (JCObject)retObjectBitwiseAnd;
-            return new DbFunctionExpression(objBitwiseAnd);
+            return new DbFunctionExpression(retObjectBitwiseAnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBitwiseAnd != null ? retObjectBitwiseAnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBitwiseAnd != null ? retObjectBitwiseAnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -606,10 +593,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectBitwiseNot = null;
         try {
             retObjectBitwiseNot = classType.Invoke("BitwiseNot", value == null ? null : value.getJCOInstance());
-            JCObject objBitwiseNot = (JCObject)retObjectBitwiseNot;
-            return new DbFunctionExpression(objBitwiseNot);
+            return new DbFunctionExpression(retObjectBitwiseNot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBitwiseNot != null ? retObjectBitwiseNot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBitwiseNot != null ? retObjectBitwiseNot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -639,10 +625,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectBitwiseOr = null;
         try {
             retObjectBitwiseOr = classType.Invoke("BitwiseOr", value1 == null ? null : value1.getJCOInstance(), value2 == null ? null : value2.getJCOInstance());
-            JCObject objBitwiseOr = (JCObject)retObjectBitwiseOr;
-            return new DbFunctionExpression(objBitwiseOr);
+            return new DbFunctionExpression(retObjectBitwiseOr);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBitwiseOr != null ? retObjectBitwiseOr.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBitwiseOr != null ? retObjectBitwiseOr.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -672,10 +657,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectBitwiseXor = null;
         try {
             retObjectBitwiseXor = classType.Invoke("BitwiseXor", value1 == null ? null : value1.getJCOInstance(), value2 == null ? null : value2.getJCOInstance());
-            JCObject objBitwiseXor = (JCObject)retObjectBitwiseXor;
-            return new DbFunctionExpression(objBitwiseXor);
+            return new DbFunctionExpression(retObjectBitwiseXor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBitwiseXor != null ? retObjectBitwiseXor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBitwiseXor != null ? retObjectBitwiseXor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -704,10 +688,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectCeiling = null;
         try {
             retObjectCeiling = classType.Invoke("Ceiling", value == null ? null : value.getJCOInstance());
-            JCObject objCeiling = (JCObject)retObjectCeiling;
-            return new DbFunctionExpression(objCeiling);
+            return new DbFunctionExpression(retObjectCeiling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCeiling != null ? retObjectCeiling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCeiling != null ? retObjectCeiling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -737,10 +720,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectConcat = null;
         try {
             retObjectConcat = classType.Invoke("Concat", string1 == null ? null : string1.getJCOInstance(), string2 == null ? null : string2.getJCOInstance());
-            JCObject objConcat = (JCObject)retObjectConcat;
-            return new DbFunctionExpression(objConcat);
+            return new DbFunctionExpression(retObjectConcat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConcat != null ? retObjectConcat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConcat != null ? retObjectConcat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -769,10 +751,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectCount = null;
         try {
             retObjectCount = classType.Invoke("Count", collection == null ? null : collection.getJCOInstance());
-            JCObject objCount = (JCObject)retObjectCount;
-            return new DbFunctionExpression(objCount);
+            return new DbFunctionExpression(retObjectCount);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCount != null ? retObjectCount.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCount != null ? retObjectCount.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -806,10 +787,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectCreateDateTime = null;
         try {
             retObjectCreateDateTime = classType.Invoke("CreateDateTime", year == null ? null : year.getJCOInstance(), month == null ? null : month.getJCOInstance(), day == null ? null : day.getJCOInstance(), hour == null ? null : hour.getJCOInstance(), minute == null ? null : minute.getJCOInstance(), second == null ? null : second.getJCOInstance());
-            JCObject objCreateDateTime = (JCObject)retObjectCreateDateTime;
-            return new DbFunctionExpression(objCreateDateTime);
+            return new DbFunctionExpression(retObjectCreateDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDateTime != null ? retObjectCreateDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDateTime != null ? retObjectCreateDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -844,10 +824,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectCreateDateTimeOffset = null;
         try {
             retObjectCreateDateTimeOffset = classType.Invoke("CreateDateTimeOffset", year == null ? null : year.getJCOInstance(), month == null ? null : month.getJCOInstance(), day == null ? null : day.getJCOInstance(), hour == null ? null : hour.getJCOInstance(), minute == null ? null : minute.getJCOInstance(), second == null ? null : second.getJCOInstance(), timeZoneOffset == null ? null : timeZoneOffset.getJCOInstance());
-            JCObject objCreateDateTimeOffset = (JCObject)retObjectCreateDateTimeOffset;
-            return new DbFunctionExpression(objCreateDateTimeOffset);
+            return new DbFunctionExpression(retObjectCreateDateTimeOffset);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDateTimeOffset != null ? retObjectCreateDateTimeOffset.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDateTimeOffset != null ? retObjectCreateDateTimeOffset.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -878,10 +857,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectCreateTime = null;
         try {
             retObjectCreateTime = classType.Invoke("CreateTime", hour == null ? null : hour.getJCOInstance(), minute == null ? null : minute.getJCOInstance(), second == null ? null : second.getJCOInstance());
-            JCObject objCreateTime = (JCObject)retObjectCreateTime;
-            return new DbFunctionExpression(objCreateTime);
+            return new DbFunctionExpression(retObjectCreateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTime != null ? retObjectCreateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTime != null ? retObjectCreateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -909,10 +887,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectCurrentDateTime = null;
         try {
             retObjectCurrentDateTime = classType.Invoke("CurrentDateTime");
-            JCObject objCurrentDateTime = (JCObject)retObjectCurrentDateTime;
-            return new DbFunctionExpression(objCurrentDateTime);
+            return new DbFunctionExpression(retObjectCurrentDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentDateTime != null ? retObjectCurrentDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentDateTime != null ? retObjectCurrentDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -940,10 +917,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectCurrentDateTimeOffset = null;
         try {
             retObjectCurrentDateTimeOffset = classType.Invoke("CurrentDateTimeOffset");
-            JCObject objCurrentDateTimeOffset = (JCObject)retObjectCurrentDateTimeOffset;
-            return new DbFunctionExpression(objCurrentDateTimeOffset);
+            return new DbFunctionExpression(retObjectCurrentDateTimeOffset);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentDateTimeOffset != null ? retObjectCurrentDateTimeOffset.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentDateTimeOffset != null ? retObjectCurrentDateTimeOffset.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -971,10 +947,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectCurrentUtcDateTime = null;
         try {
             retObjectCurrentUtcDateTime = classType.Invoke("CurrentUtcDateTime");
-            JCObject objCurrentUtcDateTime = (JCObject)retObjectCurrentUtcDateTime;
-            return new DbFunctionExpression(objCurrentUtcDateTime);
+            return new DbFunctionExpression(retObjectCurrentUtcDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentUtcDateTime != null ? retObjectCurrentUtcDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentUtcDateTime != null ? retObjectCurrentUtcDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1003,10 +978,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectDay = null;
         try {
             retObjectDay = classType.Invoke("Day", dateValue == null ? null : dateValue.getJCOInstance());
-            JCObject objDay = (JCObject)retObjectDay;
-            return new DbFunctionExpression(objDay);
+            return new DbFunctionExpression(retObjectDay);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDay != null ? retObjectDay.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDay != null ? retObjectDay.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1035,10 +1009,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectDayOfYear = null;
         try {
             retObjectDayOfYear = classType.Invoke("DayOfYear", dateValue == null ? null : dateValue.getJCOInstance());
-            JCObject objDayOfYear = (JCObject)retObjectDayOfYear;
-            return new DbFunctionExpression(objDayOfYear);
+            return new DbFunctionExpression(retObjectDayOfYear);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDayOfYear != null ? retObjectDayOfYear.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDayOfYear != null ? retObjectDayOfYear.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1068,10 +1041,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectDiffDays = null;
         try {
             retObjectDiffDays = classType.Invoke("DiffDays", dateValue1 == null ? null : dateValue1.getJCOInstance(), dateValue2 == null ? null : dateValue2.getJCOInstance());
-            JCObject objDiffDays = (JCObject)retObjectDiffDays;
-            return new DbFunctionExpression(objDiffDays);
+            return new DbFunctionExpression(retObjectDiffDays);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDiffDays != null ? retObjectDiffDays.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDiffDays != null ? retObjectDiffDays.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1101,10 +1073,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectDiffHours = null;
         try {
             retObjectDiffHours = classType.Invoke("DiffHours", timeValue1 == null ? null : timeValue1.getJCOInstance(), timeValue2 == null ? null : timeValue2.getJCOInstance());
-            JCObject objDiffHours = (JCObject)retObjectDiffHours;
-            return new DbFunctionExpression(objDiffHours);
+            return new DbFunctionExpression(retObjectDiffHours);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDiffHours != null ? retObjectDiffHours.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDiffHours != null ? retObjectDiffHours.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1134,10 +1105,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectDiffMicroseconds = null;
         try {
             retObjectDiffMicroseconds = classType.Invoke("DiffMicroseconds", timeValue1 == null ? null : timeValue1.getJCOInstance(), timeValue2 == null ? null : timeValue2.getJCOInstance());
-            JCObject objDiffMicroseconds = (JCObject)retObjectDiffMicroseconds;
-            return new DbFunctionExpression(objDiffMicroseconds);
+            return new DbFunctionExpression(retObjectDiffMicroseconds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDiffMicroseconds != null ? retObjectDiffMicroseconds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDiffMicroseconds != null ? retObjectDiffMicroseconds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1167,10 +1137,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectDiffMilliseconds = null;
         try {
             retObjectDiffMilliseconds = classType.Invoke("DiffMilliseconds", timeValue1 == null ? null : timeValue1.getJCOInstance(), timeValue2 == null ? null : timeValue2.getJCOInstance());
-            JCObject objDiffMilliseconds = (JCObject)retObjectDiffMilliseconds;
-            return new DbFunctionExpression(objDiffMilliseconds);
+            return new DbFunctionExpression(retObjectDiffMilliseconds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDiffMilliseconds != null ? retObjectDiffMilliseconds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDiffMilliseconds != null ? retObjectDiffMilliseconds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1200,10 +1169,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectDiffMinutes = null;
         try {
             retObjectDiffMinutes = classType.Invoke("DiffMinutes", timeValue1 == null ? null : timeValue1.getJCOInstance(), timeValue2 == null ? null : timeValue2.getJCOInstance());
-            JCObject objDiffMinutes = (JCObject)retObjectDiffMinutes;
-            return new DbFunctionExpression(objDiffMinutes);
+            return new DbFunctionExpression(retObjectDiffMinutes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDiffMinutes != null ? retObjectDiffMinutes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDiffMinutes != null ? retObjectDiffMinutes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1233,10 +1201,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectDiffMonths = null;
         try {
             retObjectDiffMonths = classType.Invoke("DiffMonths", dateValue1 == null ? null : dateValue1.getJCOInstance(), dateValue2 == null ? null : dateValue2.getJCOInstance());
-            JCObject objDiffMonths = (JCObject)retObjectDiffMonths;
-            return new DbFunctionExpression(objDiffMonths);
+            return new DbFunctionExpression(retObjectDiffMonths);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDiffMonths != null ? retObjectDiffMonths.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDiffMonths != null ? retObjectDiffMonths.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1266,10 +1233,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectDiffNanoseconds = null;
         try {
             retObjectDiffNanoseconds = classType.Invoke("DiffNanoseconds", timeValue1 == null ? null : timeValue1.getJCOInstance(), timeValue2 == null ? null : timeValue2.getJCOInstance());
-            JCObject objDiffNanoseconds = (JCObject)retObjectDiffNanoseconds;
-            return new DbFunctionExpression(objDiffNanoseconds);
+            return new DbFunctionExpression(retObjectDiffNanoseconds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDiffNanoseconds != null ? retObjectDiffNanoseconds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDiffNanoseconds != null ? retObjectDiffNanoseconds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1299,10 +1265,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectDiffSeconds = null;
         try {
             retObjectDiffSeconds = classType.Invoke("DiffSeconds", timeValue1 == null ? null : timeValue1.getJCOInstance(), timeValue2 == null ? null : timeValue2.getJCOInstance());
-            JCObject objDiffSeconds = (JCObject)retObjectDiffSeconds;
-            return new DbFunctionExpression(objDiffSeconds);
+            return new DbFunctionExpression(retObjectDiffSeconds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDiffSeconds != null ? retObjectDiffSeconds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDiffSeconds != null ? retObjectDiffSeconds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1332,10 +1297,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectDiffYears = null;
         try {
             retObjectDiffYears = classType.Invoke("DiffYears", dateValue1 == null ? null : dateValue1.getJCOInstance(), dateValue2 == null ? null : dateValue2.getJCOInstance());
-            JCObject objDiffYears = (JCObject)retObjectDiffYears;
-            return new DbFunctionExpression(objDiffYears);
+            return new DbFunctionExpression(retObjectDiffYears);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDiffYears != null ? retObjectDiffYears.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDiffYears != null ? retObjectDiffYears.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1365,10 +1329,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectEndsWith = null;
         try {
             retObjectEndsWith = classType.Invoke("EndsWith", stringArgument == null ? null : stringArgument.getJCOInstance(), suffix == null ? null : suffix.getJCOInstance());
-            JCObject objEndsWith = (JCObject)retObjectEndsWith;
-            return new DbFunctionExpression(objEndsWith);
+            return new DbFunctionExpression(retObjectEndsWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndsWith != null ? retObjectEndsWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndsWith != null ? retObjectEndsWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1397,10 +1360,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectFloor = null;
         try {
             retObjectFloor = classType.Invoke("Floor", value == null ? null : value.getJCOInstance());
-            JCObject objFloor = (JCObject)retObjectFloor;
-            return new DbFunctionExpression(objFloor);
+            return new DbFunctionExpression(retObjectFloor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFloor != null ? retObjectFloor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFloor != null ? retObjectFloor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1429,10 +1391,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectGetTotalOffsetMinutes = null;
         try {
             retObjectGetTotalOffsetMinutes = classType.Invoke("GetTotalOffsetMinutes", dateTimeOffsetArgument == null ? null : dateTimeOffsetArgument.getJCOInstance());
-            JCObject objGetTotalOffsetMinutes = (JCObject)retObjectGetTotalOffsetMinutes;
-            return new DbFunctionExpression(objGetTotalOffsetMinutes);
+            return new DbFunctionExpression(retObjectGetTotalOffsetMinutes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTotalOffsetMinutes != null ? retObjectGetTotalOffsetMinutes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTotalOffsetMinutes != null ? retObjectGetTotalOffsetMinutes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1461,10 +1422,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectHour = null;
         try {
             retObjectHour = classType.Invoke("Hour", timeValue == null ? null : timeValue.getJCOInstance());
-            JCObject objHour = (JCObject)retObjectHour;
-            return new DbFunctionExpression(objHour);
+            return new DbFunctionExpression(retObjectHour);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHour != null ? retObjectHour.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHour != null ? retObjectHour.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1494,10 +1454,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectIndexOf = null;
         try {
             retObjectIndexOf = classType.Invoke("IndexOf", searchString == null ? null : searchString.getJCOInstance(), stringToFind == null ? null : stringToFind.getJCOInstance());
-            JCObject objIndexOf = (JCObject)retObjectIndexOf;
-            return new DbFunctionExpression(objIndexOf);
+            return new DbFunctionExpression(retObjectIndexOf);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIndexOf != null ? retObjectIndexOf.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIndexOf != null ? retObjectIndexOf.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1527,10 +1486,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectLeft = null;
         try {
             retObjectLeft = classType.Invoke("Left", stringArgument == null ? null : stringArgument.getJCOInstance(), length == null ? null : length.getJCOInstance());
-            JCObject objLeft = (JCObject)retObjectLeft;
-            return new DbFunctionExpression(objLeft);
+            return new DbFunctionExpression(retObjectLeft);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLeft != null ? retObjectLeft.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLeft != null ? retObjectLeft.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1559,10 +1517,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectLength = null;
         try {
             retObjectLength = classType.Invoke("Length", stringArgument == null ? null : stringArgument.getJCOInstance());
-            JCObject objLength = (JCObject)retObjectLength;
-            return new DbFunctionExpression(objLength);
+            return new DbFunctionExpression(retObjectLength);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLength != null ? retObjectLength.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLength != null ? retObjectLength.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1591,10 +1548,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectLongCount = null;
         try {
             retObjectLongCount = classType.Invoke("LongCount", collection == null ? null : collection.getJCOInstance());
-            JCObject objLongCount = (JCObject)retObjectLongCount;
-            return new DbFunctionExpression(objLongCount);
+            return new DbFunctionExpression(retObjectLongCount);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLongCount != null ? retObjectLongCount.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLongCount != null ? retObjectLongCount.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1623,10 +1579,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectMax = null;
         try {
             retObjectMax = classType.Invoke("Max", collection == null ? null : collection.getJCOInstance());
-            JCObject objMax = (JCObject)retObjectMax;
-            return new DbFunctionExpression(objMax);
+            return new DbFunctionExpression(retObjectMax);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMax != null ? retObjectMax.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMax != null ? retObjectMax.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1655,10 +1610,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectMillisecond = null;
         try {
             retObjectMillisecond = classType.Invoke("Millisecond", timeValue == null ? null : timeValue.getJCOInstance());
-            JCObject objMillisecond = (JCObject)retObjectMillisecond;
-            return new DbFunctionExpression(objMillisecond);
+            return new DbFunctionExpression(retObjectMillisecond);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMillisecond != null ? retObjectMillisecond.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMillisecond != null ? retObjectMillisecond.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1687,10 +1641,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectMin = null;
         try {
             retObjectMin = classType.Invoke("Min", collection == null ? null : collection.getJCOInstance());
-            JCObject objMin = (JCObject)retObjectMin;
-            return new DbFunctionExpression(objMin);
+            return new DbFunctionExpression(retObjectMin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMin != null ? retObjectMin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMin != null ? retObjectMin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1719,10 +1672,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectMinute = null;
         try {
             retObjectMinute = classType.Invoke("Minute", timeValue == null ? null : timeValue.getJCOInstance());
-            JCObject objMinute = (JCObject)retObjectMinute;
-            return new DbFunctionExpression(objMinute);
+            return new DbFunctionExpression(retObjectMinute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinute != null ? retObjectMinute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinute != null ? retObjectMinute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1751,10 +1703,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectMonth = null;
         try {
             retObjectMonth = classType.Invoke("Month", dateValue == null ? null : dateValue.getJCOInstance());
-            JCObject objMonth = (JCObject)retObjectMonth;
-            return new DbFunctionExpression(objMonth);
+            return new DbFunctionExpression(retObjectMonth);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMonth != null ? retObjectMonth.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMonth != null ? retObjectMonth.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1782,10 +1733,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectNewGuid = null;
         try {
             retObjectNewGuid = classType.Invoke("NewGuid");
-            JCObject objNewGuid = (JCObject)retObjectNewGuid;
-            return new DbFunctionExpression(objNewGuid);
+            return new DbFunctionExpression(retObjectNewGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewGuid != null ? retObjectNewGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewGuid != null ? retObjectNewGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1815,10 +1765,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectPower = null;
         try {
             retObjectPower = classType.Invoke("Power", baseArgument == null ? null : baseArgument.getJCOInstance(), exponent == null ? null : exponent.getJCOInstance());
-            JCObject objPower = (JCObject)retObjectPower;
-            return new DbFunctionExpression(objPower);
+            return new DbFunctionExpression(retObjectPower);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPower != null ? retObjectPower.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPower != null ? retObjectPower.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1849,10 +1798,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectReplace = null;
         try {
             retObjectReplace = classType.Invoke("Replace", stringArgument == null ? null : stringArgument.getJCOInstance(), toReplace == null ? null : toReplace.getJCOInstance(), replacement == null ? null : replacement.getJCOInstance());
-            JCObject objReplace = (JCObject)retObjectReplace;
-            return new DbFunctionExpression(objReplace);
+            return new DbFunctionExpression(retObjectReplace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReplace != null ? retObjectReplace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReplace != null ? retObjectReplace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1881,10 +1829,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectReverse = null;
         try {
             retObjectReverse = classType.Invoke("Reverse", stringArgument == null ? null : stringArgument.getJCOInstance());
-            JCObject objReverse = (JCObject)retObjectReverse;
-            return new DbFunctionExpression(objReverse);
+            return new DbFunctionExpression(retObjectReverse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReverse != null ? retObjectReverse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReverse != null ? retObjectReverse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1914,10 +1861,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectRight = null;
         try {
             retObjectRight = classType.Invoke("Right", stringArgument == null ? null : stringArgument.getJCOInstance(), length == null ? null : length.getJCOInstance());
-            JCObject objRight = (JCObject)retObjectRight;
-            return new DbFunctionExpression(objRight);
+            return new DbFunctionExpression(retObjectRight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRight != null ? retObjectRight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRight != null ? retObjectRight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1946,10 +1892,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectRound = null;
         try {
             retObjectRound = classType.Invoke("Round", value == null ? null : value.getJCOInstance());
-            JCObject objRound = (JCObject)retObjectRound;
-            return new DbFunctionExpression(objRound);
+            return new DbFunctionExpression(retObjectRound);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRound != null ? retObjectRound.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRound != null ? retObjectRound.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1979,10 +1924,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectRound = null;
         try {
             retObjectRound = classType.Invoke("Round", value == null ? null : value.getJCOInstance(), digits == null ? null : digits.getJCOInstance());
-            JCObject objRound = (JCObject)retObjectRound;
-            return new DbFunctionExpression(objRound);
+            return new DbFunctionExpression(retObjectRound);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRound != null ? retObjectRound.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRound != null ? retObjectRound.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2011,10 +1955,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectSecond = null;
         try {
             retObjectSecond = classType.Invoke("Second", timeValue == null ? null : timeValue.getJCOInstance());
-            JCObject objSecond = (JCObject)retObjectSecond;
-            return new DbFunctionExpression(objSecond);
+            return new DbFunctionExpression(retObjectSecond);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecond != null ? retObjectSecond.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecond != null ? retObjectSecond.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2044,10 +1987,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectStartsWith = null;
         try {
             retObjectStartsWith = classType.Invoke("StartsWith", stringArgument == null ? null : stringArgument.getJCOInstance(), prefix == null ? null : prefix.getJCOInstance());
-            JCObject objStartsWith = (JCObject)retObjectStartsWith;
-            return new DbFunctionExpression(objStartsWith);
+            return new DbFunctionExpression(retObjectStartsWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartsWith != null ? retObjectStartsWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartsWith != null ? retObjectStartsWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2076,10 +2018,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectStDev = null;
         try {
             retObjectStDev = classType.Invoke("StDev", collection == null ? null : collection.getJCOInstance());
-            JCObject objStDev = (JCObject)retObjectStDev;
-            return new DbFunctionExpression(objStDev);
+            return new DbFunctionExpression(retObjectStDev);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStDev != null ? retObjectStDev.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStDev != null ? retObjectStDev.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2108,10 +2049,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectStDevP = null;
         try {
             retObjectStDevP = classType.Invoke("StDevP", collection == null ? null : collection.getJCOInstance());
-            JCObject objStDevP = (JCObject)retObjectStDevP;
-            return new DbFunctionExpression(objStDevP);
+            return new DbFunctionExpression(retObjectStDevP);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStDevP != null ? retObjectStDevP.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStDevP != null ? retObjectStDevP.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2142,10 +2082,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectSubstring = null;
         try {
             retObjectSubstring = classType.Invoke("Substring", stringArgument == null ? null : stringArgument.getJCOInstance(), start == null ? null : start.getJCOInstance(), length == null ? null : length.getJCOInstance());
-            JCObject objSubstring = (JCObject)retObjectSubstring;
-            return new DbFunctionExpression(objSubstring);
+            return new DbFunctionExpression(retObjectSubstring);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubstring != null ? retObjectSubstring.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubstring != null ? retObjectSubstring.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2174,10 +2113,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectSum = null;
         try {
             retObjectSum = classType.Invoke("Sum", collection == null ? null : collection.getJCOInstance());
-            JCObject objSum = (JCObject)retObjectSum;
-            return new DbFunctionExpression(objSum);
+            return new DbFunctionExpression(retObjectSum);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSum != null ? retObjectSum.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSum != null ? retObjectSum.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2206,10 +2144,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectToLower = null;
         try {
             retObjectToLower = classType.Invoke("ToLower", stringArgument == null ? null : stringArgument.getJCOInstance());
-            JCObject objToLower = (JCObject)retObjectToLower;
-            return new DbFunctionExpression(objToLower);
+            return new DbFunctionExpression(retObjectToLower);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToLower != null ? retObjectToLower.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToLower != null ? retObjectToLower.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2238,10 +2175,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectToUpper = null;
         try {
             retObjectToUpper = classType.Invoke("ToUpper", stringArgument == null ? null : stringArgument.getJCOInstance());
-            JCObject objToUpper = (JCObject)retObjectToUpper;
-            return new DbFunctionExpression(objToUpper);
+            return new DbFunctionExpression(retObjectToUpper);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUpper != null ? retObjectToUpper.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUpper != null ? retObjectToUpper.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2270,10 +2206,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectTrim = null;
         try {
             retObjectTrim = classType.Invoke("Trim", stringArgument == null ? null : stringArgument.getJCOInstance());
-            JCObject objTrim = (JCObject)retObjectTrim;
-            return new DbFunctionExpression(objTrim);
+            return new DbFunctionExpression(retObjectTrim);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrim != null ? retObjectTrim.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrim != null ? retObjectTrim.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2302,10 +2237,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectTrimEnd = null;
         try {
             retObjectTrimEnd = classType.Invoke("TrimEnd", stringArgument == null ? null : stringArgument.getJCOInstance());
-            JCObject objTrimEnd = (JCObject)retObjectTrimEnd;
-            return new DbFunctionExpression(objTrimEnd);
+            return new DbFunctionExpression(retObjectTrimEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrimEnd != null ? retObjectTrimEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrimEnd != null ? retObjectTrimEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2334,10 +2268,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectTrimStart = null;
         try {
             retObjectTrimStart = classType.Invoke("TrimStart", stringArgument == null ? null : stringArgument.getJCOInstance());
-            JCObject objTrimStart = (JCObject)retObjectTrimStart;
-            return new DbFunctionExpression(objTrimStart);
+            return new DbFunctionExpression(retObjectTrimStart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrimStart != null ? retObjectTrimStart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrimStart != null ? retObjectTrimStart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2367,10 +2300,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectTruncate = null;
         try {
             retObjectTruncate = classType.Invoke("Truncate", value == null ? null : value.getJCOInstance(), digits == null ? null : digits.getJCOInstance());
-            JCObject objTruncate = (JCObject)retObjectTruncate;
-            return new DbFunctionExpression(objTruncate);
+            return new DbFunctionExpression(retObjectTruncate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTruncate != null ? retObjectTruncate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTruncate != null ? retObjectTruncate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2399,10 +2331,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectTruncateTime = null;
         try {
             retObjectTruncateTime = classType.Invoke("TruncateTime", dateValue == null ? null : dateValue.getJCOInstance());
-            JCObject objTruncateTime = (JCObject)retObjectTruncateTime;
-            return new DbFunctionExpression(objTruncateTime);
+            return new DbFunctionExpression(retObjectTruncateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTruncateTime != null ? retObjectTruncateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTruncateTime != null ? retObjectTruncateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2431,10 +2362,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectVar = null;
         try {
             retObjectVar = classType.Invoke("Var", collection == null ? null : collection.getJCOInstance());
-            JCObject objVar = (JCObject)retObjectVar;
-            return new DbFunctionExpression(objVar);
+            return new DbFunctionExpression(retObjectVar);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVar != null ? retObjectVar.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVar != null ? retObjectVar.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2463,10 +2393,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectVarP = null;
         try {
             retObjectVarP = classType.Invoke("VarP", collection == null ? null : collection.getJCOInstance());
-            JCObject objVarP = (JCObject)retObjectVarP;
-            return new DbFunctionExpression(objVarP);
+            return new DbFunctionExpression(retObjectVarP);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVarP != null ? retObjectVarP.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVarP != null ? retObjectVarP.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2495,10 +2424,9 @@ public class EdmFunctions extends NetObject  {
         java.lang.Object retObjectYear = null;
         try {
             retObjectYear = classType.Invoke("Year", dateValue == null ? null : dateValue.getJCOInstance());
-            JCObject objYear = (JCObject)retObjectYear;
-            return new DbFunctionExpression(objYear);
+            return new DbFunctionExpression(retObjectYear);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectYear != null ? retObjectYear.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectYear != null ? retObjectYear.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

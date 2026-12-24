@@ -190,10 +190,9 @@ public class Assign_1<T extends IJCOBridgeReflected> extends system.activities.C
         java.lang.Object retObjectValue = null;
         try {
             retObjectValue = classInstance.Get("Value");
-            JCObject val = (JCObject)retObjectValue;
-            return new InArgument_1(val);
+            return new InArgument_1(retObjectValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -229,10 +228,9 @@ public class Assign_1<T extends IJCOBridgeReflected> extends system.activities.C
         java.lang.Object retObjectTo = null;
         try {
             retObjectTo = classInstance.Get("To");
-            JCObject val = (JCObject)retObjectTo;
-            return new OutArgument_1(val);
+            return new OutArgument_1(retObjectTo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTo != null ? retObjectTo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTo != null ? retObjectTo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

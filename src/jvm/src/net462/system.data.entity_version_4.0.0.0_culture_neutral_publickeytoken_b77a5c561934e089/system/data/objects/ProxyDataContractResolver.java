@@ -237,10 +237,9 @@ public class ProxyDataContractResolver extends system.runtime.serialization.Data
         java.lang.Object retObjectResolveName = null;
         try {
             retObjectResolveName = classInstance.Invoke("ResolveName", typeName, typeNamespace, declaredType == null ? null : declaredType.getJCOInstance(), knownTypeResolver == null ? null : knownTypeResolver.getJCOInstance());
-            JCObject objResolveName = (JCObject)retObjectResolveName;
-            return new NetType(objResolveName);
+            return new NetType(retObjectResolveName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveName != null ? retObjectResolveName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveName != null ? retObjectResolveName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -178,10 +178,9 @@ public class PropertyInfoExtensions extends NetObject  {
         java.lang.Object retObjectGetGetMethod = null;
         try {
             retObjectGetGetMethod = classType.Invoke("GetGetMethod", property == null ? null : property.getJCOInstance(), nonPublic);
-            JCObject objGetGetMethod = (JCObject)retObjectGetGetMethod;
-            return new MethodInfo(objGetGetMethod);
+            return new MethodInfo(retObjectGetGetMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGetMethod != null ? retObjectGetGetMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGetMethod != null ? retObjectGetGetMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -208,10 +207,9 @@ public class PropertyInfoExtensions extends NetObject  {
         java.lang.Object retObjectGetGetMethod = null;
         try {
             retObjectGetGetMethod = classType.Invoke("GetGetMethod", property == null ? null : property.getJCOInstance());
-            JCObject objGetGetMethod = (JCObject)retObjectGetGetMethod;
-            return new MethodInfo(objGetGetMethod);
+            return new MethodInfo(retObjectGetGetMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGetMethod != null ? retObjectGetGetMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGetMethod != null ? retObjectGetGetMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +237,9 @@ public class PropertyInfoExtensions extends NetObject  {
         java.lang.Object retObjectGetSetMethod = null;
         try {
             retObjectGetSetMethod = classType.Invoke("GetSetMethod", property == null ? null : property.getJCOInstance(), nonPublic);
-            JCObject objGetSetMethod = (JCObject)retObjectGetSetMethod;
-            return new MethodInfo(objGetSetMethod);
+            return new MethodInfo(retObjectGetSetMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSetMethod != null ? retObjectGetSetMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSetMethod != null ? retObjectGetSetMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +266,9 @@ public class PropertyInfoExtensions extends NetObject  {
         java.lang.Object retObjectGetSetMethod = null;
         try {
             retObjectGetSetMethod = classType.Invoke("GetSetMethod", property == null ? null : property.getJCOInstance());
-            JCObject objGetSetMethod = (JCObject)retObjectGetSetMethod;
-            return new MethodInfo(objGetSetMethod);
+            return new MethodInfo(retObjectGetSetMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSetMethod != null ? retObjectGetSetMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSetMethod != null ? retObjectGetSetMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

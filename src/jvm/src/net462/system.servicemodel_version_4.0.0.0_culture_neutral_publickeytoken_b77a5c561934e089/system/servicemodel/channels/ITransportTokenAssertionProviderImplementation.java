@@ -157,10 +157,9 @@ public class ITransportTokenAssertionProviderImplementation extends NetObject im
         java.lang.Object retObjectGetTransportTokenAssertion = null;
         try {
             retObjectGetTransportTokenAssertion = classInstance.Invoke("GetTransportTokenAssertion");
-            JCObject objGetTransportTokenAssertion = (JCObject)retObjectGetTransportTokenAssertion;
-            return new XmlElement(objGetTransportTokenAssertion);
+            return new XmlElement(retObjectGetTransportTokenAssertion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTransportTokenAssertion != null ? retObjectGetTransportTokenAssertion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTransportTokenAssertion != null ? retObjectGetTransportTokenAssertion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -215,10 +215,9 @@ public class MLDsaCng extends system.security.cryptography.MLDsa  {
         java.lang.Object retObjectGetKey = null;
         try {
             retObjectGetKey = classInstance.Invoke("GetKey");
-            JCObject objGetKey = (JCObject)retObjectGetKey;
-            return new CngKey(objGetKey);
+            return new CngKey(retObjectGetKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetKey != null ? retObjectGetKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetKey != null ? retObjectGetKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

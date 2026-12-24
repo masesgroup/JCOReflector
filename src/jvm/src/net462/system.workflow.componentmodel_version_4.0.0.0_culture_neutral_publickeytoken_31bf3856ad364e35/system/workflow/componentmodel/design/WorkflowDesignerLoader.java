@@ -172,10 +172,9 @@ public class WorkflowDesignerLoader extends system.componentmodel.design.seriali
         java.lang.Object retObjectGetFileReader = null;
         try {
             retObjectGetFileReader = classInstance.Invoke("GetFileReader", filePath);
-            JCObject objGetFileReader = (JCObject)retObjectGetFileReader;
-            return new TextReader(objGetFileReader);
+            return new TextReader(retObjectGetFileReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFileReader != null ? retObjectGetFileReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFileReader != null ? retObjectGetFileReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -195,10 +194,9 @@ public class WorkflowDesignerLoader extends system.componentmodel.design.seriali
         java.lang.Object retObjectGetFileWriter = null;
         try {
             retObjectGetFileWriter = classInstance.Invoke("GetFileWriter", filePath);
-            JCObject objGetFileWriter = (JCObject)retObjectGetFileWriter;
-            return new TextWriter(objGetFileWriter);
+            return new TextWriter(retObjectGetFileWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFileWriter != null ? retObjectGetFileWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFileWriter != null ? retObjectGetFileWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -241,10 +241,9 @@ public class XpsSerializationPrintTicketRequiredEventArgs extends system.EventAr
         java.lang.Object retObjectPrintTicket = null;
         try {
             retObjectPrintTicket = classInstance.Get("PrintTicket");
-            JCObject val = (JCObject)retObjectPrintTicket;
-            return new PrintTicket(val);
+            return new PrintTicket(retObjectPrintTicket);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrintTicket != null ? retObjectPrintTicket.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrintTicket != null ? retObjectPrintTicket.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +279,9 @@ public class XpsSerializationPrintTicketRequiredEventArgs extends system.EventAr
         java.lang.Object retObjectPrintTicketLevel = null;
         try {
             retObjectPrintTicketLevel = classInstance.Get("PrintTicketLevel");
-            JCObject val = (JCObject)retObjectPrintTicketLevel;
-            return new PrintTicketLevel(val);
+            return new PrintTicketLevel(retObjectPrintTicketLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrintTicketLevel != null ? retObjectPrintTicketLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrintTicketLevel != null ? retObjectPrintTicketLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

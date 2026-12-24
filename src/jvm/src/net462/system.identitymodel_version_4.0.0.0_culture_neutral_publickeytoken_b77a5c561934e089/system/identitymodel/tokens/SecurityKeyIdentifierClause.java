@@ -236,10 +236,9 @@ public class SecurityKeyIdentifierClause extends NetObject  {
         java.lang.Object retObjectCreateKey = null;
         try {
             retObjectCreateKey = classInstance.Invoke("CreateKey");
-            JCObject objCreateKey = (JCObject)retObjectCreateKey;
-            return new SecurityKey(objCreateKey);
+            return new SecurityKey(retObjectCreateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateKey != null ? retObjectCreateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateKey != null ? retObjectCreateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

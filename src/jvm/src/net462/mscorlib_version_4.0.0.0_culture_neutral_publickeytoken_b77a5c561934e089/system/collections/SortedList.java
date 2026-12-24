@@ -501,10 +501,9 @@ public class SortedList extends NetObjectEnumerable  {
         java.lang.Object retObjectGetKeyList = null;
         try {
             retObjectGetKeyList = classInstance.Invoke("GetKeyList");
-            JCObject objGetKeyList = (JCObject)retObjectGetKeyList;
-            return new IListImplementation(objGetKeyList);
+            return new IListImplementation(retObjectGetKeyList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetKeyList != null ? retObjectGetKeyList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetKeyList != null ? retObjectGetKeyList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -523,10 +522,9 @@ public class SortedList extends NetObjectEnumerable  {
         java.lang.Object retObjectGetValueList = null;
         try {
             retObjectGetValueList = classInstance.Invoke("GetValueList");
-            JCObject objGetValueList = (JCObject)retObjectGetValueList;
-            return new IListImplementation(objGetValueList);
+            return new IListImplementation(retObjectGetValueList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValueList != null ? retObjectGetValueList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValueList != null ? retObjectGetValueList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -551,10 +549,9 @@ public class SortedList extends NetObjectEnumerable  {
         java.lang.Object retObjectSynchronized = null;
         try {
             retObjectSynchronized = classType.Invoke("Synchronized", list == null ? null : list.getJCOInstance());
-            JCObject objSynchronized = (JCObject)retObjectSynchronized;
-            return new SortedList(objSynchronized);
+            return new SortedList(retObjectSynchronized);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSynchronized != null ? retObjectSynchronized.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSynchronized != null ? retObjectSynchronized.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -582,10 +579,9 @@ public class SortedList extends NetObjectEnumerable  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -606,10 +602,9 @@ public class SortedList extends NetObjectEnumerable  {
         java.lang.Object retObjectGetByIndex = null;
         try {
             retObjectGetByIndex = classInstance.Invoke("GetByIndex", index);
-            JCObject objGetByIndex = (JCObject)retObjectGetByIndex;
-            return new NetObject(objGetByIndex);
+            return new NetObject(retObjectGetByIndex);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetByIndex != null ? retObjectGetByIndex.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetByIndex != null ? retObjectGetByIndex.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -630,10 +625,9 @@ public class SortedList extends NetObjectEnumerable  {
         java.lang.Object retObjectGetKey = null;
         try {
             retObjectGetKey = classInstance.Invoke("GetKey", index);
-            JCObject objGetKey = (JCObject)retObjectGetKey;
-            return new NetObject(objGetKey);
+            return new NetObject(retObjectGetKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetKey != null ? retObjectGetKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetKey != null ? retObjectGetKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -974,10 +968,9 @@ public class SortedList extends NetObjectEnumerable  {
         java.lang.Object retObjectKeys = null;
         try {
             retObjectKeys = classInstance.Get("Keys");
-            JCObject val = (JCObject)retObjectKeys;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectKeys);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeys != null ? retObjectKeys.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeys != null ? retObjectKeys.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -996,10 +989,9 @@ public class SortedList extends NetObjectEnumerable  {
         java.lang.Object retObjectValues = null;
         try {
             retObjectValues = classInstance.Get("Values");
-            JCObject val = (JCObject)retObjectValues;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1018,10 +1010,9 @@ public class SortedList extends NetObjectEnumerable  {
         java.lang.Object retObjectSyncRoot = null;
         try {
             retObjectSyncRoot = classInstance.Get("SyncRoot");
-            JCObject val = (JCObject)retObjectSyncRoot;
-            return new NetObject(val);
+            return new NetObject(retObjectSyncRoot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

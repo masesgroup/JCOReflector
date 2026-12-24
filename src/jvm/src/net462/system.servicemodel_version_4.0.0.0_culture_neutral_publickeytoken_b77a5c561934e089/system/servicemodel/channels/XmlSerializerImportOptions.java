@@ -205,10 +205,9 @@ public class XmlSerializerImportOptions extends NetObject  {
         java.lang.Object retObjectCodeCompileUnit = null;
         try {
             retObjectCodeCompileUnit = classInstance.Get("CodeCompileUnit");
-            JCObject val = (JCObject)retObjectCodeCompileUnit;
-            return new CodeCompileUnit(val);
+            return new CodeCompileUnit(retObjectCodeCompileUnit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCodeCompileUnit != null ? retObjectCodeCompileUnit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCodeCompileUnit != null ? retObjectCodeCompileUnit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -236,10 +235,9 @@ public class XmlSerializerImportOptions extends NetObject  {
         java.lang.Object retObjectCodeProvider = null;
         try {
             retObjectCodeProvider = classInstance.Get("CodeProvider");
-            JCObject val = (JCObject)retObjectCodeProvider;
-            return new CodeDomProvider(val);
+            return new CodeDomProvider(retObjectCodeProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCodeProvider != null ? retObjectCodeProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCodeProvider != null ? retObjectCodeProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -313,10 +311,9 @@ public class XmlSerializerImportOptions extends NetObject  {
         java.lang.Object retObjectWebReferenceOptions = null;
         try {
             retObjectWebReferenceOptions = classInstance.Get("WebReferenceOptions");
-            JCObject val = (JCObject)retObjectWebReferenceOptions;
-            return new WebReferenceOptions(val);
+            return new WebReferenceOptions(retObjectWebReferenceOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWebReferenceOptions != null ? retObjectWebReferenceOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWebReferenceOptions != null ? retObjectWebReferenceOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

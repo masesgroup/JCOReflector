@@ -199,10 +199,9 @@ public class MeshGeometry3D extends system.windows.media.media3d.Geometry3D  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new MeshGeometry3D(objClone);
+            return new MeshGeometry3D(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -231,10 +230,9 @@ public class MeshGeometry3D extends system.windows.media.media3d.Geometry3D  {
         java.lang.Object retObjectCloneCurrentValue = null;
         try {
             retObjectCloneCurrentValue = classInstance.Invoke("CloneCurrentValue");
-            JCObject objCloneCurrentValue = (JCObject)retObjectCloneCurrentValue;
-            return new MeshGeometry3D(objCloneCurrentValue);
+            return new MeshGeometry3D(retObjectCloneCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -265,10 +263,9 @@ public class MeshGeometry3D extends system.windows.media.media3d.Geometry3D  {
         java.lang.Object retObjectTriangleIndices = null;
         try {
             retObjectTriangleIndices = classInstance.Get("TriangleIndices");
-            JCObject val = (JCObject)retObjectTriangleIndices;
-            return new Int32Collection(val);
+            return new Int32Collection(retObjectTriangleIndices);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTriangleIndices != null ? retObjectTriangleIndices.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTriangleIndices != null ? retObjectTriangleIndices.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -321,10 +318,9 @@ public class MeshGeometry3D extends system.windows.media.media3d.Geometry3D  {
         java.lang.Object retObjectPositions = null;
         try {
             retObjectPositions = classInstance.Get("Positions");
-            JCObject val = (JCObject)retObjectPositions;
-            return new Point3DCollection(val);
+            return new Point3DCollection(retObjectPositions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPositions != null ? retObjectPositions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPositions != null ? retObjectPositions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -377,10 +373,9 @@ public class MeshGeometry3D extends system.windows.media.media3d.Geometry3D  {
         java.lang.Object retObjectNormals = null;
         try {
             retObjectNormals = classInstance.Get("Normals");
-            JCObject val = (JCObject)retObjectNormals;
-            return new Vector3DCollection(val);
+            return new Vector3DCollection(retObjectNormals);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNormals != null ? retObjectNormals.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNormals != null ? retObjectNormals.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -433,10 +428,9 @@ public class MeshGeometry3D extends system.windows.media.media3d.Geometry3D  {
         java.lang.Object retObjectTextureCoordinates = null;
         try {
             retObjectTextureCoordinates = classInstance.Get("TextureCoordinates");
-            JCObject val = (JCObject)retObjectTextureCoordinates;
-            return new PointCollection(val);
+            return new PointCollection(retObjectTextureCoordinates);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextureCoordinates != null ? retObjectTextureCoordinates.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextureCoordinates != null ? retObjectTextureCoordinates.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

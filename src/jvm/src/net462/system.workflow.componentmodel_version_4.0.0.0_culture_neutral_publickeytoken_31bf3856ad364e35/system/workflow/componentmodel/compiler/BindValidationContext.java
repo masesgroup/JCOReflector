@@ -211,10 +211,9 @@ public class BindValidationContext extends NetObject  {
         java.lang.Object retObjectTargetType = null;
         try {
             retObjectTargetType = classInstance.Get("TargetType");
-            JCObject val = (JCObject)retObjectTargetType;
-            return new NetType(val);
+            return new NetType(retObjectTargetType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTargetType != null ? retObjectTargetType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTargetType != null ? retObjectTargetType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -233,10 +232,9 @@ public class BindValidationContext extends NetObject  {
         java.lang.Object retObjectAccess = null;
         try {
             retObjectAccess = classInstance.Get("Access");
-            JCObject val = (JCObject)retObjectAccess;
-            return new AccessTypes(val);
+            return new AccessTypes(retObjectAccess);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccess != null ? retObjectAccess.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccess != null ? retObjectAccess.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

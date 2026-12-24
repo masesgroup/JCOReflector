@@ -185,10 +185,9 @@ public class CommonDialog extends NetObject  {
         java.lang.Object retObjectShowDialog = null;
         try {
             retObjectShowDialog = classInstance.Invoke("ShowDialog");
-            JCObject objShowDialog = (JCObject)retObjectShowDialog;
-            return new Nullable_1(objShowDialog);
+            return new Nullable_1(retObjectShowDialog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShowDialog != null ? retObjectShowDialog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShowDialog != null ? retObjectShowDialog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -224,10 +223,9 @@ public class CommonDialog extends NetObject  {
         java.lang.Object retObjectShowDialog = null;
         try {
             retObjectShowDialog = classInstance.Invoke("ShowDialog", owner == null ? null : owner.getJCOInstance());
-            JCObject objShowDialog = (JCObject)retObjectShowDialog;
-            return new Nullable_1(objShowDialog);
+            return new Nullable_1(retObjectShowDialog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShowDialog != null ? retObjectShowDialog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShowDialog != null ? retObjectShowDialog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +264,9 @@ public class CommonDialog extends NetObject  {
         java.lang.Object retObjectTag = null;
         try {
             retObjectTag = classInstance.Get("Tag");
-            JCObject val = (JCObject)retObjectTag;
-            return new NetObject(val);
+            return new NetObject(retObjectTag);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

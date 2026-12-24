@@ -258,10 +258,9 @@ public class DataGridRow extends system.windows.controls.Control  {
         java.lang.Object retObjectGetRowContainingElement = null;
         try {
             retObjectGetRowContainingElement = classType.Invoke("GetRowContainingElement", element == null ? null : element.getJCOInstance());
-            JCObject objGetRowContainingElement = (JCObject)retObjectGetRowContainingElement;
-            return new DataGridRow(objGetRowContainingElement);
+            return new DataGridRow(retObjectGetRowContainingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRowContainingElement != null ? retObjectGetRowContainingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRowContainingElement != null ? retObjectGetRowContainingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -506,10 +505,9 @@ public class DataGridRow extends system.windows.controls.Control  {
         java.lang.Object retObjectHeader = null;
         try {
             retObjectHeader = classInstance.Get("Header");
-            JCObject val = (JCObject)retObjectHeader;
-            return new NetObject(val);
+            return new NetObject(retObjectHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeader != null ? retObjectHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeader != null ? retObjectHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -561,10 +559,9 @@ public class DataGridRow extends system.windows.controls.Control  {
         java.lang.Object retObjectItem = null;
         try {
             retObjectItem = classInstance.Get("Item");
-            JCObject val = (JCObject)retObjectItem;
-            return new NetObject(val);
+            return new NetObject(retObjectItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItem != null ? retObjectItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItem != null ? retObjectItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -616,10 +613,9 @@ public class DataGridRow extends system.windows.controls.Control  {
         java.lang.Object retObjectValidationErrorTemplate = null;
         try {
             retObjectValidationErrorTemplate = classInstance.Get("ValidationErrorTemplate");
-            JCObject val = (JCObject)retObjectValidationErrorTemplate;
-            return new ControlTemplate(val);
+            return new ControlTemplate(retObjectValidationErrorTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidationErrorTemplate != null ? retObjectValidationErrorTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidationErrorTemplate != null ? retObjectValidationErrorTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -671,10 +667,9 @@ public class DataGridRow extends system.windows.controls.Control  {
         java.lang.Object retObjectDetailsTemplateSelector = null;
         try {
             retObjectDetailsTemplateSelector = classInstance.Get("DetailsTemplateSelector");
-            JCObject val = (JCObject)retObjectDetailsTemplateSelector;
-            return new DataTemplateSelector(val);
+            return new DataTemplateSelector(retObjectDetailsTemplateSelector);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDetailsTemplateSelector != null ? retObjectDetailsTemplateSelector.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDetailsTemplateSelector != null ? retObjectDetailsTemplateSelector.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -726,10 +721,9 @@ public class DataGridRow extends system.windows.controls.Control  {
         java.lang.Object retObjectHeaderTemplateSelector = null;
         try {
             retObjectHeaderTemplateSelector = classInstance.Get("HeaderTemplateSelector");
-            JCObject val = (JCObject)retObjectHeaderTemplateSelector;
-            return new DataTemplateSelector(val);
+            return new DataTemplateSelector(retObjectHeaderTemplateSelector);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderTemplateSelector != null ? retObjectHeaderTemplateSelector.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderTemplateSelector != null ? retObjectHeaderTemplateSelector.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -781,10 +775,9 @@ public class DataGridRow extends system.windows.controls.Control  {
         java.lang.Object retObjectItemsPanel = null;
         try {
             retObjectItemsPanel = classInstance.Get("ItemsPanel");
-            JCObject val = (JCObject)retObjectItemsPanel;
-            return new ItemsPanelTemplate(val);
+            return new ItemsPanelTemplate(retObjectItemsPanel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemsPanel != null ? retObjectItemsPanel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemsPanel != null ? retObjectItemsPanel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -836,10 +829,9 @@ public class DataGridRow extends system.windows.controls.Control  {
         java.lang.Object retObjectDetailsTemplate = null;
         try {
             retObjectDetailsTemplate = classInstance.Get("DetailsTemplate");
-            JCObject val = (JCObject)retObjectDetailsTemplate;
-            return new DataTemplate(val);
+            return new DataTemplate(retObjectDetailsTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDetailsTemplate != null ? retObjectDetailsTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDetailsTemplate != null ? retObjectDetailsTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -891,10 +883,9 @@ public class DataGridRow extends system.windows.controls.Control  {
         java.lang.Object retObjectHeaderTemplate = null;
         try {
             retObjectHeaderTemplate = classInstance.Get("HeaderTemplate");
-            JCObject val = (JCObject)retObjectHeaderTemplate;
-            return new DataTemplate(val);
+            return new DataTemplate(retObjectHeaderTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderTemplate != null ? retObjectHeaderTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderTemplate != null ? retObjectHeaderTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -946,10 +937,9 @@ public class DataGridRow extends system.windows.controls.Control  {
         java.lang.Object retObjectHeaderStyle = null;
         try {
             retObjectHeaderStyle = classInstance.Get("HeaderStyle");
-            JCObject val = (JCObject)retObjectHeaderStyle;
-            return new Style(val);
+            return new Style(retObjectHeaderStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderStyle != null ? retObjectHeaderStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderStyle != null ? retObjectHeaderStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1001,10 +991,9 @@ public class DataGridRow extends system.windows.controls.Control  {
         java.lang.Object retObjectDetailsVisibility = null;
         try {
             retObjectDetailsVisibility = classInstance.Get("DetailsVisibility");
-            JCObject val = (JCObject)retObjectDetailsVisibility;
-            return new Visibility(val);
+            return new Visibility(retObjectDetailsVisibility);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDetailsVisibility != null ? retObjectDetailsVisibility.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDetailsVisibility != null ? retObjectDetailsVisibility.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

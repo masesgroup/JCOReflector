@@ -176,10 +176,9 @@ public class LocalScope extends system.ValueType  {
         java.lang.Object retObjectGetLocalConstants = null;
         try {
             retObjectGetLocalConstants = classInstance.Invoke("GetLocalConstants");
-            JCObject objGetLocalConstants = (JCObject)retObjectGetLocalConstants;
-            return new LocalConstantHandleCollection(objGetLocalConstants);
+            return new LocalConstantHandleCollection(retObjectGetLocalConstants);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLocalConstants != null ? retObjectGetLocalConstants.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLocalConstants != null ? retObjectGetLocalConstants.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -200,10 +199,9 @@ public class LocalScope extends system.ValueType  {
         java.lang.Object retObjectGetLocalVariables = null;
         try {
             retObjectGetLocalVariables = classInstance.Invoke("GetLocalVariables");
-            JCObject objGetLocalVariables = (JCObject)retObjectGetLocalVariables;
-            return new LocalVariableHandleCollection(objGetLocalVariables);
+            return new LocalVariableHandleCollection(retObjectGetLocalVariables);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLocalVariables != null ? retObjectGetLocalVariables.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLocalVariables != null ? retObjectGetLocalVariables.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -380,10 +378,9 @@ public class LocalScope extends system.ValueType  {
         java.lang.Object retObjectImportScope = null;
         try {
             retObjectImportScope = classInstance.Get("ImportScope");
-            JCObject val = (JCObject)retObjectImportScope;
-            return new ImportScopeHandle(val);
+            return new ImportScopeHandle(retObjectImportScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportScope != null ? retObjectImportScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportScope != null ? retObjectImportScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -405,10 +402,9 @@ public class LocalScope extends system.ValueType  {
         java.lang.Object retObjectMethod = null;
         try {
             retObjectMethod = classInstance.Get("Method");
-            JCObject val = (JCObject)retObjectMethod;
-            return new MethodDefinitionHandle(val);
+            return new MethodDefinitionHandle(retObjectMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMethod != null ? retObjectMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMethod != null ? retObjectMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

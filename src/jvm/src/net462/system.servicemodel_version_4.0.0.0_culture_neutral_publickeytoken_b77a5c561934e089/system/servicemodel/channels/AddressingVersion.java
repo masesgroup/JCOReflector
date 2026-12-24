@@ -174,10 +174,9 @@ public class AddressingVersion extends NetObject  {
         java.lang.Object retObjectNone = null;
         try {
             retObjectNone = classType.Get("None");
-            JCObject val = (JCObject)retObjectNone;
-            return new AddressingVersion(val);
+            return new AddressingVersion(retObjectNone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNone != null ? retObjectNone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNone != null ? retObjectNone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -196,10 +195,9 @@ public class AddressingVersion extends NetObject  {
         java.lang.Object retObjectWSAddressing10 = null;
         try {
             retObjectWSAddressing10 = classType.Get("WSAddressing10");
-            JCObject val = (JCObject)retObjectWSAddressing10;
-            return new AddressingVersion(val);
+            return new AddressingVersion(retObjectWSAddressing10);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWSAddressing10 != null ? retObjectWSAddressing10.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWSAddressing10 != null ? retObjectWSAddressing10.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -218,10 +216,9 @@ public class AddressingVersion extends NetObject  {
         java.lang.Object retObjectWSAddressingAugust2004 = null;
         try {
             retObjectWSAddressingAugust2004 = classType.Get("WSAddressingAugust2004");
-            JCObject val = (JCObject)retObjectWSAddressingAugust2004;
-            return new AddressingVersion(val);
+            return new AddressingVersion(retObjectWSAddressingAugust2004);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWSAddressingAugust2004 != null ? retObjectWSAddressingAugust2004.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWSAddressingAugust2004 != null ? retObjectWSAddressingAugust2004.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

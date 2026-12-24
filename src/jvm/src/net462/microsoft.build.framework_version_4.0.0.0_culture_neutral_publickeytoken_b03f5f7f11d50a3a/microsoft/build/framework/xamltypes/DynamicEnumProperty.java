@@ -188,10 +188,9 @@ public class DynamicEnumProperty extends microsoft.build.framework.xamltypes.Bas
         java.lang.Object retObjectProviderSettings = null;
         try {
             retObjectProviderSettings = classInstance.Get("ProviderSettings");
-            JCObject val = (JCObject)retObjectProviderSettings;
-            return new List_1(val);
+            return new List_1(retObjectProviderSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProviderSettings != null ? retObjectProviderSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProviderSettings != null ? retObjectProviderSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

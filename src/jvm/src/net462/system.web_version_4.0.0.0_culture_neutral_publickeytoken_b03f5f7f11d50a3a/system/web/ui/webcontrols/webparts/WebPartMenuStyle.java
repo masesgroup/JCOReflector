@@ -475,10 +475,9 @@ public class WebPartMenuStyle extends system.web.ui.webcontrols.TableStyle  {
         java.lang.Object retObjectShadowColor = null;
         try {
             retObjectShadowColor = classInstance.Get("ShadowColor");
-            JCObject val = (JCObject)retObjectShadowColor;
-            return new Color(val);
+            return new Color(retObjectShadowColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShadowColor != null ? retObjectShadowColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShadowColor != null ? retObjectShadowColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -182,10 +182,9 @@ public class XamlAccessLevel extends NetObject  {
         java.lang.Object retObjectAssemblyAccessTo = null;
         try {
             retObjectAssemblyAccessTo = classType.Invoke("AssemblyAccessTo", assembly == null ? null : assembly.getJCOInstance());
-            JCObject objAssemblyAccessTo = (JCObject)retObjectAssemblyAccessTo;
-            return new XamlAccessLevel(objAssemblyAccessTo);
+            return new XamlAccessLevel(retObjectAssemblyAccessTo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssemblyAccessTo != null ? retObjectAssemblyAccessTo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssemblyAccessTo != null ? retObjectAssemblyAccessTo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -212,10 +211,9 @@ public class XamlAccessLevel extends NetObject  {
         java.lang.Object retObjectAssemblyAccessTo = null;
         try {
             retObjectAssemblyAccessTo = classType.Invoke("AssemblyAccessTo", assemblyName == null ? null : assemblyName.getJCOInstance());
-            JCObject objAssemblyAccessTo = (JCObject)retObjectAssemblyAccessTo;
-            return new XamlAccessLevel(objAssemblyAccessTo);
+            return new XamlAccessLevel(retObjectAssemblyAccessTo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssemblyAccessTo != null ? retObjectAssemblyAccessTo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssemblyAccessTo != null ? retObjectAssemblyAccessTo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -246,10 +244,9 @@ public class XamlAccessLevel extends NetObject  {
         java.lang.Object retObjectPrivateAccessTo = null;
         try {
             retObjectPrivateAccessTo = classType.Invoke("PrivateAccessTo", assemblyQualifiedTypeName);
-            JCObject objPrivateAccessTo = (JCObject)retObjectPrivateAccessTo;
-            return new XamlAccessLevel(objPrivateAccessTo);
+            return new XamlAccessLevel(retObjectPrivateAccessTo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrivateAccessTo != null ? retObjectPrivateAccessTo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrivateAccessTo != null ? retObjectPrivateAccessTo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -278,10 +275,9 @@ public class XamlAccessLevel extends NetObject  {
         java.lang.Object retObjectPrivateAccessTo = null;
         try {
             retObjectPrivateAccessTo = classType.Invoke("PrivateAccessTo", type == null ? null : type.getJCOInstance());
-            JCObject objPrivateAccessTo = (JCObject)retObjectPrivateAccessTo;
-            return new XamlAccessLevel(objPrivateAccessTo);
+            return new XamlAccessLevel(retObjectPrivateAccessTo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrivateAccessTo != null ? retObjectPrivateAccessTo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrivateAccessTo != null ? retObjectPrivateAccessTo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -314,10 +310,9 @@ public class XamlAccessLevel extends NetObject  {
         java.lang.Object retObjectAssemblyAccessToAssemblyName = null;
         try {
             retObjectAssemblyAccessToAssemblyName = classInstance.Get("AssemblyAccessToAssemblyName");
-            JCObject val = (JCObject)retObjectAssemblyAccessToAssemblyName;
-            return new AssemblyName(val);
+            return new AssemblyName(retObjectAssemblyAccessToAssemblyName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssemblyAccessToAssemblyName != null ? retObjectAssemblyAccessToAssemblyName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssemblyAccessToAssemblyName != null ? retObjectAssemblyAccessToAssemblyName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

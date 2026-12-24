@@ -291,10 +291,9 @@ public class PathFigure extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new PathFigure(objClone);
+            return new PathFigure(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +322,9 @@ public class PathFigure extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectCloneCurrentValue = null;
         try {
             retObjectCloneCurrentValue = classInstance.Invoke("CloneCurrentValue");
-            JCObject objCloneCurrentValue = (JCObject)retObjectCloneCurrentValue;
-            return new PathFigure(objCloneCurrentValue);
+            return new PathFigure(retObjectCloneCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -351,10 +349,9 @@ public class PathFigure extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectGetFlattenedPathFigure = null;
         try {
             retObjectGetFlattenedPathFigure = classInstance.Invoke("GetFlattenedPathFigure");
-            JCObject objGetFlattenedPathFigure = (JCObject)retObjectGetFlattenedPathFigure;
-            return new PathFigure(objGetFlattenedPathFigure);
+            return new PathFigure(retObjectGetFlattenedPathFigure);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFlattenedPathFigure != null ? retObjectGetFlattenedPathFigure.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFlattenedPathFigure != null ? retObjectGetFlattenedPathFigure.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -382,10 +379,9 @@ public class PathFigure extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectGetFlattenedPathFigure = null;
         try {
             retObjectGetFlattenedPathFigure = classInstance.Invoke("GetFlattenedPathFigure", tolerance, type == null ? null : type.getJCOInstance());
-            JCObject objGetFlattenedPathFigure = (JCObject)retObjectGetFlattenedPathFigure;
-            return new PathFigure(objGetFlattenedPathFigure);
+            return new PathFigure(retObjectGetFlattenedPathFigure);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFlattenedPathFigure != null ? retObjectGetFlattenedPathFigure.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFlattenedPathFigure != null ? retObjectGetFlattenedPathFigure.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -539,10 +535,9 @@ public class PathFigure extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectSegments = null;
         try {
             retObjectSegments = classInstance.Get("Segments");
-            JCObject val = (JCObject)retObjectSegments;
-            return new PathSegmentCollection(val);
+            return new PathSegmentCollection(retObjectSegments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSegments != null ? retObjectSegments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSegments != null ? retObjectSegments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -594,10 +589,9 @@ public class PathFigure extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectStartPoint = null;
         try {
             retObjectStartPoint = classInstance.Get("StartPoint");
-            JCObject val = (JCObject)retObjectStartPoint;
-            return new Point(val);
+            return new Point(retObjectStartPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartPoint != null ? retObjectStartPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartPoint != null ? retObjectStartPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

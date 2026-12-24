@@ -211,10 +211,9 @@ public class MetadataElement extends system.configuration.ConfigurationElement  
         java.lang.Object retObjectLoadPolicyImportExtensions = null;
         try {
             retObjectLoadPolicyImportExtensions = classInstance.Invoke("LoadPolicyImportExtensions");
-            JCObject objLoadPolicyImportExtensions = (JCObject)retObjectLoadPolicyImportExtensions;
-            return new Collection_1(objLoadPolicyImportExtensions);
+            return new Collection_1(retObjectLoadPolicyImportExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadPolicyImportExtensions != null ? retObjectLoadPolicyImportExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadPolicyImportExtensions != null ? retObjectLoadPolicyImportExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -251,10 +250,9 @@ public class MetadataElement extends system.configuration.ConfigurationElement  
         java.lang.Object retObjectLoadWsdlImportExtensions = null;
         try {
             retObjectLoadWsdlImportExtensions = classInstance.Invoke("LoadWsdlImportExtensions");
-            JCObject objLoadWsdlImportExtensions = (JCObject)retObjectLoadWsdlImportExtensions;
-            return new Collection_1(objLoadWsdlImportExtensions);
+            return new Collection_1(retObjectLoadWsdlImportExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadWsdlImportExtensions != null ? retObjectLoadWsdlImportExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadWsdlImportExtensions != null ? retObjectLoadWsdlImportExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -294,10 +292,9 @@ public class MetadataElement extends system.configuration.ConfigurationElement  
         java.lang.Object retObjectPolicyImporters = null;
         try {
             retObjectPolicyImporters = classInstance.Get("PolicyImporters");
-            JCObject val = (JCObject)retObjectPolicyImporters;
-            return new PolicyImporterElementCollection(val);
+            return new PolicyImporterElementCollection(retObjectPolicyImporters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPolicyImporters != null ? retObjectPolicyImporters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPolicyImporters != null ? retObjectPolicyImporters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -333,10 +330,9 @@ public class MetadataElement extends system.configuration.ConfigurationElement  
         java.lang.Object retObjectWsdlImporters = null;
         try {
             retObjectWsdlImporters = classInstance.Get("WsdlImporters");
-            JCObject val = (JCObject)retObjectWsdlImporters;
-            return new WsdlImporterElementCollection(val);
+            return new WsdlImporterElementCollection(retObjectWsdlImporters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWsdlImporters != null ? retObjectWsdlImporters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWsdlImporters != null ? retObjectWsdlImporters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

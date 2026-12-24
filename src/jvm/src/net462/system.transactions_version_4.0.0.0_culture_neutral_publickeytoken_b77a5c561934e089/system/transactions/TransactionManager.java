@@ -205,10 +205,9 @@ public class TransactionManager extends NetObject  {
         java.lang.Object retObjectReenlist = null;
         try {
             retObjectReenlist = classType.Invoke("Reenlist", resourceManagerIdentifier == null ? null : resourceManagerIdentifier.getJCOInstance(), recoveryInformation, enlistmentNotification == null ? null : enlistmentNotification.getJCOInstance());
-            JCObject objReenlist = (JCObject)retObjectReenlist;
-            return new Enlistment(objReenlist);
+            return new Enlistment(retObjectReenlist);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReenlist != null ? retObjectReenlist.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReenlist != null ? retObjectReenlist.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -259,10 +258,9 @@ public class TransactionManager extends NetObject  {
         java.lang.Object retObjectReenlist = null;
         try {
             retObjectReenlist = classType.Invoke("Reenlist", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1.getJCRefOut(), dupParam2 == null ? null : dupParam2.getJCOInstance());
-            JCObject objReenlist = (JCObject)retObjectReenlist;
-            return new Enlistment(objReenlist);
+            return new Enlistment(retObjectReenlist);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReenlist != null ? retObjectReenlist.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReenlist != null ? retObjectReenlist.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -344,10 +342,9 @@ public class TransactionManager extends NetObject  {
         java.lang.Object retObjectDefaultTimeout = null;
         try {
             retObjectDefaultTimeout = classType.Get("DefaultTimeout");
-            JCObject val = (JCObject)retObjectDefaultTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectDefaultTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultTimeout != null ? retObjectDefaultTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultTimeout != null ? retObjectDefaultTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -381,10 +378,9 @@ public class TransactionManager extends NetObject  {
         java.lang.Object retObjectMaximumTimeout = null;
         try {
             retObjectMaximumTimeout = classType.Get("MaximumTimeout");
-            JCObject val = (JCObject)retObjectMaximumTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectMaximumTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaximumTimeout != null ? retObjectMaximumTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaximumTimeout != null ? retObjectMaximumTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -375,10 +375,9 @@ public class ItemCollection extends system.data.metadata.edm.ReadOnlyMetadataCol
         java.lang.Object retObjectGetFunctions = null;
         try {
             retObjectGetFunctions = classInstance.Invoke("GetFunctions", functionName);
-            JCObject objGetFunctions = (JCObject)retObjectGetFunctions;
-            return new ReadOnlyCollection_1(objGetFunctions);
+            return new ReadOnlyCollection_1(retObjectGetFunctions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFunctions != null ? retObjectGetFunctions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFunctions != null ? retObjectGetFunctions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -407,10 +406,9 @@ public class ItemCollection extends system.data.metadata.edm.ReadOnlyMetadataCol
         java.lang.Object retObjectGetFunctions = null;
         try {
             retObjectGetFunctions = classInstance.Invoke("GetFunctions", functionName, ignoreCase);
-            JCObject objGetFunctions = (JCObject)retObjectGetFunctions;
-            return new ReadOnlyCollection_1(objGetFunctions);
+            return new ReadOnlyCollection_1(retObjectGetFunctions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFunctions != null ? retObjectGetFunctions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFunctions != null ? retObjectGetFunctions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -440,10 +438,9 @@ public class ItemCollection extends system.data.metadata.edm.ReadOnlyMetadataCol
         java.lang.Object retObjectGetItems = null;
         try {
             retObjectGetItems = classInstance.Invoke("GetItems");
-            JCObject objGetItems = (JCObject)retObjectGetItems;
-            return new ReadOnlyCollection_1(objGetItems);
+            return new ReadOnlyCollection_1(retObjectGetItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetItems != null ? retObjectGetItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetItems != null ? retObjectGetItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -468,10 +465,9 @@ public class ItemCollection extends system.data.metadata.edm.ReadOnlyMetadataCol
         java.lang.Object retObjectGetType = null;
         try {
             retObjectGetType = classInstance.Invoke("GetType", name, namespaceName);
-            JCObject objGetType = (JCObject)retObjectGetType;
-            return new EdmType(objGetType);
+            return new EdmType(retObjectGetType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetType != null ? retObjectGetType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetType != null ? retObjectGetType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -499,10 +495,9 @@ public class ItemCollection extends system.data.metadata.edm.ReadOnlyMetadataCol
         java.lang.Object retObjectGetType = null;
         try {
             retObjectGetType = classInstance.Invoke("GetType", name, namespaceName, ignoreCase);
-            JCObject objGetType = (JCObject)retObjectGetType;
-            return new EdmType(objGetType);
+            return new EdmType(retObjectGetType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetType != null ? retObjectGetType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetType != null ? retObjectGetType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -529,10 +524,9 @@ public class ItemCollection extends system.data.metadata.edm.ReadOnlyMetadataCol
         java.lang.Object retObjectGetEntityContainer = null;
         try {
             retObjectGetEntityContainer = classInstance.Invoke("GetEntityContainer", name);
-            JCObject objGetEntityContainer = (JCObject)retObjectGetEntityContainer;
-            return new EntityContainer(objGetEntityContainer);
+            return new EntityContainer(retObjectGetEntityContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEntityContainer != null ? retObjectGetEntityContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEntityContainer != null ? retObjectGetEntityContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -561,10 +555,9 @@ public class ItemCollection extends system.data.metadata.edm.ReadOnlyMetadataCol
         java.lang.Object retObjectGetEntityContainer = null;
         try {
             retObjectGetEntityContainer = classInstance.Invoke("GetEntityContainer", name, ignoreCase);
-            JCObject objGetEntityContainer = (JCObject)retObjectGetEntityContainer;
-            return new EntityContainer(objGetEntityContainer);
+            return new EntityContainer(retObjectGetEntityContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEntityContainer != null ? retObjectGetEntityContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEntityContainer != null ? retObjectGetEntityContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -587,10 +580,9 @@ public class ItemCollection extends system.data.metadata.edm.ReadOnlyMetadataCol
         java.lang.Object retObjectDataSpace = null;
         try {
             retObjectDataSpace = classInstance.Get("DataSpace");
-            JCObject val = (JCObject)retObjectDataSpace;
-            return new DataSpace(val);
+            return new DataSpace(retObjectDataSpace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataSpace != null ? retObjectDataSpace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataSpace != null ? retObjectDataSpace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

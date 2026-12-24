@@ -193,10 +193,9 @@ public class SafeAccessTokenHandle extends system.runtime.interopservices.SafeHa
         java.lang.Object retObjectInvalidHandle = null;
         try {
             retObjectInvalidHandle = classType.Get("InvalidHandle");
-            JCObject val = (JCObject)retObjectInvalidHandle;
-            return new SafeAccessTokenHandle(val);
+            return new SafeAccessTokenHandle(retObjectInvalidHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvalidHandle != null ? retObjectInvalidHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvalidHandle != null ? retObjectInvalidHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

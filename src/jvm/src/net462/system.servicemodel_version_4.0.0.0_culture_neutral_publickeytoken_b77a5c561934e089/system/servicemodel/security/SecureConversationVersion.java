@@ -173,10 +173,9 @@ public class SecureConversationVersion extends NetObject  {
         java.lang.Object retObjectDefault = null;
         try {
             retObjectDefault = classType.Get("Default");
-            JCObject val = (JCObject)retObjectDefault;
-            return new SecureConversationVersion(val);
+            return new SecureConversationVersion(retObjectDefault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -195,10 +194,9 @@ public class SecureConversationVersion extends NetObject  {
         java.lang.Object retObjectWSSecureConversation13 = null;
         try {
             retObjectWSSecureConversation13 = classType.Get("WSSecureConversation13");
-            JCObject val = (JCObject)retObjectWSSecureConversation13;
-            return new SecureConversationVersion(val);
+            return new SecureConversationVersion(retObjectWSSecureConversation13);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWSSecureConversation13 != null ? retObjectWSSecureConversation13.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWSSecureConversation13 != null ? retObjectWSSecureConversation13.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +215,9 @@ public class SecureConversationVersion extends NetObject  {
         java.lang.Object retObjectWSSecureConversationFeb2005 = null;
         try {
             retObjectWSSecureConversationFeb2005 = classType.Get("WSSecureConversationFeb2005");
-            JCObject val = (JCObject)retObjectWSSecureConversationFeb2005;
-            return new SecureConversationVersion(val);
+            return new SecureConversationVersion(retObjectWSSecureConversationFeb2005);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWSSecureConversationFeb2005 != null ? retObjectWSSecureConversationFeb2005.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWSSecureConversationFeb2005 != null ? retObjectWSSecureConversationFeb2005.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +236,9 @@ public class SecureConversationVersion extends NetObject  {
         java.lang.Object retObjectNamespace = null;
         try {
             retObjectNamespace = classInstance.Get("Namespace");
-            JCObject val = (JCObject)retObjectNamespace;
-            return new XmlDictionaryString(val);
+            return new XmlDictionaryString(retObjectNamespace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNamespace != null ? retObjectNamespace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNamespace != null ? retObjectNamespace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -261,10 +257,9 @@ public class SecureConversationVersion extends NetObject  {
         java.lang.Object retObjectPrefix = null;
         try {
             retObjectPrefix = classInstance.Get("Prefix");
-            JCObject val = (JCObject)retObjectPrefix;
-            return new XmlDictionaryString(val);
+            return new XmlDictionaryString(retObjectPrefix);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrefix != null ? retObjectPrefix.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrefix != null ? retObjectPrefix.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

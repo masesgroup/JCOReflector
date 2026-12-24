@@ -212,10 +212,9 @@ public class WebServiceHandlerFactory extends NetObject  {
         java.lang.Object retObjectGetHandler = null;
         try {
             retObjectGetHandler = classInstance.Invoke("GetHandler", context == null ? null : context.getJCOInstance(), verb, url, filePath);
-            JCObject objGetHandler = (JCObject)retObjectGetHandler;
-            return new IHttpHandlerImplementation(objGetHandler);
+            return new IHttpHandlerImplementation(retObjectGetHandler);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHandler != null ? retObjectGetHandler.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHandler != null ? retObjectGetHandler.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

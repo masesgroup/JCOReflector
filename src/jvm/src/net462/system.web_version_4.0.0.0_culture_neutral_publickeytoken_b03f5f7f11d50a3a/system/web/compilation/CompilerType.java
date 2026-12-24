@@ -174,10 +174,9 @@ public class CompilerType extends NetObject  {
         java.lang.Object retObjectCompilerParameters = null;
         try {
             retObjectCompilerParameters = classInstance.Get("CompilerParameters");
-            JCObject val = (JCObject)retObjectCompilerParameters;
-            return new CompilerParameters(val);
+            return new CompilerParameters(retObjectCompilerParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompilerParameters != null ? retObjectCompilerParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompilerParameters != null ? retObjectCompilerParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -196,10 +195,9 @@ public class CompilerType extends NetObject  {
         java.lang.Object retObjectCodeDomProviderType = null;
         try {
             retObjectCodeDomProviderType = classInstance.Get("CodeDomProviderType");
-            JCObject val = (JCObject)retObjectCodeDomProviderType;
-            return new NetType(val);
+            return new NetType(retObjectCodeDomProviderType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCodeDomProviderType != null ? retObjectCodeDomProviderType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCodeDomProviderType != null ? retObjectCodeDomProviderType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

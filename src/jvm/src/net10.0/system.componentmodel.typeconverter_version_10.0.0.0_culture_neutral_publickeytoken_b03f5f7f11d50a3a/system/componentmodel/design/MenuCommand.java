@@ -427,10 +427,9 @@ public class MenuCommand extends NetObject  {
         java.lang.Object retObjectProperties = null;
         try {
             retObjectProperties = classInstance.Get("Properties");
-            JCObject val = (JCObject)retObjectProperties;
-            return new IDictionaryImplementation(val);
+            return new IDictionaryImplementation(retObjectProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -449,10 +448,9 @@ public class MenuCommand extends NetObject  {
         java.lang.Object retObjectCommandID = null;
         try {
             retObjectCommandID = classInstance.Get("CommandID");
-            JCObject val = (JCObject)retObjectCommandID;
-            return new CommandID(val);
+            return new CommandID(retObjectCommandID);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommandID != null ? retObjectCommandID.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommandID != null ? retObjectCommandID.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

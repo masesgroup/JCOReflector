@@ -245,10 +245,9 @@ public class HitTestInfo extends NetObject  {
         java.lang.Object retObjectUserData = null;
         try {
             retObjectUserData = classInstance.Get("UserData");
-            JCObject val = (JCObject)retObjectUserData;
-            return new IDictionaryImplementation(val);
+            return new IDictionaryImplementation(retObjectUserData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUserData != null ? retObjectUserData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUserData != null ? retObjectUserData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -267,10 +266,9 @@ public class HitTestInfo extends NetObject  {
         java.lang.Object retObjectBounds = null;
         try {
             retObjectBounds = classInstance.Get("Bounds");
-            JCObject val = (JCObject)retObjectBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -289,10 +287,9 @@ public class HitTestInfo extends NetObject  {
         java.lang.Object retObjectSelectableObject = null;
         try {
             retObjectSelectableObject = classInstance.Get("SelectableObject");
-            JCObject val = (JCObject)retObjectSelectableObject;
-            return new NetObject(val);
+            return new NetObject(retObjectSelectableObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectableObject != null ? retObjectSelectableObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectableObject != null ? retObjectSelectableObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -311,10 +308,9 @@ public class HitTestInfo extends NetObject  {
         java.lang.Object retObjectAssociatedDesigner = null;
         try {
             retObjectAssociatedDesigner = classInstance.Get("AssociatedDesigner");
-            JCObject val = (JCObject)retObjectAssociatedDesigner;
-            return new ActivityDesigner(val);
+            return new ActivityDesigner(retObjectAssociatedDesigner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssociatedDesigner != null ? retObjectAssociatedDesigner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssociatedDesigner != null ? retObjectAssociatedDesigner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -333,10 +329,9 @@ public class HitTestInfo extends NetObject  {
         java.lang.Object retObjectNowhere = null;
         try {
             retObjectNowhere = classType.Get("Nowhere");
-            JCObject val = (JCObject)retObjectNowhere;
-            return new HitTestInfo(val);
+            return new HitTestInfo(retObjectNowhere);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNowhere != null ? retObjectNowhere.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNowhere != null ? retObjectNowhere.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -355,10 +350,9 @@ public class HitTestInfo extends NetObject  {
         java.lang.Object retObjectHitLocation = null;
         try {
             retObjectHitLocation = classInstance.Get("HitLocation");
-            JCObject val = (JCObject)retObjectHitLocation;
-            return new HitTestLocations(val);
+            return new HitTestLocations(retObjectHitLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHitLocation != null ? retObjectHitLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHitLocation != null ? retObjectHitLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

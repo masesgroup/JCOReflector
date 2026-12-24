@@ -214,10 +214,9 @@ public class HashAlgorithmName extends system.ValueType  {
         java.lang.Object retObjectMD5 = null;
         try {
             retObjectMD5 = classType.Get("MD5");
-            JCObject val = (JCObject)retObjectMD5;
-            return new HashAlgorithmName(val);
+            return new HashAlgorithmName(retObjectMD5);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMD5 != null ? retObjectMD5.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMD5 != null ? retObjectMD5.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -236,10 +235,9 @@ public class HashAlgorithmName extends system.ValueType  {
         java.lang.Object retObjectSHA1 = null;
         try {
             retObjectSHA1 = classType.Get("SHA1");
-            JCObject val = (JCObject)retObjectSHA1;
-            return new HashAlgorithmName(val);
+            return new HashAlgorithmName(retObjectSHA1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSHA1 != null ? retObjectSHA1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSHA1 != null ? retObjectSHA1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +256,9 @@ public class HashAlgorithmName extends system.ValueType  {
         java.lang.Object retObjectSHA256 = null;
         try {
             retObjectSHA256 = classType.Get("SHA256");
-            JCObject val = (JCObject)retObjectSHA256;
-            return new HashAlgorithmName(val);
+            return new HashAlgorithmName(retObjectSHA256);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSHA256 != null ? retObjectSHA256.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSHA256 != null ? retObjectSHA256.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +277,9 @@ public class HashAlgorithmName extends system.ValueType  {
         java.lang.Object retObjectSHA384 = null;
         try {
             retObjectSHA384 = classType.Get("SHA384");
-            JCObject val = (JCObject)retObjectSHA384;
-            return new HashAlgorithmName(val);
+            return new HashAlgorithmName(retObjectSHA384);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSHA384 != null ? retObjectSHA384.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSHA384 != null ? retObjectSHA384.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -302,10 +298,9 @@ public class HashAlgorithmName extends system.ValueType  {
         java.lang.Object retObjectSHA512 = null;
         try {
             retObjectSHA512 = classType.Get("SHA512");
-            JCObject val = (JCObject)retObjectSHA512;
-            return new HashAlgorithmName(val);
+            return new HashAlgorithmName(retObjectSHA512);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSHA512 != null ? retObjectSHA512.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSHA512 != null ? retObjectSHA512.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

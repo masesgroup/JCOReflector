@@ -176,10 +176,9 @@ public class PeerNearMeChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectPeerChangeType = null;
         try {
             retObjectPeerChangeType = classInstance.Get("PeerChangeType");
-            JCObject val = (JCObject)retObjectPeerChangeType;
-            return new PeerChangeType(val);
+            return new PeerChangeType(retObjectPeerChangeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPeerChangeType != null ? retObjectPeerChangeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPeerChangeType != null ? retObjectPeerChangeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -198,10 +197,9 @@ public class PeerNearMeChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectPeerNearMe = null;
         try {
             retObjectPeerNearMe = classInstance.Get("PeerNearMe");
-            JCObject val = (JCObject)retObjectPeerNearMe;
-            return new PeerNearMe(val);
+            return new PeerNearMe(retObjectPeerNearMe);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPeerNearMe != null ? retObjectPeerNearMe.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPeerNearMe != null ? retObjectPeerNearMe.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

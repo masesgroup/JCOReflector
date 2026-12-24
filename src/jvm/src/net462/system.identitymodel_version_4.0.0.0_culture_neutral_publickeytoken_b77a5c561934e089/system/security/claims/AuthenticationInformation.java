@@ -189,10 +189,9 @@ public class AuthenticationInformation extends NetObject  {
         java.lang.Object retObjectAuthorizationContexts = null;
         try {
             retObjectAuthorizationContexts = classInstance.Get("AuthorizationContexts");
-            JCObject val = (JCObject)retObjectAuthorizationContexts;
-            return new Collection_1(val);
+            return new Collection_1(retObjectAuthorizationContexts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthorizationContexts != null ? retObjectAuthorizationContexts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthorizationContexts != null ? retObjectAuthorizationContexts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -211,10 +210,9 @@ public class AuthenticationInformation extends NetObject  {
         java.lang.Object retObjectNotOnOrAfter = null;
         try {
             retObjectNotOnOrAfter = classInstance.Get("NotOnOrAfter");
-            JCObject val = (JCObject)retObjectNotOnOrAfter;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectNotOnOrAfter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNotOnOrAfter != null ? retObjectNotOnOrAfter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNotOnOrAfter != null ? retObjectNotOnOrAfter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

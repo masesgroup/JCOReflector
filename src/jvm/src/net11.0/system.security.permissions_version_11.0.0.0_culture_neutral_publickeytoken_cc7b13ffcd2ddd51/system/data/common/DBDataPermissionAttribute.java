@@ -253,10 +253,9 @@ public class DBDataPermissionAttribute extends system.security.permissions.CodeA
         java.lang.Object retObjectKeyRestrictionBehavior = null;
         try {
             retObjectKeyRestrictionBehavior = classInstance.Get("KeyRestrictionBehavior");
-            JCObject val = (JCObject)retObjectKeyRestrictionBehavior;
-            return new KeyRestrictionBehavior(val);
+            return new KeyRestrictionBehavior(retObjectKeyRestrictionBehavior);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyRestrictionBehavior != null ? retObjectKeyRestrictionBehavior.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyRestrictionBehavior != null ? retObjectKeyRestrictionBehavior.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

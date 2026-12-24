@@ -206,10 +206,9 @@ public class Transform3D extends system.windows.media.media3d.GeneralTransform3D
         java.lang.Object retObjectTransform = null;
         try {
             retObjectTransform = classInstance.Invoke("Transform", point == null ? null : point.getJCOInstance());
-            JCObject objTransform = (JCObject)retObjectTransform;
-            return new Point3D(objTransform);
+            return new Point3D(retObjectTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -229,10 +228,9 @@ public class Transform3D extends system.windows.media.media3d.GeneralTransform3D
         java.lang.Object retObjectTransform = null;
         try {
             retObjectTransform = classInstance.Invoke("Transform", point == null ? null : point.getJCOInstance());
-            JCObject objTransform = (JCObject)retObjectTransform;
-            return new Point4D(objTransform);
+            return new Point4D(retObjectTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -259,10 +257,9 @@ public class Transform3D extends system.windows.media.media3d.GeneralTransform3D
         java.lang.Object retObjectTransformBounds = null;
         try {
             retObjectTransformBounds = classInstance.Invoke("TransformBounds", rect == null ? null : rect.getJCOInstance());
-            JCObject objTransformBounds = (JCObject)retObjectTransformBounds;
-            return new Rect3D(objTransformBounds);
+            return new Rect3D(retObjectTransformBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransformBounds != null ? retObjectTransformBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransformBounds != null ? retObjectTransformBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -287,10 +284,9 @@ public class Transform3D extends system.windows.media.media3d.GeneralTransform3D
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new Transform3D(objClone);
+            return new Transform3D(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -317,10 +313,9 @@ public class Transform3D extends system.windows.media.media3d.GeneralTransform3D
         java.lang.Object retObjectCloneCurrentValue = null;
         try {
             retObjectCloneCurrentValue = classInstance.Invoke("CloneCurrentValue");
-            JCObject objCloneCurrentValue = (JCObject)retObjectCloneCurrentValue;
-            return new Transform3D(objCloneCurrentValue);
+            return new Transform3D(retObjectCloneCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -340,10 +335,9 @@ public class Transform3D extends system.windows.media.media3d.GeneralTransform3D
         java.lang.Object retObjectTransform = null;
         try {
             retObjectTransform = classInstance.Invoke("Transform", vector == null ? null : vector.getJCOInstance());
-            JCObject objTransform = (JCObject)retObjectTransform;
-            return new Vector3D(objTransform);
+            return new Vector3D(retObjectTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -438,10 +432,9 @@ public class Transform3D extends system.windows.media.media3d.GeneralTransform3D
         java.lang.Object retObjectValue = null;
         try {
             retObjectValue = classInstance.Get("Value");
-            JCObject val = (JCObject)retObjectValue;
-            return new Matrix3D(val);
+            return new Matrix3D(retObjectValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -468,10 +461,9 @@ public class Transform3D extends system.windows.media.media3d.GeneralTransform3D
         java.lang.Object retObjectIdentity = null;
         try {
             retObjectIdentity = classType.Get("Identity");
-            JCObject val = (JCObject)retObjectIdentity;
-            return new Transform3D(val);
+            return new Transform3D(retObjectIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIdentity != null ? retObjectIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIdentity != null ? retObjectIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

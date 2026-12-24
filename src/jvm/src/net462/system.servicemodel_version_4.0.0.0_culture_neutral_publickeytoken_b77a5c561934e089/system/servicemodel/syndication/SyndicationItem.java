@@ -300,10 +300,9 @@ public class SyndicationItem extends NetObject  {
         java.lang.Object retObjectGetAtom10Formatter = null;
         try {
             retObjectGetAtom10Formatter = classInstance.Invoke("GetAtom10Formatter");
-            JCObject objGetAtom10Formatter = (JCObject)retObjectGetAtom10Formatter;
-            return new Atom10ItemFormatter(objGetAtom10Formatter);
+            return new Atom10ItemFormatter(retObjectGetAtom10Formatter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAtom10Formatter != null ? retObjectGetAtom10Formatter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAtom10Formatter != null ? retObjectGetAtom10Formatter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -329,10 +328,9 @@ public class SyndicationItem extends NetObject  {
         java.lang.Object retObjectGetRss20Formatter = null;
         try {
             retObjectGetRss20Formatter = classInstance.Invoke("GetRss20Formatter");
-            JCObject objGetRss20Formatter = (JCObject)retObjectGetRss20Formatter;
-            return new Rss20ItemFormatter(objGetRss20Formatter);
+            return new Rss20ItemFormatter(retObjectGetRss20Formatter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRss20Formatter != null ? retObjectGetRss20Formatter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRss20Formatter != null ? retObjectGetRss20Formatter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -358,10 +356,9 @@ public class SyndicationItem extends NetObject  {
         java.lang.Object retObjectGetRss20Formatter = null;
         try {
             retObjectGetRss20Formatter = classInstance.Invoke("GetRss20Formatter", serializeExtensionsAsAtom);
-            JCObject objGetRss20Formatter = (JCObject)retObjectGetRss20Formatter;
-            return new Rss20ItemFormatter(objGetRss20Formatter);
+            return new Rss20ItemFormatter(retObjectGetRss20Formatter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRss20Formatter != null ? retObjectGetRss20Formatter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRss20Formatter != null ? retObjectGetRss20Formatter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -394,10 +391,9 @@ public class SyndicationItem extends NetObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new SyndicationItem(objClone);
+            return new SyndicationItem(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -429,10 +425,9 @@ public class SyndicationItem extends NetObject  {
         java.lang.Object retObjectLoad = null;
         try {
             retObjectLoad = classType.Invoke("Load", reader == null ? null : reader.getJCOInstance());
-            JCObject objLoad = (JCObject)retObjectLoad;
-            return new SyndicationItem(objLoad);
+            return new SyndicationItem(retObjectLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -533,10 +528,9 @@ public class SyndicationItem extends NetObject  {
         java.lang.Object retObjectAttributeExtensions = null;
         try {
             retObjectAttributeExtensions = classInstance.Get("AttributeExtensions");
-            JCObject val = (JCObject)retObjectAttributeExtensions;
-            return new Dictionary_2(val);
+            return new Dictionary_2(retObjectAttributeExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributeExtensions != null ? retObjectAttributeExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributeExtensions != null ? retObjectAttributeExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -555,10 +549,9 @@ public class SyndicationItem extends NetObject  {
         java.lang.Object retObjectCategories = null;
         try {
             retObjectCategories = classInstance.Get("Categories");
-            JCObject val = (JCObject)retObjectCategories;
-            return new Collection_1(val);
+            return new Collection_1(retObjectCategories);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCategories != null ? retObjectCategories.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCategories != null ? retObjectCategories.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -577,10 +570,9 @@ public class SyndicationItem extends NetObject  {
         java.lang.Object retObjectLinks = null;
         try {
             retObjectLinks = classInstance.Get("Links");
-            JCObject val = (JCObject)retObjectLinks;
-            return new Collection_1(val);
+            return new Collection_1(retObjectLinks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLinks != null ? retObjectLinks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinks != null ? retObjectLinks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -599,10 +591,9 @@ public class SyndicationItem extends NetObject  {
         java.lang.Object retObjectAuthors = null;
         try {
             retObjectAuthors = classInstance.Get("Authors");
-            JCObject val = (JCObject)retObjectAuthors;
-            return new Collection_1(val);
+            return new Collection_1(retObjectAuthors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthors != null ? retObjectAuthors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthors != null ? retObjectAuthors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -621,10 +612,9 @@ public class SyndicationItem extends NetObject  {
         java.lang.Object retObjectContributors = null;
         try {
             retObjectContributors = classInstance.Get("Contributors");
-            JCObject val = (JCObject)retObjectContributors;
-            return new Collection_1(val);
+            return new Collection_1(retObjectContributors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContributors != null ? retObjectContributors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContributors != null ? retObjectContributors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -643,10 +633,9 @@ public class SyndicationItem extends NetObject  {
         java.lang.Object retObjectLastUpdatedTime = null;
         try {
             retObjectLastUpdatedTime = classInstance.Get("LastUpdatedTime");
-            JCObject val = (JCObject)retObjectLastUpdatedTime;
-            return new DateTimeOffset(val);
+            return new DateTimeOffset(retObjectLastUpdatedTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastUpdatedTime != null ? retObjectLastUpdatedTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastUpdatedTime != null ? retObjectLastUpdatedTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -682,10 +671,9 @@ public class SyndicationItem extends NetObject  {
         java.lang.Object retObjectPublishDate = null;
         try {
             retObjectPublishDate = classInstance.Get("PublishDate");
-            JCObject val = (JCObject)retObjectPublishDate;
-            return new DateTimeOffset(val);
+            return new DateTimeOffset(retObjectPublishDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPublishDate != null ? retObjectPublishDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPublishDate != null ? retObjectPublishDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -721,10 +709,9 @@ public class SyndicationItem extends NetObject  {
         java.lang.Object retObjectContent = null;
         try {
             retObjectContent = classInstance.Get("Content");
-            JCObject val = (JCObject)retObjectContent;
-            return new SyndicationContent(val);
+            return new SyndicationContent(retObjectContent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContent != null ? retObjectContent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContent != null ? retObjectContent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -768,10 +755,9 @@ public class SyndicationItem extends NetObject  {
         java.lang.Object retObjectElementExtensions = null;
         try {
             retObjectElementExtensions = classInstance.Get("ElementExtensions");
-            JCObject val = (JCObject)retObjectElementExtensions;
-            return new SyndicationElementExtensionCollection(val);
+            return new SyndicationElementExtensionCollection(retObjectElementExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectElementExtensions != null ? retObjectElementExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectElementExtensions != null ? retObjectElementExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -790,10 +776,9 @@ public class SyndicationItem extends NetObject  {
         java.lang.Object retObjectSourceFeed = null;
         try {
             retObjectSourceFeed = classInstance.Get("SourceFeed");
-            JCObject val = (JCObject)retObjectSourceFeed;
-            return new SyndicationFeed(val);
+            return new SyndicationFeed(retObjectSourceFeed);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSourceFeed != null ? retObjectSourceFeed.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSourceFeed != null ? retObjectSourceFeed.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -829,10 +814,9 @@ public class SyndicationItem extends NetObject  {
         java.lang.Object retObjectCopyright = null;
         try {
             retObjectCopyright = classInstance.Get("Copyright");
-            JCObject val = (JCObject)retObjectCopyright;
-            return new TextSyndicationContent(val);
+            return new TextSyndicationContent(retObjectCopyright);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopyright != null ? retObjectCopyright.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopyright != null ? retObjectCopyright.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -868,10 +852,9 @@ public class SyndicationItem extends NetObject  {
         java.lang.Object retObjectSummary = null;
         try {
             retObjectSummary = classInstance.Get("Summary");
-            JCObject val = (JCObject)retObjectSummary;
-            return new TextSyndicationContent(val);
+            return new TextSyndicationContent(retObjectSummary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSummary != null ? retObjectSummary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSummary != null ? retObjectSummary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -907,10 +890,9 @@ public class SyndicationItem extends NetObject  {
         java.lang.Object retObjectTitle = null;
         try {
             retObjectTitle = classInstance.Get("Title");
-            JCObject val = (JCObject)retObjectTitle;
-            return new TextSyndicationContent(val);
+            return new TextSyndicationContent(retObjectTitle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTitle != null ? retObjectTitle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTitle != null ? retObjectTitle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -984,10 +966,9 @@ public class SyndicationItem extends NetObject  {
         java.lang.Object retObjectBaseUri = null;
         try {
             retObjectBaseUri = classInstance.Get("BaseUri");
-            JCObject val = (JCObject)retObjectBaseUri;
-            return new Uri(val);
+            return new Uri(retObjectBaseUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaseUri != null ? retObjectBaseUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaseUri != null ? retObjectBaseUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

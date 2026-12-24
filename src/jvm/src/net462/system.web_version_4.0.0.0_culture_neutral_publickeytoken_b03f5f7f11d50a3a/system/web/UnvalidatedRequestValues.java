@@ -194,10 +194,9 @@ public class UnvalidatedRequestValues extends NetObject  {
         java.lang.Object retObjectForm = null;
         try {
             retObjectForm = classInstance.Get("Form");
-            JCObject val = (JCObject)retObjectForm;
-            return new NameValueCollection(val);
+            return new NameValueCollection(retObjectForm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForm != null ? retObjectForm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForm != null ? retObjectForm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -227,10 +226,9 @@ public class UnvalidatedRequestValues extends NetObject  {
         java.lang.Object retObjectHeaders = null;
         try {
             retObjectHeaders = classInstance.Get("Headers");
-            JCObject val = (JCObject)retObjectHeaders;
-            return new NameValueCollection(val);
+            return new NameValueCollection(retObjectHeaders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaders != null ? retObjectHeaders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaders != null ? retObjectHeaders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -263,10 +261,9 @@ public class UnvalidatedRequestValues extends NetObject  {
         java.lang.Object retObjectQueryString = null;
         try {
             retObjectQueryString = classInstance.Get("QueryString");
-            JCObject val = (JCObject)retObjectQueryString;
-            return new NameValueCollection(val);
+            return new NameValueCollection(retObjectQueryString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQueryString != null ? retObjectQueryString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQueryString != null ? retObjectQueryString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +386,9 @@ public class UnvalidatedRequestValues extends NetObject  {
         java.lang.Object retObjectUrl = null;
         try {
             retObjectUrl = classInstance.Get("Url");
-            JCObject val = (JCObject)retObjectUrl;
-            return new Uri(val);
+            return new Uri(retObjectUrl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUrl != null ? retObjectUrl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUrl != null ? retObjectUrl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -421,10 +417,9 @@ public class UnvalidatedRequestValues extends NetObject  {
         java.lang.Object retObjectCookies = null;
         try {
             retObjectCookies = classInstance.Get("Cookies");
-            JCObject val = (JCObject)retObjectCookies;
-            return new HttpCookieCollection(val);
+            return new HttpCookieCollection(retObjectCookies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCookies != null ? retObjectCookies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCookies != null ? retObjectCookies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -463,10 +458,9 @@ public class UnvalidatedRequestValues extends NetObject  {
         java.lang.Object retObjectFiles = null;
         try {
             retObjectFiles = classInstance.Get("Files");
-            JCObject val = (JCObject)retObjectFiles;
-            return new HttpFileCollection(val);
+            return new HttpFileCollection(retObjectFiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFiles != null ? retObjectFiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFiles != null ? retObjectFiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

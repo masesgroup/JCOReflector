@@ -48,7 +48,6 @@ import system.UInt64;
 import system.IFormatProvider;
 import system.IFormatProviderImplementation;
 import system.TypeCode;
-import system.Single;
 import system.DateTime;
 import system.Decimal;
 
@@ -484,10 +483,9 @@ public class Enum extends system.ValueType  {
         java.lang.Object retObjectGetValues = null;
         try {
             retObjectGetValues = classType.Invoke("GetValues", enumType == null ? null : enumType.getJCOInstance());
-            JCObject objGetValues = (JCObject)retObjectGetValues;
-            return new Array(objGetValues);
+            return new Array(retObjectGetValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValues != null ? retObjectGetValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValues != null ? retObjectGetValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -516,10 +514,9 @@ public class Enum extends system.ValueType  {
         java.lang.Object retObjectGetValuesAsUnderlyingType = null;
         try {
             retObjectGetValuesAsUnderlyingType = classType.Invoke("GetValuesAsUnderlyingType", enumType == null ? null : enumType.getJCOInstance());
-            JCObject objGetValuesAsUnderlyingType = (JCObject)retObjectGetValuesAsUnderlyingType;
-            return new Array(objGetValuesAsUnderlyingType);
+            return new Array(retObjectGetValuesAsUnderlyingType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValuesAsUnderlyingType != null ? retObjectGetValuesAsUnderlyingType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValuesAsUnderlyingType != null ? retObjectGetValuesAsUnderlyingType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -548,10 +545,9 @@ public class Enum extends system.ValueType  {
         java.lang.Object retObjectGetValuesAsUnderlyingType = null;
         try {
             retObjectGetValuesAsUnderlyingType = classType.Invoke("GetValuesAsUnderlyingType");
-            JCObject objGetValuesAsUnderlyingType = (JCObject)retObjectGetValuesAsUnderlyingType;
-            return new Array(objGetValuesAsUnderlyingType);
+            return new Array(retObjectGetValuesAsUnderlyingType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValuesAsUnderlyingType != null ? retObjectGetValuesAsUnderlyingType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValuesAsUnderlyingType != null ? retObjectGetValuesAsUnderlyingType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -585,10 +581,9 @@ public class Enum extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", enumType == null ? null : enumType.getJCOInstance(), value, ignoreCase);
-            JCObject objParse = (JCObject)retObjectParse;
-            return new NetObject(objParse);
+            return new NetObject(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -622,10 +617,9 @@ public class Enum extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", enumType == null ? null : enumType.getJCOInstance(), value);
-            JCObject objParse = (JCObject)retObjectParse;
-            return new NetObject(objParse);
+            return new NetObject(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -653,10 +647,9 @@ public class Enum extends system.ValueType  {
         java.lang.Object retObjectToObject = null;
         try {
             retObjectToObject = classType.Invoke("ToObject", enumType == null ? null : enumType.getJCOInstance(), value);
-            JCObject objToObject = (JCObject)retObjectToObject;
-            return new NetObject(objToObject);
+            return new NetObject(retObjectToObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToObject != null ? retObjectToObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToObject != null ? retObjectToObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -684,10 +677,9 @@ public class Enum extends system.ValueType  {
         java.lang.Object retObjectToObject = null;
         try {
             retObjectToObject = classType.Invoke("ToObject", enumType == null ? null : enumType.getJCOInstance(), value);
-            JCObject objToObject = (JCObject)retObjectToObject;
-            return new NetObject(objToObject);
+            return new NetObject(retObjectToObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToObject != null ? retObjectToObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToObject != null ? retObjectToObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -715,10 +707,9 @@ public class Enum extends system.ValueType  {
         java.lang.Object retObjectToObject = null;
         try {
             retObjectToObject = classType.Invoke("ToObject", enumType == null ? null : enumType.getJCOInstance(), value);
-            JCObject objToObject = (JCObject)retObjectToObject;
-            return new NetObject(objToObject);
+            return new NetObject(retObjectToObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToObject != null ? retObjectToObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToObject != null ? retObjectToObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -746,10 +737,9 @@ public class Enum extends system.ValueType  {
         java.lang.Object retObjectToObject = null;
         try {
             retObjectToObject = classType.Invoke("ToObject", enumType == null ? null : enumType.getJCOInstance(), value);
-            JCObject objToObject = (JCObject)retObjectToObject;
-            return new NetObject(objToObject);
+            return new NetObject(retObjectToObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToObject != null ? retObjectToObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToObject != null ? retObjectToObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -777,10 +767,9 @@ public class Enum extends system.ValueType  {
         java.lang.Object retObjectToObject = null;
         try {
             retObjectToObject = classType.Invoke("ToObject", enumType == null ? null : enumType.getJCOInstance(), value == null ? null : value.getJCOInstance());
-            JCObject objToObject = (JCObject)retObjectToObject;
-            return new NetObject(objToObject);
+            return new NetObject(retObjectToObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToObject != null ? retObjectToObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToObject != null ? retObjectToObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -810,10 +799,9 @@ public class Enum extends system.ValueType  {
         java.lang.Object retObjectToObject = null;
         try {
             retObjectToObject = classType.Invoke("ToObject", enumType == null ? null : enumType.getJCOInstance(), value == null ? null : value.getJCOInstance());
-            JCObject objToObject = (JCObject)retObjectToObject;
-            return new NetObject(objToObject);
+            return new NetObject(retObjectToObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToObject != null ? retObjectToObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToObject != null ? retObjectToObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -841,10 +829,9 @@ public class Enum extends system.ValueType  {
         java.lang.Object retObjectToObject = null;
         try {
             retObjectToObject = classType.Invoke("ToObject", enumType == null ? null : enumType.getJCOInstance(), value == null ? null : value.getJCOInstance());
-            JCObject objToObject = (JCObject)retObjectToObject;
-            return new NetObject(objToObject);
+            return new NetObject(retObjectToObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToObject != null ? retObjectToObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToObject != null ? retObjectToObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -872,10 +859,9 @@ public class Enum extends system.ValueType  {
         java.lang.Object retObjectToObject = null;
         try {
             retObjectToObject = classType.Invoke("ToObject", enumType == null ? null : enumType.getJCOInstance(), value == null ? null : value.getJCOInstance());
-            JCObject objToObject = (JCObject)retObjectToObject;
-            return new NetObject(objToObject);
+            return new NetObject(retObjectToObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToObject != null ? retObjectToObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToObject != null ? retObjectToObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -903,10 +889,9 @@ public class Enum extends system.ValueType  {
         java.lang.Object retObjectToObject = null;
         try {
             retObjectToObject = classType.Invoke("ToObject", enumType == null ? null : enumType.getJCOInstance(), value == null ? null : value.getJCOInstance());
-            JCObject objToObject = (JCObject)retObjectToObject;
-            return new NetObject(objToObject);
+            return new NetObject(retObjectToObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToObject != null ? retObjectToObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToObject != null ? retObjectToObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1204,10 +1189,9 @@ public class Enum extends system.ValueType  {
         java.lang.Object retObjectGetUnderlyingType = null;
         try {
             retObjectGetUnderlyingType = classType.Invoke("GetUnderlyingType", enumType == null ? null : enumType.getJCOInstance());
-            JCObject objGetUnderlyingType = (JCObject)retObjectGetUnderlyingType;
-            return new NetType(objGetUnderlyingType);
+            return new NetType(retObjectGetUnderlyingType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUnderlyingType != null ? retObjectGetUnderlyingType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUnderlyingType != null ? retObjectGetUnderlyingType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1235,10 +1219,9 @@ public class Enum extends system.ValueType  {
         java.lang.Object retObjectGetTypeCode = null;
         try {
             retObjectGetTypeCode = classInstance.Invoke("GetTypeCode");
-            JCObject objGetTypeCode = (JCObject)retObjectGetTypeCode;
-            return new TypeCode(objGetTypeCode);
+            return new TypeCode(retObjectGetTypeCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTypeCode != null ? retObjectGetTypeCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTypeCode != null ? retObjectGetTypeCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1366,7 +1349,7 @@ public class Enum extends system.ValueType  {
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.IConvertible.ToSingle" target="_top">.NET documentation</a>
      */
     @Deprecated
-    public Single ToSingle(IFormatProvider provider) throws Throwable {
+    public float ToSingle(IFormatProvider provider) throws Throwable {
         throw new java.lang.UnsupportedOperationException("Not for public use because the method is implemented with an explicit interface. Use ToIConvertible to obtain the full interface.");
     }
 

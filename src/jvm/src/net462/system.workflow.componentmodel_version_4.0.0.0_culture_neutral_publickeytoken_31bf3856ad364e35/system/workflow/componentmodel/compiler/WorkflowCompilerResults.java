@@ -175,10 +175,9 @@ public class WorkflowCompilerResults extends system.codedom.compiler.CompilerRes
         java.lang.Object retObjectCompiledUnit = null;
         try {
             retObjectCompiledUnit = classInstance.Get("CompiledUnit");
-            JCObject val = (JCObject)retObjectCompiledUnit;
-            return new CodeCompileUnit(val);
+            return new CodeCompileUnit(retObjectCompiledUnit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompiledUnit != null ? retObjectCompiledUnit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompiledUnit != null ? retObjectCompiledUnit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -175,10 +175,9 @@ public class ActivityExecutionContext extends NetObject implements AutoCloseable
         java.lang.Object retObjectGetService = null;
         try {
             retObjectGetService = classInstance.Invoke("GetService", serviceType == null ? null : serviceType.getJCOInstance());
-            JCObject objGetService = (JCObject)retObjectGetService;
-            return new NetObject(objGetService);
+            return new NetObject(retObjectGetService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetService != null ? retObjectGetService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetService != null ? retObjectGetService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -366,10 +365,9 @@ public class ActivityExecutionContext extends NetObject implements AutoCloseable
         java.lang.Object retObjectContextGuid = null;
         try {
             retObjectContextGuid = classInstance.Get("ContextGuid");
-            JCObject val = (JCObject)retObjectContextGuid;
-            return new Guid(val);
+            return new Guid(retObjectContextGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextGuid != null ? retObjectContextGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextGuid != null ? retObjectContextGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +387,9 @@ public class ActivityExecutionContext extends NetObject implements AutoCloseable
         java.lang.Object retObjectActivity = null;
         try {
             retObjectActivity = classInstance.Get("Activity");
-            JCObject val = (JCObject)retObjectActivity;
-            return new Activity(val);
+            return new Activity(retObjectActivity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivity != null ? retObjectActivity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivity != null ? retObjectActivity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -419,10 +416,9 @@ public class ActivityExecutionContext extends NetObject implements AutoCloseable
         java.lang.Object retObjectExecutionContextManager = null;
         try {
             retObjectExecutionContextManager = classInstance.Get("ExecutionContextManager");
-            JCObject val = (JCObject)retObjectExecutionContextManager;
-            return new ActivityExecutionContextManager(val);
+            return new ActivityExecutionContextManager(retObjectExecutionContextManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExecutionContextManager != null ? retObjectExecutionContextManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExecutionContextManager != null ? retObjectExecutionContextManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

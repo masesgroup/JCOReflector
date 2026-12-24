@@ -206,10 +206,9 @@ public class DispatcherOperation extends NetObject  {
         java.lang.Object retObjectGetAwaiter = null;
         try {
             retObjectGetAwaiter = classInstance.Invoke("GetAwaiter");
-            JCObject objGetAwaiter = (JCObject)retObjectGetAwaiter;
-            return new TaskAwaiter(objGetAwaiter);
+            return new TaskAwaiter(retObjectGetAwaiter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAwaiter != null ? retObjectGetAwaiter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAwaiter != null ? retObjectGetAwaiter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -255,10 +254,9 @@ public class DispatcherOperation extends NetObject  {
         java.lang.Object retObjectWait = null;
         try {
             retObjectWait = classInstance.Invoke("Wait");
-            JCObject objWait = (JCObject)retObjectWait;
-            return new DispatcherOperationStatus(objWait);
+            return new DispatcherOperationStatus(retObjectWait);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWait != null ? retObjectWait.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWait != null ? retObjectWait.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -307,10 +305,9 @@ public class DispatcherOperation extends NetObject  {
         java.lang.Object retObjectWait = null;
         try {
             retObjectWait = classInstance.Invoke("Wait", timeout == null ? null : timeout.getJCOInstance());
-            JCObject objWait = (JCObject)retObjectWait;
-            return new DispatcherOperationStatus(objWait);
+            return new DispatcherOperationStatus(retObjectWait);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWait != null ? retObjectWait.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWait != null ? retObjectWait.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -356,10 +353,9 @@ public class DispatcherOperation extends NetObject  {
         java.lang.Object retObjectResult = null;
         try {
             retObjectResult = classInstance.Get("Result");
-            JCObject val = (JCObject)retObjectResult;
-            return new NetObject(val);
+            return new NetObject(retObjectResult);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResult != null ? retObjectResult.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResult != null ? retObjectResult.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -378,10 +374,9 @@ public class DispatcherOperation extends NetObject  {
         java.lang.Object retObjectTask = null;
         try {
             retObjectTask = classInstance.Get("Task");
-            JCObject val = (JCObject)retObjectTask;
-            return new Task(val);
+            return new Task(retObjectTask);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTask != null ? retObjectTask.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTask != null ? retObjectTask.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -400,10 +395,9 @@ public class DispatcherOperation extends NetObject  {
         java.lang.Object retObjectDispatcher = null;
         try {
             retObjectDispatcher = classInstance.Get("Dispatcher");
-            JCObject val = (JCObject)retObjectDispatcher;
-            return new Dispatcher(val);
+            return new Dispatcher(retObjectDispatcher);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDispatcher != null ? retObjectDispatcher.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDispatcher != null ? retObjectDispatcher.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -422,10 +416,9 @@ public class DispatcherOperation extends NetObject  {
         java.lang.Object retObjectStatus = null;
         try {
             retObjectStatus = classInstance.Get("Status");
-            JCObject val = (JCObject)retObjectStatus;
-            return new DispatcherOperationStatus(val);
+            return new DispatcherOperationStatus(retObjectStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStatus != null ? retObjectStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStatus != null ? retObjectStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -444,10 +437,9 @@ public class DispatcherOperation extends NetObject  {
         java.lang.Object retObjectPriority = null;
         try {
             retObjectPriority = classInstance.Get("Priority");
-            JCObject val = (JCObject)retObjectPriority;
-            return new DispatcherPriority(val);
+            return new DispatcherPriority(retObjectPriority);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPriority != null ? retObjectPriority.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPriority != null ? retObjectPriority.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

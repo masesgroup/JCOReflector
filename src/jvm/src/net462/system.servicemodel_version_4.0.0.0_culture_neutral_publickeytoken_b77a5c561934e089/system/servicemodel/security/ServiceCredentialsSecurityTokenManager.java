@@ -224,10 +224,9 @@ public class ServiceCredentialsSecurityTokenManager extends system.identitymodel
         java.lang.Object retObjectCreateSecurityTokenAuthenticator = null;
         try {
             retObjectCreateSecurityTokenAuthenticator = classInstance.Invoke("CreateSecurityTokenAuthenticator", tokenRequirement == null ? null : tokenRequirement.getJCOInstance(), outOfBandTokenResolver.getJCRefOut());
-            JCObject objCreateSecurityTokenAuthenticator = (JCObject)retObjectCreateSecurityTokenAuthenticator;
-            return new SecurityTokenAuthenticator(objCreateSecurityTokenAuthenticator);
+            return new SecurityTokenAuthenticator(retObjectCreateSecurityTokenAuthenticator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSecurityTokenAuthenticator != null ? retObjectCreateSecurityTokenAuthenticator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSecurityTokenAuthenticator != null ? retObjectCreateSecurityTokenAuthenticator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -263,10 +262,9 @@ public class ServiceCredentialsSecurityTokenManager extends system.identitymodel
         java.lang.Object retObjectCreateSecurityTokenProvider = null;
         try {
             retObjectCreateSecurityTokenProvider = classInstance.Invoke("CreateSecurityTokenProvider", requirement == null ? null : requirement.getJCOInstance());
-            JCObject objCreateSecurityTokenProvider = (JCObject)retObjectCreateSecurityTokenProvider;
-            return new SecurityTokenProvider(objCreateSecurityTokenProvider);
+            return new SecurityTokenProvider(retObjectCreateSecurityTokenProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSecurityTokenProvider != null ? retObjectCreateSecurityTokenProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSecurityTokenProvider != null ? retObjectCreateSecurityTokenProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -298,10 +296,9 @@ public class ServiceCredentialsSecurityTokenManager extends system.identitymodel
         java.lang.Object retObjectCreateSecurityTokenSerializer = null;
         try {
             retObjectCreateSecurityTokenSerializer = classInstance.Invoke("CreateSecurityTokenSerializer", version == null ? null : version.getJCOInstance());
-            JCObject objCreateSecurityTokenSerializer = (JCObject)retObjectCreateSecurityTokenSerializer;
-            return new SecurityTokenSerializer(objCreateSecurityTokenSerializer);
+            return new SecurityTokenSerializer(retObjectCreateSecurityTokenSerializer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSecurityTokenSerializer != null ? retObjectCreateSecurityTokenSerializer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSecurityTokenSerializer != null ? retObjectCreateSecurityTokenSerializer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -339,10 +336,9 @@ public class ServiceCredentialsSecurityTokenManager extends system.identitymodel
         java.lang.Object retObjectGetIdentityOfSelf = null;
         try {
             retObjectGetIdentityOfSelf = classInstance.Invoke("GetIdentityOfSelf", tokenRequirement == null ? null : tokenRequirement.getJCOInstance());
-            JCObject objGetIdentityOfSelf = (JCObject)retObjectGetIdentityOfSelf;
-            return new EndpointIdentity(objGetIdentityOfSelf);
+            return new EndpointIdentity(retObjectGetIdentityOfSelf);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIdentityOfSelf != null ? retObjectGetIdentityOfSelf.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIdentityOfSelf != null ? retObjectGetIdentityOfSelf.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -365,10 +361,9 @@ public class ServiceCredentialsSecurityTokenManager extends system.identitymodel
         java.lang.Object retObjectServiceCredentials = null;
         try {
             retObjectServiceCredentials = classInstance.Get("ServiceCredentials");
-            JCObject val = (JCObject)retObjectServiceCredentials;
-            return new ServiceCredentials(val);
+            return new ServiceCredentials(retObjectServiceCredentials);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServiceCredentials != null ? retObjectServiceCredentials.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServiceCredentials != null ? retObjectServiceCredentials.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

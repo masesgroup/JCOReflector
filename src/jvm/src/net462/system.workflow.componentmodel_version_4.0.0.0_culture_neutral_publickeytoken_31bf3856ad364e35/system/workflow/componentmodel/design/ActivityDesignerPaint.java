@@ -42,7 +42,6 @@ import system.drawing.drawing2d.GraphicsPath;
 import system.drawing.Rectangle;
 import system.drawing.Graphics;
 import system.drawing.Image;
-import system.Single;
 import system.windows.forms.ButtonState;
 import system.workflow.componentmodel.design.CompositeDesignerTheme;
 import system.workflow.componentmodel.design.DesignerContentAlignment;
@@ -193,10 +192,9 @@ public class ActivityDesignerPaint extends NetObject  {
         java.lang.Object retObjectGetRoundedRectanglePath = null;
         try {
             retObjectGetRoundedRectanglePath = classType.Invoke("GetRoundedRectanglePath", rectangle == null ? null : rectangle.getJCOInstance(), radius);
-            JCObject objGetRoundedRectanglePath = (JCObject)retObjectGetRoundedRectanglePath;
-            return new GraphicsPath(objGetRoundedRectanglePath);
+            return new GraphicsPath(retObjectGetRoundedRectanglePath);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRoundedRectanglePath != null ? retObjectGetRoundedRectanglePath.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRoundedRectanglePath != null ? retObjectGetRoundedRectanglePath.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -208,7 +206,7 @@ public class ActivityDesignerPaint extends NetObject  {
      * @param graphics the argument of type {@code Graphics}
      * @param image the argument of type {@code Image}
      * @param bounds the argument of type {@code Rectangle}
-     * @param transparency the argument of type {@code Single}
+     * @param transparency the argument of type {@code float}
      * @param buttonState the argument of type {@code ButtonState}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -224,11 +222,11 @@ public class ActivityDesignerPaint extends NetObject  {
      * @throws system.runtime.interopservices.ExternalException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Workflow.ComponentModel.Design.ActivityDesignerPaint.Draw3DButton" target="_top">.NET documentation</a>
      */
-    public static void Draw3DButton(Graphics graphics, Image image, Rectangle bounds, Single transparency, ButtonState buttonState) throws Throwable, system.ArgumentNullException, system.OverflowException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.runtime.interopservices.ExternalException {
+    public static void Draw3DButton(Graphics graphics, Image image, Rectangle bounds, float transparency, ButtonState buttonState) throws Throwable, system.ArgumentNullException, system.OverflowException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.runtime.interopservices.ExternalException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Draw3DButton", graphics == null ? null : graphics.getJCOInstance(), image == null ? null : image.getJCOInstance(), bounds == null ? null : bounds.getJCOInstance(), transparency == null ? null : transparency.getJCOInstance(), buttonState == null ? null : buttonState.getJCOInstance());
+            classType.Invoke("Draw3DButton", graphics == null ? null : graphics.getJCOInstance(), image == null ? null : image.getJCOInstance(), bounds == null ? null : bounds.getJCOInstance(), transparency, buttonState == null ? null : buttonState.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -271,7 +269,7 @@ public class ActivityDesignerPaint extends NetObject  {
      * @param destination the argument of type {@code Rectangle}
      * @param source the argument of type {@code Rectangle}
      * @param alignment the argument of type {@code DesignerContentAlignment}
-     * @param transparency the argument of type {@code Single}
+     * @param transparency the argument of type {@code float}
      * @param grayscale the argument of type {@code boolean}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -285,11 +283,11 @@ public class ActivityDesignerPaint extends NetObject  {
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Workflow.ComponentModel.Design.ActivityDesignerPaint.DrawImage" target="_top">.NET documentation</a>
      */
-    public static void DrawImage(Graphics graphics, Image image, Rectangle destination, Rectangle source, DesignerContentAlignment alignment, Single transparency, boolean grayscale) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public static void DrawImage(Graphics graphics, Image image, Rectangle destination, Rectangle source, DesignerContentAlignment alignment, float transparency, boolean grayscale) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("DrawImage", graphics == null ? null : graphics.getJCOInstance(), image == null ? null : image.getJCOInstance(), destination == null ? null : destination.getJCOInstance(), source == null ? null : source.getJCOInstance(), alignment == null ? null : alignment.getJCOInstance(), transparency == null ? null : transparency.getJCOInstance(), grayscale);
+            classType.Invoke("DrawImage", graphics == null ? null : graphics.getJCOInstance(), image == null ? null : image.getJCOInstance(), destination == null ? null : destination.getJCOInstance(), source == null ? null : source.getJCOInstance(), alignment == null ? null : alignment.getJCOInstance(), transparency, grayscale);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

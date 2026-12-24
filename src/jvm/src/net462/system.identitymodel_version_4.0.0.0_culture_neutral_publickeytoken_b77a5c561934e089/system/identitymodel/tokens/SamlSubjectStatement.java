@@ -187,10 +187,9 @@ public class SamlSubjectStatement extends system.identitymodel.tokens.SamlStatem
         java.lang.Object retObjectCreatePolicy = null;
         try {
             retObjectCreatePolicy = classInstance.Invoke("CreatePolicy", issuer == null ? null : issuer.getJCOInstance(), samlAuthenticator == null ? null : samlAuthenticator.getJCOInstance());
-            JCObject objCreatePolicy = (JCObject)retObjectCreatePolicy;
-            return new IAuthorizationPolicyImplementation(objCreatePolicy);
+            return new IAuthorizationPolicyImplementation(retObjectCreatePolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePolicy != null ? retObjectCreatePolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePolicy != null ? retObjectCreatePolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -229,10 +228,9 @@ public class SamlSubjectStatement extends system.identitymodel.tokens.SamlStatem
         java.lang.Object retObjectSamlSubject = null;
         try {
             retObjectSamlSubject = classInstance.Get("SamlSubject");
-            JCObject val = (JCObject)retObjectSamlSubject;
-            return new SamlSubject(val);
+            return new SamlSubject(retObjectSamlSubject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSamlSubject != null ? retObjectSamlSubject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSamlSubject != null ? retObjectSamlSubject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

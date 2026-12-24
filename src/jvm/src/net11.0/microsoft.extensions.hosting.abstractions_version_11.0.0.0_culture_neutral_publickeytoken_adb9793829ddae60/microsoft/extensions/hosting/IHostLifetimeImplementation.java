@@ -159,10 +159,9 @@ public class IHostLifetimeImplementation extends NetObject implements IHostLifet
         java.lang.Object retObjectStopAsync = null;
         try {
             retObjectStopAsync = classInstance.Invoke("StopAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objStopAsync = (JCObject)retObjectStopAsync;
-            return new Task(objStopAsync);
+            return new Task(retObjectStopAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStopAsync != null ? retObjectStopAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStopAsync != null ? retObjectStopAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -182,10 +181,9 @@ public class IHostLifetimeImplementation extends NetObject implements IHostLifet
         java.lang.Object retObjectWaitForStartAsync = null;
         try {
             retObjectWaitForStartAsync = classInstance.Invoke("WaitForStartAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objWaitForStartAsync = (JCObject)retObjectWaitForStartAsync;
-            return new Task(objWaitForStartAsync);
+            return new Task(retObjectWaitForStartAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitForStartAsync != null ? retObjectWaitForStartAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitForStartAsync != null ? retObjectWaitForStartAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

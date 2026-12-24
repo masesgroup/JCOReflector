@@ -930,10 +930,9 @@ public class EventSchemaTraceListener extends system.diagnostics.TextWriterTrace
         java.lang.Object retObjectTraceLogRetentionOption = null;
         try {
             retObjectTraceLogRetentionOption = classInstance.Get("TraceLogRetentionOption");
-            JCObject val = (JCObject)retObjectTraceLogRetentionOption;
-            return new TraceLogRetentionOption(val);
+            return new TraceLogRetentionOption(retObjectTraceLogRetentionOption);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTraceLogRetentionOption != null ? retObjectTraceLogRetentionOption.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTraceLogRetentionOption != null ? retObjectTraceLogRetentionOption.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -970,10 +969,9 @@ public class EventSchemaTraceListener extends system.diagnostics.TextWriterTrace
         java.lang.Object retObjectWriter = null;
         try {
             retObjectWriter = classInstance.Get("Writer");
-            JCObject val = (JCObject)retObjectWriter;
-            return new TextWriter(val);
+            return new TextWriter(retObjectWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriter != null ? retObjectWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriter != null ? retObjectWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

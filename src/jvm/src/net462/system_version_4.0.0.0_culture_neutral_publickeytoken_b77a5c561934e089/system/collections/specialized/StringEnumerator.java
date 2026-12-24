@@ -107,8 +107,8 @@ public class StringEnumerator extends NetObject implements Iterator<java.lang.St
      *
      * @param instance the underlying bridge object: it must be a {@code JCObject}
      */
-    public StringEnumerator(JCObject instance) {
-        classInstance = instance.iterator();
+    public StringEnumerator(java.lang.Object instance) {
+        classInstance = ((JCObject) instance).iterator();
     }
 
     public String getJCOAssemblyName() {

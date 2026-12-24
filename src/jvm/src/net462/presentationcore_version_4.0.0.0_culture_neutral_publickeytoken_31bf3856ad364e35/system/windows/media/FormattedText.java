@@ -452,10 +452,9 @@ public class FormattedText extends NetObject  {
         java.lang.Object retObjectBuildGeometry = null;
         try {
             retObjectBuildGeometry = classInstance.Invoke("BuildGeometry", origin == null ? null : origin.getJCOInstance());
-            JCObject objBuildGeometry = (JCObject)retObjectBuildGeometry;
-            return new Geometry(objBuildGeometry);
+            return new Geometry(retObjectBuildGeometry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildGeometry != null ? retObjectBuildGeometry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildGeometry != null ? retObjectBuildGeometry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -483,10 +482,9 @@ public class FormattedText extends NetObject  {
         java.lang.Object retObjectBuildHighlightGeometry = null;
         try {
             retObjectBuildHighlightGeometry = classInstance.Invoke("BuildHighlightGeometry", origin == null ? null : origin.getJCOInstance());
-            JCObject objBuildHighlightGeometry = (JCObject)retObjectBuildHighlightGeometry;
-            return new Geometry(objBuildHighlightGeometry);
+            return new Geometry(retObjectBuildHighlightGeometry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildHighlightGeometry != null ? retObjectBuildHighlightGeometry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildHighlightGeometry != null ? retObjectBuildHighlightGeometry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -516,10 +514,9 @@ public class FormattedText extends NetObject  {
         java.lang.Object retObjectBuildHighlightGeometry = null;
         try {
             retObjectBuildHighlightGeometry = classInstance.Invoke("BuildHighlightGeometry", origin == null ? null : origin.getJCOInstance(), startIndex, count);
-            JCObject objBuildHighlightGeometry = (JCObject)retObjectBuildHighlightGeometry;
-            return new Geometry(objBuildHighlightGeometry);
+            return new Geometry(retObjectBuildHighlightGeometry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildHighlightGeometry != null ? retObjectBuildHighlightGeometry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildHighlightGeometry != null ? retObjectBuildHighlightGeometry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2193,10 +2190,9 @@ public class FormattedText extends NetObject  {
         java.lang.Object retObjectFlowDirection = null;
         try {
             retObjectFlowDirection = classInstance.Get("FlowDirection");
-            JCObject val = (JCObject)retObjectFlowDirection;
-            return new FlowDirection(val);
+            return new FlowDirection(retObjectFlowDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlowDirection != null ? retObjectFlowDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlowDirection != null ? retObjectFlowDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2245,10 +2241,9 @@ public class FormattedText extends NetObject  {
         java.lang.Object retObjectTextAlignment = null;
         try {
             retObjectTextAlignment = classInstance.Get("TextAlignment");
-            JCObject val = (JCObject)retObjectTextAlignment;
-            return new TextAlignment(val);
+            return new TextAlignment(retObjectTextAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextAlignment != null ? retObjectTextAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextAlignment != null ? retObjectTextAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2284,10 +2279,9 @@ public class FormattedText extends NetObject  {
         java.lang.Object retObjectTrimming = null;
         try {
             retObjectTrimming = classInstance.Get("Trimming");
-            JCObject val = (JCObject)retObjectTrimming;
-            return new TextTrimming(val);
+            return new TextTrimming(retObjectTrimming);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrimming != null ? retObjectTrimming.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrimming != null ? retObjectTrimming.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

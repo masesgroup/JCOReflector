@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.ValueType;
-import system.Single;
 import system.Action;
 import system.ArraySegment_1;
 import system.DateTime;
@@ -475,7 +474,7 @@ public class JSMarshalerArgument extends system.ValueType  {
     /**
      * Invokes the .NET member ToJS.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -487,11 +486,11 @@ public class JSMarshalerArgument extends system.ValueType  {
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Runtime.InteropServices.JavaScript.JSMarshalerArgument.ToJS" target="_top">.NET documentation</a>
      */
-    public void ToJS(Single value) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ObjectDisposedException, system.InvalidOperationException {
+    public void ToJS(float value) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("ToJS", value == null ? null : value.getJCOInstance());
+            classInstance.Invoke("ToJS", value);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

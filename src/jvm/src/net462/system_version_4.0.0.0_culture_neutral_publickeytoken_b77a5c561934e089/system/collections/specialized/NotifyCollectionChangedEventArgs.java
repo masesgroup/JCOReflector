@@ -608,10 +608,9 @@ public class NotifyCollectionChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectNewItems = null;
         try {
             retObjectNewItems = classInstance.Get("NewItems");
-            JCObject val = (JCObject)retObjectNewItems;
-            return new IListImplementation(val);
+            return new IListImplementation(retObjectNewItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewItems != null ? retObjectNewItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewItems != null ? retObjectNewItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -630,10 +629,9 @@ public class NotifyCollectionChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectOldItems = null;
         try {
             retObjectOldItems = classInstance.Get("OldItems");
-            JCObject val = (JCObject)retObjectOldItems;
-            return new IListImplementation(val);
+            return new IListImplementation(retObjectOldItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOldItems != null ? retObjectOldItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOldItems != null ? retObjectOldItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -652,10 +650,9 @@ public class NotifyCollectionChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectAction = null;
         try {
             retObjectAction = classInstance.Get("Action");
-            JCObject val = (JCObject)retObjectAction;
-            return new NotifyCollectionChangedAction(val);
+            return new NotifyCollectionChangedAction(retObjectAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

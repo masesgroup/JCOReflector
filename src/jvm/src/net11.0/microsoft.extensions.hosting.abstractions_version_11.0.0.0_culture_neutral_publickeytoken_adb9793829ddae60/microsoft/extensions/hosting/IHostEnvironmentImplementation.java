@@ -162,10 +162,9 @@ public class IHostEnvironmentImplementation extends NetObject implements IHostEn
         java.lang.Object retObjectContentRootFileProvider = null;
         try {
             retObjectContentRootFileProvider = classInstance.Get("ContentRootFileProvider");
-            JCObject val = (JCObject)retObjectContentRootFileProvider;
-            return new IFileProviderImplementation(val);
+            return new IFileProviderImplementation(retObjectContentRootFileProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentRootFileProvider != null ? retObjectContentRootFileProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentRootFileProvider != null ? retObjectContentRootFileProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

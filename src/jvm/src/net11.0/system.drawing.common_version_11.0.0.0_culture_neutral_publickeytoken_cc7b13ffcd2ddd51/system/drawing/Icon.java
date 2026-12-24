@@ -463,10 +463,9 @@ public class Icon extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectToBitmap = null;
         try {
             retObjectToBitmap = classInstance.Invoke("ToBitmap");
-            JCObject objToBitmap = (JCObject)retObjectToBitmap;
-            return new Bitmap(objToBitmap);
+            return new Bitmap(retObjectToBitmap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToBitmap != null ? retObjectToBitmap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToBitmap != null ? retObjectToBitmap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -498,10 +497,9 @@ public class Icon extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectExtractAssociatedIcon = null;
         try {
             retObjectExtractAssociatedIcon = classType.Invoke("ExtractAssociatedIcon", filePath);
-            JCObject objExtractAssociatedIcon = (JCObject)retObjectExtractAssociatedIcon;
-            return new Icon(objExtractAssociatedIcon);
+            return new Icon(retObjectExtractAssociatedIcon);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtractAssociatedIcon != null ? retObjectExtractAssociatedIcon.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtractAssociatedIcon != null ? retObjectExtractAssociatedIcon.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -532,10 +530,9 @@ public class Icon extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectExtractIcon = null;
         try {
             retObjectExtractIcon = classType.Invoke("ExtractIcon", filePath, id, smallIcon);
-            JCObject objExtractIcon = (JCObject)retObjectExtractIcon;
-            return new Icon(objExtractIcon);
+            return new Icon(retObjectExtractIcon);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtractIcon != null ? retObjectExtractIcon.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtractIcon != null ? retObjectExtractIcon.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -566,10 +563,9 @@ public class Icon extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectExtractIcon = null;
         try {
             retObjectExtractIcon = classType.Invoke("ExtractIcon", filePath, id, size);
-            JCObject objExtractIcon = (JCObject)retObjectExtractIcon;
-            return new Icon(objExtractIcon);
+            return new Icon(retObjectExtractIcon);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtractIcon != null ? retObjectExtractIcon.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtractIcon != null ? retObjectExtractIcon.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -599,10 +595,9 @@ public class Icon extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -793,10 +788,9 @@ public class Icon extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectSize = null;
         try {
             retObjectSize = classInstance.Get("Size");
-            JCObject val = (JCObject)retObjectSize;
-            return new Size(val);
+            return new Size(retObjectSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

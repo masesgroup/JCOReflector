@@ -274,10 +274,9 @@ public class XmlDictionaryString extends NetObject  {
         java.lang.Object retObjectDictionary = null;
         try {
             retObjectDictionary = classInstance.Get("Dictionary");
-            JCObject val = (JCObject)retObjectDictionary;
-            return new IXmlDictionaryImplementation(val);
+            return new IXmlDictionaryImplementation(retObjectDictionary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDictionary != null ? retObjectDictionary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDictionary != null ? retObjectDictionary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -296,10 +295,9 @@ public class XmlDictionaryString extends NetObject  {
         java.lang.Object retObjectEmpty = null;
         try {
             retObjectEmpty = classType.Get("Empty");
-            JCObject val = (JCObject)retObjectEmpty;
-            return new XmlDictionaryString(val);
+            return new XmlDictionaryString(retObjectEmpty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEmpty != null ? retObjectEmpty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEmpty != null ? retObjectEmpty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

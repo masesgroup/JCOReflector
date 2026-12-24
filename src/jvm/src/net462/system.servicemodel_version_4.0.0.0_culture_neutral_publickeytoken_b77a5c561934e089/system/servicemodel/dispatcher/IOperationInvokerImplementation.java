@@ -163,10 +163,9 @@ public class IOperationInvokerImplementation extends NetObject implements IOpera
         java.lang.Object retObjectInvokeBegin = null;
         try {
             retObjectInvokeBegin = classInstance.Invoke("InvokeBegin", instance == null ? null : instance.getJCOInstance(), toObjectFromArray(inputs), callback, state == null ? null : state.getJCOInstance());
-            JCObject objInvokeBegin = (JCObject)retObjectInvokeBegin;
-            return new IAsyncResultImplementation(objInvokeBegin);
+            return new IAsyncResultImplementation(retObjectInvokeBegin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvokeBegin != null ? retObjectInvokeBegin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvokeBegin != null ? retObjectInvokeBegin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -188,10 +187,9 @@ public class IOperationInvokerImplementation extends NetObject implements IOpera
         java.lang.Object retObjectInvoke = null;
         try {
             retObjectInvoke = classInstance.Invoke("Invoke", instance == null ? null : instance.getJCOInstance(), toObjectFromArray(inputs), outputs.getJCRefOut());
-            JCObject objInvoke = (JCObject)retObjectInvoke;
-            return new NetObject(objInvoke);
+            return new NetObject(retObjectInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -213,10 +211,9 @@ public class IOperationInvokerImplementation extends NetObject implements IOpera
         java.lang.Object retObjectInvokeEnd = null;
         try {
             retObjectInvokeEnd = classInstance.Invoke("InvokeEnd", instance == null ? null : instance.getJCOInstance(), outputs.getJCRefOut(), result == null ? null : result.getJCOInstance());
-            JCObject objInvokeEnd = (JCObject)retObjectInvokeEnd;
-            return new NetObject(objInvokeEnd);
+            return new NetObject(retObjectInvokeEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvokeEnd != null ? retObjectInvokeEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvokeEnd != null ? retObjectInvokeEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

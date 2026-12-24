@@ -328,10 +328,9 @@ public class TypeDelegator extends system.reflection.TypeInfo  {
         java.lang.Object retObjectInvokeMember = null;
         try {
             retObjectInvokeMember = classInstance.Invoke("InvokeMember", name, invokeAttr == null ? null : invokeAttr.getJCOInstance(), binder == null ? null : binder.getJCOInstance(), target == null ? null : target.getJCOInstance(), toObjectFromArray(args), toObjectFromArray(modifiers), culture == null ? null : culture.getJCOInstance(), namedParameters);
-            JCObject objInvokeMember = (JCObject)retObjectInvokeMember;
-            return new NetObject(objInvokeMember);
+            return new NetObject(retObjectInvokeMember);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvokeMember != null ? retObjectInvokeMember.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvokeMember != null ? retObjectInvokeMember.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -358,10 +357,9 @@ public class TypeDelegator extends system.reflection.TypeInfo  {
         java.lang.Object retObjectInvokeMember = null;
         try {
             retObjectInvokeMember = classInstance.Invoke("InvokeMember", dupParam0, dupParam1 == null ? null : dupParam1.getJCOInstance(), dupParam2 == null ? null : dupParam2.getJCOInstance(), dupParam3 == null ? null : dupParam3.getJCOInstance(), toObjectFromArray(dupParam4), toObjectFromArray(dupParam5), dupParam6 == null ? null : dupParam6.getJCOInstance(), dupParam7.getJCRefOut());
-            JCObject objInvokeMember = (JCObject)retObjectInvokeMember;
-            return new NetObject(objInvokeMember);
+            return new NetObject(retObjectInvokeMember);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvokeMember != null ? retObjectInvokeMember.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvokeMember != null ? retObjectInvokeMember.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -470,10 +468,9 @@ public class TypeDelegator extends system.reflection.TypeInfo  {
         java.lang.Object retObjectGetEvent = null;
         try {
             retObjectGetEvent = classInstance.Invoke("GetEvent", name, bindingAttr == null ? null : bindingAttr.getJCOInstance());
-            JCObject objGetEvent = (JCObject)retObjectGetEvent;
-            return new EventInfo(objGetEvent);
+            return new EventInfo(retObjectGetEvent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEvent != null ? retObjectGetEvent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEvent != null ? retObjectGetEvent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -551,10 +548,9 @@ public class TypeDelegator extends system.reflection.TypeInfo  {
         java.lang.Object retObjectGetField = null;
         try {
             retObjectGetField = classInstance.Invoke("GetField", name, bindingAttr == null ? null : bindingAttr.getJCOInstance());
-            JCObject objGetField = (JCObject)retObjectGetField;
-            return new FieldInfo(objGetField);
+            return new FieldInfo(retObjectGetField);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetField != null ? retObjectGetField.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetField != null ? retObjectGetField.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -612,10 +608,9 @@ public class TypeDelegator extends system.reflection.TypeInfo  {
         java.lang.Object retObjectGetInterfaceMap = null;
         try {
             retObjectGetInterfaceMap = classInstance.Invoke("GetInterfaceMap", interfaceType == null ? null : interfaceType.getJCOInstance());
-            JCObject objGetInterfaceMap = (JCObject)retObjectGetInterfaceMap;
-            return new InterfaceMapping(objGetInterfaceMap);
+            return new InterfaceMapping(retObjectGetInterfaceMap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInterfaceMap != null ? retObjectGetInterfaceMap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInterfaceMap != null ? retObjectGetInterfaceMap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -640,10 +635,9 @@ public class TypeDelegator extends system.reflection.TypeInfo  {
         java.lang.Object retObjectGetMemberWithSameMetadataDefinitionAs = null;
         try {
             retObjectGetMemberWithSameMetadataDefinitionAs = classInstance.Invoke("GetMemberWithSameMetadataDefinitionAs", member == null ? null : member.getJCOInstance());
-            JCObject objGetMemberWithSameMetadataDefinitionAs = (JCObject)retObjectGetMemberWithSameMetadataDefinitionAs;
-            return new MemberInfo(objGetMemberWithSameMetadataDefinitionAs);
+            return new MemberInfo(retObjectGetMemberWithSameMetadataDefinitionAs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMemberWithSameMetadataDefinitionAs != null ? retObjectGetMemberWithSameMetadataDefinitionAs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMemberWithSameMetadataDefinitionAs != null ? retObjectGetMemberWithSameMetadataDefinitionAs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -789,10 +783,9 @@ public class TypeDelegator extends system.reflection.TypeInfo  {
         java.lang.Object retObjectGetElementType = null;
         try {
             retObjectGetElementType = classInstance.Invoke("GetElementType");
-            JCObject objGetElementType = (JCObject)retObjectGetElementType;
-            return new NetType(objGetElementType);
+            return new NetType(retObjectGetElementType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetElementType != null ? retObjectGetElementType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetElementType != null ? retObjectGetElementType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -820,10 +813,9 @@ public class TypeDelegator extends system.reflection.TypeInfo  {
         java.lang.Object retObjectGetFunctionPointerReturnType = null;
         try {
             retObjectGetFunctionPointerReturnType = classInstance.Invoke("GetFunctionPointerReturnType");
-            JCObject objGetFunctionPointerReturnType = (JCObject)retObjectGetFunctionPointerReturnType;
-            return new NetType(objGetFunctionPointerReturnType);
+            return new NetType(retObjectGetFunctionPointerReturnType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFunctionPointerReturnType != null ? retObjectGetFunctionPointerReturnType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFunctionPointerReturnType != null ? retObjectGetFunctionPointerReturnType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -844,10 +836,9 @@ public class TypeDelegator extends system.reflection.TypeInfo  {
         java.lang.Object retObjectGetInterface = null;
         try {
             retObjectGetInterface = classInstance.Invoke("GetInterface", name, ignoreCase);
-            JCObject objGetInterface = (JCObject)retObjectGetInterface;
-            return new NetType(objGetInterface);
+            return new NetType(retObjectGetInterface);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInterface != null ? retObjectGetInterface.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInterface != null ? retObjectGetInterface.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -868,10 +859,9 @@ public class TypeDelegator extends system.reflection.TypeInfo  {
         java.lang.Object retObjectGetNestedType = null;
         try {
             retObjectGetNestedType = classInstance.Invoke("GetNestedType", name, bindingAttr == null ? null : bindingAttr.getJCOInstance());
-            JCObject objGetNestedType = (JCObject)retObjectGetNestedType;
-            return new NetType(objGetNestedType);
+            return new NetType(retObjectGetNestedType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNestedType != null ? retObjectGetNestedType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNestedType != null ? retObjectGetNestedType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -899,10 +889,9 @@ public class TypeDelegator extends system.reflection.TypeInfo  {
         java.lang.Object retObjectGetNullableUnderlyingType = null;
         try {
             retObjectGetNullableUnderlyingType = classInstance.Invoke("GetNullableUnderlyingType");
-            JCObject objGetNullableUnderlyingType = (JCObject)retObjectGetNullableUnderlyingType;
-            return new NetType(objGetNullableUnderlyingType);
+            return new NetType(retObjectGetNullableUnderlyingType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNullableUnderlyingType != null ? retObjectGetNullableUnderlyingType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNullableUnderlyingType != null ? retObjectGetNullableUnderlyingType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

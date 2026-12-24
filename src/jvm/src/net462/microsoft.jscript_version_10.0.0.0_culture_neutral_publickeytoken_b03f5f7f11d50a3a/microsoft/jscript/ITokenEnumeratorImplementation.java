@@ -158,10 +158,9 @@ public class ITokenEnumeratorImplementation extends NetObject implements ITokenE
         java.lang.Object retObjectGetNext = null;
         try {
             retObjectGetNext = classInstance.Invoke("GetNext");
-            JCObject objGetNext = (JCObject)retObjectGetNext;
-            return new ITokenColorInfoImplementation(objGetNext);
+            return new ITokenColorInfoImplementation(retObjectGetNext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNext != null ? retObjectGetNext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNext != null ? retObjectGetNext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

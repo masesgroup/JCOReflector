@@ -211,10 +211,9 @@ public class WebRequestInformation extends NetObject  {
         java.lang.Object retObjectPrincipal = null;
         try {
             retObjectPrincipal = classInstance.Get("Principal");
-            JCObject val = (JCObject)retObjectPrincipal;
-            return new IPrincipalImplementation(val);
+            return new IPrincipalImplementation(retObjectPrincipal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrincipal != null ? retObjectPrincipal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrincipal != null ? retObjectPrincipal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

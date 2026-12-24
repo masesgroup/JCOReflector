@@ -683,10 +683,9 @@ public class ToolStripMenuItem extends system.windows.forms.ToolStripDropDownIte
         java.lang.Object retObjectCheckState = null;
         try {
             retObjectCheckState = classInstance.Get("CheckState");
-            JCObject val = (JCObject)retObjectCheckState;
-            return new CheckState(val);
+            return new CheckState(retObjectCheckState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCheckState != null ? retObjectCheckState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCheckState != null ? retObjectCheckState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -744,10 +743,9 @@ public class ToolStripMenuItem extends system.windows.forms.ToolStripDropDownIte
         java.lang.Object retObjectShortcutKeys = null;
         try {
             retObjectShortcutKeys = classInstance.Get("ShortcutKeys");
-            JCObject val = (JCObject)retObjectShortcutKeys;
-            return new Keys(val);
+            return new Keys(retObjectShortcutKeys);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShortcutKeys != null ? retObjectShortcutKeys.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShortcutKeys != null ? retObjectShortcutKeys.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -798,10 +796,9 @@ public class ToolStripMenuItem extends system.windows.forms.ToolStripDropDownIte
         java.lang.Object retObjectOverflow = null;
         try {
             retObjectOverflow = classInstance.Get("Overflow");
-            JCObject val = (JCObject)retObjectOverflow;
-            return new ToolStripItemOverflow(val);
+            return new ToolStripItemOverflow(retObjectOverflow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOverflow != null ? retObjectOverflow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOverflow != null ? retObjectOverflow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

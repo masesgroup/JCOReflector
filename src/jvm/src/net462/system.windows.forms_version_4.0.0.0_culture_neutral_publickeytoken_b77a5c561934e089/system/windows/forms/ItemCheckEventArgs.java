@@ -241,10 +241,9 @@ public class ItemCheckEventArgs extends system.EventArgs  {
         java.lang.Object retObjectCurrentValue = null;
         try {
             retObjectCurrentValue = classInstance.Get("CurrentValue");
-            JCObject val = (JCObject)retObjectCurrentValue;
-            return new CheckState(val);
+            return new CheckState(retObjectCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentValue != null ? retObjectCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentValue != null ? retObjectCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -263,10 +262,9 @@ public class ItemCheckEventArgs extends system.EventArgs  {
         java.lang.Object retObjectNewValue = null;
         try {
             retObjectNewValue = classInstance.Get("NewValue");
-            JCObject val = (JCObject)retObjectNewValue;
-            return new CheckState(val);
+            return new CheckState(retObjectNewValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewValue != null ? retObjectNewValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewValue != null ? retObjectNewValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

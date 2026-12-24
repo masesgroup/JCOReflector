@@ -240,10 +240,9 @@ public class XpsPackagingPolicy extends system.windows.xps.serialization.BasePac
         java.lang.Object retObjectAcquireStreamForLinkTargets = null;
         try {
             retObjectAcquireStreamForLinkTargets = classInstance.Invoke("AcquireStreamForLinkTargets");
-            JCObject objAcquireStreamForLinkTargets = (JCObject)retObjectAcquireStreamForLinkTargets;
-            return new IList_1Implementation(objAcquireStreamForLinkTargets);
+            return new IList_1Implementation(retObjectAcquireStreamForLinkTargets);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcquireStreamForLinkTargets != null ? retObjectAcquireStreamForLinkTargets.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcquireStreamForLinkTargets != null ? retObjectAcquireStreamForLinkTargets.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -277,10 +276,9 @@ public class XpsPackagingPolicy extends system.windows.xps.serialization.BasePac
         java.lang.Object retObjectAcquireResourceStreamForXpsColorContext = null;
         try {
             retObjectAcquireResourceStreamForXpsColorContext = classInstance.Invoke("AcquireResourceStreamForXpsColorContext", resourceId);
-            JCObject objAcquireResourceStreamForXpsColorContext = (JCObject)retObjectAcquireResourceStreamForXpsColorContext;
-            return new XpsResourceStream(objAcquireResourceStreamForXpsColorContext);
+            return new XpsResourceStream(retObjectAcquireResourceStreamForXpsColorContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcquireResourceStreamForXpsColorContext != null ? retObjectAcquireResourceStreamForXpsColorContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcquireResourceStreamForXpsColorContext != null ? retObjectAcquireResourceStreamForXpsColorContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -313,10 +311,9 @@ public class XpsPackagingPolicy extends system.windows.xps.serialization.BasePac
         java.lang.Object retObjectAcquireResourceStreamForXpsFont = null;
         try {
             retObjectAcquireResourceStreamForXpsFont = classInstance.Invoke("AcquireResourceStreamForXpsFont");
-            JCObject objAcquireResourceStreamForXpsFont = (JCObject)retObjectAcquireResourceStreamForXpsFont;
-            return new XpsResourceStream(objAcquireResourceStreamForXpsFont);
+            return new XpsResourceStream(retObjectAcquireResourceStreamForXpsFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcquireResourceStreamForXpsFont != null ? retObjectAcquireResourceStreamForXpsFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcquireResourceStreamForXpsFont != null ? retObjectAcquireResourceStreamForXpsFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -346,10 +343,9 @@ public class XpsPackagingPolicy extends system.windows.xps.serialization.BasePac
         java.lang.Object retObjectAcquireResourceStreamForXpsFont = null;
         try {
             retObjectAcquireResourceStreamForXpsFont = classInstance.Invoke("AcquireResourceStreamForXpsFont", resourceId);
-            JCObject objAcquireResourceStreamForXpsFont = (JCObject)retObjectAcquireResourceStreamForXpsFont;
-            return new XpsResourceStream(objAcquireResourceStreamForXpsFont);
+            return new XpsResourceStream(retObjectAcquireResourceStreamForXpsFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcquireResourceStreamForXpsFont != null ? retObjectAcquireResourceStreamForXpsFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcquireResourceStreamForXpsFont != null ? retObjectAcquireResourceStreamForXpsFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -383,10 +379,9 @@ public class XpsPackagingPolicy extends system.windows.xps.serialization.BasePac
         java.lang.Object retObjectAcquireResourceStreamForXpsImage = null;
         try {
             retObjectAcquireResourceStreamForXpsImage = classInstance.Invoke("AcquireResourceStreamForXpsImage", resourceId);
-            JCObject objAcquireResourceStreamForXpsImage = (JCObject)retObjectAcquireResourceStreamForXpsImage;
-            return new XpsResourceStream(objAcquireResourceStreamForXpsImage);
+            return new XpsResourceStream(retObjectAcquireResourceStreamForXpsImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcquireResourceStreamForXpsImage != null ? retObjectAcquireResourceStreamForXpsImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcquireResourceStreamForXpsImage != null ? retObjectAcquireResourceStreamForXpsImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -420,10 +415,9 @@ public class XpsPackagingPolicy extends system.windows.xps.serialization.BasePac
         java.lang.Object retObjectAcquireResourceStreamForXpsResourceDictionary = null;
         try {
             retObjectAcquireResourceStreamForXpsResourceDictionary = classInstance.Invoke("AcquireResourceStreamForXpsResourceDictionary", resourceId);
-            JCObject objAcquireResourceStreamForXpsResourceDictionary = (JCObject)retObjectAcquireResourceStreamForXpsResourceDictionary;
-            return new XpsResourceStream(objAcquireResourceStreamForXpsResourceDictionary);
+            return new XpsResourceStream(retObjectAcquireResourceStreamForXpsResourceDictionary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcquireResourceStreamForXpsResourceDictionary != null ? retObjectAcquireResourceStreamForXpsResourceDictionary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcquireResourceStreamForXpsResourceDictionary != null ? retObjectAcquireResourceStreamForXpsResourceDictionary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -454,10 +448,9 @@ public class XpsPackagingPolicy extends system.windows.xps.serialization.BasePac
         java.lang.Object retObjectAcquireXmlWriterForFixedDocument = null;
         try {
             retObjectAcquireXmlWriterForFixedDocument = classInstance.Invoke("AcquireXmlWriterForFixedDocument");
-            JCObject objAcquireXmlWriterForFixedDocument = (JCObject)retObjectAcquireXmlWriterForFixedDocument;
-            return new XmlWriter(objAcquireXmlWriterForFixedDocument);
+            return new XmlWriter(retObjectAcquireXmlWriterForFixedDocument);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcquireXmlWriterForFixedDocument != null ? retObjectAcquireXmlWriterForFixedDocument.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcquireXmlWriterForFixedDocument != null ? retObjectAcquireXmlWriterForFixedDocument.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -491,10 +484,9 @@ public class XpsPackagingPolicy extends system.windows.xps.serialization.BasePac
         java.lang.Object retObjectAcquireXmlWriterForFixedDocumentSequence = null;
         try {
             retObjectAcquireXmlWriterForFixedDocumentSequence = classInstance.Invoke("AcquireXmlWriterForFixedDocumentSequence");
-            JCObject objAcquireXmlWriterForFixedDocumentSequence = (JCObject)retObjectAcquireXmlWriterForFixedDocumentSequence;
-            return new XmlWriter(objAcquireXmlWriterForFixedDocumentSequence);
+            return new XmlWriter(retObjectAcquireXmlWriterForFixedDocumentSequence);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcquireXmlWriterForFixedDocumentSequence != null ? retObjectAcquireXmlWriterForFixedDocumentSequence.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcquireXmlWriterForFixedDocumentSequence != null ? retObjectAcquireXmlWriterForFixedDocumentSequence.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -525,10 +517,9 @@ public class XpsPackagingPolicy extends system.windows.xps.serialization.BasePac
         java.lang.Object retObjectAcquireXmlWriterForFixedPage = null;
         try {
             retObjectAcquireXmlWriterForFixedPage = classInstance.Invoke("AcquireXmlWriterForFixedPage");
-            JCObject objAcquireXmlWriterForFixedPage = (JCObject)retObjectAcquireXmlWriterForFixedPage;
-            return new XmlWriter(objAcquireXmlWriterForFixedPage);
+            return new XmlWriter(retObjectAcquireXmlWriterForFixedPage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcquireXmlWriterForFixedPage != null ? retObjectAcquireXmlWriterForFixedPage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcquireXmlWriterForFixedPage != null ? retObjectAcquireXmlWriterForFixedPage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -556,10 +547,9 @@ public class XpsPackagingPolicy extends system.windows.xps.serialization.BasePac
         java.lang.Object retObjectAcquireXmlWriterForPage = null;
         try {
             retObjectAcquireXmlWriterForPage = classInstance.Invoke("AcquireXmlWriterForPage");
-            JCObject objAcquireXmlWriterForPage = (JCObject)retObjectAcquireXmlWriterForPage;
-            return new XmlWriter(objAcquireXmlWriterForPage);
+            return new XmlWriter(retObjectAcquireXmlWriterForPage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcquireXmlWriterForPage != null ? retObjectAcquireXmlWriterForPage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcquireXmlWriterForPage != null ? retObjectAcquireXmlWriterForPage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -587,10 +577,9 @@ public class XpsPackagingPolicy extends system.windows.xps.serialization.BasePac
         java.lang.Object retObjectAcquireXmlWriterForResourceDictionary = null;
         try {
             retObjectAcquireXmlWriterForResourceDictionary = classInstance.Invoke("AcquireXmlWriterForResourceDictionary");
-            JCObject objAcquireXmlWriterForResourceDictionary = (JCObject)retObjectAcquireXmlWriterForResourceDictionary;
-            return new XmlWriter(objAcquireXmlWriterForResourceDictionary);
+            return new XmlWriter(retObjectAcquireXmlWriterForResourceDictionary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcquireXmlWriterForResourceDictionary != null ? retObjectAcquireXmlWriterForResourceDictionary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcquireXmlWriterForResourceDictionary != null ? retObjectAcquireXmlWriterForResourceDictionary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

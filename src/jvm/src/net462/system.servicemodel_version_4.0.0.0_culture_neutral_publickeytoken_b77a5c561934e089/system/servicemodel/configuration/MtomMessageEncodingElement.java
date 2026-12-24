@@ -578,10 +578,9 @@ public class MtomMessageEncodingElement extends system.servicemodel.configuratio
         java.lang.Object retObjectMessageVersion = null;
         try {
             retObjectMessageVersion = classInstance.Get("MessageVersion");
-            JCObject val = (JCObject)retObjectMessageVersion;
-            return new MessageVersion(val);
+            return new MessageVersion(retObjectMessageVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessageVersion != null ? retObjectMessageVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessageVersion != null ? retObjectMessageVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -652,10 +651,9 @@ public class MtomMessageEncodingElement extends system.servicemodel.configuratio
         java.lang.Object retObjectReaderQuotas = null;
         try {
             retObjectReaderQuotas = classInstance.Get("ReaderQuotas");
-            JCObject val = (JCObject)retObjectReaderQuotas;
-            return new XmlDictionaryReaderQuotasElement(val);
+            return new XmlDictionaryReaderQuotasElement(retObjectReaderQuotas);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReaderQuotas != null ? retObjectReaderQuotas.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReaderQuotas != null ? retObjectReaderQuotas.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -691,10 +689,9 @@ public class MtomMessageEncodingElement extends system.servicemodel.configuratio
         java.lang.Object retObjectWriteEncoding = null;
         try {
             retObjectWriteEncoding = classInstance.Get("WriteEncoding");
-            JCObject val = (JCObject)retObjectWriteEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectWriteEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteEncoding != null ? retObjectWriteEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteEncoding != null ? retObjectWriteEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

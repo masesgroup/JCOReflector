@@ -221,10 +221,9 @@ public class RuntimeWrappedException extends NetException {
         java.lang.Object retObjectWrappedException = null;
         try {
             retObjectWrappedException = classInstance.Get("WrappedException");
-            JCObject val = (JCObject)retObjectWrappedException;
-            return new NetObject(val);
+            return new NetObject(retObjectWrappedException);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWrappedException != null ? retObjectWrappedException.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWrappedException != null ? retObjectWrappedException.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

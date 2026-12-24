@@ -252,10 +252,9 @@ public class CanExecuteRoutedEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectParameter = null;
         try {
             retObjectParameter = classInstance.Get("Parameter");
-            JCObject val = (JCObject)retObjectParameter;
-            return new NetObject(val);
+            return new NetObject(retObjectParameter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParameter != null ? retObjectParameter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParameter != null ? retObjectParameter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +273,9 @@ public class CanExecuteRoutedEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectCommand = null;
         try {
             retObjectCommand = classInstance.Get("Command");
-            JCObject val = (JCObject)retObjectCommand;
-            return new ICommandImplementation(val);
+            return new ICommandImplementation(retObjectCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommand != null ? retObjectCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommand != null ? retObjectCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

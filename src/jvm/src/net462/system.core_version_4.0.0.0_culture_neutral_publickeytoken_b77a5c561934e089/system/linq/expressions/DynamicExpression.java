@@ -187,10 +187,9 @@ public class DynamicExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectDynamic = null;
         try {
             retObjectDynamic = classType.Invoke("Dynamic", binder == null ? null : binder.getJCOInstance(), returnType == null ? null : returnType.getJCOInstance(), arguments == null ? null : arguments.getJCOInstance());
-            JCObject objDynamic = (JCObject)retObjectDynamic;
-            return new DynamicExpression(objDynamic);
+            return new DynamicExpression(retObjectDynamic);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDynamic != null ? retObjectDynamic.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDynamic != null ? retObjectDynamic.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +218,9 @@ public class DynamicExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectDynamic = null;
         try {
             retObjectDynamic = classType.Invoke("Dynamic", binder == null ? null : binder.getJCOInstance(), returnType == null ? null : returnType.getJCOInstance(), arg0 == null ? null : arg0.getJCOInstance());
-            JCObject objDynamic = (JCObject)retObjectDynamic;
-            return new DynamicExpression(objDynamic);
+            return new DynamicExpression(retObjectDynamic);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDynamic != null ? retObjectDynamic.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDynamic != null ? retObjectDynamic.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -252,10 +250,9 @@ public class DynamicExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectDynamic = null;
         try {
             retObjectDynamic = classType.Invoke("Dynamic", binder == null ? null : binder.getJCOInstance(), returnType == null ? null : returnType.getJCOInstance(), arg0 == null ? null : arg0.getJCOInstance(), arg1 == null ? null : arg1.getJCOInstance());
-            JCObject objDynamic = (JCObject)retObjectDynamic;
-            return new DynamicExpression(objDynamic);
+            return new DynamicExpression(retObjectDynamic);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDynamic != null ? retObjectDynamic.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDynamic != null ? retObjectDynamic.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +283,9 @@ public class DynamicExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectDynamic = null;
         try {
             retObjectDynamic = classType.Invoke("Dynamic", binder == null ? null : binder.getJCOInstance(), returnType == null ? null : returnType.getJCOInstance(), arg0 == null ? null : arg0.getJCOInstance(), arg1 == null ? null : arg1.getJCOInstance(), arg2 == null ? null : arg2.getJCOInstance());
-            JCObject objDynamic = (JCObject)retObjectDynamic;
-            return new DynamicExpression(objDynamic);
+            return new DynamicExpression(retObjectDynamic);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDynamic != null ? retObjectDynamic.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDynamic != null ? retObjectDynamic.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -321,10 +317,9 @@ public class DynamicExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectDynamic = null;
         try {
             retObjectDynamic = classType.Invoke("Dynamic", binder == null ? null : binder.getJCOInstance(), returnType == null ? null : returnType.getJCOInstance(), arg0 == null ? null : arg0.getJCOInstance(), arg1 == null ? null : arg1.getJCOInstance(), arg2 == null ? null : arg2.getJCOInstance(), arg3 == null ? null : arg3.getJCOInstance());
-            JCObject objDynamic = (JCObject)retObjectDynamic;
-            return new DynamicExpression(objDynamic);
+            return new DynamicExpression(retObjectDynamic);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDynamic != null ? retObjectDynamic.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDynamic != null ? retObjectDynamic.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -354,10 +349,9 @@ public class DynamicExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectDynamic = null;
         try {
             retObjectDynamic = classType.Invoke("Dynamic", binder == null ? null : binder.getJCOInstance(), returnType == null ? null : returnType.getJCOInstance(), toObjectFromArray(arguments));
-            JCObject objDynamic = (JCObject)retObjectDynamic;
-            return new DynamicExpression(objDynamic);
+            return new DynamicExpression(retObjectDynamic);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDynamic != null ? retObjectDynamic.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDynamic != null ? retObjectDynamic.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -388,10 +382,9 @@ public class DynamicExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectMakeDynamic = null;
         try {
             retObjectMakeDynamic = classType.Invoke("MakeDynamic", delegateType == null ? null : delegateType.getJCOInstance(), binder == null ? null : binder.getJCOInstance(), arguments == null ? null : arguments.getJCOInstance());
-            JCObject objMakeDynamic = (JCObject)retObjectMakeDynamic;
-            return new DynamicExpression(objMakeDynamic);
+            return new DynamicExpression(retObjectMakeDynamic);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeDynamic != null ? retObjectMakeDynamic.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeDynamic != null ? retObjectMakeDynamic.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -422,10 +415,9 @@ public class DynamicExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectMakeDynamic = null;
         try {
             retObjectMakeDynamic = classType.Invoke("MakeDynamic", delegateType == null ? null : delegateType.getJCOInstance(), binder == null ? null : binder.getJCOInstance(), arg0 == null ? null : arg0.getJCOInstance());
-            JCObject objMakeDynamic = (JCObject)retObjectMakeDynamic;
-            return new DynamicExpression(objMakeDynamic);
+            return new DynamicExpression(retObjectMakeDynamic);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeDynamic != null ? retObjectMakeDynamic.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeDynamic != null ? retObjectMakeDynamic.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -457,10 +449,9 @@ public class DynamicExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectMakeDynamic = null;
         try {
             retObjectMakeDynamic = classType.Invoke("MakeDynamic", delegateType == null ? null : delegateType.getJCOInstance(), binder == null ? null : binder.getJCOInstance(), arg0 == null ? null : arg0.getJCOInstance(), arg1 == null ? null : arg1.getJCOInstance());
-            JCObject objMakeDynamic = (JCObject)retObjectMakeDynamic;
-            return new DynamicExpression(objMakeDynamic);
+            return new DynamicExpression(retObjectMakeDynamic);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeDynamic != null ? retObjectMakeDynamic.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeDynamic != null ? retObjectMakeDynamic.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -493,10 +484,9 @@ public class DynamicExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectMakeDynamic = null;
         try {
             retObjectMakeDynamic = classType.Invoke("MakeDynamic", delegateType == null ? null : delegateType.getJCOInstance(), binder == null ? null : binder.getJCOInstance(), arg0 == null ? null : arg0.getJCOInstance(), arg1 == null ? null : arg1.getJCOInstance(), arg2 == null ? null : arg2.getJCOInstance());
-            JCObject objMakeDynamic = (JCObject)retObjectMakeDynamic;
-            return new DynamicExpression(objMakeDynamic);
+            return new DynamicExpression(retObjectMakeDynamic);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeDynamic != null ? retObjectMakeDynamic.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeDynamic != null ? retObjectMakeDynamic.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -530,10 +520,9 @@ public class DynamicExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectMakeDynamic = null;
         try {
             retObjectMakeDynamic = classType.Invoke("MakeDynamic", delegateType == null ? null : delegateType.getJCOInstance(), binder == null ? null : binder.getJCOInstance(), arg0 == null ? null : arg0.getJCOInstance(), arg1 == null ? null : arg1.getJCOInstance(), arg2 == null ? null : arg2.getJCOInstance(), arg3 == null ? null : arg3.getJCOInstance());
-            JCObject objMakeDynamic = (JCObject)retObjectMakeDynamic;
-            return new DynamicExpression(objMakeDynamic);
+            return new DynamicExpression(retObjectMakeDynamic);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeDynamic != null ? retObjectMakeDynamic.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeDynamic != null ? retObjectMakeDynamic.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -564,10 +553,9 @@ public class DynamicExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectMakeDynamic = null;
         try {
             retObjectMakeDynamic = classType.Invoke("MakeDynamic", delegateType == null ? null : delegateType.getJCOInstance(), binder == null ? null : binder.getJCOInstance(), toObjectFromArray(arguments));
-            JCObject objMakeDynamic = (JCObject)retObjectMakeDynamic;
-            return new DynamicExpression(objMakeDynamic);
+            return new DynamicExpression(retObjectMakeDynamic);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeDynamic != null ? retObjectMakeDynamic.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeDynamic != null ? retObjectMakeDynamic.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -596,10 +584,9 @@ public class DynamicExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectUpdate = null;
         try {
             retObjectUpdate = classInstance.Invoke("Update", arguments == null ? null : arguments.getJCOInstance());
-            JCObject objUpdate = (JCObject)retObjectUpdate;
-            return new DynamicExpression(objUpdate);
+            return new DynamicExpression(retObjectUpdate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUpdate != null ? retObjectUpdate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUpdate != null ? retObjectUpdate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -663,10 +650,9 @@ public class DynamicExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectArguments = null;
         try {
             retObjectArguments = classInstance.Get("Arguments");
-            JCObject val = (JCObject)retObjectArguments;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectArguments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectArguments != null ? retObjectArguments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectArguments != null ? retObjectArguments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -685,10 +671,9 @@ public class DynamicExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectBinder = null;
         try {
             retObjectBinder = classInstance.Get("Binder");
-            JCObject val = (JCObject)retObjectBinder;
-            return new CallSiteBinder(val);
+            return new CallSiteBinder(retObjectBinder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBinder != null ? retObjectBinder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBinder != null ? retObjectBinder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -707,10 +692,9 @@ public class DynamicExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectDelegateType = null;
         try {
             retObjectDelegateType = classInstance.Get("DelegateType");
-            JCObject val = (JCObject)retObjectDelegateType;
-            return new NetType(val);
+            return new NetType(retObjectDelegateType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDelegateType != null ? retObjectDelegateType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDelegateType != null ? retObjectDelegateType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -260,10 +260,9 @@ public class Pkcs8PrivateKeyInfo extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", privateKey == null ? null : privateKey.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new Pkcs8PrivateKeyInfo(objCreate);
+            return new Pkcs8PrivateKeyInfo(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -297,10 +296,9 @@ public class Pkcs8PrivateKeyInfo extends NetObject  {
         java.lang.Object retObjectDecode = null;
         try {
             retObjectDecode = classType.Invoke("Decode", source == null ? null : source.getJCOInstance(), bytesRead.getJCRefOut(), skipCopy);
-            JCObject objDecode = (JCObject)retObjectDecode;
-            return new Pkcs8PrivateKeyInfo(objDecode);
+            return new Pkcs8PrivateKeyInfo(retObjectDecode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecode != null ? retObjectDecode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecode != null ? retObjectDecode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +321,9 @@ public class Pkcs8PrivateKeyInfo extends NetObject  {
         java.lang.Object retObjectAlgorithmParameters = null;
         try {
             retObjectAlgorithmParameters = classInstance.Get("AlgorithmParameters");
-            JCObject val = (JCObject)retObjectAlgorithmParameters;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectAlgorithmParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlgorithmParameters != null ? retObjectAlgorithmParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlgorithmParameters != null ? retObjectAlgorithmParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -345,10 +342,9 @@ public class Pkcs8PrivateKeyInfo extends NetObject  {
         java.lang.Object retObjectPrivateKeyBytes = null;
         try {
             retObjectPrivateKeyBytes = classInstance.Get("PrivateKeyBytes");
-            JCObject val = (JCObject)retObjectPrivateKeyBytes;
-            return new ReadOnlyMemory_1(val);
+            return new ReadOnlyMemory_1(retObjectPrivateKeyBytes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrivateKeyBytes != null ? retObjectPrivateKeyBytes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrivateKeyBytes != null ? retObjectPrivateKeyBytes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -367,10 +363,9 @@ public class Pkcs8PrivateKeyInfo extends NetObject  {
         java.lang.Object retObjectAttributes = null;
         try {
             retObjectAttributes = classInstance.Get("Attributes");
-            JCObject val = (JCObject)retObjectAttributes;
-            return new CryptographicAttributeObjectCollection(val);
+            return new CryptographicAttributeObjectCollection(retObjectAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +384,9 @@ public class Pkcs8PrivateKeyInfo extends NetObject  {
         java.lang.Object retObjectAlgorithmId = null;
         try {
             retObjectAlgorithmId = classInstance.Get("AlgorithmId");
-            JCObject val = (JCObject)retObjectAlgorithmId;
-            return new Oid(val);
+            return new Oid(retObjectAlgorithmId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlgorithmId != null ? retObjectAlgorithmId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlgorithmId != null ? retObjectAlgorithmId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

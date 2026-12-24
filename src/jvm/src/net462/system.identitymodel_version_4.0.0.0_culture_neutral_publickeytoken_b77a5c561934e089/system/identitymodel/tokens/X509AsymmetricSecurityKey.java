@@ -607,10 +607,9 @@ public class X509AsymmetricSecurityKey extends system.identitymodel.tokens.Asymm
         java.lang.Object retObjectGetAsymmetricAlgorithm = null;
         try {
             retObjectGetAsymmetricAlgorithm = classInstance.Invoke("GetAsymmetricAlgorithm", algorithm, privateKey);
-            JCObject objGetAsymmetricAlgorithm = (JCObject)retObjectGetAsymmetricAlgorithm;
-            return new AsymmetricAlgorithm(objGetAsymmetricAlgorithm);
+            return new AsymmetricAlgorithm(retObjectGetAsymmetricAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAsymmetricAlgorithm != null ? retObjectGetAsymmetricAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAsymmetricAlgorithm != null ? retObjectGetAsymmetricAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -654,10 +653,9 @@ public class X509AsymmetricSecurityKey extends system.identitymodel.tokens.Asymm
         java.lang.Object retObjectGetSignatureDeformatter = null;
         try {
             retObjectGetSignatureDeformatter = classInstance.Invoke("GetSignatureDeformatter", algorithm);
-            JCObject objGetSignatureDeformatter = (JCObject)retObjectGetSignatureDeformatter;
-            return new AsymmetricSignatureDeformatter(objGetSignatureDeformatter);
+            return new AsymmetricSignatureDeformatter(retObjectGetSignatureDeformatter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSignatureDeformatter != null ? retObjectGetSignatureDeformatter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSignatureDeformatter != null ? retObjectGetSignatureDeformatter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -702,10 +700,9 @@ public class X509AsymmetricSecurityKey extends system.identitymodel.tokens.Asymm
         java.lang.Object retObjectGetSignatureFormatter = null;
         try {
             retObjectGetSignatureFormatter = classInstance.Invoke("GetSignatureFormatter", algorithm);
-            JCObject objGetSignatureFormatter = (JCObject)retObjectGetSignatureFormatter;
-            return new AsymmetricSignatureFormatter(objGetSignatureFormatter);
+            return new AsymmetricSignatureFormatter(retObjectGetSignatureFormatter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSignatureFormatter != null ? retObjectGetSignatureFormatter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSignatureFormatter != null ? retObjectGetSignatureFormatter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -747,10 +744,9 @@ public class X509AsymmetricSecurityKey extends system.identitymodel.tokens.Asymm
         java.lang.Object retObjectGetHashAlgorithmForSignature = null;
         try {
             retObjectGetHashAlgorithmForSignature = classInstance.Invoke("GetHashAlgorithmForSignature", algorithm);
-            JCObject objGetHashAlgorithmForSignature = (JCObject)retObjectGetHashAlgorithmForSignature;
-            return new HashAlgorithm(objGetHashAlgorithmForSignature);
+            return new HashAlgorithm(retObjectGetHashAlgorithmForSignature);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHashAlgorithmForSignature != null ? retObjectGetHashAlgorithmForSignature.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHashAlgorithmForSignature != null ? retObjectGetHashAlgorithmForSignature.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

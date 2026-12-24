@@ -286,10 +286,9 @@ public class DiagnosticListener extends system.diagnostics.DiagnosticSource impl
         java.lang.Object retObjectSubscribe = null;
         try {
             retObjectSubscribe = classInstance.Invoke("Subscribe", observer == null ? null : observer.getJCOInstance(), isEnabled, onActivityImport, onActivityExport);
-            JCObject objSubscribe = (JCObject)retObjectSubscribe;
-            return new IDisposableImplementation(objSubscribe);
+            return new IDisposableImplementation(retObjectSubscribe);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubscribe != null ? retObjectSubscribe.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubscribe != null ? retObjectSubscribe.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -316,10 +315,9 @@ public class DiagnosticListener extends system.diagnostics.DiagnosticSource impl
         java.lang.Object retObjectSubscribe = null;
         try {
             retObjectSubscribe = classInstance.Invoke("Subscribe", observer == null ? null : observer.getJCOInstance(), isEnabled);
-            JCObject objSubscribe = (JCObject)retObjectSubscribe;
-            return new IDisposableImplementation(objSubscribe);
+            return new IDisposableImplementation(retObjectSubscribe);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubscribe != null ? retObjectSubscribe.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubscribe != null ? retObjectSubscribe.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -346,10 +344,9 @@ public class DiagnosticListener extends system.diagnostics.DiagnosticSource impl
         java.lang.Object retObjectSubscribe = null;
         try {
             retObjectSubscribe = classInstance.Invoke("Subscribe", observer == null ? null : observer.getJCOInstance(), isEnabled);
-            JCObject objSubscribe = (JCObject)retObjectSubscribe;
-            return new IDisposableImplementation(objSubscribe);
+            return new IDisposableImplementation(retObjectSubscribe);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubscribe != null ? retObjectSubscribe.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubscribe != null ? retObjectSubscribe.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -375,10 +372,9 @@ public class DiagnosticListener extends system.diagnostics.DiagnosticSource impl
         java.lang.Object retObjectSubscribe = null;
         try {
             retObjectSubscribe = classInstance.Invoke("Subscribe", observer == null ? null : observer.getJCOInstance());
-            JCObject objSubscribe = (JCObject)retObjectSubscribe;
-            return new IDisposableImplementation(objSubscribe);
+            return new IDisposableImplementation(retObjectSubscribe);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubscribe != null ? retObjectSubscribe.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubscribe != null ? retObjectSubscribe.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -505,10 +501,9 @@ public class DiagnosticListener extends system.diagnostics.DiagnosticSource impl
         java.lang.Object retObjectAllListeners = null;
         try {
             retObjectAllListeners = classType.Get("AllListeners");
-            JCObject val = (JCObject)retObjectAllListeners;
-            return new IObservable_1Implementation(val);
+            return new IObservable_1Implementation(retObjectAllListeners);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllListeners != null ? retObjectAllListeners.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllListeners != null ? retObjectAllListeners.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

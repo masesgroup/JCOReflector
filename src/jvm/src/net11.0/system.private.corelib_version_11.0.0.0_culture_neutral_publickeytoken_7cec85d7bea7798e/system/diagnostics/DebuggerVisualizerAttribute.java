@@ -426,10 +426,9 @@ public class DebuggerVisualizerAttribute extends system.Attribute  {
         java.lang.Object retObjectTarget = null;
         try {
             retObjectTarget = classInstance.Get("Target");
-            JCObject val = (JCObject)retObjectTarget;
-            return new NetType(val);
+            return new NetType(retObjectTarget);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTarget != null ? retObjectTarget.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTarget != null ? retObjectTarget.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

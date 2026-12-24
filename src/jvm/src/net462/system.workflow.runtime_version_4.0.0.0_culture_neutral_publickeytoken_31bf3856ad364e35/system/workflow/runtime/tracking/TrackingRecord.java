@@ -238,10 +238,9 @@ public class TrackingRecord extends NetObject  {
         java.lang.Object retObjectEventDateTime = null;
         try {
             retObjectEventDateTime = classInstance.Get("EventDateTime");
-            JCObject val = (JCObject)retObjectEventDateTime;
-            return new DateTime(val);
+            return new DateTime(retObjectEventDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEventDateTime != null ? retObjectEventDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEventDateTime != null ? retObjectEventDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -277,10 +276,9 @@ public class TrackingRecord extends NetObject  {
         java.lang.Object retObjectEventArgs = null;
         try {
             retObjectEventArgs = classInstance.Get("EventArgs");
-            JCObject val = (JCObject)retObjectEventArgs;
-            return new EventArgs(val);
+            return new EventArgs(retObjectEventArgs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEventArgs != null ? retObjectEventArgs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEventArgs != null ? retObjectEventArgs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -316,10 +314,9 @@ public class TrackingRecord extends NetObject  {
         java.lang.Object retObjectAnnotations = null;
         try {
             retObjectAnnotations = classInstance.Get("Annotations");
-            JCObject val = (JCObject)retObjectAnnotations;
-            return new TrackingAnnotationCollection(val);
+            return new TrackingAnnotationCollection(retObjectAnnotations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnnotations != null ? retObjectAnnotations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnnotations != null ? retObjectAnnotations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

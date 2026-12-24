@@ -233,10 +233,9 @@ public class SpnEndpointIdentity extends system.servicemodel.EndpointIdentity  {
         java.lang.Object retObjectSpnLookupTime = null;
         try {
             retObjectSpnLookupTime = classType.Get("SpnLookupTime");
-            JCObject val = (JCObject)retObjectSpnLookupTime;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectSpnLookupTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSpnLookupTime != null ? retObjectSpnLookupTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSpnLookupTime != null ? retObjectSpnLookupTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

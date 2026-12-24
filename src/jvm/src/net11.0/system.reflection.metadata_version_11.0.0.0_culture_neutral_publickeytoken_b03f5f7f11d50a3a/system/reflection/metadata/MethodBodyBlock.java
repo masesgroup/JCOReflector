@@ -215,10 +215,9 @@ public class MethodBodyBlock extends NetObject  {
         java.lang.Object retObjectGetILContent = null;
         try {
             retObjectGetILContent = classInstance.Invoke("GetILContent");
-            JCObject objGetILContent = (JCObject)retObjectGetILContent;
-            return new ImmutableArray_1(objGetILContent);
+            return new ImmutableArray_1(retObjectGetILContent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetILContent != null ? retObjectGetILContent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetILContent != null ? retObjectGetILContent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -237,10 +236,9 @@ public class MethodBodyBlock extends NetObject  {
         java.lang.Object retObjectGetILReader = null;
         try {
             retObjectGetILReader = classInstance.Invoke("GetILReader");
-            JCObject objGetILReader = (JCObject)retObjectGetILReader;
-            return new BlobReader(objGetILReader);
+            return new BlobReader(retObjectGetILReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetILReader != null ? retObjectGetILReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetILReader != null ? retObjectGetILReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -271,10 +269,9 @@ public class MethodBodyBlock extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", reader == null ? null : reader.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new MethodBodyBlock(objCreate);
+            return new MethodBodyBlock(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -412,10 +409,9 @@ public class MethodBodyBlock extends NetObject  {
         java.lang.Object retObjectExceptionRegions = null;
         try {
             retObjectExceptionRegions = classInstance.Get("ExceptionRegions");
-            JCObject val = (JCObject)retObjectExceptionRegions;
-            return new ImmutableArray_1(val);
+            return new ImmutableArray_1(retObjectExceptionRegions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExceptionRegions != null ? retObjectExceptionRegions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExceptionRegions != null ? retObjectExceptionRegions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -434,10 +430,9 @@ public class MethodBodyBlock extends NetObject  {
         java.lang.Object retObjectLocalSignature = null;
         try {
             retObjectLocalSignature = classInstance.Get("LocalSignature");
-            JCObject val = (JCObject)retObjectLocalSignature;
-            return new StandaloneSignatureHandle(val);
+            return new StandaloneSignatureHandle(retObjectLocalSignature);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalSignature != null ? retObjectLocalSignature.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalSignature != null ? retObjectLocalSignature.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -243,10 +243,9 @@ public class ReceiveMessageContent extends system.servicemodel.activities.Receiv
         java.lang.Object retObjectMessage = null;
         try {
             retObjectMessage = classInstance.Get("Message");
-            JCObject val = (JCObject)retObjectMessage;
-            return new OutArgument(val);
+            return new OutArgument(retObjectMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessage != null ? retObjectMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessage != null ? retObjectMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -282,10 +281,9 @@ public class ReceiveMessageContent extends system.servicemodel.activities.Receiv
         java.lang.Object retObjectDeclaredMessageType = null;
         try {
             retObjectDeclaredMessageType = classInstance.Get("DeclaredMessageType");
-            JCObject val = (JCObject)retObjectDeclaredMessageType;
-            return new NetType(val);
+            return new NetType(retObjectDeclaredMessageType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeclaredMessageType != null ? retObjectDeclaredMessageType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeclaredMessageType != null ? retObjectDeclaredMessageType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

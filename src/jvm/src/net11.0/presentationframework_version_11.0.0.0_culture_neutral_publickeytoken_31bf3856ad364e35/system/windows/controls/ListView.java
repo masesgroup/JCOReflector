@@ -202,10 +202,9 @@ public class ListView extends system.windows.controls.ListBox  {
         java.lang.Object retObjectView = null;
         try {
             retObjectView = classInstance.Get("View");
-            JCObject val = (JCObject)retObjectView;
-            return new ViewBase(val);
+            return new ViewBase(retObjectView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectView != null ? retObjectView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectView != null ? retObjectView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

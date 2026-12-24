@@ -162,10 +162,9 @@ public class ISessionStateModuleImplementation extends NetObject implements ISes
         java.lang.Object retObjectReleaseSessionStateAsync = null;
         try {
             retObjectReleaseSessionStateAsync = classInstance.Invoke("ReleaseSessionStateAsync", context == null ? null : context.getJCOInstance());
-            JCObject objReleaseSessionStateAsync = (JCObject)retObjectReleaseSessionStateAsync;
-            return new Task(objReleaseSessionStateAsync);
+            return new Task(retObjectReleaseSessionStateAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReleaseSessionStateAsync != null ? retObjectReleaseSessionStateAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReleaseSessionStateAsync != null ? retObjectReleaseSessionStateAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

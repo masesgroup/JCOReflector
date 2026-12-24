@@ -235,10 +235,9 @@ public class PrintSystemObject extends NetObject implements AutoCloseable {
         java.lang.Object retObjectPropertiesCollection = null;
         try {
             retObjectPropertiesCollection = classInstance.Get("PropertiesCollection");
-            JCObject val = (JCObject)retObjectPropertiesCollection;
-            return new PrintPropertyDictionary(val);
+            return new PrintPropertyDictionary(retObjectPropertiesCollection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertiesCollection != null ? retObjectPropertiesCollection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertiesCollection != null ? retObjectPropertiesCollection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +273,9 @@ public class PrintSystemObject extends NetObject implements AutoCloseable {
         java.lang.Object retObjectParent = null;
         try {
             retObjectParent = classInstance.Get("Parent");
-            JCObject val = (JCObject)retObjectParent;
-            return new PrintSystemObject(val);
+            return new PrintSystemObject(retObjectParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

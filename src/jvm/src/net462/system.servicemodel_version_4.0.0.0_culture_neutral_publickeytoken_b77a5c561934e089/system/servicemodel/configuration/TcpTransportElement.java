@@ -521,10 +521,9 @@ public class TcpTransportElement extends system.servicemodel.configuration.Conne
         java.lang.Object retObjectExtendedProtectionPolicy = null;
         try {
             retObjectExtendedProtectionPolicy = classInstance.Get("ExtendedProtectionPolicy");
-            JCObject val = (JCObject)retObjectExtendedProtectionPolicy;
-            return new ExtendedProtectionPolicyElement(val);
+            return new ExtendedProtectionPolicyElement(retObjectExtendedProtectionPolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtendedProtectionPolicy != null ? retObjectExtendedProtectionPolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtendedProtectionPolicy != null ? retObjectExtendedProtectionPolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -595,10 +594,9 @@ public class TcpTransportElement extends system.servicemodel.configuration.Conne
         java.lang.Object retObjectConnectionPoolSettings = null;
         try {
             retObjectConnectionPoolSettings = classInstance.Get("ConnectionPoolSettings");
-            JCObject val = (JCObject)retObjectConnectionPoolSettings;
-            return new TcpConnectionPoolSettingsElement(val);
+            return new TcpConnectionPoolSettingsElement(retObjectConnectionPoolSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectionPoolSettings != null ? retObjectConnectionPoolSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectionPoolSettings != null ? retObjectConnectionPoolSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

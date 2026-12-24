@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.windows.input.manipulations.InertiaParameters2D;
-import system.Single;
 
 
 /**
@@ -181,16 +180,41 @@ public class InertiaExpansionBehavior2D extends system.windows.input.manipulatio
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.InertiaExpansionBehavior2D.DesiredDeceleration" target="_top">.NET documentation</a>
      */
-    public Single getDesiredDeceleration() throws Throwable {
+    public float getDesiredDeceleration() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectDesiredDeceleration = null;
         try {
             retObjectDesiredDeceleration = classInstance.Get("DesiredDeceleration");
-            JCObject val = (JCObject)retObjectDesiredDeceleration;
-            return new Single(val);
+            return (float)retObjectDesiredDeceleration;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesiredDeceleration != null ? retObjectDesiredDeceleration.getClass() : "null"), cce);
+            boolean reportDesiredDecelerationError = true;
+            java.lang.String retObjectDesiredDeceleration_ToString = retObjectDesiredDeceleration == null ? "null" : retObjectDesiredDeceleration.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectDesiredDeceleration != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectDesiredDecelerationClass = retObjectDesiredDeceleration.getClass();
+                    // java.lang.reflect.Method retObjectDesiredDecelerationMethod = retObjectDesiredDecelerationClass.getMethod("floatValue");
+                    // return (float)retObjectDesiredDecelerationMethod.invoke(retObjectDesiredDeceleration);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectDesiredDecelerationNumber = java.text.NumberFormat.getInstance().parse(retObjectDesiredDeceleration_ToString);
+                    return retObjectDesiredDecelerationNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportDesiredDecelerationError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectDesiredDeceleration != null ? retObjectDesiredDeceleration.getClass() : "null", retObjectDesiredDeceleration_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportDesiredDecelerationError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -213,11 +237,11 @@ public class InertiaExpansionBehavior2D extends system.windows.input.manipulatio
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.InertiaExpansionBehavior2D.DesiredDeceleration" target="_top">.NET documentation</a>
      */
-    public void setDesiredDeceleration(Single DesiredDeceleration) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.NullReferenceException, system.InvalidOperationException, system.FormatException {
+    public void setDesiredDeceleration(float DesiredDeceleration) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.NullReferenceException, system.InvalidOperationException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Set("DesiredDeceleration", DesiredDeceleration == null ? null : DesiredDeceleration.getJCOInstance());
+            classInstance.Set("DesiredDeceleration", DesiredDeceleration);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,16 +254,41 @@ public class InertiaExpansionBehavior2D extends system.windows.input.manipulatio
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.InertiaExpansionBehavior2D.DesiredExpansionX" target="_top">.NET documentation</a>
      */
-    public Single getDesiredExpansionX() throws Throwable {
+    public float getDesiredExpansionX() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectDesiredExpansionX = null;
         try {
             retObjectDesiredExpansionX = classInstance.Get("DesiredExpansionX");
-            JCObject val = (JCObject)retObjectDesiredExpansionX;
-            return new Single(val);
+            return (float)retObjectDesiredExpansionX;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesiredExpansionX != null ? retObjectDesiredExpansionX.getClass() : "null"), cce);
+            boolean reportDesiredExpansionXError = true;
+            java.lang.String retObjectDesiredExpansionX_ToString = retObjectDesiredExpansionX == null ? "null" : retObjectDesiredExpansionX.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectDesiredExpansionX != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectDesiredExpansionXClass = retObjectDesiredExpansionX.getClass();
+                    // java.lang.reflect.Method retObjectDesiredExpansionXMethod = retObjectDesiredExpansionXClass.getMethod("floatValue");
+                    // return (float)retObjectDesiredExpansionXMethod.invoke(retObjectDesiredExpansionX);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectDesiredExpansionXNumber = java.text.NumberFormat.getInstance().parse(retObjectDesiredExpansionX_ToString);
+                    return retObjectDesiredExpansionXNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportDesiredExpansionXError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectDesiredExpansionX != null ? retObjectDesiredExpansionX.getClass() : "null", retObjectDesiredExpansionX_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportDesiredExpansionXError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -262,11 +311,11 @@ public class InertiaExpansionBehavior2D extends system.windows.input.manipulatio
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.InertiaExpansionBehavior2D.DesiredExpansionX" target="_top">.NET documentation</a>
      */
-    public void setDesiredExpansionX(Single DesiredExpansionX) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.NullReferenceException, system.InvalidOperationException, system.FormatException {
+    public void setDesiredExpansionX(float DesiredExpansionX) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.NullReferenceException, system.InvalidOperationException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Set("DesiredExpansionX", DesiredExpansionX == null ? null : DesiredExpansionX.getJCOInstance());
+            classInstance.Set("DesiredExpansionX", DesiredExpansionX);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -279,16 +328,41 @@ public class InertiaExpansionBehavior2D extends system.windows.input.manipulatio
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.InertiaExpansionBehavior2D.DesiredExpansionY" target="_top">.NET documentation</a>
      */
-    public Single getDesiredExpansionY() throws Throwable {
+    public float getDesiredExpansionY() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectDesiredExpansionY = null;
         try {
             retObjectDesiredExpansionY = classInstance.Get("DesiredExpansionY");
-            JCObject val = (JCObject)retObjectDesiredExpansionY;
-            return new Single(val);
+            return (float)retObjectDesiredExpansionY;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesiredExpansionY != null ? retObjectDesiredExpansionY.getClass() : "null"), cce);
+            boolean reportDesiredExpansionYError = true;
+            java.lang.String retObjectDesiredExpansionY_ToString = retObjectDesiredExpansionY == null ? "null" : retObjectDesiredExpansionY.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectDesiredExpansionY != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectDesiredExpansionYClass = retObjectDesiredExpansionY.getClass();
+                    // java.lang.reflect.Method retObjectDesiredExpansionYMethod = retObjectDesiredExpansionYClass.getMethod("floatValue");
+                    // return (float)retObjectDesiredExpansionYMethod.invoke(retObjectDesiredExpansionY);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectDesiredExpansionYNumber = java.text.NumberFormat.getInstance().parse(retObjectDesiredExpansionY_ToString);
+                    return retObjectDesiredExpansionYNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportDesiredExpansionYError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectDesiredExpansionY != null ? retObjectDesiredExpansionY.getClass() : "null", retObjectDesiredExpansionY_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportDesiredExpansionYError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -311,11 +385,11 @@ public class InertiaExpansionBehavior2D extends system.windows.input.manipulatio
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.InertiaExpansionBehavior2D.DesiredExpansionY" target="_top">.NET documentation</a>
      */
-    public void setDesiredExpansionY(Single DesiredExpansionY) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.NullReferenceException, system.InvalidOperationException, system.FormatException {
+    public void setDesiredExpansionY(float DesiredExpansionY) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.NullReferenceException, system.InvalidOperationException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Set("DesiredExpansionY", DesiredExpansionY == null ? null : DesiredExpansionY.getJCOInstance());
+            classInstance.Set("DesiredExpansionY", DesiredExpansionY);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -328,16 +402,41 @@ public class InertiaExpansionBehavior2D extends system.windows.input.manipulatio
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.InertiaExpansionBehavior2D.InitialRadius" target="_top">.NET documentation</a>
      */
-    public Single getInitialRadius() throws Throwable {
+    public float getInitialRadius() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectInitialRadius = null;
         try {
             retObjectInitialRadius = classInstance.Get("InitialRadius");
-            JCObject val = (JCObject)retObjectInitialRadius;
-            return new Single(val);
+            return (float)retObjectInitialRadius;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInitialRadius != null ? retObjectInitialRadius.getClass() : "null"), cce);
+            boolean reportInitialRadiusError = true;
+            java.lang.String retObjectInitialRadius_ToString = retObjectInitialRadius == null ? "null" : retObjectInitialRadius.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectInitialRadius != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectInitialRadiusClass = retObjectInitialRadius.getClass();
+                    // java.lang.reflect.Method retObjectInitialRadiusMethod = retObjectInitialRadiusClass.getMethod("floatValue");
+                    // return (float)retObjectInitialRadiusMethod.invoke(retObjectInitialRadius);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectInitialRadiusNumber = java.text.NumberFormat.getInstance().parse(retObjectInitialRadius_ToString);
+                    return retObjectInitialRadiusNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportInitialRadiusError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectInitialRadius != null ? retObjectInitialRadius.getClass() : "null", retObjectInitialRadius_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportInitialRadiusError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -360,11 +459,11 @@ public class InertiaExpansionBehavior2D extends system.windows.input.manipulatio
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.InertiaExpansionBehavior2D.InitialRadius" target="_top">.NET documentation</a>
      */
-    public void setInitialRadius(Single InitialRadius) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ObjectDisposedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
+    public void setInitialRadius(float InitialRadius) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ObjectDisposedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Set("InitialRadius", InitialRadius == null ? null : InitialRadius.getJCOInstance());
+            classInstance.Set("InitialRadius", InitialRadius);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -377,16 +476,41 @@ public class InertiaExpansionBehavior2D extends system.windows.input.manipulatio
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.InertiaExpansionBehavior2D.InitialVelocityX" target="_top">.NET documentation</a>
      */
-    public Single getInitialVelocityX() throws Throwable {
+    public float getInitialVelocityX() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectInitialVelocityX = null;
         try {
             retObjectInitialVelocityX = classInstance.Get("InitialVelocityX");
-            JCObject val = (JCObject)retObjectInitialVelocityX;
-            return new Single(val);
+            return (float)retObjectInitialVelocityX;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInitialVelocityX != null ? retObjectInitialVelocityX.getClass() : "null"), cce);
+            boolean reportInitialVelocityXError = true;
+            java.lang.String retObjectInitialVelocityX_ToString = retObjectInitialVelocityX == null ? "null" : retObjectInitialVelocityX.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectInitialVelocityX != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectInitialVelocityXClass = retObjectInitialVelocityX.getClass();
+                    // java.lang.reflect.Method retObjectInitialVelocityXMethod = retObjectInitialVelocityXClass.getMethod("floatValue");
+                    // return (float)retObjectInitialVelocityXMethod.invoke(retObjectInitialVelocityX);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectInitialVelocityXNumber = java.text.NumberFormat.getInstance().parse(retObjectInitialVelocityX_ToString);
+                    return retObjectInitialVelocityXNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportInitialVelocityXError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectInitialVelocityX != null ? retObjectInitialVelocityX.getClass() : "null", retObjectInitialVelocityX_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportInitialVelocityXError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -409,11 +533,11 @@ public class InertiaExpansionBehavior2D extends system.windows.input.manipulatio
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.InertiaExpansionBehavior2D.InitialVelocityX" target="_top">.NET documentation</a>
      */
-    public void setInitialVelocityX(Single InitialVelocityX) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.NullReferenceException, system.InvalidOperationException, system.FormatException {
+    public void setInitialVelocityX(float InitialVelocityX) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.NullReferenceException, system.InvalidOperationException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Set("InitialVelocityX", InitialVelocityX == null ? null : InitialVelocityX.getJCOInstance());
+            classInstance.Set("InitialVelocityX", InitialVelocityX);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -426,16 +550,41 @@ public class InertiaExpansionBehavior2D extends system.windows.input.manipulatio
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.InertiaExpansionBehavior2D.InitialVelocityY" target="_top">.NET documentation</a>
      */
-    public Single getInitialVelocityY() throws Throwable {
+    public float getInitialVelocityY() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectInitialVelocityY = null;
         try {
             retObjectInitialVelocityY = classInstance.Get("InitialVelocityY");
-            JCObject val = (JCObject)retObjectInitialVelocityY;
-            return new Single(val);
+            return (float)retObjectInitialVelocityY;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInitialVelocityY != null ? retObjectInitialVelocityY.getClass() : "null"), cce);
+            boolean reportInitialVelocityYError = true;
+            java.lang.String retObjectInitialVelocityY_ToString = retObjectInitialVelocityY == null ? "null" : retObjectInitialVelocityY.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectInitialVelocityY != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectInitialVelocityYClass = retObjectInitialVelocityY.getClass();
+                    // java.lang.reflect.Method retObjectInitialVelocityYMethod = retObjectInitialVelocityYClass.getMethod("floatValue");
+                    // return (float)retObjectInitialVelocityYMethod.invoke(retObjectInitialVelocityY);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectInitialVelocityYNumber = java.text.NumberFormat.getInstance().parse(retObjectInitialVelocityY_ToString);
+                    return retObjectInitialVelocityYNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportInitialVelocityYError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectInitialVelocityY != null ? retObjectInitialVelocityY.getClass() : "null", retObjectInitialVelocityY_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportInitialVelocityYError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -458,11 +607,11 @@ public class InertiaExpansionBehavior2D extends system.windows.input.manipulatio
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.InertiaExpansionBehavior2D.InitialVelocityY" target="_top">.NET documentation</a>
      */
-    public void setInitialVelocityY(Single InitialVelocityY) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.NullReferenceException, system.InvalidOperationException, system.FormatException {
+    public void setInitialVelocityY(float InitialVelocityY) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.NullReferenceException, system.InvalidOperationException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Set("InitialVelocityY", InitialVelocityY == null ? null : InitialVelocityY.getJCOInstance());
+            classInstance.Set("InitialVelocityY", InitialVelocityY);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

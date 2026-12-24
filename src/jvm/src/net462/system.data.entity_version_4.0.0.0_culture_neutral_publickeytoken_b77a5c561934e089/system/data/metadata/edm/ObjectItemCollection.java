@@ -267,10 +267,9 @@ public class ObjectItemCollection extends system.data.metadata.edm.ItemCollectio
         java.lang.Object retObjectGetPrimitiveTypes = null;
         try {
             retObjectGetPrimitiveTypes = classInstance.Invoke("GetPrimitiveTypes");
-            JCObject objGetPrimitiveTypes = (JCObject)retObjectGetPrimitiveTypes;
-            return new IEnumerable_1Implementation(objGetPrimitiveTypes);
+            return new IEnumerable_1Implementation(retObjectGetPrimitiveTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPrimitiveTypes != null ? retObjectGetPrimitiveTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPrimitiveTypes != null ? retObjectGetPrimitiveTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -292,10 +291,9 @@ public class ObjectItemCollection extends system.data.metadata.edm.ItemCollectio
         java.lang.Object retObjectGetItems = null;
         try {
             retObjectGetItems = classInstance.Invoke("GetItems");
-            JCObject objGetItems = (JCObject)retObjectGetItems;
-            return new ReadOnlyCollection_1(objGetItems);
+            return new ReadOnlyCollection_1(retObjectGetItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetItems != null ? retObjectGetItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetItems != null ? retObjectGetItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +321,9 @@ public class ObjectItemCollection extends system.data.metadata.edm.ItemCollectio
         java.lang.Object retObjectGetClrType = null;
         try {
             retObjectGetClrType = classInstance.Invoke("GetClrType", objectSpaceType == null ? null : objectSpaceType.getJCOInstance());
-            JCObject objGetClrType = (JCObject)retObjectGetClrType;
-            return new NetType(objGetClrType);
+            return new NetType(retObjectGetClrType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetClrType != null ? retObjectGetClrType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetClrType != null ? retObjectGetClrType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -354,10 +351,9 @@ public class ObjectItemCollection extends system.data.metadata.edm.ItemCollectio
         java.lang.Object retObjectGetClrType = null;
         try {
             retObjectGetClrType = classInstance.Invoke("GetClrType", objectSpaceType == null ? null : objectSpaceType.getJCOInstance());
-            JCObject objGetClrType = (JCObject)retObjectGetClrType;
-            return new NetType(objGetClrType);
+            return new NetType(retObjectGetClrType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetClrType != null ? retObjectGetClrType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetClrType != null ? retObjectGetClrType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

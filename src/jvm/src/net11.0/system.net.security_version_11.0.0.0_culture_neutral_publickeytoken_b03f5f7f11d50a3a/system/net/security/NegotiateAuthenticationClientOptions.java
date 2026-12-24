@@ -227,10 +227,9 @@ public class NegotiateAuthenticationClientOptions extends NetObject  {
         java.lang.Object retObjectCredential = null;
         try {
             retObjectCredential = classInstance.Get("Credential");
-            JCObject val = (JCObject)retObjectCredential;
-            return new NetworkCredential(val);
+            return new NetworkCredential(retObjectCredential);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCredential != null ? retObjectCredential.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCredential != null ? retObjectCredential.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +265,9 @@ public class NegotiateAuthenticationClientOptions extends NetObject  {
         java.lang.Object retObjectRequiredProtectionLevel = null;
         try {
             retObjectRequiredProtectionLevel = classInstance.Get("RequiredProtectionLevel");
-            JCObject val = (JCObject)retObjectRequiredProtectionLevel;
-            return new ProtectionLevel(val);
+            return new ProtectionLevel(retObjectRequiredProtectionLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRequiredProtectionLevel != null ? retObjectRequiredProtectionLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRequiredProtectionLevel != null ? retObjectRequiredProtectionLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -305,10 +303,9 @@ public class NegotiateAuthenticationClientOptions extends NetObject  {
         java.lang.Object retObjectBinding = null;
         try {
             retObjectBinding = classInstance.Get("Binding");
-            JCObject val = (JCObject)retObjectBinding;
-            return new ChannelBinding(val);
+            return new ChannelBinding(retObjectBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBinding != null ? retObjectBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBinding != null ? retObjectBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -344,10 +341,9 @@ public class NegotiateAuthenticationClientOptions extends NetObject  {
         java.lang.Object retObjectAllowedImpersonationLevel = null;
         try {
             retObjectAllowedImpersonationLevel = classInstance.Get("AllowedImpersonationLevel");
-            JCObject val = (JCObject)retObjectAllowedImpersonationLevel;
-            return new TokenImpersonationLevel(val);
+            return new TokenImpersonationLevel(retObjectAllowedImpersonationLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllowedImpersonationLevel != null ? retObjectAllowedImpersonationLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllowedImpersonationLevel != null ? retObjectAllowedImpersonationLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -220,10 +220,9 @@ public class TextRun extends NetObject  {
         java.lang.Object retObjectCharacterBufferReference = null;
         try {
             retObjectCharacterBufferReference = classInstance.Get("CharacterBufferReference");
-            JCObject val = (JCObject)retObjectCharacterBufferReference;
-            return new CharacterBufferReference(val);
+            return new CharacterBufferReference(retObjectCharacterBufferReference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCharacterBufferReference != null ? retObjectCharacterBufferReference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCharacterBufferReference != null ? retObjectCharacterBufferReference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -242,10 +241,9 @@ public class TextRun extends NetObject  {
         java.lang.Object retObjectProperties = null;
         try {
             retObjectProperties = classInstance.Get("Properties");
-            JCObject val = (JCObject)retObjectProperties;
-            return new TextRunProperties(val);
+            return new TextRunProperties(retObjectProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -254,10 +254,9 @@ public class DiscoveryDocument extends NetObject  {
         java.lang.Object retObjectRead = null;
         try {
             retObjectRead = classType.Invoke("Read", stream == null ? null : stream.getJCOInstance());
-            JCObject objRead = (JCObject)retObjectRead;
-            return new DiscoveryDocument(objRead);
+            return new DiscoveryDocument(retObjectRead);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRead != null ? retObjectRead.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRead != null ? retObjectRead.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -304,10 +303,9 @@ public class DiscoveryDocument extends NetObject  {
         java.lang.Object retObjectRead = null;
         try {
             retObjectRead = classType.Invoke("Read", reader == null ? null : reader.getJCOInstance());
-            JCObject objRead = (JCObject)retObjectRead;
-            return new DiscoveryDocument(objRead);
+            return new DiscoveryDocument(retObjectRead);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRead != null ? retObjectRead.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRead != null ? retObjectRead.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -348,10 +346,9 @@ public class DiscoveryDocument extends NetObject  {
         java.lang.Object retObjectRead = null;
         try {
             retObjectRead = classType.Invoke("Read", xmlReader == null ? null : xmlReader.getJCOInstance());
-            JCObject objRead = (JCObject)retObjectRead;
-            return new DiscoveryDocument(objRead);
+            return new DiscoveryDocument(retObjectRead);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRead != null ? retObjectRead.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRead != null ? retObjectRead.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -482,10 +479,9 @@ public class DiscoveryDocument extends NetObject  {
         java.lang.Object retObjectReferences = null;
         try {
             retObjectReferences = classInstance.Get("References");
-            JCObject val = (JCObject)retObjectReferences;
-            return new IListImplementation(val);
+            return new IListImplementation(retObjectReferences);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReferences != null ? retObjectReferences.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReferences != null ? retObjectReferences.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

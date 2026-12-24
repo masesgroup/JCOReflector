@@ -192,10 +192,9 @@ public class ValueTypeIndexerReference_2<TOperand extends IJCOBridgeReflected, T
         java.lang.Object retObjectOperandLocation = null;
         try {
             retObjectOperandLocation = classInstance.Get("OperandLocation");
-            JCObject val = (JCObject)retObjectOperandLocation;
-            return new InOutArgument_1(val);
+            return new InOutArgument_1(retObjectOperandLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOperandLocation != null ? retObjectOperandLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOperandLocation != null ? retObjectOperandLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -235,10 +234,9 @@ public class ValueTypeIndexerReference_2<TOperand extends IJCOBridgeReflected, T
         java.lang.Object retObjectIndices = null;
         try {
             retObjectIndices = classInstance.Get("Indices");
-            JCObject val = (JCObject)retObjectIndices;
-            return new Collection_1(val);
+            return new Collection_1(retObjectIndices);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIndices != null ? retObjectIndices.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIndices != null ? retObjectIndices.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

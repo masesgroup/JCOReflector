@@ -254,10 +254,9 @@ public class DataGridRowHeader extends system.windows.controls.primitives.Button
         java.lang.Object retObjectSeparatorBrush = null;
         try {
             retObjectSeparatorBrush = classInstance.Get("SeparatorBrush");
-            JCObject val = (JCObject)retObjectSeparatorBrush;
-            return new Brush(val);
+            return new Brush(retObjectSeparatorBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSeparatorBrush != null ? retObjectSeparatorBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSeparatorBrush != null ? retObjectSeparatorBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -309,10 +308,9 @@ public class DataGridRowHeader extends system.windows.controls.primitives.Button
         java.lang.Object retObjectSeparatorVisibility = null;
         try {
             retObjectSeparatorVisibility = classInstance.Get("SeparatorVisibility");
-            JCObject val = (JCObject)retObjectSeparatorVisibility;
-            return new Visibility(val);
+            return new Visibility(retObjectSeparatorVisibility);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSeparatorVisibility != null ? retObjectSeparatorVisibility.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSeparatorVisibility != null ? retObjectSeparatorVisibility.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

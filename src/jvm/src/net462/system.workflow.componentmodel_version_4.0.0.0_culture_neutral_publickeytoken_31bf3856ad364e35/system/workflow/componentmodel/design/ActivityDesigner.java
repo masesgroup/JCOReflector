@@ -268,10 +268,9 @@ public class ActivityDesigner extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetConnectionPoints = null;
         try {
             retObjectGetConnectionPoints = classInstance.Invoke("GetConnectionPoints", edges == null ? null : edges.getJCOInstance());
-            JCObject objGetConnectionPoints = (JCObject)retObjectGetConnectionPoints;
-            return new ReadOnlyCollection_1(objGetConnectionPoints);
+            return new ReadOnlyCollection_1(retObjectGetConnectionPoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetConnectionPoints != null ? retObjectGetConnectionPoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetConnectionPoints != null ? retObjectGetConnectionPoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -315,10 +314,9 @@ public class ActivityDesigner extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetPreviewImage = null;
         try {
             retObjectGetPreviewImage = classInstance.Invoke("GetPreviewImage", compatibleGraphics == null ? null : compatibleGraphics.getJCOInstance());
-            JCObject objGetPreviewImage = (JCObject)retObjectGetPreviewImage;
-            return new Image(objGetPreviewImage);
+            return new Image(retObjectGetPreviewImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPreviewImage != null ? retObjectGetPreviewImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPreviewImage != null ? retObjectGetPreviewImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -346,10 +344,9 @@ public class ActivityDesigner extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetRootDesigner = null;
         try {
             retObjectGetRootDesigner = classType.Invoke("GetRootDesigner", serviceProvider == null ? null : serviceProvider.getJCOInstance());
-            JCObject objGetRootDesigner = (JCObject)retObjectGetRootDesigner;
-            return new ActivityDesigner(objGetRootDesigner);
+            return new ActivityDesigner(retObjectGetRootDesigner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRootDesigner != null ? retObjectGetRootDesigner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRootDesigner != null ? retObjectGetRootDesigner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -382,10 +379,9 @@ public class ActivityDesigner extends NetObject implements AutoCloseable {
         java.lang.Object retObjectHitTest = null;
         try {
             retObjectHitTest = classInstance.Invoke("HitTest", point == null ? null : point.getJCOInstance());
-            JCObject objHitTest = (JCObject)retObjectHitTest;
-            return new HitTestInfo(objHitTest);
+            return new HitTestInfo(retObjectHitTest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -855,10 +851,9 @@ public class ActivityDesigner extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImage = null;
         try {
             retObjectImage = classInstance.Get("Image");
-            JCObject val = (JCObject)retObjectImage;
-            return new Image(val);
+            return new Image(retObjectImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImage != null ? retObjectImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImage != null ? retObjectImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -904,10 +899,9 @@ public class ActivityDesigner extends NetObject implements AutoCloseable {
         java.lang.Object retObjectLocation = null;
         try {
             retObjectLocation = classInstance.Get("Location");
-            JCObject val = (JCObject)retObjectLocation;
-            return new Point(val);
+            return new Point(retObjectLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocation != null ? retObjectLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocation != null ? retObjectLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -959,10 +953,9 @@ public class ActivityDesigner extends NetObject implements AutoCloseable {
         java.lang.Object retObjectBounds = null;
         try {
             retObjectBounds = classInstance.Get("Bounds");
-            JCObject val = (JCObject)retObjectBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -998,10 +991,9 @@ public class ActivityDesigner extends NetObject implements AutoCloseable {
         java.lang.Object retObjectMinimumSize = null;
         try {
             retObjectMinimumSize = classInstance.Get("MinimumSize");
-            JCObject val = (JCObject)retObjectMinimumSize;
-            return new Size(val);
+            return new Size(retObjectMinimumSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinimumSize != null ? retObjectMinimumSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinimumSize != null ? retObjectMinimumSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1020,10 +1012,9 @@ public class ActivityDesigner extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSize = null;
         try {
             retObjectSize = classInstance.Get("Size");
-            JCObject val = (JCObject)retObjectSize;
-            return new Size(val);
+            return new Size(retObjectSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1130,10 +1121,9 @@ public class ActivityDesigner extends NetObject implements AutoCloseable {
         java.lang.Object retObjectAccessibilityObject = null;
         try {
             retObjectAccessibilityObject = classInstance.Get("AccessibilityObject");
-            JCObject val = (JCObject)retObjectAccessibilityObject;
-            return new AccessibleObject(val);
+            return new AccessibleObject(retObjectAccessibilityObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccessibilityObject != null ? retObjectAccessibilityObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccessibilityObject != null ? retObjectAccessibilityObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1152,10 +1142,9 @@ public class ActivityDesigner extends NetObject implements AutoCloseable {
         java.lang.Object retObjectActivity = null;
         try {
             retObjectActivity = classInstance.Get("Activity");
-            JCObject val = (JCObject)retObjectActivity;
-            return new Activity(val);
+            return new Activity(retObjectActivity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivity != null ? retObjectActivity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivity != null ? retObjectActivity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1192,10 +1181,9 @@ public class ActivityDesigner extends NetObject implements AutoCloseable {
         java.lang.Object retObjectDesignerTheme = null;
         try {
             retObjectDesignerTheme = classInstance.Get("DesignerTheme");
-            JCObject val = (JCObject)retObjectDesignerTheme;
-            return new ActivityDesignerTheme(val);
+            return new ActivityDesignerTheme(retObjectDesignerTheme);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerTheme != null ? retObjectDesignerTheme.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerTheme != null ? retObjectDesignerTheme.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1220,10 +1208,9 @@ public class ActivityDesigner extends NetObject implements AutoCloseable {
         java.lang.Object retObjectParentDesigner = null;
         try {
             retObjectParentDesigner = classInstance.Get("ParentDesigner");
-            JCObject val = (JCObject)retObjectParentDesigner;
-            return new CompositeActivityDesigner(val);
+            return new CompositeActivityDesigner(retObjectParentDesigner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParentDesigner != null ? retObjectParentDesigner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParentDesigner != null ? retObjectParentDesigner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

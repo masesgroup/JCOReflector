@@ -218,10 +218,9 @@ public class FindAppConfigFile extends microsoft.build.tasks.TaskExtension  {
         java.lang.Object retObjectAppConfigFile = null;
         try {
             retObjectAppConfigFile = classInstance.Get("AppConfigFile");
-            JCObject val = (JCObject)retObjectAppConfigFile;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectAppConfigFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAppConfigFile != null ? retObjectAppConfigFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAppConfigFile != null ? retObjectAppConfigFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

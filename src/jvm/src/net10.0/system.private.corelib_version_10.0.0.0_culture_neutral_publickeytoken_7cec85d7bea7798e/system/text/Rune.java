@@ -899,10 +899,9 @@ public class Rune extends system.ValueType  {
         java.lang.Object retObjectGetUnicodeCategory = null;
         try {
             retObjectGetUnicodeCategory = classType.Invoke("GetUnicodeCategory", value == null ? null : value.getJCOInstance());
-            JCObject objGetUnicodeCategory = (JCObject)retObjectGetUnicodeCategory;
-            return new UnicodeCategory(objGetUnicodeCategory);
+            return new UnicodeCategory(retObjectGetUnicodeCategory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUnicodeCategory != null ? retObjectGetUnicodeCategory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUnicodeCategory != null ? retObjectGetUnicodeCategory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -933,10 +932,9 @@ public class Rune extends system.ValueType  {
         java.lang.Object retObjectGetRuneAt = null;
         try {
             retObjectGetRuneAt = classType.Invoke("GetRuneAt", input, index);
-            JCObject objGetRuneAt = (JCObject)retObjectGetRuneAt;
-            return new Rune(objGetRuneAt);
+            return new Rune(retObjectGetRuneAt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRuneAt != null ? retObjectGetRuneAt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRuneAt != null ? retObjectGetRuneAt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -967,10 +965,9 @@ public class Rune extends system.ValueType  {
         java.lang.Object retObjectToLower = null;
         try {
             retObjectToLower = classType.Invoke("ToLower", value == null ? null : value.getJCOInstance(), culture == null ? null : culture.getJCOInstance());
-            JCObject objToLower = (JCObject)retObjectToLower;
-            return new Rune(objToLower);
+            return new Rune(retObjectToLower);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToLower != null ? retObjectToLower.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToLower != null ? retObjectToLower.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1001,10 +998,9 @@ public class Rune extends system.ValueType  {
         java.lang.Object retObjectToLowerInvariant = null;
         try {
             retObjectToLowerInvariant = classType.Invoke("ToLowerInvariant", value == null ? null : value.getJCOInstance());
-            JCObject objToLowerInvariant = (JCObject)retObjectToLowerInvariant;
-            return new Rune(objToLowerInvariant);
+            return new Rune(retObjectToLowerInvariant);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToLowerInvariant != null ? retObjectToLowerInvariant.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToLowerInvariant != null ? retObjectToLowerInvariant.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1035,10 +1031,9 @@ public class Rune extends system.ValueType  {
         java.lang.Object retObjectToUpper = null;
         try {
             retObjectToUpper = classType.Invoke("ToUpper", value == null ? null : value.getJCOInstance(), culture == null ? null : culture.getJCOInstance());
-            JCObject objToUpper = (JCObject)retObjectToUpper;
-            return new Rune(objToUpper);
+            return new Rune(retObjectToUpper);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUpper != null ? retObjectToUpper.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUpper != null ? retObjectToUpper.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1069,10 +1064,9 @@ public class Rune extends system.ValueType  {
         java.lang.Object retObjectToUpperInvariant = null;
         try {
             retObjectToUpperInvariant = classType.Invoke("ToUpperInvariant", value == null ? null : value.getJCOInstance());
-            JCObject objToUpperInvariant = (JCObject)retObjectToUpperInvariant;
-            return new Rune(objToUpperInvariant);
+            return new Rune(retObjectToUpperInvariant);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUpperInvariant != null ? retObjectToUpperInvariant.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUpperInvariant != null ? retObjectToUpperInvariant.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1354,10 +1348,9 @@ public class Rune extends system.ValueType  {
         java.lang.Object retObjectReplacementChar = null;
         try {
             retObjectReplacementChar = classType.Get("ReplacementChar");
-            JCObject val = (JCObject)retObjectReplacementChar;
-            return new Rune(val);
+            return new Rune(retObjectReplacementChar);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReplacementChar != null ? retObjectReplacementChar.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReplacementChar != null ? retObjectReplacementChar.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

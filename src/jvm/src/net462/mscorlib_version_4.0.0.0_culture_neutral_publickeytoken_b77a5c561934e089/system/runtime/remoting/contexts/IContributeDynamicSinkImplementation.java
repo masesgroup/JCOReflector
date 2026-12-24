@@ -158,10 +158,9 @@ public class IContributeDynamicSinkImplementation extends NetObject implements I
         java.lang.Object retObjectGetDynamicSink = null;
         try {
             retObjectGetDynamicSink = classInstance.Invoke("GetDynamicSink");
-            JCObject objGetDynamicSink = (JCObject)retObjectGetDynamicSink;
-            return new IDynamicMessageSinkImplementation(objGetDynamicSink);
+            return new IDynamicMessageSinkImplementation(retObjectGetDynamicSink);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDynamicSink != null ? retObjectGetDynamicSink.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDynamicSink != null ? retObjectGetDynamicSink.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

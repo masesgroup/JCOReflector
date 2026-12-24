@@ -189,10 +189,9 @@ public class NetTcpSecurity extends NetObject  {
         java.lang.Object retObjectMessage = null;
         try {
             retObjectMessage = classInstance.Get("Message");
-            JCObject val = (JCObject)retObjectMessage;
-            return new MessageSecurityOverTcp(val);
+            return new MessageSecurityOverTcp(retObjectMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessage != null ? retObjectMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessage != null ? retObjectMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -228,10 +227,9 @@ public class NetTcpSecurity extends NetObject  {
         java.lang.Object retObjectMode = null;
         try {
             retObjectMode = classInstance.Get("Mode");
-            JCObject val = (JCObject)retObjectMode;
-            return new SecurityMode(val);
+            return new SecurityMode(retObjectMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -278,10 +276,9 @@ public class NetTcpSecurity extends NetObject  {
         java.lang.Object retObjectTransport = null;
         try {
             retObjectTransport = classInstance.Get("Transport");
-            JCObject val = (JCObject)retObjectTransport;
-            return new TcpTransportSecurity(val);
+            return new TcpTransportSecurity(retObjectTransport);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransport != null ? retObjectTransport.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransport != null ? retObjectTransport.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

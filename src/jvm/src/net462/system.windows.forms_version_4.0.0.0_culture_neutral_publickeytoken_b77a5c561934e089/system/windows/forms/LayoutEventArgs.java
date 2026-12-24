@@ -213,10 +213,9 @@ public class LayoutEventArgs extends system.EventArgs  {
         java.lang.Object retObjectAffectedComponent = null;
         try {
             retObjectAffectedComponent = classInstance.Get("AffectedComponent");
-            JCObject val = (JCObject)retObjectAffectedComponent;
-            return new IComponentImplementation(val);
+            return new IComponentImplementation(retObjectAffectedComponent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAffectedComponent != null ? retObjectAffectedComponent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAffectedComponent != null ? retObjectAffectedComponent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -256,10 +255,9 @@ public class LayoutEventArgs extends system.EventArgs  {
         java.lang.Object retObjectAffectedControl = null;
         try {
             retObjectAffectedControl = classInstance.Get("AffectedControl");
-            JCObject val = (JCObject)retObjectAffectedControl;
-            return new Control(val);
+            return new Control(retObjectAffectedControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAffectedControl != null ? retObjectAffectedControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAffectedControl != null ? retObjectAffectedControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

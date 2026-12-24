@@ -320,10 +320,9 @@ public class ICollectionViewImplementation extends IEnumerableImplementation imp
         java.lang.Object retObjectDeferRefresh = null;
         try {
             retObjectDeferRefresh = classInstance.Invoke("DeferRefresh");
-            JCObject objDeferRefresh = (JCObject)retObjectDeferRefresh;
-            return new IDisposableImplementation(objDeferRefresh);
+            return new IDisposableImplementation(retObjectDeferRefresh);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeferRefresh != null ? retObjectDeferRefresh.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeferRefresh != null ? retObjectDeferRefresh.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -535,10 +534,9 @@ public class ICollectionViewImplementation extends IEnumerableImplementation imp
         java.lang.Object retObjectSourceCollection = null;
         try {
             retObjectSourceCollection = classInstance.Get("SourceCollection");
-            JCObject val = (JCObject)retObjectSourceCollection;
-            return new IEnumerableImplementation(val);
+            return new IEnumerableImplementation(retObjectSourceCollection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSourceCollection != null ? retObjectSourceCollection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSourceCollection != null ? retObjectSourceCollection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -557,10 +555,9 @@ public class ICollectionViewImplementation extends IEnumerableImplementation imp
         java.lang.Object retObjectGroupDescriptions = null;
         try {
             retObjectGroupDescriptions = classInstance.Get("GroupDescriptions");
-            JCObject val = (JCObject)retObjectGroupDescriptions;
-            return new ObservableCollection_1(val);
+            return new ObservableCollection_1(retObjectGroupDescriptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroupDescriptions != null ? retObjectGroupDescriptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupDescriptions != null ? retObjectGroupDescriptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -579,10 +576,9 @@ public class ICollectionViewImplementation extends IEnumerableImplementation imp
         java.lang.Object retObjectGroups = null;
         try {
             retObjectGroups = classInstance.Get("Groups");
-            JCObject val = (JCObject)retObjectGroups;
-            return new ReadOnlyObservableCollection_1(val);
+            return new ReadOnlyObservableCollection_1(retObjectGroups);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroups != null ? retObjectGroups.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroups != null ? retObjectGroups.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -601,10 +597,9 @@ public class ICollectionViewImplementation extends IEnumerableImplementation imp
         java.lang.Object retObjectSortDescriptions = null;
         try {
             retObjectSortDescriptions = classInstance.Get("SortDescriptions");
-            JCObject val = (JCObject)retObjectSortDescriptions;
-            return new SortDescriptionCollection(val);
+            return new SortDescriptionCollection(retObjectSortDescriptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSortDescriptions != null ? retObjectSortDescriptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSortDescriptions != null ? retObjectSortDescriptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -623,10 +618,9 @@ public class ICollectionViewImplementation extends IEnumerableImplementation imp
         java.lang.Object retObjectCulture = null;
         try {
             retObjectCulture = classInstance.Get("Culture");
-            JCObject val = (JCObject)retObjectCulture;
-            return new CultureInfo(val);
+            return new CultureInfo(retObjectCulture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCulture != null ? retObjectCulture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCulture != null ? retObjectCulture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -662,10 +656,9 @@ public class ICollectionViewImplementation extends IEnumerableImplementation imp
         java.lang.Object retObjectCurrentItem = null;
         try {
             retObjectCurrentItem = classInstance.Get("CurrentItem");
-            JCObject val = (JCObject)retObjectCurrentItem;
-            return new NetObject(val);
+            return new NetObject(retObjectCurrentItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentItem != null ? retObjectCurrentItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentItem != null ? retObjectCurrentItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

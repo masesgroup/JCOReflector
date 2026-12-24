@@ -219,10 +219,9 @@ public class Repeater extends system.web.ui.Control implements system.web.ui.INa
         java.lang.Object retObjectDataSource = null;
         try {
             retObjectDataSource = classInstance.Get("DataSource");
-            JCObject val = (JCObject)retObjectDataSource;
-            return new NetObject(val);
+            return new NetObject(retObjectDataSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataSource != null ? retObjectDataSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataSource != null ? retObjectDataSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -488,10 +487,9 @@ public class Repeater extends system.web.ui.Control implements system.web.ui.INa
         java.lang.Object retObjectAlternatingItemTemplate = null;
         try {
             retObjectAlternatingItemTemplate = classInstance.Get("AlternatingItemTemplate");
-            JCObject val = (JCObject)retObjectAlternatingItemTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectAlternatingItemTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlternatingItemTemplate != null ? retObjectAlternatingItemTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlternatingItemTemplate != null ? retObjectAlternatingItemTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -527,10 +525,9 @@ public class Repeater extends system.web.ui.Control implements system.web.ui.INa
         java.lang.Object retObjectFooterTemplate = null;
         try {
             retObjectFooterTemplate = classInstance.Get("FooterTemplate");
-            JCObject val = (JCObject)retObjectFooterTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectFooterTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFooterTemplate != null ? retObjectFooterTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFooterTemplate != null ? retObjectFooterTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -566,10 +563,9 @@ public class Repeater extends system.web.ui.Control implements system.web.ui.INa
         java.lang.Object retObjectHeaderTemplate = null;
         try {
             retObjectHeaderTemplate = classInstance.Get("HeaderTemplate");
-            JCObject val = (JCObject)retObjectHeaderTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectHeaderTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderTemplate != null ? retObjectHeaderTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderTemplate != null ? retObjectHeaderTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -605,10 +601,9 @@ public class Repeater extends system.web.ui.Control implements system.web.ui.INa
         java.lang.Object retObjectItemTemplate = null;
         try {
             retObjectItemTemplate = classInstance.Get("ItemTemplate");
-            JCObject val = (JCObject)retObjectItemTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectItemTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemTemplate != null ? retObjectItemTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemTemplate != null ? retObjectItemTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -644,10 +639,9 @@ public class Repeater extends system.web.ui.Control implements system.web.ui.INa
         java.lang.Object retObjectSeparatorTemplate = null;
         try {
             retObjectSeparatorTemplate = classInstance.Get("SeparatorTemplate");
-            JCObject val = (JCObject)retObjectSeparatorTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectSeparatorTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSeparatorTemplate != null ? retObjectSeparatorTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSeparatorTemplate != null ? retObjectSeparatorTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -695,10 +689,9 @@ public class Repeater extends system.web.ui.Control implements system.web.ui.INa
         java.lang.Object retObjectItems = null;
         try {
             retObjectItems = classInstance.Get("Items");
-            JCObject val = (JCObject)retObjectItems;
-            return new RepeaterItemCollection(val);
+            return new RepeaterItemCollection(retObjectItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

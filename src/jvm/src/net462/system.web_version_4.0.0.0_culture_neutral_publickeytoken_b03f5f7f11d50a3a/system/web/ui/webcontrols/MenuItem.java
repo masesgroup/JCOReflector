@@ -611,10 +611,9 @@ public class MenuItem extends NetObject  {
         java.lang.Object retObjectDataItem = null;
         try {
             retObjectDataItem = classInstance.Get("DataItem");
-            JCObject val = (JCObject)retObjectDataItem;
-            return new NetObject(val);
+            return new NetObject(retObjectDataItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataItem != null ? retObjectDataItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataItem != null ? retObjectDataItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1132,10 +1131,9 @@ public class MenuItem extends NetObject  {
         java.lang.Object retObjectParent = null;
         try {
             retObjectParent = classInstance.Get("Parent");
-            JCObject val = (JCObject)retObjectParent;
-            return new MenuItem(val);
+            return new MenuItem(retObjectParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1154,10 +1152,9 @@ public class MenuItem extends NetObject  {
         java.lang.Object retObjectChildItems = null;
         try {
             retObjectChildItems = classInstance.Get("ChildItems");
-            JCObject val = (JCObject)retObjectChildItems;
-            return new MenuItemCollection(val);
+            return new MenuItemCollection(retObjectChildItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChildItems != null ? retObjectChildItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChildItems != null ? retObjectChildItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

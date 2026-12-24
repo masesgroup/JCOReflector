@@ -172,10 +172,9 @@ public class ReliableMessagingVersion extends NetObject  {
         java.lang.Object retObjectDefault = null;
         try {
             retObjectDefault = classType.Get("Default");
-            JCObject val = (JCObject)retObjectDefault;
-            return new ReliableMessagingVersion(val);
+            return new ReliableMessagingVersion(retObjectDefault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -194,10 +193,9 @@ public class ReliableMessagingVersion extends NetObject  {
         java.lang.Object retObjectWSReliableMessaging11 = null;
         try {
             retObjectWSReliableMessaging11 = classType.Get("WSReliableMessaging11");
-            JCObject val = (JCObject)retObjectWSReliableMessaging11;
-            return new ReliableMessagingVersion(val);
+            return new ReliableMessagingVersion(retObjectWSReliableMessaging11);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWSReliableMessaging11 != null ? retObjectWSReliableMessaging11.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWSReliableMessaging11 != null ? retObjectWSReliableMessaging11.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +214,9 @@ public class ReliableMessagingVersion extends NetObject  {
         java.lang.Object retObjectWSReliableMessagingFebruary2005 = null;
         try {
             retObjectWSReliableMessagingFebruary2005 = classType.Get("WSReliableMessagingFebruary2005");
-            JCObject val = (JCObject)retObjectWSReliableMessagingFebruary2005;
-            return new ReliableMessagingVersion(val);
+            return new ReliableMessagingVersion(retObjectWSReliableMessagingFebruary2005);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWSReliableMessagingFebruary2005 != null ? retObjectWSReliableMessagingFebruary2005.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWSReliableMessagingFebruary2005 != null ? retObjectWSReliableMessagingFebruary2005.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

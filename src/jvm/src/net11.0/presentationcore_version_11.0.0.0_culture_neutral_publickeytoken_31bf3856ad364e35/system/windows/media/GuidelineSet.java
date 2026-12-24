@@ -227,10 +227,9 @@ public class GuidelineSet extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new GuidelineSet(objClone);
+            return new GuidelineSet(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -259,10 +258,9 @@ public class GuidelineSet extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectCloneCurrentValue = null;
         try {
             retObjectCloneCurrentValue = classInstance.Invoke("CloneCurrentValue");
-            JCObject objCloneCurrentValue = (JCObject)retObjectCloneCurrentValue;
-            return new GuidelineSet(objCloneCurrentValue);
+            return new GuidelineSet(retObjectCloneCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -293,10 +291,9 @@ public class GuidelineSet extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectGuidelinesX = null;
         try {
             retObjectGuidelinesX = classInstance.Get("GuidelinesX");
-            JCObject val = (JCObject)retObjectGuidelinesX;
-            return new DoubleCollection(val);
+            return new DoubleCollection(retObjectGuidelinesX);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGuidelinesX != null ? retObjectGuidelinesX.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGuidelinesX != null ? retObjectGuidelinesX.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -349,10 +346,9 @@ public class GuidelineSet extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectGuidelinesY = null;
         try {
             retObjectGuidelinesY = classInstance.Get("GuidelinesY");
-            JCObject val = (JCObject)retObjectGuidelinesY;
-            return new DoubleCollection(val);
+            return new DoubleCollection(retObjectGuidelinesY);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGuidelinesY != null ? retObjectGuidelinesY.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGuidelinesY != null ? retObjectGuidelinesY.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

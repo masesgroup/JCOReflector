@@ -196,10 +196,9 @@ public class DbFunctionAggregate extends system.data.common.commandtrees.DbAggre
         java.lang.Object retObjectFunction = null;
         try {
             retObjectFunction = classInstance.Get("Function");
-            JCObject val = (JCObject)retObjectFunction;
-            return new EdmFunction(val);
+            return new EdmFunction(retObjectFunction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFunction != null ? retObjectFunction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFunction != null ? retObjectFunction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

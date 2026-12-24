@@ -247,10 +247,9 @@ public class OracleDataAdapter extends system.data.common.DbDataAdapter  {
         java.lang.Object retObjectDeleteCommand = null;
         try {
             retObjectDeleteCommand = classInstance.Get("DeleteCommand");
-            JCObject val = (JCObject)retObjectDeleteCommand;
-            return new OracleCommand(val);
+            return new OracleCommand(retObjectDeleteCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeleteCommand != null ? retObjectDeleteCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeleteCommand != null ? retObjectDeleteCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +285,9 @@ public class OracleDataAdapter extends system.data.common.DbDataAdapter  {
         java.lang.Object retObjectInsertCommand = null;
         try {
             retObjectInsertCommand = classInstance.Get("InsertCommand");
-            JCObject val = (JCObject)retObjectInsertCommand;
-            return new OracleCommand(val);
+            return new OracleCommand(retObjectInsertCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInsertCommand != null ? retObjectInsertCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInsertCommand != null ? retObjectInsertCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -325,10 +323,9 @@ public class OracleDataAdapter extends system.data.common.DbDataAdapter  {
         java.lang.Object retObjectSelectCommand = null;
         try {
             retObjectSelectCommand = classInstance.Get("SelectCommand");
-            JCObject val = (JCObject)retObjectSelectCommand;
-            return new OracleCommand(val);
+            return new OracleCommand(retObjectSelectCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectCommand != null ? retObjectSelectCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectCommand != null ? retObjectSelectCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -364,10 +361,9 @@ public class OracleDataAdapter extends system.data.common.DbDataAdapter  {
         java.lang.Object retObjectUpdateCommand = null;
         try {
             retObjectUpdateCommand = classInstance.Get("UpdateCommand");
-            JCObject val = (JCObject)retObjectUpdateCommand;
-            return new OracleCommand(val);
+            return new OracleCommand(retObjectUpdateCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUpdateCommand != null ? retObjectUpdateCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUpdateCommand != null ? retObjectUpdateCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

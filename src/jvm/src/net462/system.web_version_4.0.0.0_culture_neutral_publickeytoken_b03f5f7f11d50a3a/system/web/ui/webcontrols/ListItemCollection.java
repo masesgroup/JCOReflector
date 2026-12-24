@@ -260,10 +260,9 @@ public class ListItemCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectFindByText = null;
         try {
             retObjectFindByText = classInstance.Invoke("FindByText", text);
-            JCObject objFindByText = (JCObject)retObjectFindByText;
-            return new ListItem(objFindByText);
+            return new ListItem(retObjectFindByText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindByText != null ? retObjectFindByText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindByText != null ? retObjectFindByText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -285,10 +284,9 @@ public class ListItemCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectFindByValue = null;
         try {
             retObjectFindByValue = classInstance.Invoke("FindByValue", value);
-            JCObject objFindByValue = (JCObject)retObjectFindByValue;
-            return new ListItem(objFindByValue);
+            return new ListItem(retObjectFindByValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindByValue != null ? retObjectFindByValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindByValue != null ? retObjectFindByValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -760,10 +758,9 @@ public class ListItemCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectSyncRoot = null;
         try {
             retObjectSyncRoot = classInstance.Get("SyncRoot");
-            JCObject val = (JCObject)retObjectSyncRoot;
-            return new NetObject(val);
+            return new NetObject(retObjectSyncRoot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

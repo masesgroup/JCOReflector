@@ -187,10 +187,9 @@ public class CommonObjectSecurity extends system.security.accesscontrol.ObjectSe
         java.lang.Object retObjectGetAccessRules = null;
         try {
             retObjectGetAccessRules = classInstance.Invoke("GetAccessRules", includeExplicit, includeInherited, targetType == null ? null : targetType.getJCOInstance());
-            JCObject objGetAccessRules = (JCObject)retObjectGetAccessRules;
-            return new AuthorizationRuleCollection(objGetAccessRules);
+            return new AuthorizationRuleCollection(retObjectGetAccessRules);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAccessRules != null ? retObjectGetAccessRules.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAccessRules != null ? retObjectGetAccessRules.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -227,10 +226,9 @@ public class CommonObjectSecurity extends system.security.accesscontrol.ObjectSe
         java.lang.Object retObjectGetAuditRules = null;
         try {
             retObjectGetAuditRules = classInstance.Invoke("GetAuditRules", includeExplicit, includeInherited, targetType == null ? null : targetType.getJCOInstance());
-            JCObject objGetAuditRules = (JCObject)retObjectGetAuditRules;
-            return new AuthorizationRuleCollection(objGetAuditRules);
+            return new AuthorizationRuleCollection(retObjectGetAuditRules);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAuditRules != null ? retObjectGetAuditRules.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAuditRules != null ? retObjectGetAuditRules.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

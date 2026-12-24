@@ -163,10 +163,9 @@ public class IMetadataExchangeImplementation extends NetObject implements IMetad
         java.lang.Object retObjectBeginGet = null;
         try {
             retObjectBeginGet = classInstance.Invoke("BeginGet", request == null ? null : request.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginGet = (JCObject)retObjectBeginGet;
-            return new IAsyncResultImplementation(objBeginGet);
+            return new IAsyncResultImplementation(retObjectBeginGet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginGet != null ? retObjectBeginGet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginGet != null ? retObjectBeginGet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -186,10 +185,9 @@ public class IMetadataExchangeImplementation extends NetObject implements IMetad
         java.lang.Object retObjectEndGet = null;
         try {
             retObjectEndGet = classInstance.Invoke("EndGet", result == null ? null : result.getJCOInstance());
-            JCObject objEndGet = (JCObject)retObjectEndGet;
-            return new Message(objEndGet);
+            return new Message(retObjectEndGet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndGet != null ? retObjectEndGet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndGet != null ? retObjectEndGet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -209,10 +207,9 @@ public class IMetadataExchangeImplementation extends NetObject implements IMetad
         java.lang.Object retObjectGet = null;
         try {
             retObjectGet = classInstance.Invoke("Get", request == null ? null : request.getJCOInstance());
-            JCObject objGet = (JCObject)retObjectGet;
-            return new Message(objGet);
+            return new Message(retObjectGet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

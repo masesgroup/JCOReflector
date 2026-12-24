@@ -214,10 +214,9 @@ public class TransactionMessageProperty extends NetObject  {
         java.lang.Object retObjectTransaction = null;
         try {
             retObjectTransaction = classInstance.Get("Transaction");
-            JCObject val = (JCObject)retObjectTransaction;
-            return new Transaction(val);
+            return new Transaction(retObjectTransaction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransaction != null ? retObjectTransaction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransaction != null ? retObjectTransaction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -174,10 +174,9 @@ public class ModelValidator extends NetObject  {
         java.lang.Object retObjectValidate = null;
         try {
             retObjectValidate = classInstance.Invoke("Validate", container == null ? null : container.getJCOInstance());
-            JCObject objValidate = (JCObject)retObjectValidate;
-            return new IEnumerable_1Implementation(objValidate);
+            return new IEnumerable_1Implementation(retObjectValidate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidate != null ? retObjectValidate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidate != null ? retObjectValidate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -199,10 +198,9 @@ public class ModelValidator extends NetObject  {
         java.lang.Object retObjectGetModelValidator = null;
         try {
             retObjectGetModelValidator = classType.Invoke("GetModelValidator", metadata == null ? null : metadata.getJCOInstance(), context == null ? null : context.getJCOInstance());
-            JCObject objGetModelValidator = (JCObject)retObjectGetModelValidator;
-            return new ModelValidator(objGetModelValidator);
+            return new ModelValidator(retObjectGetModelValidator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetModelValidator != null ? retObjectGetModelValidator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetModelValidator != null ? retObjectGetModelValidator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

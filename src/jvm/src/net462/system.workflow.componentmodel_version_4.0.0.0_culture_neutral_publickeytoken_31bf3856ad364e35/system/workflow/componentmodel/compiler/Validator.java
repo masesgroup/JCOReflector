@@ -189,10 +189,9 @@ public class Validator extends NetObject  {
         java.lang.Object retObjectValidateActivityChange = null;
         try {
             retObjectValidateActivityChange = classInstance.Invoke("ValidateActivityChange", activity == null ? null : activity.getJCOInstance(), action == null ? null : action.getJCOInstance());
-            JCObject objValidateActivityChange = (JCObject)retObjectValidateActivityChange;
-            return new ValidationError(objValidateActivityChange);
+            return new ValidationError(retObjectValidateActivityChange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidateActivityChange != null ? retObjectValidateActivityChange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidateActivityChange != null ? retObjectValidateActivityChange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -214,10 +213,9 @@ public class Validator extends NetObject  {
         java.lang.Object retObjectValidate = null;
         try {
             retObjectValidate = classInstance.Invoke("Validate", manager == null ? null : manager.getJCOInstance(), obj == null ? null : obj.getJCOInstance());
-            JCObject objValidate = (JCObject)retObjectValidate;
-            return new ValidationErrorCollection(objValidate);
+            return new ValidationErrorCollection(retObjectValidate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidate != null ? retObjectValidate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidate != null ? retObjectValidate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -250,10 +248,9 @@ public class Validator extends NetObject  {
         java.lang.Object retObjectValidateProperties = null;
         try {
             retObjectValidateProperties = classInstance.Invoke("ValidateProperties", manager == null ? null : manager.getJCOInstance(), obj == null ? null : obj.getJCOInstance());
-            JCObject objValidateProperties = (JCObject)retObjectValidateProperties;
-            return new ValidationErrorCollection(objValidateProperties);
+            return new ValidationErrorCollection(retObjectValidateProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidateProperties != null ? retObjectValidateProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidateProperties != null ? retObjectValidateProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

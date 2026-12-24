@@ -284,10 +284,9 @@ public class GenerateManifestBase extends microsoft.build.utilities.Task  {
         java.lang.Object retObjectEntryPoint = null;
         try {
             retObjectEntryPoint = classInstance.Get("EntryPoint");
-            JCObject val = (JCObject)retObjectEntryPoint;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectEntryPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEntryPoint != null ? retObjectEntryPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEntryPoint != null ? retObjectEntryPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +322,9 @@ public class GenerateManifestBase extends microsoft.build.utilities.Task  {
         java.lang.Object retObjectInputManifest = null;
         try {
             retObjectInputManifest = classInstance.Get("InputManifest");
-            JCObject val = (JCObject)retObjectInputManifest;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectInputManifest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInputManifest != null ? retObjectInputManifest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInputManifest != null ? retObjectInputManifest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -362,10 +360,9 @@ public class GenerateManifestBase extends microsoft.build.utilities.Task  {
         java.lang.Object retObjectOutputManifest = null;
         try {
             retObjectOutputManifest = classInstance.Get("OutputManifest");
-            JCObject val = (JCObject)retObjectOutputManifest;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectOutputManifest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutputManifest != null ? retObjectOutputManifest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutputManifest != null ? retObjectOutputManifest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

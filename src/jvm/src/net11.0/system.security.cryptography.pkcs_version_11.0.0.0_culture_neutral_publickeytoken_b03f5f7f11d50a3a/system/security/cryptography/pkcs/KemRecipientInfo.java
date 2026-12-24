@@ -225,10 +225,9 @@ public class KemRecipientInfo extends system.security.cryptography.pkcs.Recipien
         java.lang.Object retObjectUserKeyingMaterial = null;
         try {
             retObjectUserKeyingMaterial = classInstance.Get("UserKeyingMaterial");
-            JCObject val = (JCObject)retObjectUserKeyingMaterial;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectUserKeyingMaterial);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUserKeyingMaterial != null ? retObjectUserKeyingMaterial.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUserKeyingMaterial != null ? retObjectUserKeyingMaterial.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -247,10 +246,9 @@ public class KemRecipientInfo extends system.security.cryptography.pkcs.Recipien
         java.lang.Object retObjectKeyEncapsulationCiphertext = null;
         try {
             retObjectKeyEncapsulationCiphertext = classInstance.Get("KeyEncapsulationCiphertext");
-            JCObject val = (JCObject)retObjectKeyEncapsulationCiphertext;
-            return new ReadOnlyMemory_1(val);
+            return new ReadOnlyMemory_1(retObjectKeyEncapsulationCiphertext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyEncapsulationCiphertext != null ? retObjectKeyEncapsulationCiphertext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyEncapsulationCiphertext != null ? retObjectKeyEncapsulationCiphertext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +267,9 @@ public class KemRecipientInfo extends system.security.cryptography.pkcs.Recipien
         java.lang.Object retObjectKeyDerivationAlgorithm = null;
         try {
             retObjectKeyDerivationAlgorithm = classInstance.Get("KeyDerivationAlgorithm");
-            JCObject val = (JCObject)retObjectKeyDerivationAlgorithm;
-            return new AlgorithmIdentifier(val);
+            return new AlgorithmIdentifier(retObjectKeyDerivationAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyDerivationAlgorithm != null ? retObjectKeyDerivationAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyDerivationAlgorithm != null ? retObjectKeyDerivationAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -291,10 +288,9 @@ public class KemRecipientInfo extends system.security.cryptography.pkcs.Recipien
         java.lang.Object retObjectKeyEncapsulationAlgorithm = null;
         try {
             retObjectKeyEncapsulationAlgorithm = classInstance.Get("KeyEncapsulationAlgorithm");
-            JCObject val = (JCObject)retObjectKeyEncapsulationAlgorithm;
-            return new AlgorithmIdentifier(val);
+            return new AlgorithmIdentifier(retObjectKeyEncapsulationAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyEncapsulationAlgorithm != null ? retObjectKeyEncapsulationAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyEncapsulationAlgorithm != null ? retObjectKeyEncapsulationAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

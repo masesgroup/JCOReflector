@@ -182,10 +182,9 @@ public class ImmutableQueue extends NetObject  {
         java.lang.Object retObjectDequeue = null;
         try {
             retObjectDequeue = classType.Invoke("Dequeue", queue == null ? null : queue.getJCOInstance(), value.getJCRefOut());
-            JCObject objDequeue = (JCObject)retObjectDequeue;
-            return new IImmutableQueue_1Implementation(objDequeue);
+            return new IImmutableQueue_1Implementation(retObjectDequeue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDequeue != null ? retObjectDequeue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDequeue != null ? retObjectDequeue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -205,10 +204,9 @@ public class ImmutableQueue extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create");
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ImmutableQueue_1(objCreate);
+            return new ImmutableQueue_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -229,10 +227,9 @@ public class ImmutableQueue extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ImmutableQueue_1(objCreate);
+            return new ImmutableQueue_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -261,10 +258,9 @@ public class ImmutableQueue extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", items == null ? null : toObjectFromArray(items));
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ImmutableQueue_1(objCreate);
+            return new ImmutableQueue_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -293,10 +289,9 @@ public class ImmutableQueue extends NetObject  {
         java.lang.Object retObjectCreateRange = null;
         try {
             retObjectCreateRange = classType.Invoke("CreateRange", items == null ? null : items.getJCOInstance());
-            JCObject objCreateRange = (JCObject)retObjectCreateRange;
-            return new ImmutableQueue_1(objCreateRange);
+            return new ImmutableQueue_1(retObjectCreateRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -358,10 +358,9 @@ public class ActiveDirectoryAuditRule extends system.security.accesscontrol.Obje
         java.lang.Object retObjectActiveDirectoryRights = null;
         try {
             retObjectActiveDirectoryRights = classInstance.Get("ActiveDirectoryRights");
-            JCObject val = (JCObject)retObjectActiveDirectoryRights;
-            return new ActiveDirectoryRights(val);
+            return new ActiveDirectoryRights(retObjectActiveDirectoryRights);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActiveDirectoryRights != null ? retObjectActiveDirectoryRights.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActiveDirectoryRights != null ? retObjectActiveDirectoryRights.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -381,10 +380,9 @@ public class ActiveDirectoryAuditRule extends system.security.accesscontrol.Obje
         java.lang.Object retObjectInheritanceType = null;
         try {
             retObjectInheritanceType = classInstance.Get("InheritanceType");
-            JCObject val = (JCObject)retObjectInheritanceType;
-            return new ActiveDirectorySecurityInheritance(val);
+            return new ActiveDirectorySecurityInheritance(retObjectInheritanceType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInheritanceType != null ? retObjectInheritanceType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInheritanceType != null ? retObjectInheritanceType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

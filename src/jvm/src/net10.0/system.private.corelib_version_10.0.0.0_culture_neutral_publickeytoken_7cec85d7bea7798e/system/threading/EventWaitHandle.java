@@ -504,10 +504,9 @@ public class EventWaitHandle extends system.threading.WaitHandle  {
         java.lang.Object retObjectOpenExisting = null;
         try {
             retObjectOpenExisting = classType.Invoke("OpenExisting", name, options == null ? null : options.getJCOInstance());
-            JCObject objOpenExisting = (JCObject)retObjectOpenExisting;
-            return new EventWaitHandle(objOpenExisting);
+            return new EventWaitHandle(retObjectOpenExisting);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenExisting != null ? retObjectOpenExisting.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenExisting != null ? retObjectOpenExisting.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -543,10 +542,9 @@ public class EventWaitHandle extends system.threading.WaitHandle  {
         java.lang.Object retObjectOpenExisting = null;
         try {
             retObjectOpenExisting = classType.Invoke("OpenExisting", name);
-            JCObject objOpenExisting = (JCObject)retObjectOpenExisting;
-            return new EventWaitHandle(objOpenExisting);
+            return new EventWaitHandle(retObjectOpenExisting);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenExisting != null ? retObjectOpenExisting.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenExisting != null ? retObjectOpenExisting.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -435,10 +435,9 @@ public class DebugInfoExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectDocument = null;
         try {
             retObjectDocument = classInstance.Get("Document");
-            JCObject val = (JCObject)retObjectDocument;
-            return new SymbolDocumentInfo(val);
+            return new SymbolDocumentInfo(retObjectDocument);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocument != null ? retObjectDocument.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocument != null ? retObjectDocument.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -232,10 +232,9 @@ public class TaskLoggingHelperExtension extends microsoft.build.utilities.TaskLo
         java.lang.Object retObjectTaskSharedResources = null;
         try {
             retObjectTaskSharedResources = classInstance.Get("TaskSharedResources");
-            JCObject val = (JCObject)retObjectTaskSharedResources;
-            return new ResourceManager(val);
+            return new ResourceManager(retObjectTaskSharedResources);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTaskSharedResources != null ? retObjectTaskSharedResources.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTaskSharedResources != null ? retObjectTaskSharedResources.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

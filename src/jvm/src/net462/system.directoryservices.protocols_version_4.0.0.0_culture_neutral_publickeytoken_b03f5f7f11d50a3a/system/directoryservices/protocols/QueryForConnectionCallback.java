@@ -217,10 +217,9 @@ public class QueryForConnectionCallback extends JCDelegate implements IJCEventEm
         java.lang.Object retObjectDynamicInvoke = null;
         try {
             retObjectDynamicInvoke = classInstance.Invoke("DynamicInvoke", primaryConnection == null ? null : primaryConnection.getJCOInstance(), referralFromConnection == null ? null : referralFromConnection.getJCOInstance(), newDistinguishedName, identifier == null ? null : identifier.getJCOInstance(), credential == null ? null : credential.getJCOInstance(), currentUserToken);
-            JCObject objDynamicInvoke = (JCObject)retObjectDynamicInvoke;
-            return new LdapConnection(objDynamicInvoke);
+            return new LdapConnection(retObjectDynamicInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDynamicInvoke != null ? retObjectDynamicInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDynamicInvoke != null ? retObjectDynamicInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

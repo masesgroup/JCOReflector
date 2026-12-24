@@ -205,10 +205,9 @@ public class ClientCredentials extends system.servicemodel.security.SecurityCred
         java.lang.Object retObjectCreateSecurityTokenManager = null;
         try {
             retObjectCreateSecurityTokenManager = classInstance.Invoke("CreateSecurityTokenManager");
-            JCObject objCreateSecurityTokenManager = (JCObject)retObjectCreateSecurityTokenManager;
-            return new SecurityTokenManager(objCreateSecurityTokenManager);
+            return new SecurityTokenManager(retObjectCreateSecurityTokenManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSecurityTokenManager != null ? retObjectCreateSecurityTokenManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSecurityTokenManager != null ? retObjectCreateSecurityTokenManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -236,10 +235,9 @@ public class ClientCredentials extends system.servicemodel.security.SecurityCred
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new ClientCredentials(objClone);
+            return new ClientCredentials(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -448,10 +446,9 @@ public class ClientCredentials extends system.servicemodel.security.SecurityCred
         java.lang.Object retObjectSecurityTokenHandlerCollectionManager = null;
         try {
             retObjectSecurityTokenHandlerCollectionManager = classInstance.Get("SecurityTokenHandlerCollectionManager");
-            JCObject val = (JCObject)retObjectSecurityTokenHandlerCollectionManager;
-            return new SecurityTokenHandlerCollectionManager(val);
+            return new SecurityTokenHandlerCollectionManager(retObjectSecurityTokenHandlerCollectionManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityTokenHandlerCollectionManager != null ? retObjectSecurityTokenHandlerCollectionManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityTokenHandlerCollectionManager != null ? retObjectSecurityTokenHandlerCollectionManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -508,10 +505,9 @@ public class ClientCredentials extends system.servicemodel.security.SecurityCred
         java.lang.Object retObjectHttpDigest = null;
         try {
             retObjectHttpDigest = classInstance.Get("HttpDigest");
-            JCObject val = (JCObject)retObjectHttpDigest;
-            return new HttpDigestClientCredential(val);
+            return new HttpDigestClientCredential(retObjectHttpDigest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHttpDigest != null ? retObjectHttpDigest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHttpDigest != null ? retObjectHttpDigest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -530,10 +526,9 @@ public class ClientCredentials extends system.servicemodel.security.SecurityCred
         java.lang.Object retObjectIssuedToken = null;
         try {
             retObjectIssuedToken = classInstance.Get("IssuedToken");
-            JCObject val = (JCObject)retObjectIssuedToken;
-            return new IssuedTokenClientCredential(val);
+            return new IssuedTokenClientCredential(retObjectIssuedToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIssuedToken != null ? retObjectIssuedToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIssuedToken != null ? retObjectIssuedToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -552,10 +547,9 @@ public class ClientCredentials extends system.servicemodel.security.SecurityCred
         java.lang.Object retObjectPeer = null;
         try {
             retObjectPeer = classInstance.Get("Peer");
-            JCObject val = (JCObject)retObjectPeer;
-            return new PeerCredential(val);
+            return new PeerCredential(retObjectPeer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPeer != null ? retObjectPeer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPeer != null ? retObjectPeer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -574,10 +568,9 @@ public class ClientCredentials extends system.servicemodel.security.SecurityCred
         java.lang.Object retObjectUserName = null;
         try {
             retObjectUserName = classInstance.Get("UserName");
-            JCObject val = (JCObject)retObjectUserName;
-            return new UserNamePasswordClientCredential(val);
+            return new UserNamePasswordClientCredential(retObjectUserName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUserName != null ? retObjectUserName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUserName != null ? retObjectUserName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -596,10 +589,9 @@ public class ClientCredentials extends system.servicemodel.security.SecurityCred
         java.lang.Object retObjectWindows = null;
         try {
             retObjectWindows = classInstance.Get("Windows");
-            JCObject val = (JCObject)retObjectWindows;
-            return new WindowsClientCredential(val);
+            return new WindowsClientCredential(retObjectWindows);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWindows != null ? retObjectWindows.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWindows != null ? retObjectWindows.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -618,10 +610,9 @@ public class ClientCredentials extends system.servicemodel.security.SecurityCred
         java.lang.Object retObjectClientCertificate = null;
         try {
             retObjectClientCertificate = classInstance.Get("ClientCertificate");
-            JCObject val = (JCObject)retObjectClientCertificate;
-            return new X509CertificateInitiatorClientCredential(val);
+            return new X509CertificateInitiatorClientCredential(retObjectClientCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientCertificate != null ? retObjectClientCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientCertificate != null ? retObjectClientCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -642,10 +633,9 @@ public class ClientCredentials extends system.servicemodel.security.SecurityCred
         java.lang.Object retObjectServiceCertificate = null;
         try {
             retObjectServiceCertificate = classInstance.Get("ServiceCertificate");
-            JCObject val = (JCObject)retObjectServiceCertificate;
-            return new X509CertificateRecipientClientCredential(val);
+            return new X509CertificateRecipientClientCredential(retObjectServiceCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServiceCertificate != null ? retObjectServiceCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServiceCertificate != null ? retObjectServiceCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

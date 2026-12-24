@@ -188,10 +188,9 @@ public class JSAuthor extends NetObject  {
         java.lang.Object retObjectGetColorizer = null;
         try {
             retObjectGetColorizer = classInstance.Invoke("GetColorizer");
-            JCObject objGetColorizer = (JCObject)retObjectGetColorizer;
-            return new IColorizeTextImplementation(objGetColorizer);
+            return new IColorizeTextImplementation(retObjectGetColorizer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetColorizer != null ? retObjectGetColorizer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetColorizer != null ? retObjectGetColorizer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -218,10 +217,9 @@ public class JSAuthor extends NetObject  {
         java.lang.Object retObjectGetCodeSense = null;
         try {
             retObjectGetCodeSense = classInstance.Invoke("GetCodeSense");
-            JCObject objGetCodeSense = (JCObject)retObjectGetCodeSense;
-            return new IParseTextImplementation(objGetCodeSense);
+            return new IParseTextImplementation(retObjectGetCodeSense);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCodeSense != null ? retObjectGetCodeSense.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCodeSense != null ? retObjectGetCodeSense.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

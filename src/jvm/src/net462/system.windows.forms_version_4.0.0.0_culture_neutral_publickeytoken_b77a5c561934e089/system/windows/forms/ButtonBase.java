@@ -192,10 +192,9 @@ public class ButtonBase extends system.windows.forms.Control  {
         java.lang.Object retObjectGetPreferredSize = null;
         try {
             retObjectGetPreferredSize = classInstance.Invoke("GetPreferredSize", proposedSize == null ? null : proposedSize.getJCOInstance());
-            JCObject objGetPreferredSize = (JCObject)retObjectGetPreferredSize;
-            return new Size(objGetPreferredSize);
+            return new Size(retObjectGetPreferredSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPreferredSize != null ? retObjectGetPreferredSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPreferredSize != null ? retObjectGetPreferredSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -520,10 +519,9 @@ public class ButtonBase extends system.windows.forms.Control  {
         java.lang.Object retObjectImageAlign = null;
         try {
             retObjectImageAlign = classInstance.Get("ImageAlign");
-            JCObject val = (JCObject)retObjectImageAlign;
-            return new ContentAlignment(val);
+            return new ContentAlignment(retObjectImageAlign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageAlign != null ? retObjectImageAlign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImageAlign != null ? retObjectImageAlign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -577,10 +575,9 @@ public class ButtonBase extends system.windows.forms.Control  {
         java.lang.Object retObjectTextAlign = null;
         try {
             retObjectTextAlign = classInstance.Get("TextAlign");
-            JCObject val = (JCObject)retObjectTextAlign;
-            return new ContentAlignment(val);
+            return new ContentAlignment(retObjectTextAlign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextAlign != null ? retObjectTextAlign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextAlign != null ? retObjectTextAlign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -647,10 +644,9 @@ public class ButtonBase extends system.windows.forms.Control  {
         java.lang.Object retObjectImage = null;
         try {
             retObjectImage = classInstance.Get("Image");
-            JCObject val = (JCObject)retObjectImage;
-            return new Image(val);
+            return new Image(retObjectImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImage != null ? retObjectImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImage != null ? retObjectImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -755,10 +751,9 @@ public class ButtonBase extends system.windows.forms.Control  {
         java.lang.Object retObjectFlatAppearance = null;
         try {
             retObjectFlatAppearance = classInstance.Get("FlatAppearance");
-            JCObject val = (JCObject)retObjectFlatAppearance;
-            return new FlatButtonAppearance(val);
+            return new FlatButtonAppearance(retObjectFlatAppearance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlatAppearance != null ? retObjectFlatAppearance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlatAppearance != null ? retObjectFlatAppearance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -777,10 +772,9 @@ public class ButtonBase extends system.windows.forms.Control  {
         java.lang.Object retObjectFlatStyle = null;
         try {
             retObjectFlatStyle = classInstance.Get("FlatStyle");
-            JCObject val = (JCObject)retObjectFlatStyle;
-            return new FlatStyle(val);
+            return new FlatStyle(retObjectFlatStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlatStyle != null ? retObjectFlatStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlatStyle != null ? retObjectFlatStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -841,10 +835,9 @@ public class ButtonBase extends system.windows.forms.Control  {
         java.lang.Object retObjectImageList = null;
         try {
             retObjectImageList = classInstance.Get("ImageList");
-            JCObject val = (JCObject)retObjectImageList;
-            return new ImageList(val);
+            return new ImageList(retObjectImageList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageList != null ? retObjectImageList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImageList != null ? retObjectImageList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -894,10 +887,9 @@ public class ButtonBase extends system.windows.forms.Control  {
         java.lang.Object retObjectImeMode = null;
         try {
             retObjectImeMode = classInstance.Get("ImeMode");
-            JCObject val = (JCObject)retObjectImeMode;
-            return new ImeMode(val);
+            return new ImeMode(retObjectImeMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImeMode != null ? retObjectImeMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImeMode != null ? retObjectImeMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -950,10 +942,9 @@ public class ButtonBase extends system.windows.forms.Control  {
         java.lang.Object retObjectTextImageRelation = null;
         try {
             retObjectTextImageRelation = classInstance.Get("TextImageRelation");
-            JCObject val = (JCObject)retObjectTextImageRelation;
-            return new TextImageRelation(val);
+            return new TextImageRelation(retObjectTextImageRelation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextImageRelation != null ? retObjectTextImageRelation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextImageRelation != null ? retObjectTextImageRelation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -193,10 +193,9 @@ public class ComponentRenameEventArgs extends system.EventArgs  {
         java.lang.Object retObjectComponent = null;
         try {
             retObjectComponent = classInstance.Get("Component");
-            JCObject val = (JCObject)retObjectComponent;
-            return new NetObject(val);
+            return new NetObject(retObjectComponent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComponent != null ? retObjectComponent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComponent != null ? retObjectComponent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

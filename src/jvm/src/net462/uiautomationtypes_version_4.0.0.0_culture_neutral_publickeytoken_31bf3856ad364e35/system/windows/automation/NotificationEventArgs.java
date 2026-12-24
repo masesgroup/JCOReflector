@@ -272,10 +272,9 @@ public class NotificationEventArgs extends system.windows.automation.AutomationE
         java.lang.Object retObjectNotificationKind = null;
         try {
             retObjectNotificationKind = classInstance.Get("NotificationKind");
-            JCObject val = (JCObject)retObjectNotificationKind;
-            return new AutomationNotificationKind(val);
+            return new AutomationNotificationKind(retObjectNotificationKind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNotificationKind != null ? retObjectNotificationKind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNotificationKind != null ? retObjectNotificationKind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -311,10 +310,9 @@ public class NotificationEventArgs extends system.windows.automation.AutomationE
         java.lang.Object retObjectNotificationProcessing = null;
         try {
             retObjectNotificationProcessing = classInstance.Get("NotificationProcessing");
-            JCObject val = (JCObject)retObjectNotificationProcessing;
-            return new AutomationNotificationProcessing(val);
+            return new AutomationNotificationProcessing(retObjectNotificationProcessing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNotificationProcessing != null ? retObjectNotificationProcessing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNotificationProcessing != null ? retObjectNotificationProcessing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

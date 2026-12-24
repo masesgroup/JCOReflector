@@ -453,10 +453,9 @@ public class TextComposition extends system.windows.threading.DispatcherObject  
         java.lang.Object retObjectAutoComplete = null;
         try {
             retObjectAutoComplete = classInstance.Get("AutoComplete");
-            JCObject val = (JCObject)retObjectAutoComplete;
-            return new TextCompositionAutoComplete(val);
+            return new TextCompositionAutoComplete(retObjectAutoComplete);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoComplete != null ? retObjectAutoComplete.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoComplete != null ? retObjectAutoComplete.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -207,10 +207,9 @@ public class ContentLocatorGroup extends system.windows.annotations.ContentLocat
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -229,10 +228,9 @@ public class ContentLocatorGroup extends system.windows.annotations.ContentLocat
         java.lang.Object retObjectGetSchema = null;
         try {
             retObjectGetSchema = classInstance.Invoke("GetSchema");
-            JCObject objGetSchema = (JCObject)retObjectGetSchema;
-            return new XmlSchema(objGetSchema);
+            return new XmlSchema(retObjectGetSchema);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSchema != null ? retObjectGetSchema.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSchema != null ? retObjectGetSchema.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -313,10 +311,9 @@ public class ContentLocatorGroup extends system.windows.annotations.ContentLocat
         java.lang.Object retObjectLocators = null;
         try {
             retObjectLocators = classInstance.Get("Locators");
-            JCObject val = (JCObject)retObjectLocators;
-            return new Collection_1(val);
+            return new Collection_1(retObjectLocators);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocators != null ? retObjectLocators.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocators != null ? retObjectLocators.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

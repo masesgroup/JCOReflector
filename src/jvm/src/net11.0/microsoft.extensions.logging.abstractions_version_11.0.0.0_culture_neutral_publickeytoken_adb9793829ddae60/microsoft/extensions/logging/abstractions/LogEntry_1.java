@@ -201,10 +201,9 @@ public class LogEntry_1<TState extends IJCOBridgeReflected> extends system.Value
         java.lang.Object retObjectEventId = null;
         try {
             retObjectEventId = classInstance.Get("EventId");
-            JCObject val = (JCObject)retObjectEventId;
-            return new EventId(val);
+            return new EventId(retObjectEventId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEventId != null ? retObjectEventId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEventId != null ? retObjectEventId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -223,10 +222,9 @@ public class LogEntry_1<TState extends IJCOBridgeReflected> extends system.Value
         java.lang.Object retObjectLogLevel = null;
         try {
             retObjectLogLevel = classInstance.Get("LogLevel");
-            JCObject val = (JCObject)retObjectLogLevel;
-            return new LogLevel(val);
+            return new LogLevel(retObjectLogLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLogLevel != null ? retObjectLogLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLogLevel != null ? retObjectLogLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +243,9 @@ public class LogEntry_1<TState extends IJCOBridgeReflected> extends system.Value
         java.lang.Object retObjectException = null;
         try {
             retObjectException = classInstance.Get("Exception");
-            JCObject val = (JCObject)retObjectException;
-            return new NetException(val);
+            return new NetException(retObjectException);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectException != null ? retObjectException.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectException != null ? retObjectException.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

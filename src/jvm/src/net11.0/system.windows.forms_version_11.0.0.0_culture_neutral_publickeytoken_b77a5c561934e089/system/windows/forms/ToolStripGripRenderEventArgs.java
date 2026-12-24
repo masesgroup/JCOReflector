@@ -208,10 +208,9 @@ public class ToolStripGripRenderEventArgs extends system.windows.forms.ToolStrip
         java.lang.Object retObjectGripBounds = null;
         try {
             retObjectGripBounds = classInstance.Get("GripBounds");
-            JCObject val = (JCObject)retObjectGripBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectGripBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGripBounds != null ? retObjectGripBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGripBounds != null ? retObjectGripBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +229,9 @@ public class ToolStripGripRenderEventArgs extends system.windows.forms.ToolStrip
         java.lang.Object retObjectGripDisplayStyle = null;
         try {
             retObjectGripDisplayStyle = classInstance.Get("GripDisplayStyle");
-            JCObject val = (JCObject)retObjectGripDisplayStyle;
-            return new ToolStripGripDisplayStyle(val);
+            return new ToolStripGripDisplayStyle(retObjectGripDisplayStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGripDisplayStyle != null ? retObjectGripDisplayStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGripDisplayStyle != null ? retObjectGripDisplayStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -252,10 +250,9 @@ public class ToolStripGripRenderEventArgs extends system.windows.forms.ToolStrip
         java.lang.Object retObjectGripStyle = null;
         try {
             retObjectGripStyle = classInstance.Get("GripStyle");
-            JCObject val = (JCObject)retObjectGripStyle;
-            return new ToolStripGripStyle(val);
+            return new ToolStripGripStyle(retObjectGripStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGripStyle != null ? retObjectGripStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGripStyle != null ? retObjectGripStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

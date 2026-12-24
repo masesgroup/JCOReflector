@@ -168,10 +168,9 @@ public class Debug extends NetObject  {
         java.lang.Object retObjectGetProvider = null;
         try {
             retObjectGetProvider = classType.Invoke("GetProvider");
-            JCObject objGetProvider = (JCObject)retObjectGetProvider;
-            return new DebugProvider(objGetProvider);
+            return new DebugProvider(retObjectGetProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProvider != null ? retObjectGetProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProvider != null ? retObjectGetProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -199,10 +198,9 @@ public class Debug extends NetObject  {
         java.lang.Object retObjectSetProvider = null;
         try {
             retObjectSetProvider = classType.Invoke("SetProvider", provider == null ? null : provider.getJCOInstance());
-            JCObject objSetProvider = (JCObject)retObjectSetProvider;
-            return new DebugProvider(objSetProvider);
+            return new DebugProvider(retObjectSetProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetProvider != null ? retObjectSetProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetProvider != null ? retObjectSetProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

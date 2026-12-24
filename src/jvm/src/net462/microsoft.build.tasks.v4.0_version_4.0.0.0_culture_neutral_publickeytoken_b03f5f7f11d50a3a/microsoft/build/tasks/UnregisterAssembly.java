@@ -234,10 +234,9 @@ public class UnregisterAssembly extends microsoft.build.tasks.AppDomainIsolatedT
         java.lang.Object retObjectAssemblyListFile = null;
         try {
             retObjectAssemblyListFile = classInstance.Get("AssemblyListFile");
-            JCObject val = (JCObject)retObjectAssemblyListFile;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectAssemblyListFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssemblyListFile != null ? retObjectAssemblyListFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssemblyListFile != null ? retObjectAssemblyListFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

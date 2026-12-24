@@ -174,10 +174,9 @@ public class ExeContext extends NetObject  {
         java.lang.Object retObjectUserLevel = null;
         try {
             retObjectUserLevel = classInstance.Get("UserLevel");
-            JCObject val = (JCObject)retObjectUserLevel;
-            return new ConfigurationUserLevel(val);
+            return new ConfigurationUserLevel(retObjectUserLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUserLevel != null ? retObjectUserLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUserLevel != null ? retObjectUserLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

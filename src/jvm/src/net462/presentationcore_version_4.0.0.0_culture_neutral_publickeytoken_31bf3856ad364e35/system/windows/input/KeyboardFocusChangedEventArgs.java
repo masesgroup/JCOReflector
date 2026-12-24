@@ -208,10 +208,9 @@ public class KeyboardFocusChangedEventArgs extends system.windows.input.Keyboard
         java.lang.Object retObjectNewFocus = null;
         try {
             retObjectNewFocus = classInstance.Get("NewFocus");
-            JCObject val = (JCObject)retObjectNewFocus;
-            return new IInputElementImplementation(val);
+            return new IInputElementImplementation(retObjectNewFocus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewFocus != null ? retObjectNewFocus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewFocus != null ? retObjectNewFocus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +229,9 @@ public class KeyboardFocusChangedEventArgs extends system.windows.input.Keyboard
         java.lang.Object retObjectOldFocus = null;
         try {
             retObjectOldFocus = classInstance.Get("OldFocus");
-            JCObject val = (JCObject)retObjectOldFocus;
-            return new IInputElementImplementation(val);
+            return new IInputElementImplementation(retObjectOldFocus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOldFocus != null ? retObjectOldFocus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOldFocus != null ? retObjectOldFocus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

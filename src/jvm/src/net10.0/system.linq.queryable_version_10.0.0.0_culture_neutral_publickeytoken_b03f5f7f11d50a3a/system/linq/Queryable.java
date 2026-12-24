@@ -45,7 +45,6 @@ import system.collections.generic.IEqualityComparer_1;
 import system.collections.generic.IEqualityComparer_1Implementation;
 import system.collections.generic.IEnumerable_1;
 import system.collections.generic.IEnumerable_1Implementation;
-import system.Single;
 import system.Decimal;
 import system.linq.IOrderedQueryable_1;
 import system.linq.IOrderedQueryable_1Implementation;
@@ -937,10 +936,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectOrder = null;
         try {
             retObjectOrder = classType.Invoke("Order", source == null ? null : source.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objOrder = (JCObject)retObjectOrder;
-            return new IOrderedQueryable_1Implementation(objOrder);
+            return new IOrderedQueryable_1Implementation(retObjectOrder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrder != null ? retObjectOrder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrder != null ? retObjectOrder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -973,10 +971,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectOrder = null;
         try {
             retObjectOrder = classType.Invoke("Order", source == null ? null : source.getJCOInstance());
-            JCObject objOrder = (JCObject)retObjectOrder;
-            return new IOrderedQueryable_1Implementation(objOrder);
+            return new IOrderedQueryable_1Implementation(retObjectOrder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrder != null ? retObjectOrder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrder != null ? retObjectOrder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1009,10 +1006,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectOrderDescending = null;
         try {
             retObjectOrderDescending = classType.Invoke("OrderDescending", source == null ? null : source.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objOrderDescending = (JCObject)retObjectOrderDescending;
-            return new IOrderedQueryable_1Implementation(objOrderDescending);
+            return new IOrderedQueryable_1Implementation(retObjectOrderDescending);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrderDescending != null ? retObjectOrderDescending.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderDescending != null ? retObjectOrderDescending.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1045,10 +1041,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectOrderDescending = null;
         try {
             retObjectOrderDescending = classType.Invoke("OrderDescending", source == null ? null : source.getJCOInstance());
-            JCObject objOrderDescending = (JCObject)retObjectOrderDescending;
-            return new IOrderedQueryable_1Implementation(objOrderDescending);
+            return new IOrderedQueryable_1Implementation(retObjectOrderDescending);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrderDescending != null ? retObjectOrderDescending.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderDescending != null ? retObjectOrderDescending.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1084,10 +1079,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectOrderBy = null;
         try {
             retObjectOrderBy = classType.Invoke("OrderBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objOrderBy = (JCObject)retObjectOrderBy;
-            return new IOrderedQueryable_1Implementation(objOrderBy);
+            return new IOrderedQueryable_1Implementation(retObjectOrderBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrderBy != null ? retObjectOrderBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderBy != null ? retObjectOrderBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1122,10 +1116,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectOrderBy = null;
         try {
             retObjectOrderBy = classType.Invoke("OrderBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
-            JCObject objOrderBy = (JCObject)retObjectOrderBy;
-            return new IOrderedQueryable_1Implementation(objOrderBy);
+            return new IOrderedQueryable_1Implementation(retObjectOrderBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrderBy != null ? retObjectOrderBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderBy != null ? retObjectOrderBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1161,10 +1154,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectOrderByDescending = null;
         try {
             retObjectOrderByDescending = classType.Invoke("OrderByDescending", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objOrderByDescending = (JCObject)retObjectOrderByDescending;
-            return new IOrderedQueryable_1Implementation(objOrderByDescending);
+            return new IOrderedQueryable_1Implementation(retObjectOrderByDescending);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrderByDescending != null ? retObjectOrderByDescending.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderByDescending != null ? retObjectOrderByDescending.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1199,10 +1191,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectOrderByDescending = null;
         try {
             retObjectOrderByDescending = classType.Invoke("OrderByDescending", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
-            JCObject objOrderByDescending = (JCObject)retObjectOrderByDescending;
-            return new IOrderedQueryable_1Implementation(objOrderByDescending);
+            return new IOrderedQueryable_1Implementation(retObjectOrderByDescending);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrderByDescending != null ? retObjectOrderByDescending.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderByDescending != null ? retObjectOrderByDescending.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1238,10 +1229,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectThenBy = null;
         try {
             retObjectThenBy = classType.Invoke("ThenBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objThenBy = (JCObject)retObjectThenBy;
-            return new IOrderedQueryable_1Implementation(objThenBy);
+            return new IOrderedQueryable_1Implementation(retObjectThenBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectThenBy != null ? retObjectThenBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThenBy != null ? retObjectThenBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1276,10 +1266,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectThenBy = null;
         try {
             retObjectThenBy = classType.Invoke("ThenBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
-            JCObject objThenBy = (JCObject)retObjectThenBy;
-            return new IOrderedQueryable_1Implementation(objThenBy);
+            return new IOrderedQueryable_1Implementation(retObjectThenBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectThenBy != null ? retObjectThenBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThenBy != null ? retObjectThenBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1315,10 +1304,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectThenByDescending = null;
         try {
             retObjectThenByDescending = classType.Invoke("ThenByDescending", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objThenByDescending = (JCObject)retObjectThenByDescending;
-            return new IOrderedQueryable_1Implementation(objThenByDescending);
+            return new IOrderedQueryable_1Implementation(retObjectThenByDescending);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectThenByDescending != null ? retObjectThenByDescending.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThenByDescending != null ? retObjectThenByDescending.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1353,10 +1341,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectThenByDescending = null;
         try {
             retObjectThenByDescending = classType.Invoke("ThenByDescending", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
-            JCObject objThenByDescending = (JCObject)retObjectThenByDescending;
-            return new IOrderedQueryable_1Implementation(objThenByDescending);
+            return new IOrderedQueryable_1Implementation(retObjectThenByDescending);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectThenByDescending != null ? retObjectThenByDescending.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThenByDescending != null ? retObjectThenByDescending.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1390,10 +1377,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectAsQueryable = null;
         try {
             retObjectAsQueryable = classType.Invoke("AsQueryable", source == null ? null : source.getJCOInstance());
-            JCObject objAsQueryable = (JCObject)retObjectAsQueryable;
-            return new IQueryableImplementation(objAsQueryable);
+            return new IQueryableImplementation(retObjectAsQueryable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsQueryable != null ? retObjectAsQueryable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsQueryable != null ? retObjectAsQueryable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1429,10 +1415,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectCountBy = null;
         try {
             retObjectCountBy = classType.Invoke("CountBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objCountBy = (JCObject)retObjectCountBy;
-            return new IQueryable_1Implementation(objCountBy);
+            return new IQueryable_1Implementation(retObjectCountBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCountBy != null ? retObjectCountBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCountBy != null ? retObjectCountBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1472,10 +1457,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectAggregateBy = null;
         try {
             retObjectAggregateBy = classType.Invoke("AggregateBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), seedSelector == null ? null : seedSelector.getJCOInstance(), func == null ? null : func.getJCOInstance(), keyComparer == null ? null : keyComparer.getJCOInstance());
-            JCObject objAggregateBy = (JCObject)retObjectAggregateBy;
-            return new IQueryable_1Implementation(objAggregateBy);
+            return new IQueryable_1Implementation(retObjectAggregateBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAggregateBy != null ? retObjectAggregateBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAggregateBy != null ? retObjectAggregateBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1515,10 +1499,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectAggregateBy = null;
         try {
             retObjectAggregateBy = classType.Invoke("AggregateBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), seed == null ? null : ((IJCOBridgeReflected)seed).getJCOInstance(), func == null ? null : func.getJCOInstance(), keyComparer == null ? null : keyComparer.getJCOInstance());
-            JCObject objAggregateBy = (JCObject)retObjectAggregateBy;
-            return new IQueryable_1Implementation(objAggregateBy);
+            return new IQueryable_1Implementation(retObjectAggregateBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAggregateBy != null ? retObjectAggregateBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAggregateBy != null ? retObjectAggregateBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1557,10 +1540,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectGroupBy = null;
         try {
             retObjectGroupBy = classType.Invoke("GroupBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), elementSelector == null ? null : elementSelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objGroupBy = (JCObject)retObjectGroupBy;
-            return new IQueryable_1Implementation(objGroupBy);
+            return new IQueryable_1Implementation(retObjectGroupBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1597,10 +1579,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectGroupBy = null;
         try {
             retObjectGroupBy = classType.Invoke("GroupBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), elementSelector == null ? null : elementSelector.getJCOInstance());
-            JCObject objGroupBy = (JCObject)retObjectGroupBy;
-            return new IQueryable_1Implementation(objGroupBy);
+            return new IQueryable_1Implementation(retObjectGroupBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1636,10 +1617,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectGroupBy = null;
         try {
             retObjectGroupBy = classType.Invoke("GroupBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objGroupBy = (JCObject)retObjectGroupBy;
-            return new IQueryable_1Implementation(objGroupBy);
+            return new IQueryable_1Implementation(retObjectGroupBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1674,10 +1654,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectGroupBy = null;
         try {
             retObjectGroupBy = classType.Invoke("GroupBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
-            JCObject objGroupBy = (JCObject)retObjectGroupBy;
-            return new IQueryable_1Implementation(objGroupBy);
+            return new IQueryable_1Implementation(retObjectGroupBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1710,10 +1689,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectIndex = null;
         try {
             retObjectIndex = classType.Invoke("Index", source == null ? null : source.getJCOInstance());
-            JCObject objIndex = (JCObject)retObjectIndex;
-            return new IQueryable_1Implementation(objIndex);
+            return new IQueryable_1Implementation(retObjectIndex);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIndex != null ? retObjectIndex.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIndex != null ? retObjectIndex.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1747,10 +1725,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectZip = null;
         try {
             retObjectZip = classType.Invoke("Zip", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance());
-            JCObject objZip = (JCObject)retObjectZip;
-            return new IQueryable_1Implementation(objZip);
+            return new IQueryable_1Implementation(retObjectZip);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectZip != null ? retObjectZip.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectZip != null ? retObjectZip.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1786,10 +1763,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectZip = null;
         try {
             retObjectZip = classType.Invoke("Zip", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), source3 == null ? null : source3.getJCOInstance());
-            JCObject objZip = (JCObject)retObjectZip;
-            return new IQueryable_1Implementation(objZip);
+            return new IQueryable_1Implementation(retObjectZip);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectZip != null ? retObjectZip.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectZip != null ? retObjectZip.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1819,10 +1795,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectAsQueryable = null;
         try {
             retObjectAsQueryable = classType.Invoke("AsQueryable", source == null ? null : source.getJCOInstance());
-            JCObject objAsQueryable = (JCObject)retObjectAsQueryable;
-            return new IQueryable_1Implementation(objAsQueryable);
+            return new IQueryable_1Implementation(retObjectAsQueryable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsQueryable != null ? retObjectAsQueryable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsQueryable != null ? retObjectAsQueryable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1855,10 +1830,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectCast = null;
         try {
             retObjectCast = classType.Invoke("Cast", source == null ? null : source.getJCOInstance());
-            JCObject objCast = (JCObject)retObjectCast;
-            return new IQueryable_1Implementation(objCast);
+            return new IQueryable_1Implementation(retObjectCast);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCast != null ? retObjectCast.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCast != null ? retObjectCast.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1899,10 +1873,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectGroupBy = null;
         try {
             retObjectGroupBy = classType.Invoke("GroupBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), elementSelector == null ? null : elementSelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objGroupBy = (JCObject)retObjectGroupBy;
-            return new IQueryable_1Implementation(objGroupBy);
+            return new IQueryable_1Implementation(retObjectGroupBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1942,10 +1915,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectGroupBy = null;
         try {
             retObjectGroupBy = classType.Invoke("GroupBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), elementSelector == null ? null : elementSelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance());
-            JCObject objGroupBy = (JCObject)retObjectGroupBy;
-            return new IQueryable_1Implementation(objGroupBy);
+            return new IQueryable_1Implementation(retObjectGroupBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1986,10 +1958,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectGroupJoin = null;
         try {
             retObjectGroupJoin = classType.Invoke("GroupJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objGroupJoin = (JCObject)retObjectGroupJoin;
-            return new IQueryable_1Implementation(objGroupJoin);
+            return new IQueryable_1Implementation(retObjectGroupJoin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroupJoin != null ? retObjectGroupJoin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupJoin != null ? retObjectGroupJoin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2029,10 +2000,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectGroupJoin = null;
         try {
             retObjectGroupJoin = classType.Invoke("GroupJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance());
-            JCObject objGroupJoin = (JCObject)retObjectGroupJoin;
-            return new IQueryable_1Implementation(objGroupJoin);
+            return new IQueryable_1Implementation(retObjectGroupJoin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroupJoin != null ? retObjectGroupJoin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupJoin != null ? retObjectGroupJoin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2073,10 +2043,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectJoin = null;
         try {
             retObjectJoin = classType.Invoke("Join", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objJoin = (JCObject)retObjectJoin;
-            return new IQueryable_1Implementation(objJoin);
+            return new IQueryable_1Implementation(retObjectJoin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectJoin != null ? retObjectJoin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectJoin != null ? retObjectJoin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2116,10 +2085,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectJoin = null;
         try {
             retObjectJoin = classType.Invoke("Join", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance());
-            JCObject objJoin = (JCObject)retObjectJoin;
-            return new IQueryable_1Implementation(objJoin);
+            return new IQueryable_1Implementation(retObjectJoin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectJoin != null ? retObjectJoin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectJoin != null ? retObjectJoin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2160,10 +2128,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectLeftJoin = null;
         try {
             retObjectLeftJoin = classType.Invoke("LeftJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objLeftJoin = (JCObject)retObjectLeftJoin;
-            return new IQueryable_1Implementation(objLeftJoin);
+            return new IQueryable_1Implementation(retObjectLeftJoin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLeftJoin != null ? retObjectLeftJoin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLeftJoin != null ? retObjectLeftJoin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2203,10 +2170,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectLeftJoin = null;
         try {
             retObjectLeftJoin = classType.Invoke("LeftJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance());
-            JCObject objLeftJoin = (JCObject)retObjectLeftJoin;
-            return new IQueryable_1Implementation(objLeftJoin);
+            return new IQueryable_1Implementation(retObjectLeftJoin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLeftJoin != null ? retObjectLeftJoin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLeftJoin != null ? retObjectLeftJoin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2239,10 +2205,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectOfType = null;
         try {
             retObjectOfType = classType.Invoke("OfType", source == null ? null : source.getJCOInstance());
-            JCObject objOfType = (JCObject)retObjectOfType;
-            return new IQueryable_1Implementation(objOfType);
+            return new IQueryable_1Implementation(retObjectOfType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOfType != null ? retObjectOfType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOfType != null ? retObjectOfType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2283,10 +2248,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectRightJoin = null;
         try {
             retObjectRightJoin = classType.Invoke("RightJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objRightJoin = (JCObject)retObjectRightJoin;
-            return new IQueryable_1Implementation(objRightJoin);
+            return new IQueryable_1Implementation(retObjectRightJoin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRightJoin != null ? retObjectRightJoin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRightJoin != null ? retObjectRightJoin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2326,10 +2290,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectRightJoin = null;
         try {
             retObjectRightJoin = classType.Invoke("RightJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance());
-            JCObject objRightJoin = (JCObject)retObjectRightJoin;
-            return new IQueryable_1Implementation(objRightJoin);
+            return new IQueryable_1Implementation(retObjectRightJoin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRightJoin != null ? retObjectRightJoin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRightJoin != null ? retObjectRightJoin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2364,10 +2327,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectSelect = null;
         try {
             retObjectSelect = classType.Invoke("Select", source == null ? null : source.getJCOInstance(), selector == null ? null : selector.getJCOInstance());
-            JCObject objSelect = (JCObject)retObjectSelect;
-            return new IQueryable_1Implementation(objSelect);
+            return new IQueryable_1Implementation(retObjectSelect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2404,10 +2366,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectSelectMany = null;
         try {
             retObjectSelectMany = classType.Invoke("SelectMany", source == null ? null : source.getJCOInstance(), collectionSelector == null ? null : collectionSelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance());
-            JCObject objSelectMany = (JCObject)retObjectSelectMany;
-            return new IQueryable_1Implementation(objSelectMany);
+            return new IQueryable_1Implementation(retObjectSelectMany);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectMany != null ? retObjectSelectMany.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectMany != null ? retObjectSelectMany.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2442,10 +2403,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectSelectMany = null;
         try {
             retObjectSelectMany = classType.Invoke("SelectMany", source == null ? null : source.getJCOInstance(), selector == null ? null : selector.getJCOInstance());
-            JCObject objSelectMany = (JCObject)retObjectSelectMany;
-            return new IQueryable_1Implementation(objSelectMany);
+            return new IQueryable_1Implementation(retObjectSelectMany);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectMany != null ? retObjectSelectMany.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectMany != null ? retObjectSelectMany.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2481,10 +2441,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectZip = null;
         try {
             retObjectZip = classType.Invoke("Zip", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance());
-            JCObject objZip = (JCObject)retObjectZip;
-            return new IQueryable_1Implementation(objZip);
+            return new IQueryable_1Implementation(retObjectZip);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectZip != null ? retObjectZip.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectZip != null ? retObjectZip.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2517,10 +2476,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectChunk = null;
         try {
             retObjectChunk = classType.Invoke("Chunk", source == null ? null : source.getJCOInstance(), size);
-            JCObject objChunk = (JCObject)retObjectChunk;
-            return new IQueryable_1Implementation(objChunk);
+            return new IQueryable_1Implementation(retObjectChunk);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChunk != null ? retObjectChunk.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChunk != null ? retObjectChunk.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2553,10 +2511,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectAppend = null;
         try {
             retObjectAppend = classType.Invoke("Append", source == null ? null : source.getJCOInstance(), element == null ? null : ((IJCOBridgeReflected)element).getJCOInstance());
-            JCObject objAppend = (JCObject)retObjectAppend;
-            return new IQueryable_1Implementation(objAppend);
+            return new IQueryable_1Implementation(retObjectAppend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAppend != null ? retObjectAppend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAppend != null ? retObjectAppend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2589,10 +2546,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectConcat = null;
         try {
             retObjectConcat = classType.Invoke("Concat", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance());
-            JCObject objConcat = (JCObject)retObjectConcat;
-            return new IQueryable_1Implementation(objConcat);
+            return new IQueryable_1Implementation(retObjectConcat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConcat != null ? retObjectConcat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConcat != null ? retObjectConcat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2625,10 +2581,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectDefaultIfEmpty = null;
         try {
             retObjectDefaultIfEmpty = classType.Invoke("DefaultIfEmpty", source == null ? null : source.getJCOInstance(), defaultValue == null ? null : ((IJCOBridgeReflected)defaultValue).getJCOInstance());
-            JCObject objDefaultIfEmpty = (JCObject)retObjectDefaultIfEmpty;
-            return new IQueryable_1Implementation(objDefaultIfEmpty);
+            return new IQueryable_1Implementation(retObjectDefaultIfEmpty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultIfEmpty != null ? retObjectDefaultIfEmpty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultIfEmpty != null ? retObjectDefaultIfEmpty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2661,10 +2616,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectDefaultIfEmpty = null;
         try {
             retObjectDefaultIfEmpty = classType.Invoke("DefaultIfEmpty", source == null ? null : source.getJCOInstance());
-            JCObject objDefaultIfEmpty = (JCObject)retObjectDefaultIfEmpty;
-            return new IQueryable_1Implementation(objDefaultIfEmpty);
+            return new IQueryable_1Implementation(retObjectDefaultIfEmpty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultIfEmpty != null ? retObjectDefaultIfEmpty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultIfEmpty != null ? retObjectDefaultIfEmpty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2697,10 +2651,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectDistinct = null;
         try {
             retObjectDistinct = classType.Invoke("Distinct", source == null ? null : source.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objDistinct = (JCObject)retObjectDistinct;
-            return new IQueryable_1Implementation(objDistinct);
+            return new IQueryable_1Implementation(retObjectDistinct);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDistinct != null ? retObjectDistinct.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDistinct != null ? retObjectDistinct.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2733,10 +2686,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectDistinct = null;
         try {
             retObjectDistinct = classType.Invoke("Distinct", source == null ? null : source.getJCOInstance());
-            JCObject objDistinct = (JCObject)retObjectDistinct;
-            return new IQueryable_1Implementation(objDistinct);
+            return new IQueryable_1Implementation(retObjectDistinct);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDistinct != null ? retObjectDistinct.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDistinct != null ? retObjectDistinct.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2772,10 +2724,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectDistinctBy = null;
         try {
             retObjectDistinctBy = classType.Invoke("DistinctBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objDistinctBy = (JCObject)retObjectDistinctBy;
-            return new IQueryable_1Implementation(objDistinctBy);
+            return new IQueryable_1Implementation(retObjectDistinctBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDistinctBy != null ? retObjectDistinctBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDistinctBy != null ? retObjectDistinctBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2810,10 +2761,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectDistinctBy = null;
         try {
             retObjectDistinctBy = classType.Invoke("DistinctBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
-            JCObject objDistinctBy = (JCObject)retObjectDistinctBy;
-            return new IQueryable_1Implementation(objDistinctBy);
+            return new IQueryable_1Implementation(retObjectDistinctBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDistinctBy != null ? retObjectDistinctBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDistinctBy != null ? retObjectDistinctBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2847,10 +2797,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectExcept = null;
         try {
             retObjectExcept = classType.Invoke("Except", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objExcept = (JCObject)retObjectExcept;
-            return new IQueryable_1Implementation(objExcept);
+            return new IQueryable_1Implementation(retObjectExcept);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExcept != null ? retObjectExcept.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExcept != null ? retObjectExcept.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2883,10 +2832,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectExcept = null;
         try {
             retObjectExcept = classType.Invoke("Except", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance());
-            JCObject objExcept = (JCObject)retObjectExcept;
-            return new IQueryable_1Implementation(objExcept);
+            return new IQueryable_1Implementation(retObjectExcept);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExcept != null ? retObjectExcept.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExcept != null ? retObjectExcept.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2923,10 +2871,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectExceptBy = null;
         try {
             retObjectExceptBy = classType.Invoke("ExceptBy", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objExceptBy = (JCObject)retObjectExceptBy;
-            return new IQueryable_1Implementation(objExceptBy);
+            return new IQueryable_1Implementation(retObjectExceptBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExceptBy != null ? retObjectExceptBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExceptBy != null ? retObjectExceptBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2961,10 +2908,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectExceptBy = null;
         try {
             retObjectExceptBy = classType.Invoke("ExceptBy", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
-            JCObject objExceptBy = (JCObject)retObjectExceptBy;
-            return new IQueryable_1Implementation(objExceptBy);
+            return new IQueryable_1Implementation(retObjectExceptBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExceptBy != null ? retObjectExceptBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExceptBy != null ? retObjectExceptBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2998,10 +2944,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectIntersect = null;
         try {
             retObjectIntersect = classType.Invoke("Intersect", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objIntersect = (JCObject)retObjectIntersect;
-            return new IQueryable_1Implementation(objIntersect);
+            return new IQueryable_1Implementation(retObjectIntersect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIntersect != null ? retObjectIntersect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntersect != null ? retObjectIntersect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3034,10 +2979,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectIntersect = null;
         try {
             retObjectIntersect = classType.Invoke("Intersect", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance());
-            JCObject objIntersect = (JCObject)retObjectIntersect;
-            return new IQueryable_1Implementation(objIntersect);
+            return new IQueryable_1Implementation(retObjectIntersect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIntersect != null ? retObjectIntersect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntersect != null ? retObjectIntersect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3074,10 +3018,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectIntersectBy = null;
         try {
             retObjectIntersectBy = classType.Invoke("IntersectBy", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objIntersectBy = (JCObject)retObjectIntersectBy;
-            return new IQueryable_1Implementation(objIntersectBy);
+            return new IQueryable_1Implementation(retObjectIntersectBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIntersectBy != null ? retObjectIntersectBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntersectBy != null ? retObjectIntersectBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3112,10 +3055,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectIntersectBy = null;
         try {
             retObjectIntersectBy = classType.Invoke("IntersectBy", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
-            JCObject objIntersectBy = (JCObject)retObjectIntersectBy;
-            return new IQueryable_1Implementation(objIntersectBy);
+            return new IQueryable_1Implementation(retObjectIntersectBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIntersectBy != null ? retObjectIntersectBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntersectBy != null ? retObjectIntersectBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3148,10 +3090,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectPrepend = null;
         try {
             retObjectPrepend = classType.Invoke("Prepend", source == null ? null : source.getJCOInstance(), element == null ? null : ((IJCOBridgeReflected)element).getJCOInstance());
-            JCObject objPrepend = (JCObject)retObjectPrepend;
-            return new IQueryable_1Implementation(objPrepend);
+            return new IQueryable_1Implementation(retObjectPrepend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrepend != null ? retObjectPrepend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrepend != null ? retObjectPrepend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3184,10 +3125,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectReverse = null;
         try {
             retObjectReverse = classType.Invoke("Reverse", source == null ? null : source.getJCOInstance());
-            JCObject objReverse = (JCObject)retObjectReverse;
-            return new IQueryable_1Implementation(objReverse);
+            return new IQueryable_1Implementation(retObjectReverse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReverse != null ? retObjectReverse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReverse != null ? retObjectReverse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3220,10 +3160,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectShuffle = null;
         try {
             retObjectShuffle = classType.Invoke("Shuffle", source == null ? null : source.getJCOInstance());
-            JCObject objShuffle = (JCObject)retObjectShuffle;
-            return new IQueryable_1Implementation(objShuffle);
+            return new IQueryable_1Implementation(retObjectShuffle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShuffle != null ? retObjectShuffle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShuffle != null ? retObjectShuffle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3256,10 +3195,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectSkip = null;
         try {
             retObjectSkip = classType.Invoke("Skip", source == null ? null : source.getJCOInstance(), count);
-            JCObject objSkip = (JCObject)retObjectSkip;
-            return new IQueryable_1Implementation(objSkip);
+            return new IQueryable_1Implementation(retObjectSkip);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSkip != null ? retObjectSkip.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSkip != null ? retObjectSkip.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3292,10 +3230,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectSkipLast = null;
         try {
             retObjectSkipLast = classType.Invoke("SkipLast", source == null ? null : source.getJCOInstance(), count);
-            JCObject objSkipLast = (JCObject)retObjectSkipLast;
-            return new IQueryable_1Implementation(objSkipLast);
+            return new IQueryable_1Implementation(retObjectSkipLast);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSkipLast != null ? retObjectSkipLast.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSkipLast != null ? retObjectSkipLast.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3329,10 +3266,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectSkipWhile = null;
         try {
             retObjectSkipWhile = classType.Invoke("SkipWhile", source == null ? null : source.getJCOInstance(), predicate == null ? null : predicate.getJCOInstance());
-            JCObject objSkipWhile = (JCObject)retObjectSkipWhile;
-            return new IQueryable_1Implementation(objSkipWhile);
+            return new IQueryable_1Implementation(retObjectSkipWhile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSkipWhile != null ? retObjectSkipWhile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSkipWhile != null ? retObjectSkipWhile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3365,10 +3301,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectTake = null;
         try {
             retObjectTake = classType.Invoke("Take", source == null ? null : source.getJCOInstance(), count);
-            JCObject objTake = (JCObject)retObjectTake;
-            return new IQueryable_1Implementation(objTake);
+            return new IQueryable_1Implementation(retObjectTake);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTake != null ? retObjectTake.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTake != null ? retObjectTake.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3401,10 +3336,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectTake = null;
         try {
             retObjectTake = classType.Invoke("Take", source == null ? null : source.getJCOInstance(), range == null ? null : range.getJCOInstance());
-            JCObject objTake = (JCObject)retObjectTake;
-            return new IQueryable_1Implementation(objTake);
+            return new IQueryable_1Implementation(retObjectTake);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTake != null ? retObjectTake.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTake != null ? retObjectTake.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3437,10 +3371,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectTakeLast = null;
         try {
             retObjectTakeLast = classType.Invoke("TakeLast", source == null ? null : source.getJCOInstance(), count);
-            JCObject objTakeLast = (JCObject)retObjectTakeLast;
-            return new IQueryable_1Implementation(objTakeLast);
+            return new IQueryable_1Implementation(retObjectTakeLast);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTakeLast != null ? retObjectTakeLast.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTakeLast != null ? retObjectTakeLast.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3474,10 +3407,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectTakeWhile = null;
         try {
             retObjectTakeWhile = classType.Invoke("TakeWhile", source == null ? null : source.getJCOInstance(), predicate == null ? null : predicate.getJCOInstance());
-            JCObject objTakeWhile = (JCObject)retObjectTakeWhile;
-            return new IQueryable_1Implementation(objTakeWhile);
+            return new IQueryable_1Implementation(retObjectTakeWhile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTakeWhile != null ? retObjectTakeWhile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTakeWhile != null ? retObjectTakeWhile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3511,10 +3443,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectUnion = null;
         try {
             retObjectUnion = classType.Invoke("Union", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objUnion = (JCObject)retObjectUnion;
-            return new IQueryable_1Implementation(objUnion);
+            return new IQueryable_1Implementation(retObjectUnion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnion != null ? retObjectUnion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnion != null ? retObjectUnion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3547,10 +3478,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectUnion = null;
         try {
             retObjectUnion = classType.Invoke("Union", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance());
-            JCObject objUnion = (JCObject)retObjectUnion;
-            return new IQueryable_1Implementation(objUnion);
+            return new IQueryable_1Implementation(retObjectUnion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnion != null ? retObjectUnion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnion != null ? retObjectUnion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3587,10 +3517,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectUnionBy = null;
         try {
             retObjectUnionBy = classType.Invoke("UnionBy", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objUnionBy = (JCObject)retObjectUnionBy;
-            return new IQueryable_1Implementation(objUnionBy);
+            return new IQueryable_1Implementation(retObjectUnionBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnionBy != null ? retObjectUnionBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnionBy != null ? retObjectUnionBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3625,10 +3554,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectUnionBy = null;
         try {
             retObjectUnionBy = classType.Invoke("UnionBy", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
-            JCObject objUnionBy = (JCObject)retObjectUnionBy;
-            return new IQueryable_1Implementation(objUnionBy);
+            return new IQueryable_1Implementation(retObjectUnionBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnionBy != null ? retObjectUnionBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnionBy != null ? retObjectUnionBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3662,10 +3590,9 @@ public class Queryable extends NetObject  {
         java.lang.Object retObjectWhere = null;
         try {
             retObjectWhere = classType.Invoke("Where", source == null ? null : source.getJCOInstance(), predicate == null ? null : predicate.getJCOInstance());
-            JCObject objWhere = (JCObject)retObjectWhere;
-            return new IQueryable_1Implementation(objWhere);
+            return new IQueryable_1Implementation(retObjectWhere);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWhere != null ? retObjectWhere.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWhere != null ? retObjectWhere.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

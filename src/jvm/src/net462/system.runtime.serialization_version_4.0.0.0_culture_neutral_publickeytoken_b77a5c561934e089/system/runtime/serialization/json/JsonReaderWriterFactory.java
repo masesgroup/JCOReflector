@@ -188,10 +188,9 @@ public class JsonReaderWriterFactory extends NetObject  {
         java.lang.Object retObjectCreateJsonReader = null;
         try {
             retObjectCreateJsonReader = classType.Invoke("CreateJsonReader", buffer, offset, count, encoding == null ? null : encoding.getJCOInstance(), quotas == null ? null : quotas.getJCOInstance(), onClose);
-            JCObject objCreateJsonReader = (JCObject)retObjectCreateJsonReader;
-            return new XmlDictionaryReader(objCreateJsonReader);
+            return new XmlDictionaryReader(retObjectCreateJsonReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateJsonReader != null ? retObjectCreateJsonReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateJsonReader != null ? retObjectCreateJsonReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -225,10 +224,9 @@ public class JsonReaderWriterFactory extends NetObject  {
         java.lang.Object retObjectCreateJsonReader = null;
         try {
             retObjectCreateJsonReader = classType.Invoke("CreateJsonReader", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3 == null ? null : dupParam3.getJCOInstance(), dupParam4 == null ? null : dupParam4.getJCOInstance(), dupParam5);
-            JCObject objCreateJsonReader = (JCObject)retObjectCreateJsonReader;
-            return new XmlDictionaryReader(objCreateJsonReader);
+            return new XmlDictionaryReader(retObjectCreateJsonReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateJsonReader != null ? retObjectCreateJsonReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateJsonReader != null ? retObjectCreateJsonReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -260,10 +258,9 @@ public class JsonReaderWriterFactory extends NetObject  {
         java.lang.Object retObjectCreateJsonReader = null;
         try {
             retObjectCreateJsonReader = classType.Invoke("CreateJsonReader", buffer, offset, count, quotas == null ? null : quotas.getJCOInstance());
-            JCObject objCreateJsonReader = (JCObject)retObjectCreateJsonReader;
-            return new XmlDictionaryReader(objCreateJsonReader);
+            return new XmlDictionaryReader(retObjectCreateJsonReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateJsonReader != null ? retObjectCreateJsonReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateJsonReader != null ? retObjectCreateJsonReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -295,10 +292,9 @@ public class JsonReaderWriterFactory extends NetObject  {
         java.lang.Object retObjectCreateJsonReader = null;
         try {
             retObjectCreateJsonReader = classType.Invoke("CreateJsonReader", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3 == null ? null : dupParam3.getJCOInstance());
-            JCObject objCreateJsonReader = (JCObject)retObjectCreateJsonReader;
-            return new XmlDictionaryReader(objCreateJsonReader);
+            return new XmlDictionaryReader(retObjectCreateJsonReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateJsonReader != null ? retObjectCreateJsonReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateJsonReader != null ? retObjectCreateJsonReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -331,10 +327,9 @@ public class JsonReaderWriterFactory extends NetObject  {
         java.lang.Object retObjectCreateJsonReader = null;
         try {
             retObjectCreateJsonReader = classType.Invoke("CreateJsonReader", buffer, quotas == null ? null : quotas.getJCOInstance());
-            JCObject objCreateJsonReader = (JCObject)retObjectCreateJsonReader;
-            return new XmlDictionaryReader(objCreateJsonReader);
+            return new XmlDictionaryReader(retObjectCreateJsonReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateJsonReader != null ? retObjectCreateJsonReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateJsonReader != null ? retObjectCreateJsonReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -367,10 +362,9 @@ public class JsonReaderWriterFactory extends NetObject  {
         java.lang.Object retObjectCreateJsonReader = null;
         try {
             retObjectCreateJsonReader = classType.Invoke("CreateJsonReader", dupParam0.getJCRefOut(), dupParam1 == null ? null : dupParam1.getJCOInstance());
-            JCObject objCreateJsonReader = (JCObject)retObjectCreateJsonReader;
-            return new XmlDictionaryReader(objCreateJsonReader);
+            return new XmlDictionaryReader(retObjectCreateJsonReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateJsonReader != null ? retObjectCreateJsonReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateJsonReader != null ? retObjectCreateJsonReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -401,10 +395,9 @@ public class JsonReaderWriterFactory extends NetObject  {
         java.lang.Object retObjectCreateJsonReader = null;
         try {
             retObjectCreateJsonReader = classType.Invoke("CreateJsonReader", stream == null ? null : stream.getJCOInstance(), encoding == null ? null : encoding.getJCOInstance(), quotas == null ? null : quotas.getJCOInstance(), onClose);
-            JCObject objCreateJsonReader = (JCObject)retObjectCreateJsonReader;
-            return new XmlDictionaryReader(objCreateJsonReader);
+            return new XmlDictionaryReader(retObjectCreateJsonReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateJsonReader != null ? retObjectCreateJsonReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateJsonReader != null ? retObjectCreateJsonReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -432,10 +425,9 @@ public class JsonReaderWriterFactory extends NetObject  {
         java.lang.Object retObjectCreateJsonReader = null;
         try {
             retObjectCreateJsonReader = classType.Invoke("CreateJsonReader", stream == null ? null : stream.getJCOInstance(), quotas == null ? null : quotas.getJCOInstance());
-            JCObject objCreateJsonReader = (JCObject)retObjectCreateJsonReader;
-            return new XmlDictionaryReader(objCreateJsonReader);
+            return new XmlDictionaryReader(retObjectCreateJsonReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateJsonReader != null ? retObjectCreateJsonReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateJsonReader != null ? retObjectCreateJsonReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -462,10 +454,9 @@ public class JsonReaderWriterFactory extends NetObject  {
         java.lang.Object retObjectCreateJsonWriter = null;
         try {
             retObjectCreateJsonWriter = classType.Invoke("CreateJsonWriter", stream == null ? null : stream.getJCOInstance());
-            JCObject objCreateJsonWriter = (JCObject)retObjectCreateJsonWriter;
-            return new XmlDictionaryWriter(objCreateJsonWriter);
+            return new XmlDictionaryWriter(retObjectCreateJsonWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateJsonWriter != null ? retObjectCreateJsonWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateJsonWriter != null ? retObjectCreateJsonWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -493,10 +484,9 @@ public class JsonReaderWriterFactory extends NetObject  {
         java.lang.Object retObjectCreateJsonWriter = null;
         try {
             retObjectCreateJsonWriter = classType.Invoke("CreateJsonWriter", stream == null ? null : stream.getJCOInstance(), encoding == null ? null : encoding.getJCOInstance());
-            JCObject objCreateJsonWriter = (JCObject)retObjectCreateJsonWriter;
-            return new XmlDictionaryWriter(objCreateJsonWriter);
+            return new XmlDictionaryWriter(retObjectCreateJsonWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateJsonWriter != null ? retObjectCreateJsonWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateJsonWriter != null ? retObjectCreateJsonWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -527,10 +517,9 @@ public class JsonReaderWriterFactory extends NetObject  {
         java.lang.Object retObjectCreateJsonWriter = null;
         try {
             retObjectCreateJsonWriter = classType.Invoke("CreateJsonWriter", stream == null ? null : stream.getJCOInstance(), encoding == null ? null : encoding.getJCOInstance(), ownsStream);
-            JCObject objCreateJsonWriter = (JCObject)retObjectCreateJsonWriter;
-            return new XmlDictionaryWriter(objCreateJsonWriter);
+            return new XmlDictionaryWriter(retObjectCreateJsonWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateJsonWriter != null ? retObjectCreateJsonWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateJsonWriter != null ? retObjectCreateJsonWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -563,10 +552,9 @@ public class JsonReaderWriterFactory extends NetObject  {
         java.lang.Object retObjectCreateJsonWriter = null;
         try {
             retObjectCreateJsonWriter = classType.Invoke("CreateJsonWriter", stream == null ? null : stream.getJCOInstance(), encoding == null ? null : encoding.getJCOInstance(), ownsStream, indent);
-            JCObject objCreateJsonWriter = (JCObject)retObjectCreateJsonWriter;
-            return new XmlDictionaryWriter(objCreateJsonWriter);
+            return new XmlDictionaryWriter(retObjectCreateJsonWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateJsonWriter != null ? retObjectCreateJsonWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateJsonWriter != null ? retObjectCreateJsonWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -603,10 +591,9 @@ public class JsonReaderWriterFactory extends NetObject  {
         java.lang.Object retObjectCreateJsonWriter = null;
         try {
             retObjectCreateJsonWriter = classType.Invoke("CreateJsonWriter", stream == null ? null : stream.getJCOInstance(), encoding == null ? null : encoding.getJCOInstance(), ownsStream, indent, indentChars);
-            JCObject objCreateJsonWriter = (JCObject)retObjectCreateJsonWriter;
-            return new XmlDictionaryWriter(objCreateJsonWriter);
+            return new XmlDictionaryWriter(retObjectCreateJsonWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateJsonWriter != null ? retObjectCreateJsonWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateJsonWriter != null ? retObjectCreateJsonWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

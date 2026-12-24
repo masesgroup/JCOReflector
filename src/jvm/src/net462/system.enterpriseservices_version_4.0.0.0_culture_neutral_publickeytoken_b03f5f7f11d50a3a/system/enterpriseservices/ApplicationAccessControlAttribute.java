@@ -244,10 +244,9 @@ public class ApplicationAccessControlAttribute extends system.Attribute  {
         java.lang.Object retObjectAccessChecksLevel = null;
         try {
             retObjectAccessChecksLevel = classInstance.Get("AccessChecksLevel");
-            JCObject val = (JCObject)retObjectAccessChecksLevel;
-            return new AccessChecksLevelOption(val);
+            return new AccessChecksLevelOption(retObjectAccessChecksLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccessChecksLevel != null ? retObjectAccessChecksLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccessChecksLevel != null ? retObjectAccessChecksLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -283,10 +282,9 @@ public class ApplicationAccessControlAttribute extends system.Attribute  {
         java.lang.Object retObjectAuthentication = null;
         try {
             retObjectAuthentication = classInstance.Get("Authentication");
-            JCObject val = (JCObject)retObjectAuthentication;
-            return new AuthenticationOption(val);
+            return new AuthenticationOption(retObjectAuthentication);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthentication != null ? retObjectAuthentication.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthentication != null ? retObjectAuthentication.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -322,10 +320,9 @@ public class ApplicationAccessControlAttribute extends system.Attribute  {
         java.lang.Object retObjectImpersonationLevel = null;
         try {
             retObjectImpersonationLevel = classInstance.Get("ImpersonationLevel");
-            JCObject val = (JCObject)retObjectImpersonationLevel;
-            return new ImpersonationLevelOption(val);
+            return new ImpersonationLevelOption(retObjectImpersonationLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImpersonationLevel != null ? retObjectImpersonationLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImpersonationLevel != null ? retObjectImpersonationLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

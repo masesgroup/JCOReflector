@@ -161,10 +161,9 @@ public class IColorizeTextImplementation extends NetObject implements IColorizeT
         java.lang.Object retObjectColorize = null;
         try {
             retObjectColorize = classInstance.Invoke("Colorize", sourceCode, state == null ? null : state.getJCOInstance());
-            JCObject objColorize = (JCObject)retObjectColorize;
-            return new ITokenEnumeratorImplementation(objColorize);
+            return new ITokenEnumeratorImplementation(retObjectColorize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColorize != null ? retObjectColorize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColorize != null ? retObjectColorize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -185,10 +184,9 @@ public class IColorizeTextImplementation extends NetObject implements IColorizeT
         java.lang.Object retObjectGetStateForText = null;
         try {
             retObjectGetStateForText = classInstance.Invoke("GetStateForText", sourceCode, currentState == null ? null : currentState.getJCOInstance());
-            JCObject objGetStateForText = (JCObject)retObjectGetStateForText;
-            return new SourceState(objGetStateForText);
+            return new SourceState(retObjectGetStateForText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStateForText != null ? retObjectGetStateForText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStateForText != null ? retObjectGetStateForText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

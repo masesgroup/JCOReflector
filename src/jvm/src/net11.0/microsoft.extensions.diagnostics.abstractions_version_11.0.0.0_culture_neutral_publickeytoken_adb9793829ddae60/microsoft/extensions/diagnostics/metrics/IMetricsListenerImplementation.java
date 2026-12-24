@@ -183,10 +183,9 @@ public class IMetricsListenerImplementation extends NetObject implements IMetric
         java.lang.Object retObjectGetMeasurementHandlers = null;
         try {
             retObjectGetMeasurementHandlers = classInstance.Invoke("GetMeasurementHandlers");
-            JCObject objGetMeasurementHandlers = (JCObject)retObjectGetMeasurementHandlers;
-            return new MeasurementHandlers(objGetMeasurementHandlers);
+            return new MeasurementHandlers(retObjectGetMeasurementHandlers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMeasurementHandlers != null ? retObjectGetMeasurementHandlers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMeasurementHandlers != null ? retObjectGetMeasurementHandlers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

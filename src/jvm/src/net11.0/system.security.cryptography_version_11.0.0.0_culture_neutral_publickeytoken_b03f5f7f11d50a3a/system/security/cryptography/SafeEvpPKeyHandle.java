@@ -189,10 +189,9 @@ public class SafeEvpPKeyHandle extends system.runtime.interopservices.SafeHandle
         java.lang.Object retObjectDuplicateHandle = null;
         try {
             retObjectDuplicateHandle = classInstance.Invoke("DuplicateHandle");
-            JCObject objDuplicateHandle = (JCObject)retObjectDuplicateHandle;
-            return new SafeEvpPKeyHandle(objDuplicateHandle);
+            return new SafeEvpPKeyHandle(retObjectDuplicateHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDuplicateHandle != null ? retObjectDuplicateHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDuplicateHandle != null ? retObjectDuplicateHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -222,10 +221,9 @@ public class SafeEvpPKeyHandle extends system.runtime.interopservices.SafeHandle
         java.lang.Object retObjectOpenKeyFromProvider = null;
         try {
             retObjectOpenKeyFromProvider = classType.Invoke("OpenKeyFromProvider", providerNames == null ? null : providerNames.getJCOInstance(), keyUri, propertyQuery);
-            JCObject objOpenKeyFromProvider = (JCObject)retObjectOpenKeyFromProvider;
-            return new SafeEvpPKeyHandle(objOpenKeyFromProvider);
+            return new SafeEvpPKeyHandle(retObjectOpenKeyFromProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenKeyFromProvider != null ? retObjectOpenKeyFromProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenKeyFromProvider != null ? retObjectOpenKeyFromProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -254,10 +252,9 @@ public class SafeEvpPKeyHandle extends system.runtime.interopservices.SafeHandle
         java.lang.Object retObjectOpenKeyFromProvider = null;
         try {
             retObjectOpenKeyFromProvider = classType.Invoke("OpenKeyFromProvider", providerName, keyUri);
-            JCObject objOpenKeyFromProvider = (JCObject)retObjectOpenKeyFromProvider;
-            return new SafeEvpPKeyHandle(objOpenKeyFromProvider);
+            return new SafeEvpPKeyHandle(retObjectOpenKeyFromProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenKeyFromProvider != null ? retObjectOpenKeyFromProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenKeyFromProvider != null ? retObjectOpenKeyFromProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +283,9 @@ public class SafeEvpPKeyHandle extends system.runtime.interopservices.SafeHandle
         java.lang.Object retObjectOpenPrivateKeyFromEngine = null;
         try {
             retObjectOpenPrivateKeyFromEngine = classType.Invoke("OpenPrivateKeyFromEngine", engineName, keyId);
-            JCObject objOpenPrivateKeyFromEngine = (JCObject)retObjectOpenPrivateKeyFromEngine;
-            return new SafeEvpPKeyHandle(objOpenPrivateKeyFromEngine);
+            return new SafeEvpPKeyHandle(retObjectOpenPrivateKeyFromEngine);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenPrivateKeyFromEngine != null ? retObjectOpenPrivateKeyFromEngine.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenPrivateKeyFromEngine != null ? retObjectOpenPrivateKeyFromEngine.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -318,10 +314,9 @@ public class SafeEvpPKeyHandle extends system.runtime.interopservices.SafeHandle
         java.lang.Object retObjectOpenPublicKeyFromEngine = null;
         try {
             retObjectOpenPublicKeyFromEngine = classType.Invoke("OpenPublicKeyFromEngine", engineName, keyId);
-            JCObject objOpenPublicKeyFromEngine = (JCObject)retObjectOpenPublicKeyFromEngine;
-            return new SafeEvpPKeyHandle(objOpenPublicKeyFromEngine);
+            return new SafeEvpPKeyHandle(retObjectOpenPublicKeyFromEngine);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenPublicKeyFromEngine != null ? retObjectOpenPublicKeyFromEngine.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenPublicKeyFromEngine != null ? retObjectOpenPublicKeyFromEngine.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

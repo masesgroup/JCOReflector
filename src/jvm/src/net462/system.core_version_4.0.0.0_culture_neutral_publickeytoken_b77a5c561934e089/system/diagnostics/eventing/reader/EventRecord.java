@@ -323,10 +323,9 @@ public class EventRecord extends NetObject implements AutoCloseable {
         java.lang.Object retObjectKeywordsDisplayNames = null;
         try {
             retObjectKeywordsDisplayNames = classInstance.Get("KeywordsDisplayNames");
-            JCObject val = (JCObject)retObjectKeywordsDisplayNames;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectKeywordsDisplayNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeywordsDisplayNames != null ? retObjectKeywordsDisplayNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeywordsDisplayNames != null ? retObjectKeywordsDisplayNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -345,10 +344,9 @@ public class EventRecord extends NetObject implements AutoCloseable {
         java.lang.Object retObjectProperties = null;
         try {
             retObjectProperties = classInstance.Get("Properties");
-            JCObject val = (JCObject)retObjectProperties;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -367,10 +365,9 @@ public class EventRecord extends NetObject implements AutoCloseable {
         java.lang.Object retObjectBookmark = null;
         try {
             retObjectBookmark = classInstance.Get("Bookmark");
-            JCObject val = (JCObject)retObjectBookmark;
-            return new EventBookmark(val);
+            return new EventBookmark(retObjectBookmark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBookmark != null ? retObjectBookmark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBookmark != null ? retObjectBookmark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +386,9 @@ public class EventRecord extends NetObject implements AutoCloseable {
         java.lang.Object retObjectLevel = null;
         try {
             retObjectLevel = classInstance.Get("Level");
-            JCObject val = (JCObject)retObjectLevel;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLevel != null ? retObjectLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLevel != null ? retObjectLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -411,10 +407,9 @@ public class EventRecord extends NetObject implements AutoCloseable {
         java.lang.Object retObjectVersion = null;
         try {
             retObjectVersion = classInstance.Get("Version");
-            JCObject val = (JCObject)retObjectVersion;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVersion != null ? retObjectVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVersion != null ? retObjectVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -433,10 +428,9 @@ public class EventRecord extends NetObject implements AutoCloseable {
         java.lang.Object retObjectTimeCreated = null;
         try {
             retObjectTimeCreated = classInstance.Get("TimeCreated");
-            JCObject val = (JCObject)retObjectTimeCreated;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectTimeCreated);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimeCreated != null ? retObjectTimeCreated.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimeCreated != null ? retObjectTimeCreated.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -455,10 +449,9 @@ public class EventRecord extends NetObject implements AutoCloseable {
         java.lang.Object retObjectActivityId = null;
         try {
             retObjectActivityId = classInstance.Get("ActivityId");
-            JCObject val = (JCObject)retObjectActivityId;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectActivityId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivityId != null ? retObjectActivityId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivityId != null ? retObjectActivityId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -477,10 +470,9 @@ public class EventRecord extends NetObject implements AutoCloseable {
         java.lang.Object retObjectProviderId = null;
         try {
             retObjectProviderId = classInstance.Get("ProviderId");
-            JCObject val = (JCObject)retObjectProviderId;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectProviderId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProviderId != null ? retObjectProviderId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProviderId != null ? retObjectProviderId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -499,10 +491,9 @@ public class EventRecord extends NetObject implements AutoCloseable {
         java.lang.Object retObjectRelatedActivityId = null;
         try {
             retObjectRelatedActivityId = classInstance.Get("RelatedActivityId");
-            JCObject val = (JCObject)retObjectRelatedActivityId;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectRelatedActivityId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRelatedActivityId != null ? retObjectRelatedActivityId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRelatedActivityId != null ? retObjectRelatedActivityId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -521,10 +512,9 @@ public class EventRecord extends NetObject implements AutoCloseable {
         java.lang.Object retObjectOpcode = null;
         try {
             retObjectOpcode = classInstance.Get("Opcode");
-            JCObject val = (JCObject)retObjectOpcode;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectOpcode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpcode != null ? retObjectOpcode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpcode != null ? retObjectOpcode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -543,10 +533,9 @@ public class EventRecord extends NetObject implements AutoCloseable {
         java.lang.Object retObjectProcessId = null;
         try {
             retObjectProcessId = classInstance.Get("ProcessId");
-            JCObject val = (JCObject)retObjectProcessId;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectProcessId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProcessId != null ? retObjectProcessId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProcessId != null ? retObjectProcessId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -565,10 +554,9 @@ public class EventRecord extends NetObject implements AutoCloseable {
         java.lang.Object retObjectQualifiers = null;
         try {
             retObjectQualifiers = classInstance.Get("Qualifiers");
-            JCObject val = (JCObject)retObjectQualifiers;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectQualifiers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQualifiers != null ? retObjectQualifiers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQualifiers != null ? retObjectQualifiers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -587,10 +575,9 @@ public class EventRecord extends NetObject implements AutoCloseable {
         java.lang.Object retObjectTask = null;
         try {
             retObjectTask = classInstance.Get("Task");
-            JCObject val = (JCObject)retObjectTask;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectTask);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTask != null ? retObjectTask.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTask != null ? retObjectTask.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -609,10 +596,9 @@ public class EventRecord extends NetObject implements AutoCloseable {
         java.lang.Object retObjectThreadId = null;
         try {
             retObjectThreadId = classInstance.Get("ThreadId");
-            JCObject val = (JCObject)retObjectThreadId;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectThreadId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectThreadId != null ? retObjectThreadId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThreadId != null ? retObjectThreadId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -631,10 +617,9 @@ public class EventRecord extends NetObject implements AutoCloseable {
         java.lang.Object retObjectKeywords = null;
         try {
             retObjectKeywords = classInstance.Get("Keywords");
-            JCObject val = (JCObject)retObjectKeywords;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectKeywords);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeywords != null ? retObjectKeywords.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeywords != null ? retObjectKeywords.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -653,10 +638,9 @@ public class EventRecord extends NetObject implements AutoCloseable {
         java.lang.Object retObjectRecordId = null;
         try {
             retObjectRecordId = classInstance.Get("RecordId");
-            JCObject val = (JCObject)retObjectRecordId;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectRecordId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRecordId != null ? retObjectRecordId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRecordId != null ? retObjectRecordId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -675,10 +659,9 @@ public class EventRecord extends NetObject implements AutoCloseable {
         java.lang.Object retObjectUserId = null;
         try {
             retObjectUserId = classInstance.Get("UserId");
-            JCObject val = (JCObject)retObjectUserId;
-            return new SecurityIdentifier(val);
+            return new SecurityIdentifier(retObjectUserId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUserId != null ? retObjectUserId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUserId != null ? retObjectUserId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

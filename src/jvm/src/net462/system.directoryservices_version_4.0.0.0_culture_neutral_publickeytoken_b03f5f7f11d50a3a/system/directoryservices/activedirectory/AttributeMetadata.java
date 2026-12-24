@@ -316,10 +316,9 @@ public class AttributeMetadata extends NetObject  {
         java.lang.Object retObjectLastOriginatingChangeTime = null;
         try {
             retObjectLastOriginatingChangeTime = classInstance.Get("LastOriginatingChangeTime");
-            JCObject val = (JCObject)retObjectLastOriginatingChangeTime;
-            return new DateTime(val);
+            return new DateTime(retObjectLastOriginatingChangeTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastOriginatingChangeTime != null ? retObjectLastOriginatingChangeTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastOriginatingChangeTime != null ? retObjectLastOriginatingChangeTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -338,10 +337,9 @@ public class AttributeMetadata extends NetObject  {
         java.lang.Object retObjectLastOriginatingInvocationId = null;
         try {
             retObjectLastOriginatingInvocationId = classInstance.Get("LastOriginatingInvocationId");
-            JCObject val = (JCObject)retObjectLastOriginatingInvocationId;
-            return new Guid(val);
+            return new Guid(retObjectLastOriginatingInvocationId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastOriginatingInvocationId != null ? retObjectLastOriginatingInvocationId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastOriginatingInvocationId != null ? retObjectLastOriginatingInvocationId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

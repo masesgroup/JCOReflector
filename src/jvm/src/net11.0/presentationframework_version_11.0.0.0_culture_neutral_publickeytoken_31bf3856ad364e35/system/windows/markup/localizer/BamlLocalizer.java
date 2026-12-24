@@ -278,10 +278,9 @@ public class BamlLocalizer extends NetObject  {
         java.lang.Object retObjectExtractResources = null;
         try {
             retObjectExtractResources = classInstance.Invoke("ExtractResources");
-            JCObject objExtractResources = (JCObject)retObjectExtractResources;
-            return new BamlLocalizationDictionary(objExtractResources);
+            return new BamlLocalizationDictionary(retObjectExtractResources);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtractResources != null ? retObjectExtractResources.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtractResources != null ? retObjectExtractResources.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

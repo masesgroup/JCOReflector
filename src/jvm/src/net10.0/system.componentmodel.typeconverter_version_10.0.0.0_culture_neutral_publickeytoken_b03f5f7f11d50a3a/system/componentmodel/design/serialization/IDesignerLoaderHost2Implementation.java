@@ -176,10 +176,9 @@ public class IDesignerLoaderHost2Implementation extends NetObject implements IDe
         java.lang.Object retObjectCreateTransaction = null;
         try {
             retObjectCreateTransaction = classInstance.Invoke("CreateTransaction");
-            JCObject objCreateTransaction = (JCObject)retObjectCreateTransaction;
-            return new DesignerTransaction(objCreateTransaction);
+            return new DesignerTransaction(retObjectCreateTransaction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTransaction != null ? retObjectCreateTransaction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTransaction != null ? retObjectCreateTransaction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -199,10 +198,9 @@ public class IDesignerLoaderHost2Implementation extends NetObject implements IDe
         java.lang.Object retObjectCreateTransaction = null;
         try {
             retObjectCreateTransaction = classInstance.Invoke("CreateTransaction", description);
-            JCObject objCreateTransaction = (JCObject)retObjectCreateTransaction;
-            return new DesignerTransaction(objCreateTransaction);
+            return new DesignerTransaction(retObjectCreateTransaction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTransaction != null ? retObjectCreateTransaction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTransaction != null ? retObjectCreateTransaction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -222,10 +220,9 @@ public class IDesignerLoaderHost2Implementation extends NetObject implements IDe
         java.lang.Object retObjectGetDesigner = null;
         try {
             retObjectGetDesigner = classInstance.Invoke("GetDesigner", component == null ? null : component.getJCOInstance());
-            JCObject objGetDesigner = (JCObject)retObjectGetDesigner;
-            return new IDesignerImplementation(objGetDesigner);
+            return new IDesignerImplementation(retObjectGetDesigner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDesigner != null ? retObjectGetDesigner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDesigner != null ? retObjectGetDesigner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -246,10 +243,9 @@ public class IDesignerLoaderHost2Implementation extends NetObject implements IDe
         java.lang.Object retObjectCreateComponent = null;
         try {
             retObjectCreateComponent = classInstance.Invoke("CreateComponent", componentClass == null ? null : componentClass.getJCOInstance(), name);
-            JCObject objCreateComponent = (JCObject)retObjectCreateComponent;
-            return new IComponentImplementation(objCreateComponent);
+            return new IComponentImplementation(retObjectCreateComponent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateComponent != null ? retObjectCreateComponent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateComponent != null ? retObjectCreateComponent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +265,9 @@ public class IDesignerLoaderHost2Implementation extends NetObject implements IDe
         java.lang.Object retObjectCreateComponent = null;
         try {
             retObjectCreateComponent = classInstance.Invoke("CreateComponent", componentClass == null ? null : componentClass.getJCOInstance());
-            JCObject objCreateComponent = (JCObject)retObjectCreateComponent;
-            return new IComponentImplementation(objCreateComponent);
+            return new IComponentImplementation(retObjectCreateComponent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateComponent != null ? retObjectCreateComponent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateComponent != null ? retObjectCreateComponent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -292,10 +287,9 @@ public class IDesignerLoaderHost2Implementation extends NetObject implements IDe
         java.lang.Object retObjectGetService = null;
         try {
             retObjectGetService = classInstance.Invoke("GetService", serviceType == null ? null : serviceType.getJCOInstance());
-            JCObject objGetService = (JCObject)retObjectGetService;
-            return new NetObject(objGetService);
+            return new NetObject(retObjectGetService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetService != null ? retObjectGetService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetService != null ? retObjectGetService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -315,10 +309,9 @@ public class IDesignerLoaderHost2Implementation extends NetObject implements IDe
         java.lang.Object retObjectGetType = null;
         try {
             retObjectGetType = classInstance.Invoke("GetType", typeName);
-            JCObject objGetType = (JCObject)retObjectGetType;
-            return new NetType(objGetType);
+            return new NetType(retObjectGetType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetType != null ? retObjectGetType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetType != null ? retObjectGetType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -636,10 +629,9 @@ public class IDesignerLoaderHost2Implementation extends NetObject implements IDe
         java.lang.Object retObjectRootComponent = null;
         try {
             retObjectRootComponent = classInstance.Get("RootComponent");
-            JCObject val = (JCObject)retObjectRootComponent;
-            return new IComponentImplementation(val);
+            return new IComponentImplementation(retObjectRootComponent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRootComponent != null ? retObjectRootComponent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRootComponent != null ? retObjectRootComponent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -658,10 +650,9 @@ public class IDesignerLoaderHost2Implementation extends NetObject implements IDe
         java.lang.Object retObjectContainer = null;
         try {
             retObjectContainer = classInstance.Get("Container");
-            JCObject val = (JCObject)retObjectContainer;
-            return new IContainerImplementation(val);
+            return new IContainerImplementation(retObjectContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContainer != null ? retObjectContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContainer != null ? retObjectContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

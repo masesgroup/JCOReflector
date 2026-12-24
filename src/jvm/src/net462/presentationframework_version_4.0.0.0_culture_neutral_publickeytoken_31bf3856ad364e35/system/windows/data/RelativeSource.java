@@ -287,10 +287,9 @@ public class RelativeSource extends system.windows.markup.MarkupExtension  {
         java.lang.Object retObjectProvideValue = null;
         try {
             retObjectProvideValue = classInstance.Invoke("ProvideValue", serviceProvider == null ? null : serviceProvider.getJCOInstance());
-            JCObject objProvideValue = (JCObject)retObjectProvideValue;
-            return new NetObject(objProvideValue);
+            return new NetObject(retObjectProvideValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProvideValue != null ? retObjectProvideValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProvideValue != null ? retObjectProvideValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -412,10 +411,9 @@ public class RelativeSource extends system.windows.markup.MarkupExtension  {
         java.lang.Object retObjectAncestorType = null;
         try {
             retObjectAncestorType = classInstance.Get("AncestorType");
-            JCObject val = (JCObject)retObjectAncestorType;
-            return new NetType(val);
+            return new NetType(retObjectAncestorType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAncestorType != null ? retObjectAncestorType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAncestorType != null ? retObjectAncestorType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -466,10 +464,9 @@ public class RelativeSource extends system.windows.markup.MarkupExtension  {
         java.lang.Object retObjectPreviousData = null;
         try {
             retObjectPreviousData = classType.Get("PreviousData");
-            JCObject val = (JCObject)retObjectPreviousData;
-            return new RelativeSource(val);
+            return new RelativeSource(retObjectPreviousData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreviousData != null ? retObjectPreviousData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreviousData != null ? retObjectPreviousData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -495,10 +492,9 @@ public class RelativeSource extends system.windows.markup.MarkupExtension  {
         java.lang.Object retObjectSelf = null;
         try {
             retObjectSelf = classType.Get("Self");
-            JCObject val = (JCObject)retObjectSelf;
-            return new RelativeSource(val);
+            return new RelativeSource(retObjectSelf);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelf != null ? retObjectSelf.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelf != null ? retObjectSelf.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -524,10 +520,9 @@ public class RelativeSource extends system.windows.markup.MarkupExtension  {
         java.lang.Object retObjectTemplatedParent = null;
         try {
             retObjectTemplatedParent = classType.Get("TemplatedParent");
-            JCObject val = (JCObject)retObjectTemplatedParent;
-            return new RelativeSource(val);
+            return new RelativeSource(retObjectTemplatedParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTemplatedParent != null ? retObjectTemplatedParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTemplatedParent != null ? retObjectTemplatedParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -546,10 +541,9 @@ public class RelativeSource extends system.windows.markup.MarkupExtension  {
         java.lang.Object retObjectMode = null;
         try {
             retObjectMode = classInstance.Get("Mode");
-            JCObject val = (JCObject)retObjectMode;
-            return new RelativeSourceMode(val);
+            return new RelativeSourceMode(retObjectMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

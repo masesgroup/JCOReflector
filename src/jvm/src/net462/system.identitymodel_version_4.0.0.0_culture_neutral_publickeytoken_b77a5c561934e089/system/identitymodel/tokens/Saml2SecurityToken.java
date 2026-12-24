@@ -294,10 +294,9 @@ public class Saml2SecurityToken extends system.identitymodel.tokens.SecurityToke
         java.lang.Object retObjectAssertion = null;
         try {
             retObjectAssertion = classInstance.Get("Assertion");
-            JCObject val = (JCObject)retObjectAssertion;
-            return new Saml2Assertion(val);
+            return new Saml2Assertion(retObjectAssertion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssertion != null ? retObjectAssertion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssertion != null ? retObjectAssertion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -316,10 +315,9 @@ public class Saml2SecurityToken extends system.identitymodel.tokens.SecurityToke
         java.lang.Object retObjectIssuerToken = null;
         try {
             retObjectIssuerToken = classInstance.Get("IssuerToken");
-            JCObject val = (JCObject)retObjectIssuerToken;
-            return new SecurityToken(val);
+            return new SecurityToken(retObjectIssuerToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIssuerToken != null ? retObjectIssuerToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIssuerToken != null ? retObjectIssuerToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

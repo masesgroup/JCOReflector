@@ -222,10 +222,9 @@ public class BindingBase extends system.windows.markup.MarkupExtension  {
         java.lang.Object retObjectProvideValue = null;
         try {
             retObjectProvideValue = classInstance.Invoke("ProvideValue", serviceProvider == null ? null : serviceProvider.getJCOInstance());
-            JCObject objProvideValue = (JCObject)retObjectProvideValue;
-            return new NetObject(objProvideValue);
+            return new NetObject(retObjectProvideValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProvideValue != null ? retObjectProvideValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProvideValue != null ? retObjectProvideValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -324,10 +323,9 @@ public class BindingBase extends system.windows.markup.MarkupExtension  {
         java.lang.Object retObjectFallbackValue = null;
         try {
             retObjectFallbackValue = classInstance.Get("FallbackValue");
-            JCObject val = (JCObject)retObjectFallbackValue;
-            return new NetObject(val);
+            return new NetObject(retObjectFallbackValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFallbackValue != null ? retObjectFallbackValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFallbackValue != null ? retObjectFallbackValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -375,10 +373,9 @@ public class BindingBase extends system.windows.markup.MarkupExtension  {
         java.lang.Object retObjectTargetNullValue = null;
         try {
             retObjectTargetNullValue = classInstance.Get("TargetNullValue");
-            JCObject val = (JCObject)retObjectTargetNullValue;
-            return new NetObject(val);
+            return new NetObject(retObjectTargetNullValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTargetNullValue != null ? retObjectTargetNullValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTargetNullValue != null ? retObjectTargetNullValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

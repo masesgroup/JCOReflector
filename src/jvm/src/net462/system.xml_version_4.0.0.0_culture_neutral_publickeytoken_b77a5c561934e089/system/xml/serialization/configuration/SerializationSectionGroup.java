@@ -202,10 +202,9 @@ public class SerializationSectionGroup extends system.configuration.Configuratio
         java.lang.Object retObjectDateTimeSerialization = null;
         try {
             retObjectDateTimeSerialization = classInstance.Get("DateTimeSerialization");
-            JCObject val = (JCObject)retObjectDateTimeSerialization;
-            return new DateTimeSerializationSection(val);
+            return new DateTimeSerializationSection(retObjectDateTimeSerialization);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDateTimeSerialization != null ? retObjectDateTimeSerialization.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDateTimeSerialization != null ? retObjectDateTimeSerialization.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -237,10 +236,9 @@ public class SerializationSectionGroup extends system.configuration.Configuratio
         java.lang.Object retObjectSchemaImporterExtensions = null;
         try {
             retObjectSchemaImporterExtensions = classInstance.Get("SchemaImporterExtensions");
-            JCObject val = (JCObject)retObjectSchemaImporterExtensions;
-            return new SchemaImporterExtensionsSection(val);
+            return new SchemaImporterExtensionsSection(retObjectSchemaImporterExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchemaImporterExtensions != null ? retObjectSchemaImporterExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchemaImporterExtensions != null ? retObjectSchemaImporterExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -272,10 +270,9 @@ public class SerializationSectionGroup extends system.configuration.Configuratio
         java.lang.Object retObjectXmlSerializer = null;
         try {
             retObjectXmlSerializer = classInstance.Get("XmlSerializer");
-            JCObject val = (JCObject)retObjectXmlSerializer;
-            return new XmlSerializerSection(val);
+            return new XmlSerializerSection(retObjectXmlSerializer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlSerializer != null ? retObjectXmlSerializer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlSerializer != null ? retObjectXmlSerializer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -208,10 +208,9 @@ public class RefreshEventArgs extends system.EventArgs  {
         java.lang.Object retObjectComponentChanged = null;
         try {
             retObjectComponentChanged = classInstance.Get("ComponentChanged");
-            JCObject val = (JCObject)retObjectComponentChanged;
-            return new NetObject(val);
+            return new NetObject(retObjectComponentChanged);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComponentChanged != null ? retObjectComponentChanged.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComponentChanged != null ? retObjectComponentChanged.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +229,9 @@ public class RefreshEventArgs extends system.EventArgs  {
         java.lang.Object retObjectTypeChanged = null;
         try {
             retObjectTypeChanged = classInstance.Get("TypeChanged");
-            JCObject val = (JCObject)retObjectTypeChanged;
-            return new NetType(val);
+            return new NetType(retObjectTypeChanged);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeChanged != null ? retObjectTypeChanged.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeChanged != null ? retObjectTypeChanged.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

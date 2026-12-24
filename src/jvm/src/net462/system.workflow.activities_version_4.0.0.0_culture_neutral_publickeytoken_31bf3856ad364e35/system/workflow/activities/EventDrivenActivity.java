@@ -231,10 +231,9 @@ public class EventDrivenActivity extends system.workflow.activities.SequenceActi
         java.lang.Object retObjectEventActivity = null;
         try {
             retObjectEventActivity = classInstance.Get("EventActivity");
-            JCObject val = (JCObject)retObjectEventActivity;
-            return new IEventActivityImplementation(val);
+            return new IEventActivityImplementation(retObjectEventActivity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEventActivity != null ? retObjectEventActivity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEventActivity != null ? retObjectEventActivity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

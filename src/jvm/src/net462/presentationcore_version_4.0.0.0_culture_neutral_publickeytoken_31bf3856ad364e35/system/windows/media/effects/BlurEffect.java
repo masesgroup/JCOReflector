@@ -195,10 +195,9 @@ public class BlurEffect extends system.windows.media.effects.Effect  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new BlurEffect(objClone);
+            return new BlurEffect(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -225,10 +224,9 @@ public class BlurEffect extends system.windows.media.effects.Effect  {
         java.lang.Object retObjectCloneCurrentValue = null;
         try {
             retObjectCloneCurrentValue = classInstance.Invoke("CloneCurrentValue");
-            JCObject objCloneCurrentValue = (JCObject)retObjectCloneCurrentValue;
-            return new BlurEffect(objCloneCurrentValue);
+            return new BlurEffect(retObjectCloneCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -339,10 +337,9 @@ public class BlurEffect extends system.windows.media.effects.Effect  {
         java.lang.Object retObjectKernelType = null;
         try {
             retObjectKernelType = classInstance.Get("KernelType");
-            JCObject val = (JCObject)retObjectKernelType;
-            return new KernelType(val);
+            return new KernelType(retObjectKernelType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKernelType != null ? retObjectKernelType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKernelType != null ? retObjectKernelType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -394,10 +391,9 @@ public class BlurEffect extends system.windows.media.effects.Effect  {
         java.lang.Object retObjectRenderingBias = null;
         try {
             retObjectRenderingBias = classInstance.Get("RenderingBias");
-            JCObject val = (JCObject)retObjectRenderingBias;
-            return new RenderingBias(val);
+            return new RenderingBias(retObjectRenderingBias);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRenderingBias != null ? retObjectRenderingBias.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRenderingBias != null ? retObjectRenderingBias.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

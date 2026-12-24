@@ -224,10 +224,9 @@ public class IssuerTokenResolver extends system.identitymodel.selectors.Security
         java.lang.Object retObjectWrappedTokenResolver = null;
         try {
             retObjectWrappedTokenResolver = classInstance.Get("WrappedTokenResolver");
-            JCObject val = (JCObject)retObjectWrappedTokenResolver;
-            return new SecurityTokenResolver(val);
+            return new SecurityTokenResolver(retObjectWrappedTokenResolver);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWrappedTokenResolver != null ? retObjectWrappedTokenResolver.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWrappedTokenResolver != null ? retObjectWrappedTokenResolver.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

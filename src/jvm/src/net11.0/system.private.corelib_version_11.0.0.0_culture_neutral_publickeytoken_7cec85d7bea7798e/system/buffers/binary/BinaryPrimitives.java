@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.SByte;
-import system.Single;
 import system.Half;
 import system.Int128;
 import system.numerics.BFloat16;
@@ -369,10 +368,9 @@ public class BinaryPrimitives extends NetObject  {
         java.lang.Object retObjectReverseEndianness = null;
         try {
             retObjectReverseEndianness = classType.Invoke("ReverseEndianness", value == null ? null : value.getJCOInstance());
-            JCObject objReverseEndianness = (JCObject)retObjectReverseEndianness;
-            return new SByte(objReverseEndianness);
+            return new SByte(retObjectReverseEndianness);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReverseEndianness != null ? retObjectReverseEndianness.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReverseEndianness != null ? retObjectReverseEndianness.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -392,10 +390,9 @@ public class BinaryPrimitives extends NetObject  {
         java.lang.Object retObjectReverseEndianness = null;
         try {
             retObjectReverseEndianness = classType.Invoke("ReverseEndianness", value == null ? null : value.getJCOInstance());
-            JCObject objReverseEndianness = (JCObject)retObjectReverseEndianness;
-            return new Int128(objReverseEndianness);
+            return new Int128(retObjectReverseEndianness);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReverseEndianness != null ? retObjectReverseEndianness.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReverseEndianness != null ? retObjectReverseEndianness.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -415,10 +412,9 @@ public class BinaryPrimitives extends NetObject  {
         java.lang.Object retObjectReverseEndianness = null;
         try {
             retObjectReverseEndianness = classType.Invoke("ReverseEndianness", value == null ? null : value.getJCOInstance());
-            JCObject objReverseEndianness = (JCObject)retObjectReverseEndianness;
-            return new UInt128(objReverseEndianness);
+            return new UInt128(retObjectReverseEndianness);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReverseEndianness != null ? retObjectReverseEndianness.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReverseEndianness != null ? retObjectReverseEndianness.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -438,10 +434,9 @@ public class BinaryPrimitives extends NetObject  {
         java.lang.Object retObjectReverseEndianness = null;
         try {
             retObjectReverseEndianness = classType.Invoke("ReverseEndianness", value == null ? null : value.getJCOInstance());
-            JCObject objReverseEndianness = (JCObject)retObjectReverseEndianness;
-            return new UInt16(objReverseEndianness);
+            return new UInt16(retObjectReverseEndianness);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReverseEndianness != null ? retObjectReverseEndianness.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReverseEndianness != null ? retObjectReverseEndianness.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -461,10 +456,9 @@ public class BinaryPrimitives extends NetObject  {
         java.lang.Object retObjectReverseEndianness = null;
         try {
             retObjectReverseEndianness = classType.Invoke("ReverseEndianness", value == null ? null : value.getJCOInstance());
-            JCObject objReverseEndianness = (JCObject)retObjectReverseEndianness;
-            return new UInt32(objReverseEndianness);
+            return new UInt32(retObjectReverseEndianness);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReverseEndianness != null ? retObjectReverseEndianness.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReverseEndianness != null ? retObjectReverseEndianness.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -484,10 +478,9 @@ public class BinaryPrimitives extends NetObject  {
         java.lang.Object retObjectReverseEndianness = null;
         try {
             retObjectReverseEndianness = classType.Invoke("ReverseEndianness", value == null ? null : value.getJCOInstance());
-            JCObject objReverseEndianness = (JCObject)retObjectReverseEndianness;
-            return new UInt64(objReverseEndianness);
+            return new UInt64(retObjectReverseEndianness);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReverseEndianness != null ? retObjectReverseEndianness.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReverseEndianness != null ? retObjectReverseEndianness.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

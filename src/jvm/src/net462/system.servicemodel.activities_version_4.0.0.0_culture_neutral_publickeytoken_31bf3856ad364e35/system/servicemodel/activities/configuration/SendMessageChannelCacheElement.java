@@ -280,10 +280,9 @@ public class SendMessageChannelCacheElement extends system.servicemodel.configur
         java.lang.Object retObjectChannelSettings = null;
         try {
             retObjectChannelSettings = classInstance.Get("ChannelSettings");
-            JCObject val = (JCObject)retObjectChannelSettings;
-            return new ChannelSettingsElement(val);
+            return new ChannelSettingsElement(retObjectChannelSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChannelSettings != null ? retObjectChannelSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChannelSettings != null ? retObjectChannelSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +318,9 @@ public class SendMessageChannelCacheElement extends system.servicemodel.configur
         java.lang.Object retObjectFactorySettings = null;
         try {
             retObjectFactorySettings = classInstance.Get("FactorySettings");
-            JCObject val = (JCObject)retObjectFactorySettings;
-            return new FactorySettingsElement(val);
+            return new FactorySettingsElement(retObjectFactorySettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFactorySettings != null ? retObjectFactorySettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFactorySettings != null ? retObjectFactorySettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

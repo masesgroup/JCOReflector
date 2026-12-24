@@ -201,10 +201,9 @@ public class QuicConnection extends NetObject  {
         java.lang.Object retObjectCloseAsync = null;
         try {
             retObjectCloseAsync = classInstance.Invoke("CloseAsync", errorCode, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objCloseAsync = (JCObject)retObjectCloseAsync;
-            return new ValueTask(objCloseAsync);
+            return new ValueTask(retObjectCloseAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloseAsync != null ? retObjectCloseAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloseAsync != null ? retObjectCloseAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -229,10 +228,9 @@ public class QuicConnection extends NetObject  {
         java.lang.Object retObjectDisposeAsync = null;
         try {
             retObjectDisposeAsync = classInstance.Invoke("DisposeAsync");
-            JCObject objDisposeAsync = (JCObject)retObjectDisposeAsync;
-            return new ValueTask(objDisposeAsync);
+            return new ValueTask(retObjectDisposeAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisposeAsync != null ? retObjectDisposeAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisposeAsync != null ? retObjectDisposeAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -261,10 +259,9 @@ public class QuicConnection extends NetObject  {
         java.lang.Object retObjectConnectAsync = null;
         try {
             retObjectConnectAsync = classType.Invoke("ConnectAsync", options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objConnectAsync = (JCObject)retObjectConnectAsync;
-            return new ValueTask_1(objConnectAsync);
+            return new ValueTask_1(retObjectConnectAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectAsync != null ? retObjectConnectAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectAsync != null ? retObjectConnectAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -290,10 +287,9 @@ public class QuicConnection extends NetObject  {
         java.lang.Object retObjectAcceptInboundStreamAsync = null;
         try {
             retObjectAcceptInboundStreamAsync = classInstance.Invoke("AcceptInboundStreamAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objAcceptInboundStreamAsync = (JCObject)retObjectAcceptInboundStreamAsync;
-            return new ValueTask_1(objAcceptInboundStreamAsync);
+            return new ValueTask_1(retObjectAcceptInboundStreamAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcceptInboundStreamAsync != null ? retObjectAcceptInboundStreamAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcceptInboundStreamAsync != null ? retObjectAcceptInboundStreamAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -320,10 +316,9 @@ public class QuicConnection extends NetObject  {
         java.lang.Object retObjectOpenOutboundStreamAsync = null;
         try {
             retObjectOpenOutboundStreamAsync = classInstance.Invoke("OpenOutboundStreamAsync", type == null ? null : type.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objOpenOutboundStreamAsync = (JCObject)retObjectOpenOutboundStreamAsync;
-            return new ValueTask_1(objOpenOutboundStreamAsync);
+            return new ValueTask_1(retObjectOpenOutboundStreamAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenOutboundStreamAsync != null ? retObjectOpenOutboundStreamAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenOutboundStreamAsync != null ? retObjectOpenOutboundStreamAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -367,10 +362,9 @@ public class QuicConnection extends NetObject  {
         java.lang.Object retObjectLocalEndPoint = null;
         try {
             retObjectLocalEndPoint = classInstance.Get("LocalEndPoint");
-            JCObject val = (JCObject)retObjectLocalEndPoint;
-            return new IPEndPoint(val);
+            return new IPEndPoint(retObjectLocalEndPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalEndPoint != null ? retObjectLocalEndPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalEndPoint != null ? retObjectLocalEndPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +383,9 @@ public class QuicConnection extends NetObject  {
         java.lang.Object retObjectRemoteEndPoint = null;
         try {
             retObjectRemoteEndPoint = classInstance.Get("RemoteEndPoint");
-            JCObject val = (JCObject)retObjectRemoteEndPoint;
-            return new IPEndPoint(val);
+            return new IPEndPoint(retObjectRemoteEndPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoteEndPoint != null ? retObjectRemoteEndPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoteEndPoint != null ? retObjectRemoteEndPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -411,10 +404,9 @@ public class QuicConnection extends NetObject  {
         java.lang.Object retObjectNegotiatedApplicationProtocol = null;
         try {
             retObjectNegotiatedApplicationProtocol = classInstance.Get("NegotiatedApplicationProtocol");
-            JCObject val = (JCObject)retObjectNegotiatedApplicationProtocol;
-            return new SslApplicationProtocol(val);
+            return new SslApplicationProtocol(retObjectNegotiatedApplicationProtocol);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNegotiatedApplicationProtocol != null ? retObjectNegotiatedApplicationProtocol.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNegotiatedApplicationProtocol != null ? retObjectNegotiatedApplicationProtocol.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -433,10 +425,9 @@ public class QuicConnection extends NetObject  {
         java.lang.Object retObjectNegotiatedCipherSuite = null;
         try {
             retObjectNegotiatedCipherSuite = classInstance.Get("NegotiatedCipherSuite");
-            JCObject val = (JCObject)retObjectNegotiatedCipherSuite;
-            return new TlsCipherSuite(val);
+            return new TlsCipherSuite(retObjectNegotiatedCipherSuite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNegotiatedCipherSuite != null ? retObjectNegotiatedCipherSuite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNegotiatedCipherSuite != null ? retObjectNegotiatedCipherSuite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -455,10 +446,9 @@ public class QuicConnection extends NetObject  {
         java.lang.Object retObjectSslProtocol = null;
         try {
             retObjectSslProtocol = classInstance.Get("SslProtocol");
-            JCObject val = (JCObject)retObjectSslProtocol;
-            return new SslProtocols(val);
+            return new SslProtocols(retObjectSslProtocol);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSslProtocol != null ? retObjectSslProtocol.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSslProtocol != null ? retObjectSslProtocol.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -477,10 +467,9 @@ public class QuicConnection extends NetObject  {
         java.lang.Object retObjectRemoteCertificate = null;
         try {
             retObjectRemoteCertificate = classInstance.Get("RemoteCertificate");
-            JCObject val = (JCObject)retObjectRemoteCertificate;
-            return new X509Certificate(val);
+            return new X509Certificate(retObjectRemoteCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoteCertificate != null ? retObjectRemoteCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoteCertificate != null ? retObjectRemoteCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

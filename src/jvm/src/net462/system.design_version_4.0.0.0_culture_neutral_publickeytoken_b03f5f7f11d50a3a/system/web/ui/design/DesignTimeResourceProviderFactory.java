@@ -175,10 +175,9 @@ public class DesignTimeResourceProviderFactory extends NetObject  {
         java.lang.Object retObjectCreateDesignTimeGlobalResourceProvider = null;
         try {
             retObjectCreateDesignTimeGlobalResourceProvider = classInstance.Invoke("CreateDesignTimeGlobalResourceProvider", serviceProvider == null ? null : serviceProvider.getJCOInstance(), classKey);
-            JCObject objCreateDesignTimeGlobalResourceProvider = (JCObject)retObjectCreateDesignTimeGlobalResourceProvider;
-            return new IResourceProviderImplementation(objCreateDesignTimeGlobalResourceProvider);
+            return new IResourceProviderImplementation(retObjectCreateDesignTimeGlobalResourceProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDesignTimeGlobalResourceProvider != null ? retObjectCreateDesignTimeGlobalResourceProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDesignTimeGlobalResourceProvider != null ? retObjectCreateDesignTimeGlobalResourceProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -198,10 +197,9 @@ public class DesignTimeResourceProviderFactory extends NetObject  {
         java.lang.Object retObjectCreateDesignTimeLocalResourceProvider = null;
         try {
             retObjectCreateDesignTimeLocalResourceProvider = classInstance.Invoke("CreateDesignTimeLocalResourceProvider", serviceProvider == null ? null : serviceProvider.getJCOInstance());
-            JCObject objCreateDesignTimeLocalResourceProvider = (JCObject)retObjectCreateDesignTimeLocalResourceProvider;
-            return new IResourceProviderImplementation(objCreateDesignTimeLocalResourceProvider);
+            return new IResourceProviderImplementation(retObjectCreateDesignTimeLocalResourceProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDesignTimeLocalResourceProvider != null ? retObjectCreateDesignTimeLocalResourceProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDesignTimeLocalResourceProvider != null ? retObjectCreateDesignTimeLocalResourceProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -221,10 +219,9 @@ public class DesignTimeResourceProviderFactory extends NetObject  {
         java.lang.Object retObjectCreateDesignTimeLocalResourceWriter = null;
         try {
             retObjectCreateDesignTimeLocalResourceWriter = classInstance.Invoke("CreateDesignTimeLocalResourceWriter", serviceProvider == null ? null : serviceProvider.getJCOInstance());
-            JCObject objCreateDesignTimeLocalResourceWriter = (JCObject)retObjectCreateDesignTimeLocalResourceWriter;
-            return new IDesignTimeResourceWriterImplementation(objCreateDesignTimeLocalResourceWriter);
+            return new IDesignTimeResourceWriterImplementation(retObjectCreateDesignTimeLocalResourceWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDesignTimeLocalResourceWriter != null ? retObjectCreateDesignTimeLocalResourceWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDesignTimeLocalResourceWriter != null ? retObjectCreateDesignTimeLocalResourceWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

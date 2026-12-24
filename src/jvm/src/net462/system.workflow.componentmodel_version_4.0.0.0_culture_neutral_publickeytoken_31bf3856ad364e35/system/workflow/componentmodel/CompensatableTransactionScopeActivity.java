@@ -266,10 +266,9 @@ public class CompensatableTransactionScopeActivity extends system.workflow.compo
         java.lang.Object retObjectTransactionOptions = null;
         try {
             retObjectTransactionOptions = classInstance.Get("TransactionOptions");
-            JCObject val = (JCObject)retObjectTransactionOptions;
-            return new WorkflowTransactionOptions(val);
+            return new WorkflowTransactionOptions(retObjectTransactionOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransactionOptions != null ? retObjectTransactionOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransactionOptions != null ? retObjectTransactionOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

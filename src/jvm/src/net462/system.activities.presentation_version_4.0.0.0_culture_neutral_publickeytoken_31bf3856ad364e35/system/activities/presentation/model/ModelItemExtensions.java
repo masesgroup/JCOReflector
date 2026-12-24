@@ -200,10 +200,9 @@ public class ModelItemExtensions extends NetObject  {
         java.lang.Object retObjectGetEditingContext = null;
         try {
             retObjectGetEditingContext = classType.Invoke("GetEditingContext", modelItem == null ? null : modelItem.getJCOInstance());
-            JCObject objGetEditingContext = (JCObject)retObjectGetEditingContext;
-            return new EditingContext(objGetEditingContext);
+            return new EditingContext(retObjectGetEditingContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEditingContext != null ? retObjectGetEditingContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEditingContext != null ? retObjectGetEditingContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -234,10 +233,9 @@ public class ModelItemExtensions extends NetObject  {
         java.lang.Object retObjectGetModelItemFromPath = null;
         try {
             retObjectGetModelItemFromPath = classType.Invoke("GetModelItemFromPath", path, root == null ? null : root.getJCOInstance());
-            JCObject objGetModelItemFromPath = (JCObject)retObjectGetModelItemFromPath;
-            return new ModelItem(objGetModelItemFromPath);
+            return new ModelItem(retObjectGetModelItemFromPath);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetModelItemFromPath != null ? retObjectGetModelItemFromPath.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetModelItemFromPath != null ? retObjectGetModelItemFromPath.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

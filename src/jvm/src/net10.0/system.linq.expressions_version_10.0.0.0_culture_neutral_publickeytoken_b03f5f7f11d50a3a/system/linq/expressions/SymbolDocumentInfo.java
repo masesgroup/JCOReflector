@@ -174,10 +174,9 @@ public class SymbolDocumentInfo extends NetObject  {
         java.lang.Object retObjectDocumentType = null;
         try {
             retObjectDocumentType = classInstance.Get("DocumentType");
-            JCObject val = (JCObject)retObjectDocumentType;
-            return new Guid(val);
+            return new Guid(retObjectDocumentType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocumentType != null ? retObjectDocumentType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocumentType != null ? retObjectDocumentType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -196,10 +195,9 @@ public class SymbolDocumentInfo extends NetObject  {
         java.lang.Object retObjectLanguage = null;
         try {
             retObjectLanguage = classInstance.Get("Language");
-            JCObject val = (JCObject)retObjectLanguage;
-            return new Guid(val);
+            return new Guid(retObjectLanguage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLanguage != null ? retObjectLanguage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLanguage != null ? retObjectLanguage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -218,10 +216,9 @@ public class SymbolDocumentInfo extends NetObject  {
         java.lang.Object retObjectLanguageVendor = null;
         try {
             retObjectLanguageVendor = classInstance.Get("LanguageVendor");
-            JCObject val = (JCObject)retObjectLanguageVendor;
-            return new Guid(val);
+            return new Guid(retObjectLanguageVendor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLanguageVendor != null ? retObjectLanguageVendor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLanguageVendor != null ? retObjectLanguageVendor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

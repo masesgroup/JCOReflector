@@ -108,8 +108,8 @@ public class BasicProfileViolationEnumerator extends NetObject implements Iterat
      *
      * @param instance the underlying bridge object: it must be a {@code JCObject}
      */
-    public BasicProfileViolationEnumerator(JCObject instance) {
-        classInstance = instance.iterator();
+    public BasicProfileViolationEnumerator(java.lang.Object instance) {
+        classInstance = ((JCObject) instance).iterator();
     }
 
     public String getJCOAssemblyName() {

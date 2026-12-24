@@ -108,8 +108,8 @@ public class StringBuilderRuneEnumerator extends NetObject implements Iterator<R
      *
      * @param instance the underlying bridge object: it must be a {@code JCObject}
      */
-    public StringBuilderRuneEnumerator(JCObject instance) {
-        classInstance = instance.iterator();
+    public StringBuilderRuneEnumerator(java.lang.Object instance) {
+        classInstance = ((JCObject) instance).iterator();
     }
 
     public String getJCOAssemblyName() {

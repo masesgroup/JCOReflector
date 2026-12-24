@@ -211,10 +211,9 @@ public class TcpTransportSecurityElement extends system.servicemodel.configurati
         java.lang.Object retObjectProtectionLevel = null;
         try {
             retObjectProtectionLevel = classInstance.Get("ProtectionLevel");
-            JCObject val = (JCObject)retObjectProtectionLevel;
-            return new ProtectionLevel(val);
+            return new ProtectionLevel(retObjectProtectionLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProtectionLevel != null ? retObjectProtectionLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProtectionLevel != null ? retObjectProtectionLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -285,10 +284,9 @@ public class TcpTransportSecurityElement extends system.servicemodel.configurati
         java.lang.Object retObjectExtendedProtectionPolicy = null;
         try {
             retObjectExtendedProtectionPolicy = classInstance.Get("ExtendedProtectionPolicy");
-            JCObject val = (JCObject)retObjectExtendedProtectionPolicy;
-            return new ExtendedProtectionPolicyElement(val);
+            return new ExtendedProtectionPolicyElement(retObjectExtendedProtectionPolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtendedProtectionPolicy != null ? retObjectExtendedProtectionPolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtendedProtectionPolicy != null ? retObjectExtendedProtectionPolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -359,10 +357,9 @@ public class TcpTransportSecurityElement extends system.servicemodel.configurati
         java.lang.Object retObjectSslProtocols = null;
         try {
             retObjectSslProtocols = classInstance.Get("SslProtocols");
-            JCObject val = (JCObject)retObjectSslProtocols;
-            return new SslProtocols(val);
+            return new SslProtocols(retObjectSslProtocols);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSslProtocols != null ? retObjectSslProtocols.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSslProtocols != null ? retObjectSslProtocols.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -433,10 +430,9 @@ public class TcpTransportSecurityElement extends system.servicemodel.configurati
         java.lang.Object retObjectClientCredentialType = null;
         try {
             retObjectClientCredentialType = classInstance.Get("ClientCredentialType");
-            JCObject val = (JCObject)retObjectClientCredentialType;
-            return new TcpClientCredentialType(val);
+            return new TcpClientCredentialType(retObjectClientCredentialType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientCredentialType != null ? retObjectClientCredentialType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientCredentialType != null ? retObjectClientCredentialType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

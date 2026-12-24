@@ -520,10 +520,9 @@ public class KioskModeManager extends system.componentmodel.Component  {
         java.lang.Object retObjectContainerControl = null;
         try {
             retObjectContainerControl = classInstance.Get("ContainerControl");
-            JCObject val = (JCObject)retObjectContainerControl;
-            return new ContainerControl(val);
+            return new ContainerControl(retObjectContainerControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContainerControl != null ? retObjectContainerControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContainerControl != null ? retObjectContainerControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -572,10 +571,9 @@ public class KioskModeManager extends system.componentmodel.Component  {
         java.lang.Object retObjectToggleFullScreenKeys = null;
         try {
             retObjectToggleFullScreenKeys = classInstance.Get("ToggleFullScreenKeys");
-            JCObject val = (JCObject)retObjectToggleFullScreenKeys;
-            return new Keys(val);
+            return new Keys(retObjectToggleFullScreenKeys);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToggleFullScreenKeys != null ? retObjectToggleFullScreenKeys.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToggleFullScreenKeys != null ? retObjectToggleFullScreenKeys.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

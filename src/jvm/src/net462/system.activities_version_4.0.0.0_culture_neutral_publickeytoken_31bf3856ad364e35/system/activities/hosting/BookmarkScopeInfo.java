@@ -195,10 +195,9 @@ public class BookmarkScopeInfo extends NetObject  {
         java.lang.Object retObjectId = null;
         try {
             retObjectId = classInstance.Get("Id");
-            JCObject val = (JCObject)retObjectId;
-            return new Guid(val);
+            return new Guid(retObjectId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectId != null ? retObjectId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectId != null ? retObjectId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

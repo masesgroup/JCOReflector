@@ -280,10 +280,9 @@ public class VisualTransition extends system.windows.DependencyObject  {
         java.lang.Object retObjectGeneratedDuration = null;
         try {
             retObjectGeneratedDuration = classInstance.Get("GeneratedDuration");
-            JCObject val = (JCObject)retObjectGeneratedDuration;
-            return new Duration(val);
+            return new Duration(retObjectGeneratedDuration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeneratedDuration != null ? retObjectGeneratedDuration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeneratedDuration != null ? retObjectGeneratedDuration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +318,9 @@ public class VisualTransition extends system.windows.DependencyObject  {
         java.lang.Object retObjectGeneratedEasingFunction = null;
         try {
             retObjectGeneratedEasingFunction = classInstance.Get("GeneratedEasingFunction");
-            JCObject val = (JCObject)retObjectGeneratedEasingFunction;
-            return new IEasingFunctionImplementation(val);
+            return new IEasingFunctionImplementation(retObjectGeneratedEasingFunction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeneratedEasingFunction != null ? retObjectGeneratedEasingFunction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeneratedEasingFunction != null ? retObjectGeneratedEasingFunction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -358,10 +356,9 @@ public class VisualTransition extends system.windows.DependencyObject  {
         java.lang.Object retObjectStoryboard = null;
         try {
             retObjectStoryboard = classInstance.Get("Storyboard");
-            JCObject val = (JCObject)retObjectStoryboard;
-            return new Storyboard(val);
+            return new Storyboard(retObjectStoryboard);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStoryboard != null ? retObjectStoryboard.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStoryboard != null ? retObjectStoryboard.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -198,10 +198,9 @@ public class ComposablePartCatalogChangeEventArgs extends system.EventArgs  {
         java.lang.Object retObjectAddedDefinitions = null;
         try {
             retObjectAddedDefinitions = classInstance.Get("AddedDefinitions");
-            JCObject val = (JCObject)retObjectAddedDefinitions;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectAddedDefinitions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddedDefinitions != null ? retObjectAddedDefinitions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddedDefinitions != null ? retObjectAddedDefinitions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -220,10 +219,9 @@ public class ComposablePartCatalogChangeEventArgs extends system.EventArgs  {
         java.lang.Object retObjectRemovedDefinitions = null;
         try {
             retObjectRemovedDefinitions = classInstance.Get("RemovedDefinitions");
-            JCObject val = (JCObject)retObjectRemovedDefinitions;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectRemovedDefinitions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemovedDefinitions != null ? retObjectRemovedDefinitions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemovedDefinitions != null ? retObjectRemovedDefinitions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -242,10 +240,9 @@ public class ComposablePartCatalogChangeEventArgs extends system.EventArgs  {
         java.lang.Object retObjectAtomicComposition = null;
         try {
             retObjectAtomicComposition = classInstance.Get("AtomicComposition");
-            JCObject val = (JCObject)retObjectAtomicComposition;
-            return new AtomicComposition(val);
+            return new AtomicComposition(retObjectAtomicComposition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAtomicComposition != null ? retObjectAtomicComposition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAtomicComposition != null ? retObjectAtomicComposition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -171,10 +171,9 @@ public class KeyedService extends NetObject  {
         java.lang.Object retObjectAnyKey = null;
         try {
             retObjectAnyKey = classType.Get("AnyKey");
-            JCObject val = (JCObject)retObjectAnyKey;
-            return new NetObject(val);
+            return new NetObject(retObjectAnyKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnyKey != null ? retObjectAnyKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnyKey != null ? retObjectAnyKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

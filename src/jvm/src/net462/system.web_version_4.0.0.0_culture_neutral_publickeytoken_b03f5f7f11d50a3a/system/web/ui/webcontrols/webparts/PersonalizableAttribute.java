@@ -295,10 +295,9 @@ public class PersonalizableAttribute extends system.Attribute  {
         java.lang.Object retObjectGetPersonalizableProperties = null;
         try {
             retObjectGetPersonalizableProperties = classType.Invoke("GetPersonalizableProperties", type == null ? null : type.getJCOInstance());
-            JCObject objGetPersonalizableProperties = (JCObject)retObjectGetPersonalizableProperties;
-            return new ICollectionImplementation(objGetPersonalizableProperties);
+            return new ICollectionImplementation(retObjectGetPersonalizableProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPersonalizableProperties != null ? retObjectGetPersonalizableProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPersonalizableProperties != null ? retObjectGetPersonalizableProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -363,10 +362,9 @@ public class PersonalizableAttribute extends system.Attribute  {
         java.lang.Object retObjectScope = null;
         try {
             retObjectScope = classInstance.Get("Scope");
-            JCObject val = (JCObject)retObjectScope;
-            return new PersonalizationScope(val);
+            return new PersonalizationScope(retObjectScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScope != null ? retObjectScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScope != null ? retObjectScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

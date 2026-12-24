@@ -184,10 +184,9 @@ public class AssemblyNameProxy extends system.MarshalByRefObject  {
         java.lang.Object retObjectGetAssemblyName = null;
         try {
             retObjectGetAssemblyName = classInstance.Invoke("GetAssemblyName", assemblyFile);
-            JCObject objGetAssemblyName = (JCObject)retObjectGetAssemblyName;
-            return new AssemblyName(objGetAssemblyName);
+            return new AssemblyName(retObjectGetAssemblyName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAssemblyName != null ? retObjectGetAssemblyName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAssemblyName != null ? retObjectGetAssemblyName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

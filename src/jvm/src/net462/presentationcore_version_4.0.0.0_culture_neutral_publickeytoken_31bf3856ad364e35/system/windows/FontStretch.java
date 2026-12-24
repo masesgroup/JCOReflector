@@ -303,10 +303,9 @@ public class FontStretch extends system.ValueType  {
         java.lang.Object retObjectFromOpenTypeStretch = null;
         try {
             retObjectFromOpenTypeStretch = classType.Invoke("FromOpenTypeStretch", stretchValue);
-            JCObject objFromOpenTypeStretch = (JCObject)retObjectFromOpenTypeStretch;
-            return new FontStretch(objFromOpenTypeStretch);
+            return new FontStretch(retObjectFromOpenTypeStretch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromOpenTypeStretch != null ? retObjectFromOpenTypeStretch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromOpenTypeStretch != null ? retObjectFromOpenTypeStretch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -181,10 +181,9 @@ public class BlockCollection extends system.windows.documents.TextElementCollect
         java.lang.Object retObjectFirstBlock = null;
         try {
             retObjectFirstBlock = classInstance.Get("FirstBlock");
-            JCObject val = (JCObject)retObjectFirstBlock;
-            return new Block(val);
+            return new Block(retObjectFirstBlock);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFirstBlock != null ? retObjectFirstBlock.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFirstBlock != null ? retObjectFirstBlock.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -209,10 +208,9 @@ public class BlockCollection extends system.windows.documents.TextElementCollect
         java.lang.Object retObjectLastBlock = null;
         try {
             retObjectLastBlock = classInstance.Get("LastBlock");
-            JCObject val = (JCObject)retObjectLastBlock;
-            return new Block(val);
+            return new Block(retObjectLastBlock);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastBlock != null ? retObjectLastBlock.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastBlock != null ? retObjectLastBlock.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -362,10 +362,9 @@ public class DebugDirectoryEntry extends system.ValueType  {
         java.lang.Object retObjectType = null;
         try {
             retObjectType = classInstance.Get("Type");
-            JCObject val = (JCObject)retObjectType;
-            return new DebugDirectoryEntryType(val);
+            return new DebugDirectoryEntryType(retObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectType != null ? retObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectType != null ? retObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -384,10 +383,9 @@ public class DebugDirectoryEntry extends system.ValueType  {
         java.lang.Object retObjectMajorVersion = null;
         try {
             retObjectMajorVersion = classInstance.Get("MajorVersion");
-            JCObject val = (JCObject)retObjectMajorVersion;
-            return new UInt16(val);
+            return new UInt16(retObjectMajorVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMajorVersion != null ? retObjectMajorVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMajorVersion != null ? retObjectMajorVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -406,10 +404,9 @@ public class DebugDirectoryEntry extends system.ValueType  {
         java.lang.Object retObjectMinorVersion = null;
         try {
             retObjectMinorVersion = classInstance.Get("MinorVersion");
-            JCObject val = (JCObject)retObjectMinorVersion;
-            return new UInt16(val);
+            return new UInt16(retObjectMinorVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinorVersion != null ? retObjectMinorVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinorVersion != null ? retObjectMinorVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -428,10 +425,9 @@ public class DebugDirectoryEntry extends system.ValueType  {
         java.lang.Object retObjectStamp = null;
         try {
             retObjectStamp = classInstance.Get("Stamp");
-            JCObject val = (JCObject)retObjectStamp;
-            return new UInt32(val);
+            return new UInt32(retObjectStamp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStamp != null ? retObjectStamp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStamp != null ? retObjectStamp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -417,10 +417,9 @@ public class GridSplitter extends system.windows.controls.primitives.Thumb  {
         java.lang.Object retObjectResizeBehavior = null;
         try {
             retObjectResizeBehavior = classInstance.Get("ResizeBehavior");
-            JCObject val = (JCObject)retObjectResizeBehavior;
-            return new GridResizeBehavior(val);
+            return new GridResizeBehavior(retObjectResizeBehavior);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResizeBehavior != null ? retObjectResizeBehavior.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResizeBehavior != null ? retObjectResizeBehavior.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -472,10 +471,9 @@ public class GridSplitter extends system.windows.controls.primitives.Thumb  {
         java.lang.Object retObjectResizeDirection = null;
         try {
             retObjectResizeDirection = classInstance.Get("ResizeDirection");
-            JCObject val = (JCObject)retObjectResizeDirection;
-            return new GridResizeDirection(val);
+            return new GridResizeDirection(retObjectResizeDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResizeDirection != null ? retObjectResizeDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResizeDirection != null ? retObjectResizeDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -527,10 +525,9 @@ public class GridSplitter extends system.windows.controls.primitives.Thumb  {
         java.lang.Object retObjectPreviewStyle = null;
         try {
             retObjectPreviewStyle = classInstance.Get("PreviewStyle");
-            JCObject val = (JCObject)retObjectPreviewStyle;
-            return new Style(val);
+            return new Style(retObjectPreviewStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreviewStyle != null ? retObjectPreviewStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreviewStyle != null ? retObjectPreviewStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

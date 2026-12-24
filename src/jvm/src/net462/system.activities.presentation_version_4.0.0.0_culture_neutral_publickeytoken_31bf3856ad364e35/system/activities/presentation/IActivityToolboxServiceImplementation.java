@@ -158,10 +158,9 @@ public class IActivityToolboxServiceImplementation extends NetObject implements 
         java.lang.Object retObjectEnumCategories = null;
         try {
             retObjectEnumCategories = classInstance.Invoke("EnumCategories");
-            JCObject objEnumCategories = (JCObject)retObjectEnumCategories;
-            return new IList_1Implementation(objEnumCategories);
+            return new IList_1Implementation(retObjectEnumCategories);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnumCategories != null ? retObjectEnumCategories.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnumCategories != null ? retObjectEnumCategories.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -181,10 +180,9 @@ public class IActivityToolboxServiceImplementation extends NetObject implements 
         java.lang.Object retObjectEnumItems = null;
         try {
             retObjectEnumItems = classInstance.Invoke("EnumItems", categoryName);
-            JCObject objEnumItems = (JCObject)retObjectEnumItems;
-            return new IList_1Implementation(objEnumItems);
+            return new IList_1Implementation(retObjectEnumItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnumItems != null ? retObjectEnumItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnumItems != null ? retObjectEnumItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -175,10 +175,9 @@ public class FrameworkRichTextComposition extends system.windows.documents.Frame
         java.lang.Object retObjectCompositionEnd = null;
         try {
             retObjectCompositionEnd = classInstance.Get("CompositionEnd");
-            JCObject val = (JCObject)retObjectCompositionEnd;
-            return new TextPointer(val);
+            return new TextPointer(retObjectCompositionEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompositionEnd != null ? retObjectCompositionEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompositionEnd != null ? retObjectCompositionEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -197,10 +196,9 @@ public class FrameworkRichTextComposition extends system.windows.documents.Frame
         java.lang.Object retObjectCompositionStart = null;
         try {
             retObjectCompositionStart = classInstance.Get("CompositionStart");
-            JCObject val = (JCObject)retObjectCompositionStart;
-            return new TextPointer(val);
+            return new TextPointer(retObjectCompositionStart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompositionStart != null ? retObjectCompositionStart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompositionStart != null ? retObjectCompositionStart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +217,9 @@ public class FrameworkRichTextComposition extends system.windows.documents.Frame
         java.lang.Object retObjectResultEnd = null;
         try {
             retObjectResultEnd = classInstance.Get("ResultEnd");
-            JCObject val = (JCObject)retObjectResultEnd;
-            return new TextPointer(val);
+            return new TextPointer(retObjectResultEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResultEnd != null ? retObjectResultEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResultEnd != null ? retObjectResultEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -241,10 +238,9 @@ public class FrameworkRichTextComposition extends system.windows.documents.Frame
         java.lang.Object retObjectResultStart = null;
         try {
             retObjectResultStart = classInstance.Get("ResultStart");
-            JCObject val = (JCObject)retObjectResultStart;
-            return new TextPointer(val);
+            return new TextPointer(retObjectResultStart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResultStart != null ? retObjectResultStart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResultStart != null ? retObjectResultStart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -606,10 +606,9 @@ public class PasswordBox extends system.windows.controls.Control  {
         java.lang.Object retObjectSecurePassword = null;
         try {
             retObjectSecurePassword = classInstance.Get("SecurePassword");
-            JCObject val = (JCObject)retObjectSecurePassword;
-            return new SecureString(val);
+            return new SecureString(retObjectSecurePassword);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurePassword != null ? retObjectSecurePassword.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurePassword != null ? retObjectSecurePassword.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -689,10 +688,9 @@ public class PasswordBox extends system.windows.controls.Control  {
         java.lang.Object retObjectCaretBrush = null;
         try {
             retObjectCaretBrush = classInstance.Get("CaretBrush");
-            JCObject val = (JCObject)retObjectCaretBrush;
-            return new Brush(val);
+            return new Brush(retObjectCaretBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCaretBrush != null ? retObjectCaretBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCaretBrush != null ? retObjectCaretBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -744,10 +742,9 @@ public class PasswordBox extends system.windows.controls.Control  {
         java.lang.Object retObjectSelectionBrush = null;
         try {
             retObjectSelectionBrush = classInstance.Get("SelectionBrush");
-            JCObject val = (JCObject)retObjectSelectionBrush;
-            return new Brush(val);
+            return new Brush(retObjectSelectionBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionBrush != null ? retObjectSelectionBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionBrush != null ? retObjectSelectionBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -799,10 +796,9 @@ public class PasswordBox extends system.windows.controls.Control  {
         java.lang.Object retObjectSelectionTextBrush = null;
         try {
             retObjectSelectionTextBrush = classInstance.Get("SelectionTextBrush");
-            JCObject val = (JCObject)retObjectSelectionTextBrush;
-            return new Brush(val);
+            return new Brush(retObjectSelectionTextBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionTextBrush != null ? retObjectSelectionTextBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionTextBrush != null ? retObjectSelectionTextBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

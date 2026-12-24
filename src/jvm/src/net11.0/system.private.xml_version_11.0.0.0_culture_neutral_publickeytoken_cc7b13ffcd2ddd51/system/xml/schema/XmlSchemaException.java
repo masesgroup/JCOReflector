@@ -364,10 +364,9 @@ public class XmlSchemaException extends system.SystemException {
         java.lang.Object retObjectSourceSchemaObject = null;
         try {
             retObjectSourceSchemaObject = classInstance.Get("SourceSchemaObject");
-            JCObject val = (JCObject)retObjectSourceSchemaObject;
-            return new XmlSchemaObject(val);
+            return new XmlSchemaObject(retObjectSourceSchemaObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSourceSchemaObject != null ? retObjectSourceSchemaObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSourceSchemaObject != null ? retObjectSourceSchemaObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

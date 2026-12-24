@@ -186,10 +186,9 @@ public class ProtocolReflector extends NetObject  {
         java.lang.Object retObjectGetServiceDescription = null;
         try {
             retObjectGetServiceDescription = classInstance.Invoke("GetServiceDescription", ns);
-            JCObject objGetServiceDescription = (JCObject)retObjectGetServiceDescription;
-            return new ServiceDescription(objGetServiceDescription);
+            return new ServiceDescription(retObjectGetServiceDescription);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetServiceDescription != null ? retObjectGetServiceDescription.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetServiceDescription != null ? retObjectGetServiceDescription.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -275,10 +274,9 @@ public class ProtocolReflector extends NetObject  {
         java.lang.Object retObjectServiceType = null;
         try {
             retObjectServiceType = classInstance.Get("ServiceType");
-            JCObject val = (JCObject)retObjectServiceType;
-            return new NetType(val);
+            return new NetType(retObjectServiceType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServiceType != null ? retObjectServiceType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServiceType != null ? retObjectServiceType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -297,10 +295,9 @@ public class ProtocolReflector extends NetObject  {
         java.lang.Object retObjectBinding = null;
         try {
             retObjectBinding = classInstance.Get("Binding");
-            JCObject val = (JCObject)retObjectBinding;
-            return new system.web.services.description.Binding(val);
+            return new system.web.services.description.Binding(retObjectBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBinding != null ? retObjectBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBinding != null ? retObjectBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -328,10 +325,9 @@ public class ProtocolReflector extends NetObject  {
         java.lang.Object retObjectInputMessage = null;
         try {
             retObjectInputMessage = classInstance.Get("InputMessage");
-            JCObject val = (JCObject)retObjectInputMessage;
-            return new Message(val);
+            return new Message(retObjectInputMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInputMessage != null ? retObjectInputMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInputMessage != null ? retObjectInputMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -359,10 +355,9 @@ public class ProtocolReflector extends NetObject  {
         java.lang.Object retObjectOutputMessage = null;
         try {
             retObjectOutputMessage = classInstance.Get("OutputMessage");
-            JCObject val = (JCObject)retObjectOutputMessage;
-            return new Message(val);
+            return new Message(retObjectOutputMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutputMessage != null ? retObjectOutputMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutputMessage != null ? retObjectOutputMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -381,10 +376,9 @@ public class ProtocolReflector extends NetObject  {
         java.lang.Object retObjectHeaderMessages = null;
         try {
             retObjectHeaderMessages = classInstance.Get("HeaderMessages");
-            JCObject val = (JCObject)retObjectHeaderMessages;
-            return new MessageCollection(val);
+            return new MessageCollection(retObjectHeaderMessages);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderMessages != null ? retObjectHeaderMessages.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderMessages != null ? retObjectHeaderMessages.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -403,10 +397,9 @@ public class ProtocolReflector extends NetObject  {
         java.lang.Object retObjectOperation = null;
         try {
             retObjectOperation = classInstance.Get("Operation");
-            JCObject val = (JCObject)retObjectOperation;
-            return new Operation(val);
+            return new Operation(retObjectOperation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOperation != null ? retObjectOperation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOperation != null ? retObjectOperation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -425,10 +418,9 @@ public class ProtocolReflector extends NetObject  {
         java.lang.Object retObjectOperationBinding = null;
         try {
             retObjectOperationBinding = classInstance.Get("OperationBinding");
-            JCObject val = (JCObject)retObjectOperationBinding;
-            return new OperationBinding(val);
+            return new OperationBinding(retObjectOperationBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOperationBinding != null ? retObjectOperationBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOperationBinding != null ? retObjectOperationBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -447,10 +439,9 @@ public class ProtocolReflector extends NetObject  {
         java.lang.Object retObjectPort = null;
         try {
             retObjectPort = classInstance.Get("Port");
-            JCObject val = (JCObject)retObjectPort;
-            return new Port(val);
+            return new Port(retObjectPort);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPort != null ? retObjectPort.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPort != null ? retObjectPort.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -469,10 +460,9 @@ public class ProtocolReflector extends NetObject  {
         java.lang.Object retObjectPortType = null;
         try {
             retObjectPortType = classInstance.Get("PortType");
-            JCObject val = (JCObject)retObjectPortType;
-            return new PortType(val);
+            return new PortType(retObjectPortType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPortType != null ? retObjectPortType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPortType != null ? retObjectPortType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -491,10 +481,9 @@ public class ProtocolReflector extends NetObject  {
         java.lang.Object retObjectService = null;
         try {
             retObjectService = classInstance.Get("Service");
-            JCObject val = (JCObject)retObjectService;
-            return new Service(val);
+            return new Service(retObjectService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectService != null ? retObjectService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectService != null ? retObjectService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -513,10 +502,9 @@ public class ProtocolReflector extends NetObject  {
         java.lang.Object retObjectServiceDescription = null;
         try {
             retObjectServiceDescription = classInstance.Get("ServiceDescription");
-            JCObject val = (JCObject)retObjectServiceDescription;
-            return new ServiceDescription(val);
+            return new ServiceDescription(retObjectServiceDescription);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServiceDescription != null ? retObjectServiceDescription.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServiceDescription != null ? retObjectServiceDescription.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -535,10 +523,9 @@ public class ProtocolReflector extends NetObject  {
         java.lang.Object retObjectServiceDescriptions = null;
         try {
             retObjectServiceDescriptions = classInstance.Get("ServiceDescriptions");
-            JCObject val = (JCObject)retObjectServiceDescriptions;
-            return new ServiceDescriptionCollection(val);
+            return new ServiceDescriptionCollection(retObjectServiceDescriptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServiceDescriptions != null ? retObjectServiceDescriptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServiceDescriptions != null ? retObjectServiceDescriptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -557,10 +544,9 @@ public class ProtocolReflector extends NetObject  {
         java.lang.Object retObjectMethod = null;
         try {
             retObjectMethod = classInstance.Get("Method");
-            JCObject val = (JCObject)retObjectMethod;
-            return new LogicalMethodInfo(val);
+            return new LogicalMethodInfo(retObjectMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMethod != null ? retObjectMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMethod != null ? retObjectMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -607,10 +593,9 @@ public class ProtocolReflector extends NetObject  {
         java.lang.Object retObjectMethodAttribute = null;
         try {
             retObjectMethodAttribute = classInstance.Get("MethodAttribute");
-            JCObject val = (JCObject)retObjectMethodAttribute;
-            return new WebMethodAttribute(val);
+            return new WebMethodAttribute(retObjectMethodAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMethodAttribute != null ? retObjectMethodAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMethodAttribute != null ? retObjectMethodAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -629,10 +614,9 @@ public class ProtocolReflector extends NetObject  {
         java.lang.Object retObjectReflectionImporter = null;
         try {
             retObjectReflectionImporter = classInstance.Get("ReflectionImporter");
-            JCObject val = (JCObject)retObjectReflectionImporter;
-            return new XmlReflectionImporter(val);
+            return new XmlReflectionImporter(retObjectReflectionImporter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReflectionImporter != null ? retObjectReflectionImporter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReflectionImporter != null ? retObjectReflectionImporter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -651,10 +635,9 @@ public class ProtocolReflector extends NetObject  {
         java.lang.Object retObjectSchemaExporter = null;
         try {
             retObjectSchemaExporter = classInstance.Get("SchemaExporter");
-            JCObject val = (JCObject)retObjectSchemaExporter;
-            return new XmlSchemaExporter(val);
+            return new XmlSchemaExporter(retObjectSchemaExporter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchemaExporter != null ? retObjectSchemaExporter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchemaExporter != null ? retObjectSchemaExporter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -673,10 +656,9 @@ public class ProtocolReflector extends NetObject  {
         java.lang.Object retObjectSchemas = null;
         try {
             retObjectSchemas = classInstance.Get("Schemas");
-            JCObject val = (JCObject)retObjectSchemas;
-            return new XmlSchemas(val);
+            return new XmlSchemas(retObjectSchemas);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchemas != null ? retObjectSchemas.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchemas != null ? retObjectSchemas.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

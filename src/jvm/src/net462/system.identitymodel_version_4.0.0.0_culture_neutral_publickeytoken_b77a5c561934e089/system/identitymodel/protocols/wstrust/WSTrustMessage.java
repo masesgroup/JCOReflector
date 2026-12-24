@@ -216,10 +216,9 @@ public class WSTrustMessage extends system.identitymodel.OpenObject  {
         java.lang.Object retObjectBinaryExchange = null;
         try {
             retObjectBinaryExchange = classInstance.Get("BinaryExchange");
-            JCObject val = (JCObject)retObjectBinaryExchange;
-            return new BinaryExchange(val);
+            return new BinaryExchange(retObjectBinaryExchange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBinaryExchange != null ? retObjectBinaryExchange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBinaryExchange != null ? retObjectBinaryExchange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -255,10 +254,9 @@ public class WSTrustMessage extends system.identitymodel.OpenObject  {
         java.lang.Object retObjectAppliesTo = null;
         try {
             retObjectAppliesTo = classInstance.Get("AppliesTo");
-            JCObject val = (JCObject)retObjectAppliesTo;
-            return new EndpointReference(val);
+            return new EndpointReference(retObjectAppliesTo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAppliesTo != null ? retObjectAppliesTo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAppliesTo != null ? retObjectAppliesTo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -294,10 +292,9 @@ public class WSTrustMessage extends system.identitymodel.OpenObject  {
         java.lang.Object retObjectEntropy = null;
         try {
             retObjectEntropy = classInstance.Get("Entropy");
-            JCObject val = (JCObject)retObjectEntropy;
-            return new Entropy(val);
+            return new Entropy(retObjectEntropy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEntropy != null ? retObjectEntropy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEntropy != null ? retObjectEntropy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -333,10 +330,9 @@ public class WSTrustMessage extends system.identitymodel.OpenObject  {
         java.lang.Object retObjectLifetime = null;
         try {
             retObjectLifetime = classInstance.Get("Lifetime");
-            JCObject val = (JCObject)retObjectLifetime;
-            return new Lifetime(val);
+            return new Lifetime(retObjectLifetime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLifetime != null ? retObjectLifetime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLifetime != null ? retObjectLifetime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -372,10 +368,9 @@ public class WSTrustMessage extends system.identitymodel.OpenObject  {
         java.lang.Object retObjectUseKey = null;
         try {
             retObjectUseKey = classInstance.Get("UseKey");
-            JCObject val = (JCObject)retObjectUseKey;
-            return new UseKey(val);
+            return new UseKey(retObjectUseKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUseKey != null ? retObjectUseKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUseKey != null ? retObjectUseKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -411,10 +406,9 @@ public class WSTrustMessage extends system.identitymodel.OpenObject  {
         java.lang.Object retObjectKeySizeInBits = null;
         try {
             retObjectKeySizeInBits = classInstance.Get("KeySizeInBits");
-            JCObject val = (JCObject)retObjectKeySizeInBits;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectKeySizeInBits);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeySizeInBits != null ? retObjectKeySizeInBits.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeySizeInBits != null ? retObjectKeySizeInBits.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

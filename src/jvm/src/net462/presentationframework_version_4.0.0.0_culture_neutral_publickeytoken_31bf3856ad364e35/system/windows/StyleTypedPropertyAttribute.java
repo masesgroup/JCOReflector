@@ -224,10 +224,9 @@ public class StyleTypedPropertyAttribute extends system.Attribute  {
         java.lang.Object retObjectStyleTargetType = null;
         try {
             retObjectStyleTargetType = classInstance.Get("StyleTargetType");
-            JCObject val = (JCObject)retObjectStyleTargetType;
-            return new NetType(val);
+            return new NetType(retObjectStyleTargetType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStyleTargetType != null ? retObjectStyleTargetType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStyleTargetType != null ? retObjectStyleTargetType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

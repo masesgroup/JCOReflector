@@ -225,10 +225,9 @@ public class PortablePdbBuilder extends NetObject  {
         java.lang.Object retObjectSerialize = null;
         try {
             retObjectSerialize = classInstance.Invoke("Serialize", builder == null ? null : builder.getJCOInstance());
-            JCObject objSerialize = (JCObject)retObjectSerialize;
-            return new BlobContentId(objSerialize);
+            return new BlobContentId(retObjectSerialize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSerialize != null ? retObjectSerialize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerialize != null ? retObjectSerialize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -293,10 +292,9 @@ public class PortablePdbBuilder extends NetObject  {
         java.lang.Object retObjectFormatVersion = null;
         try {
             retObjectFormatVersion = classInstance.Get("FormatVersion");
-            JCObject val = (JCObject)retObjectFormatVersion;
-            return new UInt16(val);
+            return new UInt16(retObjectFormatVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFormatVersion != null ? retObjectFormatVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFormatVersion != null ? retObjectFormatVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

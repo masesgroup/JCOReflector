@@ -424,10 +424,9 @@ public class RepeatBehavior extends system.ValueType  {
         java.lang.Object retObjectDuration = null;
         try {
             retObjectDuration = classInstance.Get("Duration");
-            JCObject val = (JCObject)retObjectDuration;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectDuration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDuration != null ? retObjectDuration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDuration != null ? retObjectDuration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -446,10 +445,9 @@ public class RepeatBehavior extends system.ValueType  {
         java.lang.Object retObjectForever = null;
         try {
             retObjectForever = classType.Get("Forever");
-            JCObject val = (JCObject)retObjectForever;
-            return new RepeatBehavior(val);
+            return new RepeatBehavior(retObjectForever);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForever != null ? retObjectForever.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForever != null ? retObjectForever.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -158,10 +158,9 @@ public class IServiceScopeFactoryImplementation extends NetObject implements ISe
         java.lang.Object retObjectCreateScope = null;
         try {
             retObjectCreateScope = classInstance.Invoke("CreateScope");
-            JCObject objCreateScope = (JCObject)retObjectCreateScope;
-            return new IServiceScopeImplementation(objCreateScope);
+            return new IServiceScopeImplementation(retObjectCreateScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateScope != null ? retObjectCreateScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateScope != null ? retObjectCreateScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

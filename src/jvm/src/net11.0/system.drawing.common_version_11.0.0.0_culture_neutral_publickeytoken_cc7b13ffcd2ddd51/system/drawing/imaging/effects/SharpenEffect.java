@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.drawing.imaging.effects.Effect;
-import system.Single;
 
 
 /**
@@ -156,8 +155,8 @@ public class SharpenEffect extends system.drawing.imaging.effects.Effect  {
     /**
      * Initializes a new instance by invoking the .NET constructor.
      *
-     * @param radius the argument of type {@code Single}
-     * @param amount the argument of type {@code Single}
+     * @param radius the argument of type {@code float}
+     * @param amount the argument of type {@code float}
      * @throws Throwable if the .NET constructor fails
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -169,11 +168,11 @@ public class SharpenEffect extends system.drawing.imaging.effects.Effect  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Imaging.Effects.SharpenEffect.-ctor" target="_top">.NET documentation</a>
      */
-    public SharpenEffect(Single radius, Single amount) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
+    public SharpenEffect(float radius, float amount) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(radius == null ? null : radius.getJCOInstance(), amount == null ? null : amount.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(radius, amount));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -195,16 +194,41 @@ public class SharpenEffect extends system.drawing.imaging.effects.Effect  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Imaging.Effects.SharpenEffect.Amount" target="_top">.NET documentation</a>
      */
-    public Single getAmount() throws Throwable {
+    public float getAmount() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectAmount = null;
         try {
             retObjectAmount = classInstance.Get("Amount");
-            JCObject val = (JCObject)retObjectAmount;
-            return new Single(val);
+            return (float)retObjectAmount;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAmount != null ? retObjectAmount.getClass() : "null"), cce);
+            boolean reportAmountError = true;
+            java.lang.String retObjectAmount_ToString = retObjectAmount == null ? "null" : retObjectAmount.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectAmount != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectAmountClass = retObjectAmount.getClass();
+                    // java.lang.reflect.Method retObjectAmountMethod = retObjectAmountClass.getMethod("floatValue");
+                    // return (float)retObjectAmountMethod.invoke(retObjectAmount);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectAmountNumber = java.text.NumberFormat.getInstance().parse(retObjectAmount_ToString);
+                    return retObjectAmountNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportAmountError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectAmount != null ? retObjectAmount.getClass() : "null", retObjectAmount_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportAmountError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,16 +241,41 @@ public class SharpenEffect extends system.drawing.imaging.effects.Effect  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Imaging.Effects.SharpenEffect.Radius" target="_top">.NET documentation</a>
      */
-    public Single getRadius() throws Throwable {
+    public float getRadius() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectRadius = null;
         try {
             retObjectRadius = classInstance.Get("Radius");
-            JCObject val = (JCObject)retObjectRadius;
-            return new Single(val);
+            return (float)retObjectRadius;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRadius != null ? retObjectRadius.getClass() : "null"), cce);
+            boolean reportRadiusError = true;
+            java.lang.String retObjectRadius_ToString = retObjectRadius == null ? "null" : retObjectRadius.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectRadius != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectRadiusClass = retObjectRadius.getClass();
+                    // java.lang.reflect.Method retObjectRadiusMethod = retObjectRadiusClass.getMethod("floatValue");
+                    // return (float)retObjectRadiusMethod.invoke(retObjectRadius);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectRadiusNumber = java.text.NumberFormat.getInstance().parse(retObjectRadius_ToString);
+                    return retObjectRadiusNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportRadiusError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectRadius != null ? retObjectRadius.getClass() : "null", retObjectRadius_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportRadiusError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

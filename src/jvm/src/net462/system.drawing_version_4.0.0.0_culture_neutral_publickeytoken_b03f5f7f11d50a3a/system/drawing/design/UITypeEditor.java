@@ -232,10 +232,9 @@ public class UITypeEditor extends NetObject  {
         java.lang.Object retObjectGetEditStyle = null;
         try {
             retObjectGetEditStyle = classInstance.Invoke("GetEditStyle");
-            JCObject objGetEditStyle = (JCObject)retObjectGetEditStyle;
-            return new UITypeEditorEditStyle(objGetEditStyle);
+            return new UITypeEditorEditStyle(retObjectGetEditStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEditStyle != null ? retObjectGetEditStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEditStyle != null ? retObjectGetEditStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -255,10 +254,9 @@ public class UITypeEditor extends NetObject  {
         java.lang.Object retObjectGetEditStyle = null;
         try {
             retObjectGetEditStyle = classInstance.Invoke("GetEditStyle", context == null ? null : context.getJCOInstance());
-            JCObject objGetEditStyle = (JCObject)retObjectGetEditStyle;
-            return new UITypeEditorEditStyle(objGetEditStyle);
+            return new UITypeEditorEditStyle(retObjectGetEditStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEditStyle != null ? retObjectGetEditStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEditStyle != null ? retObjectGetEditStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +278,9 @@ public class UITypeEditor extends NetObject  {
         java.lang.Object retObjectEditValue = null;
         try {
             retObjectEditValue = classInstance.Invoke("EditValue", context == null ? null : context.getJCOInstance(), provider == null ? null : provider.getJCOInstance(), value == null ? null : value.getJCOInstance());
-            JCObject objEditValue = (JCObject)retObjectEditValue;
-            return new NetObject(objEditValue);
+            return new NetObject(retObjectEditValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEditValue != null ? retObjectEditValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEditValue != null ? retObjectEditValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -304,10 +301,9 @@ public class UITypeEditor extends NetObject  {
         java.lang.Object retObjectEditValue = null;
         try {
             retObjectEditValue = classInstance.Invoke("EditValue", provider == null ? null : provider.getJCOInstance(), value == null ? null : value.getJCOInstance());
-            JCObject objEditValue = (JCObject)retObjectEditValue;
-            return new NetObject(objEditValue);
+            return new NetObject(retObjectEditValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEditValue != null ? retObjectEditValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEditValue != null ? retObjectEditValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

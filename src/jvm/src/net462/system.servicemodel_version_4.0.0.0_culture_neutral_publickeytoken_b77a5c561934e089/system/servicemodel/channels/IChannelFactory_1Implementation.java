@@ -170,10 +170,9 @@ public class IChannelFactory_1Implementation<TChannel extends IJCOBridgeReflecte
         java.lang.Object retObjectBeginClose = null;
         try {
             retObjectBeginClose = classInstance.Invoke("BeginClose", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginClose = (JCObject)retObjectBeginClose;
-            return new IAsyncResultImplementation(objBeginClose);
+            return new IAsyncResultImplementation(retObjectBeginClose);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginClose != null ? retObjectBeginClose.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginClose != null ? retObjectBeginClose.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -195,10 +194,9 @@ public class IChannelFactory_1Implementation<TChannel extends IJCOBridgeReflecte
         java.lang.Object retObjectBeginClose = null;
         try {
             retObjectBeginClose = classInstance.Invoke("BeginClose", timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginClose = (JCObject)retObjectBeginClose;
-            return new IAsyncResultImplementation(objBeginClose);
+            return new IAsyncResultImplementation(retObjectBeginClose);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginClose != null ? retObjectBeginClose.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginClose != null ? retObjectBeginClose.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +217,9 @@ public class IChannelFactory_1Implementation<TChannel extends IJCOBridgeReflecte
         java.lang.Object retObjectBeginOpen = null;
         try {
             retObjectBeginOpen = classInstance.Invoke("BeginOpen", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginOpen = (JCObject)retObjectBeginOpen;
-            return new IAsyncResultImplementation(objBeginOpen);
+            return new IAsyncResultImplementation(retObjectBeginOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginOpen != null ? retObjectBeginOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginOpen != null ? retObjectBeginOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -244,10 +241,9 @@ public class IChannelFactory_1Implementation<TChannel extends IJCOBridgeReflecte
         java.lang.Object retObjectBeginOpen = null;
         try {
             retObjectBeginOpen = classInstance.Invoke("BeginOpen", timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginOpen = (JCObject)retObjectBeginOpen;
-            return new IAsyncResultImplementation(objBeginOpen);
+            return new IAsyncResultImplementation(retObjectBeginOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginOpen != null ? retObjectBeginOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginOpen != null ? retObjectBeginOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -431,10 +427,9 @@ public class IChannelFactory_1Implementation<TChannel extends IJCOBridgeReflecte
         java.lang.Object retObjectState = null;
         try {
             retObjectState = classInstance.Get("State");
-            JCObject val = (JCObject)retObjectState;
-            return new CommunicationState(val);
+            return new CommunicationState(retObjectState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectState != null ? retObjectState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectState != null ? retObjectState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -205,10 +205,9 @@ public class AddedRuleSetAction extends system.workflow.activities.rules.RuleSet
         java.lang.Object retObjectRuleSetDefinition = null;
         try {
             retObjectRuleSetDefinition = classInstance.Get("RuleSetDefinition");
-            JCObject val = (JCObject)retObjectRuleSetDefinition;
-            return new RuleSet(val);
+            return new RuleSet(retObjectRuleSetDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRuleSetDefinition != null ? retObjectRuleSetDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRuleSetDefinition != null ? retObjectRuleSetDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -160,10 +160,9 @@ public class ITypeDiscoveryServiceImplementation extends NetObject implements IT
         java.lang.Object retObjectGetTypes = null;
         try {
             retObjectGetTypes = classInstance.Invoke("GetTypes", baseType == null ? null : baseType.getJCOInstance(), excludeGlobalTypes);
-            JCObject objGetTypes = (JCObject)retObjectGetTypes;
-            return new ICollectionImplementation(objGetTypes);
+            return new ICollectionImplementation(retObjectGetTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTypes != null ? retObjectGetTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTypes != null ? retObjectGetTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

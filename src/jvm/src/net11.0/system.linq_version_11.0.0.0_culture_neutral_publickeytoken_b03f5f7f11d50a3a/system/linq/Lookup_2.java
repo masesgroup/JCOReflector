@@ -201,10 +201,9 @@ public class Lookup_2<TKey extends IJCOBridgeReflected, TElement extends IJCOBri
         java.lang.Object retObjectApplyResultSelector = null;
         try {
             retObjectApplyResultSelector = classInstance.Invoke("ApplyResultSelector", resultSelector);
-            JCObject objApplyResultSelector = (JCObject)retObjectApplyResultSelector;
-            return new IEnumerable_1Implementation(objApplyResultSelector);
+            return new IEnumerable_1Implementation(retObjectApplyResultSelector);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplyResultSelector != null ? retObjectApplyResultSelector.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplyResultSelector != null ? retObjectApplyResultSelector.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -309,10 +309,9 @@ public class Operation extends system.web.services.description.NamedItem  {
         java.lang.Object retObjectFaults = null;
         try {
             retObjectFaults = classInstance.Get("Faults");
-            JCObject val = (JCObject)retObjectFaults;
-            return new OperationFaultCollection(val);
+            return new OperationFaultCollection(retObjectFaults);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFaults != null ? retObjectFaults.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFaults != null ? retObjectFaults.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -331,10 +330,9 @@ public class Operation extends system.web.services.description.NamedItem  {
         java.lang.Object retObjectMessages = null;
         try {
             retObjectMessages = classInstance.Get("Messages");
-            JCObject val = (JCObject)retObjectMessages;
-            return new OperationMessageCollection(val);
+            return new OperationMessageCollection(retObjectMessages);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessages != null ? retObjectMessages.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessages != null ? retObjectMessages.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -353,10 +351,9 @@ public class Operation extends system.web.services.description.NamedItem  {
         java.lang.Object retObjectPortType = null;
         try {
             retObjectPortType = classInstance.Get("PortType");
-            JCObject val = (JCObject)retObjectPortType;
-            return new PortType(val);
+            return new PortType(retObjectPortType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPortType != null ? retObjectPortType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPortType != null ? retObjectPortType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

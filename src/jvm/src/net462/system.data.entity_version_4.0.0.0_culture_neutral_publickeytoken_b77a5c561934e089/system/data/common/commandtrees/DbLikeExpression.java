@@ -193,10 +193,9 @@ public class DbLikeExpression extends system.data.common.commandtrees.DbExpressi
         java.lang.Object retObjectArgument = null;
         try {
             retObjectArgument = classInstance.Get("Argument");
-            JCObject val = (JCObject)retObjectArgument;
-            return new DbExpression(val);
+            return new DbExpression(retObjectArgument);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectArgument != null ? retObjectArgument.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectArgument != null ? retObjectArgument.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -215,10 +214,9 @@ public class DbLikeExpression extends system.data.common.commandtrees.DbExpressi
         java.lang.Object retObjectEscape = null;
         try {
             retObjectEscape = classInstance.Get("Escape");
-            JCObject val = (JCObject)retObjectEscape;
-            return new DbExpression(val);
+            return new DbExpression(retObjectEscape);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEscape != null ? retObjectEscape.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEscape != null ? retObjectEscape.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -237,10 +235,9 @@ public class DbLikeExpression extends system.data.common.commandtrees.DbExpressi
         java.lang.Object retObjectPattern = null;
         try {
             retObjectPattern = classInstance.Get("Pattern");
-            JCObject val = (JCObject)retObjectPattern;
-            return new DbExpression(val);
+            return new DbExpression(retObjectPattern);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPattern != null ? retObjectPattern.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPattern != null ? retObjectPattern.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

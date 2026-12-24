@@ -215,10 +215,9 @@ public class ConnectorAccessibleObject extends system.windows.forms.AccessibleOb
         java.lang.Object retObjectHitTest = null;
         try {
             retObjectHitTest = classInstance.Invoke("HitTest", x, y);
-            JCObject objHitTest = (JCObject)retObjectHitTest;
-            return new AccessibleObject(objHitTest);
+            return new AccessibleObject(retObjectHitTest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

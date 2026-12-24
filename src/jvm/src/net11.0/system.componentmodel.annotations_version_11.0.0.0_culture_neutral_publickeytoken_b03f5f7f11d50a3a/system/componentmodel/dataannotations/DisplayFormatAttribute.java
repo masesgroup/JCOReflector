@@ -406,10 +406,9 @@ public class DisplayFormatAttribute extends system.Attribute  {
         java.lang.Object retObjectNullDisplayTextResourceType = null;
         try {
             retObjectNullDisplayTextResourceType = classInstance.Get("NullDisplayTextResourceType");
-            JCObject val = (JCObject)retObjectNullDisplayTextResourceType;
-            return new NetType(val);
+            return new NetType(retObjectNullDisplayTextResourceType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNullDisplayTextResourceType != null ? retObjectNullDisplayTextResourceType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNullDisplayTextResourceType != null ? retObjectNullDisplayTextResourceType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

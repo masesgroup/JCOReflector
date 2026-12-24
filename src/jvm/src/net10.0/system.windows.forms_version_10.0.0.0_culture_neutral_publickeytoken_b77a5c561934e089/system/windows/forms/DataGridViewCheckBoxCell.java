@@ -232,10 +232,9 @@ public class DataGridViewCheckBoxCell extends system.windows.forms.DataGridViewC
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -265,10 +264,9 @@ public class DataGridViewCheckBoxCell extends system.windows.forms.DataGridViewC
         java.lang.Object retObjectGetEditingCellFormattedValue = null;
         try {
             retObjectGetEditingCellFormattedValue = classInstance.Invoke("GetEditingCellFormattedValue", context == null ? null : context.getJCOInstance());
-            JCObject objGetEditingCellFormattedValue = (JCObject)retObjectGetEditingCellFormattedValue;
-            return new NetObject(objGetEditingCellFormattedValue);
+            return new NetObject(retObjectGetEditingCellFormattedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEditingCellFormattedValue != null ? retObjectGetEditingCellFormattedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEditingCellFormattedValue != null ? retObjectGetEditingCellFormattedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -302,10 +300,9 @@ public class DataGridViewCheckBoxCell extends system.windows.forms.DataGridViewC
         java.lang.Object retObjectParseFormattedValue = null;
         try {
             retObjectParseFormattedValue = classInstance.Invoke("ParseFormattedValue", formattedValue == null ? null : formattedValue.getJCOInstance(), cellStyle == null ? null : cellStyle.getJCOInstance(), formattedValueTypeConverter == null ? null : formattedValueTypeConverter.getJCOInstance(), valueTypeConverter == null ? null : valueTypeConverter.getJCOInstance());
-            JCObject objParseFormattedValue = (JCObject)retObjectParseFormattedValue;
-            return new NetObject(objParseFormattedValue);
+            return new NetObject(retObjectParseFormattedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParseFormattedValue != null ? retObjectParseFormattedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParseFormattedValue != null ? retObjectParseFormattedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -454,10 +451,9 @@ public class DataGridViewCheckBoxCell extends system.windows.forms.DataGridViewC
         java.lang.Object retObjectEditingCellFormattedValue = null;
         try {
             retObjectEditingCellFormattedValue = classInstance.Get("EditingCellFormattedValue");
-            JCObject val = (JCObject)retObjectEditingCellFormattedValue;
-            return new NetObject(val);
+            return new NetObject(retObjectEditingCellFormattedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEditingCellFormattedValue != null ? retObjectEditingCellFormattedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEditingCellFormattedValue != null ? retObjectEditingCellFormattedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -511,10 +507,9 @@ public class DataGridViewCheckBoxCell extends system.windows.forms.DataGridViewC
         java.lang.Object retObjectFalseValue = null;
         try {
             retObjectFalseValue = classInstance.Get("FalseValue");
-            JCObject val = (JCObject)retObjectFalseValue;
-            return new NetObject(val);
+            return new NetObject(retObjectFalseValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFalseValue != null ? retObjectFalseValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFalseValue != null ? retObjectFalseValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -569,10 +564,9 @@ public class DataGridViewCheckBoxCell extends system.windows.forms.DataGridViewC
         java.lang.Object retObjectIndeterminateValue = null;
         try {
             retObjectIndeterminateValue = classInstance.Get("IndeterminateValue");
-            JCObject val = (JCObject)retObjectIndeterminateValue;
-            return new NetObject(val);
+            return new NetObject(retObjectIndeterminateValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIndeterminateValue != null ? retObjectIndeterminateValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIndeterminateValue != null ? retObjectIndeterminateValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -627,10 +621,9 @@ public class DataGridViewCheckBoxCell extends system.windows.forms.DataGridViewC
         java.lang.Object retObjectTrueValue = null;
         try {
             retObjectTrueValue = classInstance.Get("TrueValue");
-            JCObject val = (JCObject)retObjectTrueValue;
-            return new NetObject(val);
+            return new NetObject(retObjectTrueValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrueValue != null ? retObjectTrueValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrueValue != null ? retObjectTrueValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -685,10 +678,9 @@ public class DataGridViewCheckBoxCell extends system.windows.forms.DataGridViewC
         java.lang.Object retObjectFlatStyle = null;
         try {
             retObjectFlatStyle = classInstance.Get("FlatStyle");
-            JCObject val = (JCObject)retObjectFlatStyle;
-            return new FlatStyle(val);
+            return new FlatStyle(retObjectFlatStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlatStyle != null ? retObjectFlatStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlatStyle != null ? retObjectFlatStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

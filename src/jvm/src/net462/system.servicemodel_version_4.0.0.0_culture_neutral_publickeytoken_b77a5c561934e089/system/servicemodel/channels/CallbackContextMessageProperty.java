@@ -403,10 +403,9 @@ public class CallbackContextMessageProperty extends NetObject  {
         java.lang.Object retObjectCreateCopy = null;
         try {
             retObjectCreateCopy = classInstance.Invoke("CreateCopy");
-            JCObject objCreateCopy = (JCObject)retObjectCreateCopy;
-            return new IMessagePropertyImplementation(objCreateCopy);
+            return new IMessagePropertyImplementation(retObjectCreateCopy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCopy != null ? retObjectCreateCopy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCopy != null ? retObjectCreateCopy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -440,10 +439,9 @@ public class CallbackContextMessageProperty extends NetObject  {
         java.lang.Object retObjectCreateCallbackAddress = null;
         try {
             retObjectCreateCallbackAddress = classInstance.Invoke("CreateCallbackAddress", listenAddress == null ? null : listenAddress.getJCOInstance());
-            JCObject objCreateCallbackAddress = (JCObject)retObjectCreateCallbackAddress;
-            return new EndpointAddress(objCreateCallbackAddress);
+            return new EndpointAddress(retObjectCreateCallbackAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCallbackAddress != null ? retObjectCreateCallbackAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCallbackAddress != null ? retObjectCreateCallbackAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -550,10 +548,9 @@ public class CallbackContextMessageProperty extends NetObject  {
         java.lang.Object retObjectContext = null;
         try {
             retObjectContext = classInstance.Get("Context");
-            JCObject val = (JCObject)retObjectContext;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContext != null ? retObjectContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContext != null ? retObjectContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -583,10 +580,9 @@ public class CallbackContextMessageProperty extends NetObject  {
         java.lang.Object retObjectCallbackAddress = null;
         try {
             retObjectCallbackAddress = classInstance.Get("CallbackAddress");
-            JCObject val = (JCObject)retObjectCallbackAddress;
-            return new EndpointAddress(val);
+            return new EndpointAddress(retObjectCallbackAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCallbackAddress != null ? retObjectCallbackAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCallbackAddress != null ? retObjectCallbackAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

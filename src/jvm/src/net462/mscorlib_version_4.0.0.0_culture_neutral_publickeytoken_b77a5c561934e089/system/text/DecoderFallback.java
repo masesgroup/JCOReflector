@@ -169,10 +169,9 @@ public class DecoderFallback extends NetObject  {
         java.lang.Object retObjectCreateFallbackBuffer = null;
         try {
             retObjectCreateFallbackBuffer = classInstance.Invoke("CreateFallbackBuffer");
-            JCObject objCreateFallbackBuffer = (JCObject)retObjectCreateFallbackBuffer;
-            return new DecoderFallbackBuffer(objCreateFallbackBuffer);
+            return new DecoderFallbackBuffer(retObjectCreateFallbackBuffer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFallbackBuffer != null ? retObjectCreateFallbackBuffer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFallbackBuffer != null ? retObjectCreateFallbackBuffer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +242,9 @@ public class DecoderFallback extends NetObject  {
         java.lang.Object retObjectExceptionFallback = null;
         try {
             retObjectExceptionFallback = classType.Get("ExceptionFallback");
-            JCObject val = (JCObject)retObjectExceptionFallback;
-            return new DecoderFallback(val);
+            return new DecoderFallback(retObjectExceptionFallback);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExceptionFallback != null ? retObjectExceptionFallback.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExceptionFallback != null ? retObjectExceptionFallback.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -272,10 +270,9 @@ public class DecoderFallback extends NetObject  {
         java.lang.Object retObjectReplacementFallback = null;
         try {
             retObjectReplacementFallback = classType.Get("ReplacementFallback");
-            JCObject val = (JCObject)retObjectReplacementFallback;
-            return new DecoderFallback(val);
+            return new DecoderFallback(retObjectReplacementFallback);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReplacementFallback != null ? retObjectReplacementFallback.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReplacementFallback != null ? retObjectReplacementFallback.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

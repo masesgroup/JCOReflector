@@ -219,10 +219,9 @@ public class ControlBindingsCollection extends system.windows.forms.BindingsColl
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", propertyName, dataSource == null ? null : dataSource.getJCOInstance(), dataMember, formattingEnabled, updateMode == null ? null : updateMode.getJCOInstance(), nullValue == null ? null : nullValue.getJCOInstance(), formatString, formatInfo == null ? null : formatInfo.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new system.windows.forms.Binding(objAdd);
+            return new system.windows.forms.Binding(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -261,10 +260,9 @@ public class ControlBindingsCollection extends system.windows.forms.BindingsColl
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", propertyName, dataSource == null ? null : dataSource.getJCOInstance(), dataMember, formattingEnabled, updateMode == null ? null : updateMode.getJCOInstance(), nullValue == null ? null : nullValue.getJCOInstance(), formatString);
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new system.windows.forms.Binding(objAdd);
+            return new system.windows.forms.Binding(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -302,10 +300,9 @@ public class ControlBindingsCollection extends system.windows.forms.BindingsColl
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", propertyName, dataSource == null ? null : dataSource.getJCOInstance(), dataMember, formattingEnabled, updateMode == null ? null : updateMode.getJCOInstance(), nullValue == null ? null : nullValue.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new system.windows.forms.Binding(objAdd);
+            return new system.windows.forms.Binding(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -342,10 +339,9 @@ public class ControlBindingsCollection extends system.windows.forms.BindingsColl
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", propertyName, dataSource == null ? null : dataSource.getJCOInstance(), dataMember, formattingEnabled, updateMode == null ? null : updateMode.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new system.windows.forms.Binding(objAdd);
+            return new system.windows.forms.Binding(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -381,10 +377,9 @@ public class ControlBindingsCollection extends system.windows.forms.BindingsColl
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", propertyName, dataSource == null ? null : dataSource.getJCOInstance(), dataMember, formattingEnabled);
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new system.windows.forms.Binding(objAdd);
+            return new system.windows.forms.Binding(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -419,10 +414,9 @@ public class ControlBindingsCollection extends system.windows.forms.BindingsColl
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", propertyName, dataSource == null ? null : dataSource.getJCOInstance(), dataMember);
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new system.windows.forms.Binding(objAdd);
+            return new system.windows.forms.Binding(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -543,10 +537,9 @@ public class ControlBindingsCollection extends system.windows.forms.BindingsColl
         java.lang.Object retObjectControl = null;
         try {
             retObjectControl = classInstance.Get("Control");
-            JCObject val = (JCObject)retObjectControl;
-            return new Control(val);
+            return new Control(retObjectControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectControl != null ? retObjectControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectControl != null ? retObjectControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -565,10 +558,9 @@ public class ControlBindingsCollection extends system.windows.forms.BindingsColl
         java.lang.Object retObjectDefaultDataSourceUpdateMode = null;
         try {
             retObjectDefaultDataSourceUpdateMode = classInstance.Get("DefaultDataSourceUpdateMode");
-            JCObject val = (JCObject)retObjectDefaultDataSourceUpdateMode;
-            return new DataSourceUpdateMode(val);
+            return new DataSourceUpdateMode(retObjectDefaultDataSourceUpdateMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultDataSourceUpdateMode != null ? retObjectDefaultDataSourceUpdateMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultDataSourceUpdateMode != null ? retObjectDefaultDataSourceUpdateMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -604,10 +596,9 @@ public class ControlBindingsCollection extends system.windows.forms.BindingsColl
         java.lang.Object retObjectBindableComponent = null;
         try {
             retObjectBindableComponent = classInstance.Get("BindableComponent");
-            JCObject val = (JCObject)retObjectBindableComponent;
-            return new IBindableComponentImplementation(val);
+            return new IBindableComponentImplementation(retObjectBindableComponent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBindableComponent != null ? retObjectBindableComponent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBindableComponent != null ? retObjectBindableComponent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

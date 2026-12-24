@@ -288,10 +288,9 @@ public class ColorTranslator extends NetObject  {
         java.lang.Object retObjectFromHtml = null;
         try {
             retObjectFromHtml = classType.Invoke("FromHtml", htmlColor);
-            JCObject objFromHtml = (JCObject)retObjectFromHtml;
-            return new Color(objFromHtml);
+            return new Color(retObjectFromHtml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromHtml != null ? retObjectFromHtml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromHtml != null ? retObjectFromHtml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -320,10 +319,9 @@ public class ColorTranslator extends NetObject  {
         java.lang.Object retObjectFromOle = null;
         try {
             retObjectFromOle = classType.Invoke("FromOle", oleColor);
-            JCObject objFromOle = (JCObject)retObjectFromOle;
-            return new Color(objFromOle);
+            return new Color(retObjectFromOle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromOle != null ? retObjectFromOle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromOle != null ? retObjectFromOle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -348,10 +346,9 @@ public class ColorTranslator extends NetObject  {
         java.lang.Object retObjectFromWin32 = null;
         try {
             retObjectFromWin32 = classType.Invoke("FromWin32", win32Color);
-            JCObject objFromWin32 = (JCObject)retObjectFromWin32;
-            return new Color(objFromWin32);
+            return new Color(retObjectFromWin32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromWin32 != null ? retObjectFromWin32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromWin32 != null ? retObjectFromWin32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

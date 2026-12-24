@@ -44,7 +44,6 @@ import system.collections.generic.IEnumerable_1;
 import system.collections.generic.IEnumerable_1Implementation;
 import system.windows.input.manipulations.Manipulator2D;
 import system.windows.input.manipulations.ManipulationParameters2D;
-import system.Single;
 import system.EventHandler_1;
 import system.windows.input.manipulations.Manipulation2DCompletedEventArgs;
 import system.windows.input.manipulations.Manipulation2DDeltaEventArgs;
@@ -311,16 +310,41 @@ public class ManipulationProcessor2D extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.ManipulationProcessor2D.MinimumScaleRotateRadius" target="_top">.NET documentation</a>
      */
-    public Single getMinimumScaleRotateRadius() throws Throwable {
+    public float getMinimumScaleRotateRadius() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectMinimumScaleRotateRadius = null;
         try {
             retObjectMinimumScaleRotateRadius = classInstance.Get("MinimumScaleRotateRadius");
-            JCObject val = (JCObject)retObjectMinimumScaleRotateRadius;
-            return new Single(val);
+            return (float)retObjectMinimumScaleRotateRadius;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinimumScaleRotateRadius != null ? retObjectMinimumScaleRotateRadius.getClass() : "null"), cce);
+            boolean reportMinimumScaleRotateRadiusError = true;
+            java.lang.String retObjectMinimumScaleRotateRadius_ToString = retObjectMinimumScaleRotateRadius == null ? "null" : retObjectMinimumScaleRotateRadius.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectMinimumScaleRotateRadius != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectMinimumScaleRotateRadiusClass = retObjectMinimumScaleRotateRadius.getClass();
+                    // java.lang.reflect.Method retObjectMinimumScaleRotateRadiusMethod = retObjectMinimumScaleRotateRadiusClass.getMethod("floatValue");
+                    // return (float)retObjectMinimumScaleRotateRadiusMethod.invoke(retObjectMinimumScaleRotateRadius);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectMinimumScaleRotateRadiusNumber = java.text.NumberFormat.getInstance().parse(retObjectMinimumScaleRotateRadius_ToString);
+                    return retObjectMinimumScaleRotateRadiusNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportMinimumScaleRotateRadiusError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectMinimumScaleRotateRadius != null ? retObjectMinimumScaleRotateRadius.getClass() : "null", retObjectMinimumScaleRotateRadius_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportMinimumScaleRotateRadiusError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -343,11 +367,11 @@ public class ManipulationProcessor2D extends NetObject  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.ManipulationProcessor2D.MinimumScaleRotateRadius" target="_top">.NET documentation</a>
      */
-    public void setMinimumScaleRotateRadius(Single MinimumScaleRotateRadius) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.NullReferenceException, system.InvalidOperationException, system.FormatException {
+    public void setMinimumScaleRotateRadius(float MinimumScaleRotateRadius) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.NullReferenceException, system.InvalidOperationException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Set("MinimumScaleRotateRadius", MinimumScaleRotateRadius == null ? null : MinimumScaleRotateRadius.getJCOInstance());
+            classInstance.Set("MinimumScaleRotateRadius", MinimumScaleRotateRadius);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -366,10 +390,9 @@ public class ManipulationProcessor2D extends NetObject  {
         java.lang.Object retObjectPivot = null;
         try {
             retObjectPivot = classInstance.Get("Pivot");
-            JCObject val = (JCObject)retObjectPivot;
-            return new ManipulationPivot2D(val);
+            return new ManipulationPivot2D(retObjectPivot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPivot != null ? retObjectPivot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPivot != null ? retObjectPivot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -405,10 +428,9 @@ public class ManipulationProcessor2D extends NetObject  {
         java.lang.Object retObjectSupportedManipulations = null;
         try {
             retObjectSupportedManipulations = classInstance.Get("SupportedManipulations");
-            JCObject val = (JCObject)retObjectSupportedManipulations;
-            return new Manipulations2D(val);
+            return new Manipulations2D(retObjectSupportedManipulations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSupportedManipulations != null ? retObjectSupportedManipulations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSupportedManipulations != null ? retObjectSupportedManipulations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

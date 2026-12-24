@@ -178,10 +178,9 @@ public class HttpRequestMessageExtensionMethods extends NetObject  {
         java.lang.Object retObjectGetUserPrincipal = null;
         try {
             retObjectGetUserPrincipal = classType.Invoke("GetUserPrincipal", httpRequestMessage == null ? null : httpRequestMessage.getJCOInstance());
-            JCObject objGetUserPrincipal = (JCObject)retObjectGetUserPrincipal;
-            return new IPrincipalImplementation(objGetUserPrincipal);
+            return new IPrincipalImplementation(retObjectGetUserPrincipal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUserPrincipal != null ? retObjectGetUserPrincipal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUserPrincipal != null ? retObjectGetUserPrincipal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

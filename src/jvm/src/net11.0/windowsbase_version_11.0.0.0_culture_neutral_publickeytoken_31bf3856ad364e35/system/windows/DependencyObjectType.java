@@ -231,10 +231,9 @@ public class DependencyObjectType extends NetObject  {
         java.lang.Object retObjectFromSystemType = null;
         try {
             retObjectFromSystemType = classType.Invoke("FromSystemType", systemType == null ? null : systemType.getJCOInstance());
-            JCObject objFromSystemType = (JCObject)retObjectFromSystemType;
-            return new DependencyObjectType(objFromSystemType);
+            return new DependencyObjectType(retObjectFromSystemType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromSystemType != null ? retObjectFromSystemType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromSystemType != null ? retObjectFromSystemType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -325,10 +324,9 @@ public class DependencyObjectType extends NetObject  {
         java.lang.Object retObjectSystemType = null;
         try {
             retObjectSystemType = classInstance.Get("SystemType");
-            JCObject val = (JCObject)retObjectSystemType;
-            return new NetType(val);
+            return new NetType(retObjectSystemType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSystemType != null ? retObjectSystemType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSystemType != null ? retObjectSystemType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -347,10 +345,9 @@ public class DependencyObjectType extends NetObject  {
         java.lang.Object retObjectBaseType = null;
         try {
             retObjectBaseType = classInstance.Get("BaseType");
-            JCObject val = (JCObject)retObjectBaseType;
-            return new DependencyObjectType(val);
+            return new DependencyObjectType(retObjectBaseType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaseType != null ? retObjectBaseType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaseType != null ? retObjectBaseType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

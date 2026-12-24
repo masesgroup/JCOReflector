@@ -186,10 +186,9 @@ public class IValueSerializerContextImplementation extends NetObject implements 
         java.lang.Object retObjectGetService = null;
         try {
             retObjectGetService = classInstance.Invoke("GetService", serviceType == null ? null : serviceType.getJCOInstance());
-            JCObject objGetService = (JCObject)retObjectGetService;
-            return new NetObject(objGetService);
+            return new NetObject(retObjectGetService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetService != null ? retObjectGetService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetService != null ? retObjectGetService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -209,10 +208,9 @@ public class IValueSerializerContextImplementation extends NetObject implements 
         java.lang.Object retObjectGetValueSerializerFor = null;
         try {
             retObjectGetValueSerializerFor = classInstance.Invoke("GetValueSerializerFor", descriptor == null ? null : descriptor.getJCOInstance());
-            JCObject objGetValueSerializerFor = (JCObject)retObjectGetValueSerializerFor;
-            return new ValueSerializer(objGetValueSerializerFor);
+            return new ValueSerializer(retObjectGetValueSerializerFor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValueSerializerFor != null ? retObjectGetValueSerializerFor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValueSerializerFor != null ? retObjectGetValueSerializerFor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -232,10 +230,9 @@ public class IValueSerializerContextImplementation extends NetObject implements 
         java.lang.Object retObjectGetValueSerializerFor = null;
         try {
             retObjectGetValueSerializerFor = classInstance.Invoke("GetValueSerializerFor", type == null ? null : type.getJCOInstance());
-            JCObject objGetValueSerializerFor = (JCObject)retObjectGetValueSerializerFor;
-            return new ValueSerializer(objGetValueSerializerFor);
+            return new ValueSerializer(retObjectGetValueSerializerFor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValueSerializerFor != null ? retObjectGetValueSerializerFor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValueSerializerFor != null ? retObjectGetValueSerializerFor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +271,9 @@ public class IValueSerializerContextImplementation extends NetObject implements 
         java.lang.Object retObjectContainer = null;
         try {
             retObjectContainer = classInstance.Get("Container");
-            JCObject val = (JCObject)retObjectContainer;
-            return new IContainerImplementation(val);
+            return new IContainerImplementation(retObjectContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContainer != null ? retObjectContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContainer != null ? retObjectContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -296,10 +292,9 @@ public class IValueSerializerContextImplementation extends NetObject implements 
         java.lang.Object retObjectPropertyDescriptor = null;
         try {
             retObjectPropertyDescriptor = classInstance.Get("PropertyDescriptor");
-            JCObject val = (JCObject)retObjectPropertyDescriptor;
-            return new PropertyDescriptor(val);
+            return new PropertyDescriptor(retObjectPropertyDescriptor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertyDescriptor != null ? retObjectPropertyDescriptor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertyDescriptor != null ? retObjectPropertyDescriptor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -318,10 +313,9 @@ public class IValueSerializerContextImplementation extends NetObject implements 
         java.lang.Object retObjectInstance = null;
         try {
             retObjectInstance = classInstance.Get("Instance");
-            JCObject val = (JCObject)retObjectInstance;
-            return new NetObject(val);
+            return new NetObject(retObjectInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstance != null ? retObjectInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstance != null ? retObjectInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

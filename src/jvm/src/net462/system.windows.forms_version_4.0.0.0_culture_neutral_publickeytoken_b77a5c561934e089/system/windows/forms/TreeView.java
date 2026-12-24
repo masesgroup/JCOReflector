@@ -286,10 +286,9 @@ public class TreeView extends system.windows.forms.Control  {
         java.lang.Object retObjectGetNodeAt = null;
         try {
             retObjectGetNodeAt = classInstance.Invoke("GetNodeAt", x, y);
-            JCObject objGetNodeAt = (JCObject)retObjectGetNodeAt;
-            return new TreeNode(objGetNodeAt);
+            return new TreeNode(retObjectGetNodeAt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNodeAt != null ? retObjectGetNodeAt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNodeAt != null ? retObjectGetNodeAt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +322,9 @@ public class TreeView extends system.windows.forms.Control  {
         java.lang.Object retObjectGetNodeAt = null;
         try {
             retObjectGetNodeAt = classInstance.Invoke("GetNodeAt", pt == null ? null : pt.getJCOInstance());
-            JCObject objGetNodeAt = (JCObject)retObjectGetNodeAt;
-            return new TreeNode(objGetNodeAt);
+            return new TreeNode(retObjectGetNodeAt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNodeAt != null ? retObjectGetNodeAt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNodeAt != null ? retObjectGetNodeAt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -364,10 +362,9 @@ public class TreeView extends system.windows.forms.Control  {
         java.lang.Object retObjectHitTest = null;
         try {
             retObjectHitTest = classInstance.Invoke("HitTest", x, y);
-            JCObject objHitTest = (JCObject)retObjectHitTest;
-            return new TreeViewHitTestInfo(objHitTest);
+            return new TreeViewHitTestInfo(retObjectHitTest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -401,10 +398,9 @@ public class TreeView extends system.windows.forms.Control  {
         java.lang.Object retObjectHitTest = null;
         try {
             retObjectHitTest = classInstance.Invoke("HitTest", pt == null ? null : pt.getJCOInstance());
-            JCObject objHitTest = (JCObject)retObjectHitTest;
-            return new TreeViewHitTestInfo(objHitTest);
+            return new TreeViewHitTestInfo(retObjectHitTest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1636,10 +1632,9 @@ public class TreeView extends system.windows.forms.Control  {
         java.lang.Object retObjectTreeViewNodeSorter = null;
         try {
             retObjectTreeViewNodeSorter = classInstance.Get("TreeViewNodeSorter");
-            JCObject val = (JCObject)retObjectTreeViewNodeSorter;
-            return new IComparerImplementation(val);
+            return new IComparerImplementation(retObjectTreeViewNodeSorter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTreeViewNodeSorter != null ? retObjectTreeViewNodeSorter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTreeViewNodeSorter != null ? retObjectTreeViewNodeSorter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1694,10 +1689,9 @@ public class TreeView extends system.windows.forms.Control  {
         java.lang.Object retObjectLineColor = null;
         try {
             retObjectLineColor = classInstance.Get("LineColor");
-            JCObject val = (JCObject)retObjectLineColor;
-            return new Color(val);
+            return new Color(retObjectLineColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLineColor != null ? retObjectLineColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLineColor != null ? retObjectLineColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1906,10 +1900,9 @@ public class TreeView extends system.windows.forms.Control  {
         java.lang.Object retObjectBorderStyle = null;
         try {
             retObjectBorderStyle = classInstance.Get("BorderStyle");
-            JCObject val = (JCObject)retObjectBorderStyle;
-            return new BorderStyle(val);
+            return new BorderStyle(retObjectBorderStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBorderStyle != null ? retObjectBorderStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBorderStyle != null ? retObjectBorderStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1963,10 +1956,9 @@ public class TreeView extends system.windows.forms.Control  {
         java.lang.Object retObjectImageList = null;
         try {
             retObjectImageList = classInstance.Get("ImageList");
-            JCObject val = (JCObject)retObjectImageList;
-            return new ImageList(val);
+            return new ImageList(retObjectImageList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageList != null ? retObjectImageList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImageList != null ? retObjectImageList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2016,10 +2008,9 @@ public class TreeView extends system.windows.forms.Control  {
         java.lang.Object retObjectStateImageList = null;
         try {
             retObjectStateImageList = classInstance.Get("StateImageList");
-            JCObject val = (JCObject)retObjectStateImageList;
-            return new ImageList(val);
+            return new ImageList(retObjectStateImageList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStateImageList != null ? retObjectStateImageList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStateImageList != null ? retObjectStateImageList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2070,10 +2061,9 @@ public class TreeView extends system.windows.forms.Control  {
         java.lang.Object retObjectPadding = null;
         try {
             retObjectPadding = classInstance.Get("Padding");
-            JCObject val = (JCObject)retObjectPadding;
-            return new Padding(val);
+            return new Padding(retObjectPadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2131,10 +2121,9 @@ public class TreeView extends system.windows.forms.Control  {
         java.lang.Object retObjectSelectedNode = null;
         try {
             retObjectSelectedNode = classInstance.Get("SelectedNode");
-            JCObject val = (JCObject)retObjectSelectedNode;
-            return new TreeNode(val);
+            return new TreeNode(retObjectSelectedNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedNode != null ? retObjectSelectedNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedNode != null ? retObjectSelectedNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2196,10 +2185,9 @@ public class TreeView extends system.windows.forms.Control  {
         java.lang.Object retObjectTopNode = null;
         try {
             retObjectTopNode = classInstance.Get("TopNode");
-            JCObject val = (JCObject)retObjectTopNode;
-            return new TreeNode(val);
+            return new TreeNode(retObjectTopNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTopNode != null ? retObjectTopNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTopNode != null ? retObjectTopNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2247,10 +2235,9 @@ public class TreeView extends system.windows.forms.Control  {
         java.lang.Object retObjectNodes = null;
         try {
             retObjectNodes = classInstance.Get("Nodes");
-            JCObject val = (JCObject)retObjectNodes;
-            return new TreeNodeCollection(val);
+            return new TreeNodeCollection(retObjectNodes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNodes != null ? retObjectNodes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNodes != null ? retObjectNodes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2269,10 +2256,9 @@ public class TreeView extends system.windows.forms.Control  {
         java.lang.Object retObjectDrawMode = null;
         try {
             retObjectDrawMode = classInstance.Get("DrawMode");
-            JCObject val = (JCObject)retObjectDrawMode;
-            return new TreeViewDrawMode(val);
+            return new TreeViewDrawMode(retObjectDrawMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDrawMode != null ? retObjectDrawMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDrawMode != null ? retObjectDrawMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

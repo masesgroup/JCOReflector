@@ -170,10 +170,9 @@ public class ResourceProviderFactory extends NetObject  {
         java.lang.Object retObjectCreateGlobalResourceProvider = null;
         try {
             retObjectCreateGlobalResourceProvider = classInstance.Invoke("CreateGlobalResourceProvider", classKey);
-            JCObject objCreateGlobalResourceProvider = (JCObject)retObjectCreateGlobalResourceProvider;
-            return new IResourceProviderImplementation(objCreateGlobalResourceProvider);
+            return new IResourceProviderImplementation(retObjectCreateGlobalResourceProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateGlobalResourceProvider != null ? retObjectCreateGlobalResourceProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateGlobalResourceProvider != null ? retObjectCreateGlobalResourceProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -193,10 +192,9 @@ public class ResourceProviderFactory extends NetObject  {
         java.lang.Object retObjectCreateLocalResourceProvider = null;
         try {
             retObjectCreateLocalResourceProvider = classInstance.Invoke("CreateLocalResourceProvider", virtualPath);
-            JCObject objCreateLocalResourceProvider = (JCObject)retObjectCreateLocalResourceProvider;
-            return new IResourceProviderImplementation(objCreateLocalResourceProvider);
+            return new IResourceProviderImplementation(retObjectCreateLocalResourceProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateLocalResourceProvider != null ? retObjectCreateLocalResourceProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateLocalResourceProvider != null ? retObjectCreateLocalResourceProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

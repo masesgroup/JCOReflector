@@ -186,10 +186,9 @@ public class CustomAttribute extends system.ValueType  {
         java.lang.Object retObjectDecodeValue = null;
         try {
             retObjectDecodeValue = classInstance.Invoke("DecodeValue", provider == null ? null : provider.getJCOInstance());
-            JCObject objDecodeValue = (JCObject)retObjectDecodeValue;
-            return new CustomAttributeValue_1(objDecodeValue);
+            return new CustomAttributeValue_1(retObjectDecodeValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecodeValue != null ? retObjectDecodeValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecodeValue != null ? retObjectDecodeValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -220,10 +219,9 @@ public class CustomAttribute extends system.ValueType  {
         java.lang.Object retObjectValue = null;
         try {
             retObjectValue = classInstance.Get("Value");
-            JCObject val = (JCObject)retObjectValue;
-            return new BlobHandle(val);
+            return new BlobHandle(retObjectValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -244,10 +242,9 @@ public class CustomAttribute extends system.ValueType  {
         java.lang.Object retObjectConstructor = null;
         try {
             retObjectConstructor = classInstance.Get("Constructor");
-            JCObject val = (JCObject)retObjectConstructor;
-            return new EntityHandle(val);
+            return new EntityHandle(retObjectConstructor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConstructor != null ? retObjectConstructor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConstructor != null ? retObjectConstructor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -270,10 +267,9 @@ public class CustomAttribute extends system.ValueType  {
         java.lang.Object retObjectParent = null;
         try {
             retObjectParent = classInstance.Get("Parent");
-            JCObject val = (JCObject)retObjectParent;
-            return new EntityHandle(val);
+            return new EntityHandle(retObjectParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -195,10 +195,9 @@ public class PermissionRequestEvidence extends system.security.policy.EvidenceBa
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new EvidenceBase(objClone);
+            return new EvidenceBase(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +218,9 @@ public class PermissionRequestEvidence extends system.security.policy.EvidenceBa
         java.lang.Object retObjectCopy = null;
         try {
             retObjectCopy = classInstance.Invoke("Copy");
-            JCObject objCopy = (JCObject)retObjectCopy;
-            return new PermissionRequestEvidence(objCopy);
+            return new PermissionRequestEvidence(retObjectCopy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopy != null ? retObjectCopy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopy != null ? retObjectCopy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +243,9 @@ public class PermissionRequestEvidence extends system.security.policy.EvidenceBa
         java.lang.Object retObjectDeniedPermissions = null;
         try {
             retObjectDeniedPermissions = classInstance.Get("DeniedPermissions");
-            JCObject val = (JCObject)retObjectDeniedPermissions;
-            return new PermissionSet(val);
+            return new PermissionSet(retObjectDeniedPermissions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeniedPermissions != null ? retObjectDeniedPermissions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeniedPermissions != null ? retObjectDeniedPermissions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -267,10 +264,9 @@ public class PermissionRequestEvidence extends system.security.policy.EvidenceBa
         java.lang.Object retObjectOptionalPermissions = null;
         try {
             retObjectOptionalPermissions = classInstance.Get("OptionalPermissions");
-            JCObject val = (JCObject)retObjectOptionalPermissions;
-            return new PermissionSet(val);
+            return new PermissionSet(retObjectOptionalPermissions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOptionalPermissions != null ? retObjectOptionalPermissions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOptionalPermissions != null ? retObjectOptionalPermissions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -289,10 +285,9 @@ public class PermissionRequestEvidence extends system.security.policy.EvidenceBa
         java.lang.Object retObjectRequestedPermissions = null;
         try {
             retObjectRequestedPermissions = classInstance.Get("RequestedPermissions");
-            JCObject val = (JCObject)retObjectRequestedPermissions;
-            return new PermissionSet(val);
+            return new PermissionSet(retObjectRequestedPermissions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRequestedPermissions != null ? retObjectRequestedPermissions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRequestedPermissions != null ? retObjectRequestedPermissions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -296,10 +296,9 @@ public class RequestSecurityTokenResponse extends system.identitymodel.protocols
         java.lang.Object retObjectRequestedProofToken = null;
         try {
             retObjectRequestedProofToken = classInstance.Get("RequestedProofToken");
-            JCObject val = (JCObject)retObjectRequestedProofToken;
-            return new RequestedProofToken(val);
+            return new RequestedProofToken(retObjectRequestedProofToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRequestedProofToken != null ? retObjectRequestedProofToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRequestedProofToken != null ? retObjectRequestedProofToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -335,10 +334,9 @@ public class RequestSecurityTokenResponse extends system.identitymodel.protocols
         java.lang.Object retObjectRequestedSecurityToken = null;
         try {
             retObjectRequestedSecurityToken = classInstance.Get("RequestedSecurityToken");
-            JCObject val = (JCObject)retObjectRequestedSecurityToken;
-            return new RequestedSecurityToken(val);
+            return new RequestedSecurityToken(retObjectRequestedSecurityToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRequestedSecurityToken != null ? retObjectRequestedSecurityToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRequestedSecurityToken != null ? retObjectRequestedSecurityToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -374,10 +372,9 @@ public class RequestSecurityTokenResponse extends system.identitymodel.protocols
         java.lang.Object retObjectStatus = null;
         try {
             retObjectStatus = classInstance.Get("Status");
-            JCObject val = (JCObject)retObjectStatus;
-            return new Status(val);
+            return new Status(retObjectStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStatus != null ? retObjectStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStatus != null ? retObjectStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -413,10 +410,9 @@ public class RequestSecurityTokenResponse extends system.identitymodel.protocols
         java.lang.Object retObjectRequestedAttachedReference = null;
         try {
             retObjectRequestedAttachedReference = classInstance.Get("RequestedAttachedReference");
-            JCObject val = (JCObject)retObjectRequestedAttachedReference;
-            return new SecurityKeyIdentifierClause(val);
+            return new SecurityKeyIdentifierClause(retObjectRequestedAttachedReference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRequestedAttachedReference != null ? retObjectRequestedAttachedReference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRequestedAttachedReference != null ? retObjectRequestedAttachedReference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -452,10 +448,9 @@ public class RequestSecurityTokenResponse extends system.identitymodel.protocols
         java.lang.Object retObjectRequestedUnattachedReference = null;
         try {
             retObjectRequestedUnattachedReference = classInstance.Get("RequestedUnattachedReference");
-            JCObject val = (JCObject)retObjectRequestedUnattachedReference;
-            return new SecurityKeyIdentifierClause(val);
+            return new SecurityKeyIdentifierClause(retObjectRequestedUnattachedReference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRequestedUnattachedReference != null ? retObjectRequestedUnattachedReference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRequestedUnattachedReference != null ? retObjectRequestedUnattachedReference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

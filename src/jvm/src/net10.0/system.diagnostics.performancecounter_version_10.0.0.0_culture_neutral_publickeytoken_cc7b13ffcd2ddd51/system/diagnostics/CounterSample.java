@@ -41,7 +41,6 @@ import java.util.ArrayList;
 import system.ValueType;
 import system.diagnostics.PerformanceCounterType;
 import system.diagnostics.CounterSample;
-import system.Single;
 
 
 /**
@@ -249,16 +248,41 @@ public class CounterSample extends system.ValueType  {
      * @throws system.componentmodel.Win32Exception if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Diagnostics.CounterSample.Calculate" target="_top">.NET documentation</a>
      */
-    public static Single Calculate(CounterSample counterSample, CounterSample nextCounterSample) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.InvalidOperationException, system.ObjectDisposedException, system.FormatException, system.ArrayTypeMismatchException, system.componentmodel.Win32Exception {
+    public static float Calculate(CounterSample counterSample, CounterSample nextCounterSample) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.InvalidOperationException, system.ObjectDisposedException, system.FormatException, system.ArrayTypeMismatchException, system.componentmodel.Win32Exception {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCalculate = null;
         try {
             retObjectCalculate = classType.Invoke("Calculate", counterSample == null ? null : counterSample.getJCOInstance(), nextCounterSample == null ? null : nextCounterSample.getJCOInstance());
-            JCObject objCalculate = (JCObject)retObjectCalculate;
-            return new Single(objCalculate);
+            return (float)retObjectCalculate;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCalculate != null ? retObjectCalculate.getClass() : "null"), cce);
+            boolean reportCalculateError = true;
+            java.lang.String retObjectCalculate_ToString = retObjectCalculate == null ? "null" : retObjectCalculate.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectCalculate != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectCalculateClass = retObjectCalculate.getClass();
+                    // java.lang.reflect.Method retObjectCalculateMethod = retObjectCalculateClass.getMethod("floatValue");
+                    // return (float)retObjectCalculateMethod.invoke(retObjectCalculate);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectCalculateNumber = java.text.NumberFormat.getInstance().parse(retObjectCalculate_ToString);
+                    return retObjectCalculateNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportCalculateError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectCalculate != null ? retObjectCalculate.getClass() : "null", retObjectCalculate_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportCalculateError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -282,16 +306,41 @@ public class CounterSample extends system.ValueType  {
      * @throws system.componentmodel.Win32Exception if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Diagnostics.CounterSample.Calculate" target="_top">.NET documentation</a>
      */
-    public static Single Calculate(CounterSample counterSample) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException, system.ArrayTypeMismatchException, system.componentmodel.Win32Exception {
+    public static float Calculate(CounterSample counterSample) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException, system.ArrayTypeMismatchException, system.componentmodel.Win32Exception {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCalculate = null;
         try {
             retObjectCalculate = classType.Invoke("Calculate", counterSample == null ? null : counterSample.getJCOInstance());
-            JCObject objCalculate = (JCObject)retObjectCalculate;
-            return new Single(objCalculate);
+            return (float)retObjectCalculate;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCalculate != null ? retObjectCalculate.getClass() : "null"), cce);
+            boolean reportCalculateError = true;
+            java.lang.String retObjectCalculate_ToString = retObjectCalculate == null ? "null" : retObjectCalculate.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectCalculate != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectCalculateClass = retObjectCalculate.getClass();
+                    // java.lang.reflect.Method retObjectCalculateMethod = retObjectCalculateClass.getMethod("floatValue");
+                    // return (float)retObjectCalculateMethod.invoke(retObjectCalculate);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectCalculateNumber = java.text.NumberFormat.getInstance().parse(retObjectCalculate_ToString);
+                    return retObjectCalculateNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportCalculateError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectCalculate != null ? retObjectCalculate.getClass() : "null", retObjectCalculate_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportCalculateError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -643,10 +692,9 @@ public class CounterSample extends system.ValueType  {
         java.lang.Object retObjectCounterType = null;
         try {
             retObjectCounterType = classInstance.Get("CounterType");
-            JCObject val = (JCObject)retObjectCounterType;
-            return new PerformanceCounterType(val);
+            return new PerformanceCounterType(retObjectCounterType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCounterType != null ? retObjectCounterType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCounterType != null ? retObjectCounterType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

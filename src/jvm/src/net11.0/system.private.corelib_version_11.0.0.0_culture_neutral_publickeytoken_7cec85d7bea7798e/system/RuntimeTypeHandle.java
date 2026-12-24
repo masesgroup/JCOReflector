@@ -208,10 +208,9 @@ public class RuntimeTypeHandle extends system.ValueType  {
         java.lang.Object retObjectGetModuleHandle = null;
         try {
             retObjectGetModuleHandle = classInstance.Invoke("GetModuleHandle");
-            JCObject objGetModuleHandle = (JCObject)retObjectGetModuleHandle;
-            return new ModuleHandle(objGetModuleHandle);
+            return new ModuleHandle(retObjectGetModuleHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetModuleHandle != null ? retObjectGetModuleHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetModuleHandle != null ? retObjectGetModuleHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

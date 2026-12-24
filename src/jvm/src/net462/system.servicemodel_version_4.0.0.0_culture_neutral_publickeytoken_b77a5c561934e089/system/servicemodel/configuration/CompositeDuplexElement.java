@@ -279,10 +279,9 @@ public class CompositeDuplexElement extends system.servicemodel.configuration.Bi
         java.lang.Object retObjectClientBaseAddress = null;
         try {
             retObjectClientBaseAddress = classInstance.Get("ClientBaseAddress");
-            JCObject val = (JCObject)retObjectClientBaseAddress;
-            return new Uri(val);
+            return new Uri(retObjectClientBaseAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientBaseAddress != null ? retObjectClientBaseAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientBaseAddress != null ? retObjectClientBaseAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

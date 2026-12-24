@@ -185,10 +185,9 @@ public class GacInstalled extends system.security.policy.EvidenceBase  {
         java.lang.Object retObjectCopy = null;
         try {
             retObjectCopy = classInstance.Invoke("Copy");
-            JCObject objCopy = (JCObject)retObjectCopy;
-            return new NetObject(objCopy);
+            return new NetObject(retObjectCopy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopy != null ? retObjectCopy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopy != null ? retObjectCopy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -208,10 +207,9 @@ public class GacInstalled extends system.security.policy.EvidenceBase  {
         java.lang.Object retObjectCreateIdentityPermission = null;
         try {
             retObjectCreateIdentityPermission = classInstance.Invoke("CreateIdentityPermission", evidence == null ? null : evidence.getJCOInstance());
-            JCObject objCreateIdentityPermission = (JCObject)retObjectCreateIdentityPermission;
-            return new IPermissionImplementation(objCreateIdentityPermission);
+            return new IPermissionImplementation(retObjectCreateIdentityPermission);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateIdentityPermission != null ? retObjectCreateIdentityPermission.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateIdentityPermission != null ? retObjectCreateIdentityPermission.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

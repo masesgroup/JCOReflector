@@ -205,10 +205,9 @@ public class DynamicUpdateMapExtension extends system.windows.markup.MarkupExten
         java.lang.Object retObjectProvideValue = null;
         try {
             retObjectProvideValue = classInstance.Invoke("ProvideValue", serviceProvider == null ? null : serviceProvider.getJCOInstance());
-            JCObject objProvideValue = (JCObject)retObjectProvideValue;
-            return new NetObject(objProvideValue);
+            return new NetObject(retObjectProvideValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProvideValue != null ? retObjectProvideValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProvideValue != null ? retObjectProvideValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -231,10 +230,9 @@ public class DynamicUpdateMapExtension extends system.windows.markup.MarkupExten
         java.lang.Object retObjectUpdateMap = null;
         try {
             retObjectUpdateMap = classInstance.Get("UpdateMap");
-            JCObject val = (JCObject)retObjectUpdateMap;
-            return new DynamicUpdateMap(val);
+            return new DynamicUpdateMap(retObjectUpdateMap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUpdateMap != null ? retObjectUpdateMap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUpdateMap != null ? retObjectUpdateMap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +251,9 @@ public class DynamicUpdateMapExtension extends system.windows.markup.MarkupExten
         java.lang.Object retObjectXmlContent = null;
         try {
             retObjectXmlContent = classInstance.Get("XmlContent");
-            JCObject val = (JCObject)retObjectXmlContent;
-            return new IXmlSerializableImplementation(val);
+            return new IXmlSerializableImplementation(retObjectXmlContent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlContent != null ? retObjectXmlContent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlContent != null ? retObjectXmlContent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

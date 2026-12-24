@@ -157,10 +157,9 @@ public class IDebuggableWorkflowTreeImplementation extends NetObject implements 
         java.lang.Object retObjectGetWorkflowRoot = null;
         try {
             retObjectGetWorkflowRoot = classInstance.Invoke("GetWorkflowRoot");
-            JCObject objGetWorkflowRoot = (JCObject)retObjectGetWorkflowRoot;
-            return new Activity(objGetWorkflowRoot);
+            return new Activity(retObjectGetWorkflowRoot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetWorkflowRoot != null ? retObjectGetWorkflowRoot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetWorkflowRoot != null ? retObjectGetWorkflowRoot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -202,10 +202,9 @@ public class CategoryEditor extends NetObject  {
         java.lang.Object retObjectCreateEditorAttribute = null;
         try {
             retObjectCreateEditorAttribute = classType.Invoke("CreateEditorAttribute", editor == null ? null : editor.getJCOInstance());
-            JCObject objCreateEditorAttribute = (JCObject)retObjectCreateEditorAttribute;
-            return new EditorAttribute(objCreateEditorAttribute);
+            return new EditorAttribute(retObjectCreateEditorAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateEditorAttribute != null ? retObjectCreateEditorAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateEditorAttribute != null ? retObjectCreateEditorAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -232,10 +231,9 @@ public class CategoryEditor extends NetObject  {
         java.lang.Object retObjectCreateEditorAttribute = null;
         try {
             retObjectCreateEditorAttribute = classType.Invoke("CreateEditorAttribute", categoryEditorType == null ? null : categoryEditorType.getJCOInstance());
-            JCObject objCreateEditorAttribute = (JCObject)retObjectCreateEditorAttribute;
-            return new EditorAttribute(objCreateEditorAttribute);
+            return new EditorAttribute(retObjectCreateEditorAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateEditorAttribute != null ? retObjectCreateEditorAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateEditorAttribute != null ? retObjectCreateEditorAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -255,10 +253,9 @@ public class CategoryEditor extends NetObject  {
         java.lang.Object retObjectGetImage = null;
         try {
             retObjectGetImage = classInstance.Invoke("GetImage", desiredSize == null ? null : desiredSize.getJCOInstance());
-            JCObject objGetImage = (JCObject)retObjectGetImage;
-            return new NetObject(objGetImage);
+            return new NetObject(retObjectGetImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetImage != null ? retObjectGetImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetImage != null ? retObjectGetImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -302,10 +299,9 @@ public class CategoryEditor extends NetObject  {
         java.lang.Object retObjectEditorTemplate = null;
         try {
             retObjectEditorTemplate = classInstance.Get("EditorTemplate");
-            JCObject val = (JCObject)retObjectEditorTemplate;
-            return new DataTemplate(val);
+            return new DataTemplate(retObjectEditorTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEditorTemplate != null ? retObjectEditorTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEditorTemplate != null ? retObjectEditorTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

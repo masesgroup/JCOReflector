@@ -273,10 +273,9 @@ public class RuleStatementAction extends system.workflow.activities.rules.RuleAc
         java.lang.Object retObjectGetSideEffects = null;
         try {
             retObjectGetSideEffects = classInstance.Invoke("GetSideEffects", validation == null ? null : validation.getJCOInstance());
-            JCObject objGetSideEffects = (JCObject)retObjectGetSideEffects;
-            return new ICollection_1Implementation(objGetSideEffects);
+            return new ICollection_1Implementation(retObjectGetSideEffects);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSideEffects != null ? retObjectGetSideEffects.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSideEffects != null ? retObjectGetSideEffects.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -308,10 +307,9 @@ public class RuleStatementAction extends system.workflow.activities.rules.RuleAc
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new RuleAction(objClone);
+            return new RuleAction(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -366,10 +364,9 @@ public class RuleStatementAction extends system.workflow.activities.rules.RuleAc
         java.lang.Object retObjectCodeDomStatement = null;
         try {
             retObjectCodeDomStatement = classInstance.Get("CodeDomStatement");
-            JCObject val = (JCObject)retObjectCodeDomStatement;
-            return new CodeStatement(val);
+            return new CodeStatement(retObjectCodeDomStatement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCodeDomStatement != null ? retObjectCodeDomStatement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCodeDomStatement != null ? retObjectCodeDomStatement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

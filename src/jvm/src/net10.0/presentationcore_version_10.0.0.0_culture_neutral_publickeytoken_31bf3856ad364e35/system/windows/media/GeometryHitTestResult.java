@@ -194,10 +194,9 @@ public class GeometryHitTestResult extends system.windows.media.HitTestResult  {
         java.lang.Object retObjectIntersectionDetail = null;
         try {
             retObjectIntersectionDetail = classInstance.Get("IntersectionDetail");
-            JCObject val = (JCObject)retObjectIntersectionDetail;
-            return new IntersectionDetail(val);
+            return new IntersectionDetail(retObjectIntersectionDetail);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIntersectionDetail != null ? retObjectIntersectionDetail.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntersectionDetail != null ? retObjectIntersectionDetail.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class GeometryHitTestResult extends system.windows.media.HitTestResult  {
         java.lang.Object retObjectVisualHit = null;
         try {
             retObjectVisualHit = classInstance.Get("VisualHit");
-            JCObject val = (JCObject)retObjectVisualHit;
-            return new Visual(val);
+            return new Visual(retObjectVisualHit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVisualHit != null ? retObjectVisualHit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVisualHit != null ? retObjectVisualHit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

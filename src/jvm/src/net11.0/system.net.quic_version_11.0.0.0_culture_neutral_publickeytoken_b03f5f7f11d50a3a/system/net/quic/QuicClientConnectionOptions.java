@@ -189,10 +189,9 @@ public class QuicClientConnectionOptions extends system.net.quic.QuicConnectionO
         java.lang.Object retObjectRemoteEndPoint = null;
         try {
             retObjectRemoteEndPoint = classInstance.Get("RemoteEndPoint");
-            JCObject val = (JCObject)retObjectRemoteEndPoint;
-            return new EndPoint(val);
+            return new EndPoint(retObjectRemoteEndPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoteEndPoint != null ? retObjectRemoteEndPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoteEndPoint != null ? retObjectRemoteEndPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -228,10 +227,9 @@ public class QuicClientConnectionOptions extends system.net.quic.QuicConnectionO
         java.lang.Object retObjectLocalEndPoint = null;
         try {
             retObjectLocalEndPoint = classInstance.Get("LocalEndPoint");
-            JCObject val = (JCObject)retObjectLocalEndPoint;
-            return new IPEndPoint(val);
+            return new IPEndPoint(retObjectLocalEndPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalEndPoint != null ? retObjectLocalEndPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalEndPoint != null ? retObjectLocalEndPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -267,10 +265,9 @@ public class QuicClientConnectionOptions extends system.net.quic.QuicConnectionO
         java.lang.Object retObjectClientAuthenticationOptions = null;
         try {
             retObjectClientAuthenticationOptions = classInstance.Get("ClientAuthenticationOptions");
-            JCObject val = (JCObject)retObjectClientAuthenticationOptions;
-            return new SslClientAuthenticationOptions(val);
+            return new SslClientAuthenticationOptions(retObjectClientAuthenticationOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientAuthenticationOptions != null ? retObjectClientAuthenticationOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientAuthenticationOptions != null ? retObjectClientAuthenticationOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

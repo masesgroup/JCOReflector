@@ -235,10 +235,9 @@ public class TypeLibConverter extends NetObject  {
         java.lang.Object retObjectConvertAssemblyToTypeLib = null;
         try {
             retObjectConvertAssemblyToTypeLib = classInstance.Invoke("ConvertAssemblyToTypeLib", assembly == null ? null : assembly.getJCOInstance(), strTypeLibName, flags == null ? null : flags.getJCOInstance(), notifySink == null ? null : notifySink.getJCOInstance());
-            JCObject objConvertAssemblyToTypeLib = (JCObject)retObjectConvertAssemblyToTypeLib;
-            return new NetObject(objConvertAssemblyToTypeLib);
+            return new NetObject(retObjectConvertAssemblyToTypeLib);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvertAssemblyToTypeLib != null ? retObjectConvertAssemblyToTypeLib.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvertAssemblyToTypeLib != null ? retObjectConvertAssemblyToTypeLib.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -279,10 +278,9 @@ public class TypeLibConverter extends NetObject  {
         java.lang.Object retObjectConvertTypeLibToAssembly = null;
         try {
             retObjectConvertTypeLibToAssembly = classInstance.Invoke("ConvertTypeLibToAssembly", typeLib == null ? null : typeLib.getJCOInstance(), asmFileName, flags, notifySink == null ? null : notifySink.getJCOInstance(), publicKey, keyPair == null ? null : keyPair.getJCOInstance(), unsafeInterfaces);
-            JCObject objConvertTypeLibToAssembly = (JCObject)retObjectConvertTypeLibToAssembly;
-            return new AssemblyBuilder(objConvertTypeLibToAssembly);
+            return new AssemblyBuilder(retObjectConvertTypeLibToAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvertTypeLibToAssembly != null ? retObjectConvertTypeLibToAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvertTypeLibToAssembly != null ? retObjectConvertTypeLibToAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +321,9 @@ public class TypeLibConverter extends NetObject  {
         java.lang.Object retObjectConvertTypeLibToAssembly = null;
         try {
             retObjectConvertTypeLibToAssembly = classInstance.Invoke("ConvertTypeLibToAssembly", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1, dupParam2, dupParam3 == null ? null : dupParam3.getJCOInstance(), dupParam4.getJCRefOut(), dupParam5 == null ? null : dupParam5.getJCOInstance(), dupParam6);
-            JCObject objConvertTypeLibToAssembly = (JCObject)retObjectConvertTypeLibToAssembly;
-            return new AssemblyBuilder(objConvertTypeLibToAssembly);
+            return new AssemblyBuilder(retObjectConvertTypeLibToAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvertTypeLibToAssembly != null ? retObjectConvertTypeLibToAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvertTypeLibToAssembly != null ? retObjectConvertTypeLibToAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -374,10 +371,9 @@ public class TypeLibConverter extends NetObject  {
         java.lang.Object retObjectConvertTypeLibToAssembly = null;
         try {
             retObjectConvertTypeLibToAssembly = classInstance.Invoke("ConvertTypeLibToAssembly", typeLib == null ? null : typeLib.getJCOInstance(), asmFileName, flags == null ? null : flags.getJCOInstance(), notifySink == null ? null : notifySink.getJCOInstance(), publicKey, keyPair == null ? null : keyPair.getJCOInstance(), asmNamespace, asmVersion == null ? null : asmVersion.getJCOInstance());
-            JCObject objConvertTypeLibToAssembly = (JCObject)retObjectConvertTypeLibToAssembly;
-            return new AssemblyBuilder(objConvertTypeLibToAssembly);
+            return new AssemblyBuilder(retObjectConvertTypeLibToAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvertTypeLibToAssembly != null ? retObjectConvertTypeLibToAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvertTypeLibToAssembly != null ? retObjectConvertTypeLibToAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -425,10 +421,9 @@ public class TypeLibConverter extends NetObject  {
         java.lang.Object retObjectConvertTypeLibToAssembly = null;
         try {
             retObjectConvertTypeLibToAssembly = classInstance.Invoke("ConvertTypeLibToAssembly", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1, dupParam2 == null ? null : dupParam2.getJCOInstance(), dupParam3 == null ? null : dupParam3.getJCOInstance(), dupParam4.getJCRefOut(), dupParam5 == null ? null : dupParam5.getJCOInstance(), dupParam6, dupParam7 == null ? null : dupParam7.getJCOInstance());
-            JCObject objConvertTypeLibToAssembly = (JCObject)retObjectConvertTypeLibToAssembly;
-            return new AssemblyBuilder(objConvertTypeLibToAssembly);
+            return new AssemblyBuilder(retObjectConvertTypeLibToAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvertTypeLibToAssembly != null ? retObjectConvertTypeLibToAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvertTypeLibToAssembly != null ? retObjectConvertTypeLibToAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

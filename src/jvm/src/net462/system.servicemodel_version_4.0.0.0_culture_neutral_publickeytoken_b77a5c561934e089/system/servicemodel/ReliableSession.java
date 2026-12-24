@@ -253,10 +253,9 @@ public class ReliableSession extends NetObject  {
         java.lang.Object retObjectInactivityTimeout = null;
         try {
             retObjectInactivityTimeout = classInstance.Get("InactivityTimeout");
-            JCObject val = (JCObject)retObjectInactivityTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectInactivityTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInactivityTimeout != null ? retObjectInactivityTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInactivityTimeout != null ? retObjectInactivityTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

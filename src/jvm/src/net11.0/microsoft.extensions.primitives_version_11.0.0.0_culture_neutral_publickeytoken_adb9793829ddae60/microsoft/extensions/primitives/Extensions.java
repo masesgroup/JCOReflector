@@ -181,10 +181,9 @@ public class Extensions extends NetObject  {
         java.lang.Object retObjectAppend = null;
         try {
             retObjectAppend = classType.Invoke("Append", builder == null ? null : builder.getJCOInstance(), segment == null ? null : segment.getJCOInstance());
-            JCObject objAppend = (JCObject)retObjectAppend;
-            return new StringBuilder(objAppend);
+            return new StringBuilder(retObjectAppend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAppend != null ? retObjectAppend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAppend != null ? retObjectAppend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

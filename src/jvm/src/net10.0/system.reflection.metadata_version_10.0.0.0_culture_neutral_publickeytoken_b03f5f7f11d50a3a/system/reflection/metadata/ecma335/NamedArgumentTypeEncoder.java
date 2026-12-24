@@ -190,10 +190,9 @@ public class NamedArgumentTypeEncoder extends system.ValueType  {
         java.lang.Object retObjectSZArray = null;
         try {
             retObjectSZArray = classInstance.Invoke("SZArray");
-            JCObject objSZArray = (JCObject)retObjectSZArray;
-            return new CustomAttributeArrayTypeEncoder(objSZArray);
+            return new CustomAttributeArrayTypeEncoder(retObjectSZArray);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSZArray != null ? retObjectSZArray.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSZArray != null ? retObjectSZArray.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -212,10 +211,9 @@ public class NamedArgumentTypeEncoder extends system.ValueType  {
         java.lang.Object retObjectScalarType = null;
         try {
             retObjectScalarType = classInstance.Invoke("ScalarType");
-            JCObject objScalarType = (JCObject)retObjectScalarType;
-            return new CustomAttributeElementTypeEncoder(objScalarType);
+            return new CustomAttributeElementTypeEncoder(retObjectScalarType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScalarType != null ? retObjectScalarType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScalarType != null ? retObjectScalarType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -260,10 +258,9 @@ public class NamedArgumentTypeEncoder extends system.ValueType  {
         java.lang.Object retObjectBuilder = null;
         try {
             retObjectBuilder = classInstance.Get("Builder");
-            JCObject val = (JCObject)retObjectBuilder;
-            return new BlobBuilder(val);
+            return new BlobBuilder(retObjectBuilder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuilder != null ? retObjectBuilder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuilder != null ? retObjectBuilder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

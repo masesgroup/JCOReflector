@@ -315,10 +315,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectGetAutoScaleSize = null;
         try {
             retObjectGetAutoScaleSize = classType.Invoke("GetAutoScaleSize", font == null ? null : font.getJCOInstance());
-            JCObject objGetAutoScaleSize = (JCObject)retObjectGetAutoScaleSize;
-            return new SizeF(objGetAutoScaleSize);
+            return new SizeF(retObjectGetAutoScaleSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAutoScaleSize != null ? retObjectGetAutoScaleSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAutoScaleSize != null ? retObjectGetAutoScaleSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -355,10 +354,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectShowDialog = null;
         try {
             retObjectShowDialog = classInstance.Invoke("ShowDialog");
-            JCObject objShowDialog = (JCObject)retObjectShowDialog;
-            return new DialogResult(objShowDialog);
+            return new DialogResult(retObjectShowDialog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShowDialog != null ? retObjectShowDialog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShowDialog != null ? retObjectShowDialog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -398,10 +396,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectShowDialog = null;
         try {
             retObjectShowDialog = classInstance.Invoke("ShowDialog", owner == null ? null : owner.getJCOInstance());
-            JCObject objShowDialog = (JCObject)retObjectShowDialog;
-            return new DialogResult(objShowDialog);
+            return new DialogResult(retObjectShowDialog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShowDialog != null ? retObjectShowDialog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShowDialog != null ? retObjectShowDialog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1607,10 +1604,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectTransparencyKey = null;
         try {
             retObjectTransparencyKey = classInstance.Get("TransparencyKey");
-            JCObject val = (JCObject)retObjectTransparencyKey;
-            return new Color(val);
+            return new Color(retObjectTransparencyKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransparencyKey != null ? retObjectTransparencyKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransparencyKey != null ? retObjectTransparencyKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1671,10 +1667,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectIcon = null;
         try {
             retObjectIcon = classInstance.Get("Icon");
-            JCObject val = (JCObject)retObjectIcon;
-            return new Icon(val);
+            return new Icon(retObjectIcon);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIcon != null ? retObjectIcon.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIcon != null ? retObjectIcon.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1724,10 +1719,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectDesktopLocation = null;
         try {
             retObjectDesktopLocation = classInstance.Get("DesktopLocation");
-            JCObject val = (JCObject)retObjectDesktopLocation;
-            return new Point(val);
+            return new Point(retObjectDesktopLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesktopLocation != null ? retObjectDesktopLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesktopLocation != null ? retObjectDesktopLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1769,10 +1763,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectLocation = null;
         try {
             retObjectLocation = classInstance.Get("Location");
-            JCObject val = (JCObject)retObjectLocation;
-            return new Point(val);
+            return new Point(retObjectLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocation != null ? retObjectLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocation != null ? retObjectLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1819,10 +1812,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectDesktopBounds = null;
         try {
             retObjectDesktopBounds = classInstance.Get("DesktopBounds");
-            JCObject val = (JCObject)retObjectDesktopBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectDesktopBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesktopBounds != null ? retObjectDesktopBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesktopBounds != null ? retObjectDesktopBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1869,10 +1861,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectRestoreBounds = null;
         try {
             retObjectRestoreBounds = classInstance.Get("RestoreBounds");
-            JCObject val = (JCObject)retObjectRestoreBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectRestoreBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRestoreBounds != null ? retObjectRestoreBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRestoreBounds != null ? retObjectRestoreBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1900,10 +1891,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectAutoScaleBaseSize = null;
         try {
             retObjectAutoScaleBaseSize = classInstance.Get("AutoScaleBaseSize");
-            JCObject val = (JCObject)retObjectAutoScaleBaseSize;
-            return new Size(val);
+            return new Size(retObjectAutoScaleBaseSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoScaleBaseSize != null ? retObjectAutoScaleBaseSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoScaleBaseSize != null ? retObjectAutoScaleBaseSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1939,10 +1929,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectClientSize = null;
         try {
             retObjectClientSize = classInstance.Get("ClientSize");
-            JCObject val = (JCObject)retObjectClientSize;
-            return new Size(val);
+            return new Size(retObjectClientSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientSize != null ? retObjectClientSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientSize != null ? retObjectClientSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1990,10 +1979,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectSize = null;
         try {
             retObjectSize = classInstance.Get("Size");
-            JCObject val = (JCObject)retObjectSize;
-            return new Size(val);
+            return new Size(retObjectSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2040,10 +2028,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectAutoSizeMode = null;
         try {
             retObjectAutoSizeMode = classInstance.Get("AutoSizeMode");
-            JCObject val = (JCObject)retObjectAutoSizeMode;
-            return new AutoSizeMode(val);
+            return new AutoSizeMode(retObjectAutoSizeMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoSizeMode != null ? retObjectAutoSizeMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoSizeMode != null ? retObjectAutoSizeMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2094,10 +2081,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectDialogResult = null;
         try {
             retObjectDialogResult = classInstance.Get("DialogResult");
-            JCObject val = (JCObject)retObjectDialogResult;
-            return new DialogResult(val);
+            return new DialogResult(retObjectDialogResult);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDialogResult != null ? retObjectDialogResult.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDialogResult != null ? retObjectDialogResult.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2152,10 +2138,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectActiveForm = null;
         try {
             retObjectActiveForm = classType.Get("ActiveForm");
-            JCObject val = (JCObject)retObjectActiveForm;
-            return new Form(val);
+            return new Form(retObjectActiveForm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActiveForm != null ? retObjectActiveForm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActiveForm != null ? retObjectActiveForm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2188,10 +2173,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectActiveMdiChild = null;
         try {
             retObjectActiveMdiChild = classInstance.Get("ActiveMdiChild");
-            JCObject val = (JCObject)retObjectActiveMdiChild;
-            return new Form(val);
+            return new Form(retObjectActiveMdiChild);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActiveMdiChild != null ? retObjectActiveMdiChild.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActiveMdiChild != null ? retObjectActiveMdiChild.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2213,10 +2197,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectMdiParent = null;
         try {
             retObjectMdiParent = classInstance.Get("MdiParent");
-            JCObject val = (JCObject)retObjectMdiParent;
-            return new Form(val);
+            return new Form(retObjectMdiParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMdiParent != null ? retObjectMdiParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMdiParent != null ? retObjectMdiParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2270,10 +2253,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectOwner = null;
         try {
             retObjectOwner = classInstance.Get("Owner");
-            JCObject val = (JCObject)retObjectOwner;
-            return new Form(val);
+            return new Form(retObjectOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOwner != null ? retObjectOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOwner != null ? retObjectOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2382,10 +2364,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectFormBorderStyle = null;
         try {
             retObjectFormBorderStyle = classInstance.Get("FormBorderStyle");
-            JCObject val = (JCObject)retObjectFormBorderStyle;
-            return new FormBorderStyle(val);
+            return new FormBorderStyle(retObjectFormBorderStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFormBorderStyle != null ? retObjectFormBorderStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFormBorderStyle != null ? retObjectFormBorderStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2440,10 +2421,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectStartPosition = null;
         try {
             retObjectStartPosition = classInstance.Get("StartPosition");
-            JCObject val = (JCObject)retObjectStartPosition;
-            return new FormStartPosition(val);
+            return new FormStartPosition(retObjectStartPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartPosition != null ? retObjectStartPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartPosition != null ? retObjectStartPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2494,10 +2474,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectWindowState = null;
         try {
             retObjectWindowState = classInstance.Get("WindowState");
-            JCObject val = (JCObject)retObjectWindowState;
-            return new FormWindowState(val);
+            return new FormWindowState(retObjectWindowState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWindowState != null ? retObjectWindowState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWindowState != null ? retObjectWindowState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2553,10 +2532,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectAcceptButton = null;
         try {
             retObjectAcceptButton = classInstance.Get("AcceptButton");
-            JCObject val = (JCObject)retObjectAcceptButton;
-            return new IButtonControlImplementation(val);
+            return new IButtonControlImplementation(retObjectAcceptButton);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcceptButton != null ? retObjectAcceptButton.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcceptButton != null ? retObjectAcceptButton.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2592,10 +2570,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectCancelButton = null;
         try {
             retObjectCancelButton = classInstance.Get("CancelButton");
-            JCObject val = (JCObject)retObjectCancelButton;
-            return new IButtonControlImplementation(val);
+            return new IButtonControlImplementation(retObjectCancelButton);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCancelButton != null ? retObjectCancelButton.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCancelButton != null ? retObjectCancelButton.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2631,10 +2608,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectMenu = null;
         try {
             retObjectMenu = classInstance.Get("Menu");
-            JCObject val = (JCObject)retObjectMenu;
-            return new MainMenu(val);
+            return new MainMenu(retObjectMenu);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenu != null ? retObjectMenu.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenu != null ? retObjectMenu.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2691,10 +2667,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectMergedMenu = null;
         try {
             retObjectMergedMenu = classInstance.Get("MergedMenu");
-            JCObject val = (JCObject)retObjectMergedMenu;
-            return new MainMenu(val);
+            return new MainMenu(retObjectMergedMenu);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMergedMenu != null ? retObjectMergedMenu.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMergedMenu != null ? retObjectMergedMenu.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2713,10 +2688,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectMainMenuStrip = null;
         try {
             retObjectMainMenuStrip = classInstance.Get("MainMenuStrip");
-            JCObject val = (JCObject)retObjectMainMenuStrip;
-            return new MenuStrip(val);
+            return new MenuStrip(retObjectMainMenuStrip);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMainMenuStrip != null ? retObjectMainMenuStrip.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMainMenuStrip != null ? retObjectMainMenuStrip.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2771,10 +2745,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectMargin = null;
         try {
             retObjectMargin = classInstance.Get("Margin");
-            JCObject val = (JCObject)retObjectMargin;
-            return new Padding(val);
+            return new Padding(retObjectMargin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMargin != null ? retObjectMargin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMargin != null ? retObjectMargin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2810,10 +2783,9 @@ public class Form extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectSizeGripStyle = null;
         try {
             retObjectSizeGripStyle = classInstance.Get("SizeGripStyle");
-            JCObject val = (JCObject)retObjectSizeGripStyle;
-            return new SizeGripStyle(val);
+            return new SizeGripStyle(retObjectSizeGripStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizeGripStyle != null ? retObjectSizeGripStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSizeGripStyle != null ? retObjectSizeGripStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

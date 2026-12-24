@@ -194,10 +194,9 @@ public class ActiveDesignerEventArgs extends system.EventArgs  {
         java.lang.Object retObjectNewDesigner = null;
         try {
             retObjectNewDesigner = classInstance.Get("NewDesigner");
-            JCObject val = (JCObject)retObjectNewDesigner;
-            return new IDesignerHostImplementation(val);
+            return new IDesignerHostImplementation(retObjectNewDesigner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewDesigner != null ? retObjectNewDesigner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewDesigner != null ? retObjectNewDesigner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class ActiveDesignerEventArgs extends system.EventArgs  {
         java.lang.Object retObjectOldDesigner = null;
         try {
             retObjectOldDesigner = classInstance.Get("OldDesigner");
-            JCObject val = (JCObject)retObjectOldDesigner;
-            return new IDesignerHostImplementation(val);
+            return new IDesignerHostImplementation(retObjectOldDesigner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOldDesigner != null ? retObjectOldDesigner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOldDesigner != null ? retObjectOldDesigner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

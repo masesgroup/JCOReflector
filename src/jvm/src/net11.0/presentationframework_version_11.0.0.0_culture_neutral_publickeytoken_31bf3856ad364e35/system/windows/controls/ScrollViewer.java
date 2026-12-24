@@ -378,10 +378,9 @@ public class ScrollViewer extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectGetPanningMode = null;
         try {
             retObjectGetPanningMode = classType.Invoke("GetPanningMode", element == null ? null : element.getJCOInstance());
-            JCObject objGetPanningMode = (JCObject)retObjectGetPanningMode;
-            return new PanningMode(objGetPanningMode);
+            return new PanningMode(retObjectGetPanningMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPanningMode != null ? retObjectGetPanningMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPanningMode != null ? retObjectGetPanningMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -410,10 +409,9 @@ public class ScrollViewer extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectGetHorizontalScrollBarVisibility = null;
         try {
             retObjectGetHorizontalScrollBarVisibility = classType.Invoke("GetHorizontalScrollBarVisibility", element == null ? null : element.getJCOInstance());
-            JCObject objGetHorizontalScrollBarVisibility = (JCObject)retObjectGetHorizontalScrollBarVisibility;
-            return new ScrollBarVisibility(objGetHorizontalScrollBarVisibility);
+            return new ScrollBarVisibility(retObjectGetHorizontalScrollBarVisibility);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHorizontalScrollBarVisibility != null ? retObjectGetHorizontalScrollBarVisibility.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHorizontalScrollBarVisibility != null ? retObjectGetHorizontalScrollBarVisibility.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -442,10 +440,9 @@ public class ScrollViewer extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectGetVerticalScrollBarVisibility = null;
         try {
             retObjectGetVerticalScrollBarVisibility = classType.Invoke("GetVerticalScrollBarVisibility", element == null ? null : element.getJCOInstance());
-            JCObject objGetVerticalScrollBarVisibility = (JCObject)retObjectGetVerticalScrollBarVisibility;
-            return new ScrollBarVisibility(objGetVerticalScrollBarVisibility);
+            return new ScrollBarVisibility(retObjectGetVerticalScrollBarVisibility);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetVerticalScrollBarVisibility != null ? retObjectGetVerticalScrollBarVisibility.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetVerticalScrollBarVisibility != null ? retObjectGetVerticalScrollBarVisibility.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1918,10 +1915,9 @@ public class ScrollViewer extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectPanningMode = null;
         try {
             retObjectPanningMode = classInstance.Get("PanningMode");
-            JCObject val = (JCObject)retObjectPanningMode;
-            return new PanningMode(val);
+            return new PanningMode(retObjectPanningMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPanningMode != null ? retObjectPanningMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPanningMode != null ? retObjectPanningMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1974,10 +1970,9 @@ public class ScrollViewer extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectHorizontalScrollBarVisibility = null;
         try {
             retObjectHorizontalScrollBarVisibility = classInstance.Get("HorizontalScrollBarVisibility");
-            JCObject val = (JCObject)retObjectHorizontalScrollBarVisibility;
-            return new ScrollBarVisibility(val);
+            return new ScrollBarVisibility(retObjectHorizontalScrollBarVisibility);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHorizontalScrollBarVisibility != null ? retObjectHorizontalScrollBarVisibility.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHorizontalScrollBarVisibility != null ? retObjectHorizontalScrollBarVisibility.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2030,10 +2025,9 @@ public class ScrollViewer extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectVerticalScrollBarVisibility = null;
         try {
             retObjectVerticalScrollBarVisibility = classInstance.Get("VerticalScrollBarVisibility");
-            JCObject val = (JCObject)retObjectVerticalScrollBarVisibility;
-            return new ScrollBarVisibility(val);
+            return new ScrollBarVisibility(retObjectVerticalScrollBarVisibility);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerticalScrollBarVisibility != null ? retObjectVerticalScrollBarVisibility.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerticalScrollBarVisibility != null ? retObjectVerticalScrollBarVisibility.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2078,10 +2072,9 @@ public class ScrollViewer extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectComputedHorizontalScrollBarVisibility = null;
         try {
             retObjectComputedHorizontalScrollBarVisibility = classInstance.Get("ComputedHorizontalScrollBarVisibility");
-            JCObject val = (JCObject)retObjectComputedHorizontalScrollBarVisibility;
-            return new Visibility(val);
+            return new Visibility(retObjectComputedHorizontalScrollBarVisibility);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComputedHorizontalScrollBarVisibility != null ? retObjectComputedHorizontalScrollBarVisibility.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComputedHorizontalScrollBarVisibility != null ? retObjectComputedHorizontalScrollBarVisibility.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2100,10 +2093,9 @@ public class ScrollViewer extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectComputedVerticalScrollBarVisibility = null;
         try {
             retObjectComputedVerticalScrollBarVisibility = classInstance.Get("ComputedVerticalScrollBarVisibility");
-            JCObject val = (JCObject)retObjectComputedVerticalScrollBarVisibility;
-            return new Visibility(val);
+            return new Visibility(retObjectComputedVerticalScrollBarVisibility);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComputedVerticalScrollBarVisibility != null ? retObjectComputedVerticalScrollBarVisibility.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComputedVerticalScrollBarVisibility != null ? retObjectComputedVerticalScrollBarVisibility.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

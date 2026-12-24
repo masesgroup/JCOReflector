@@ -185,10 +185,9 @@ public class ObjectQuery extends NetObjectEnumerable  {
         java.lang.Object retObjectGetResultType = null;
         try {
             retObjectGetResultType = classInstance.Invoke("GetResultType");
-            JCObject objGetResultType = (JCObject)retObjectGetResultType;
-            return new TypeUsage(objGetResultType);
+            return new TypeUsage(retObjectGetResultType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetResultType != null ? retObjectGetResultType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetResultType != null ? retObjectGetResultType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class ObjectQuery extends NetObjectEnumerable  {
         java.lang.Object retObjectExecute = null;
         try {
             retObjectExecute = classInstance.Invoke("Execute", mergeOption == null ? null : mergeOption.getJCOInstance());
-            JCObject objExecute = (JCObject)retObjectExecute;
-            return new ObjectResult(objExecute);
+            return new ObjectResult(retObjectExecute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExecute != null ? retObjectExecute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExecute != null ? retObjectExecute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +317,9 @@ public class ObjectQuery extends NetObjectEnumerable  {
         java.lang.Object retObjectMergeOption = null;
         try {
             retObjectMergeOption = classInstance.Get("MergeOption");
-            JCObject val = (JCObject)retObjectMergeOption;
-            return new MergeOption(val);
+            return new MergeOption(retObjectMergeOption);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMergeOption != null ? retObjectMergeOption.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMergeOption != null ? retObjectMergeOption.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -366,10 +363,9 @@ public class ObjectQuery extends NetObjectEnumerable  {
         java.lang.Object retObjectContext = null;
         try {
             retObjectContext = classInstance.Get("Context");
-            JCObject val = (JCObject)retObjectContext;
-            return new ObjectContext(val);
+            return new ObjectContext(retObjectContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContext != null ? retObjectContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContext != null ? retObjectContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +385,9 @@ public class ObjectQuery extends NetObjectEnumerable  {
         java.lang.Object retObjectParameters = null;
         try {
             retObjectParameters = classInstance.Get("Parameters");
-            JCObject val = (JCObject)retObjectParameters;
-            return new ObjectParameterCollection(val);
+            return new ObjectParameterCollection(retObjectParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParameters != null ? retObjectParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParameters != null ? retObjectParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

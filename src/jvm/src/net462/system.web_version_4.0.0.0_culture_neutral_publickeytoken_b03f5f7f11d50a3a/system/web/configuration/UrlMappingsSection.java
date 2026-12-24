@@ -267,10 +267,9 @@ public class UrlMappingsSection extends system.configuration.ConfigurationSectio
         java.lang.Object retObjectUrlMappings = null;
         try {
             retObjectUrlMappings = classInstance.Get("UrlMappings");
-            JCObject val = (JCObject)retObjectUrlMappings;
-            return new UrlMappingCollection(val);
+            return new UrlMappingCollection(retObjectUrlMappings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUrlMappings != null ? retObjectUrlMappings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUrlMappings != null ? retObjectUrlMappings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

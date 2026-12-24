@@ -311,10 +311,9 @@ public class XmlElement extends system.xml.XmlLinkedNode  {
         java.lang.Object retObjectGetAttributeNode = null;
         try {
             retObjectGetAttributeNode = classInstance.Invoke("GetAttributeNode", name);
-            JCObject objGetAttributeNode = (JCObject)retObjectGetAttributeNode;
-            return new XmlAttribute(objGetAttributeNode);
+            return new XmlAttribute(retObjectGetAttributeNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAttributeNode != null ? retObjectGetAttributeNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAttributeNode != null ? retObjectGetAttributeNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -336,10 +335,9 @@ public class XmlElement extends system.xml.XmlLinkedNode  {
         java.lang.Object retObjectGetAttributeNode = null;
         try {
             retObjectGetAttributeNode = classInstance.Invoke("GetAttributeNode", localName, namespaceURI);
-            JCObject objGetAttributeNode = (JCObject)retObjectGetAttributeNode;
-            return new XmlAttribute(objGetAttributeNode);
+            return new XmlAttribute(retObjectGetAttributeNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAttributeNode != null ? retObjectGetAttributeNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAttributeNode != null ? retObjectGetAttributeNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -367,10 +365,9 @@ public class XmlElement extends system.xml.XmlLinkedNode  {
         java.lang.Object retObjectRemoveAttributeNode = null;
         try {
             retObjectRemoveAttributeNode = classInstance.Invoke("RemoveAttributeNode", localName, namespaceURI);
-            JCObject objRemoveAttributeNode = (JCObject)retObjectRemoveAttributeNode;
-            return new XmlAttribute(objRemoveAttributeNode);
+            return new XmlAttribute(retObjectRemoveAttributeNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveAttributeNode != null ? retObjectRemoveAttributeNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveAttributeNode != null ? retObjectRemoveAttributeNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -397,10 +394,9 @@ public class XmlElement extends system.xml.XmlLinkedNode  {
         java.lang.Object retObjectRemoveAttributeNode = null;
         try {
             retObjectRemoveAttributeNode = classInstance.Invoke("RemoveAttributeNode", oldAttr == null ? null : oldAttr.getJCOInstance());
-            JCObject objRemoveAttributeNode = (JCObject)retObjectRemoveAttributeNode;
-            return new XmlAttribute(objRemoveAttributeNode);
+            return new XmlAttribute(retObjectRemoveAttributeNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveAttributeNode != null ? retObjectRemoveAttributeNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveAttributeNode != null ? retObjectRemoveAttributeNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -433,10 +429,9 @@ public class XmlElement extends system.xml.XmlLinkedNode  {
         java.lang.Object retObjectSetAttributeNode = null;
         try {
             retObjectSetAttributeNode = classInstance.Invoke("SetAttributeNode", localName, namespaceURI);
-            JCObject objSetAttributeNode = (JCObject)retObjectSetAttributeNode;
-            return new XmlAttribute(objSetAttributeNode);
+            return new XmlAttribute(retObjectSetAttributeNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetAttributeNode != null ? retObjectSetAttributeNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetAttributeNode != null ? retObjectSetAttributeNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -467,10 +462,9 @@ public class XmlElement extends system.xml.XmlLinkedNode  {
         java.lang.Object retObjectSetAttributeNode = null;
         try {
             retObjectSetAttributeNode = classInstance.Invoke("SetAttributeNode", newAttr == null ? null : newAttr.getJCOInstance());
-            JCObject objSetAttributeNode = (JCObject)retObjectSetAttributeNode;
-            return new XmlAttribute(objSetAttributeNode);
+            return new XmlAttribute(retObjectSetAttributeNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetAttributeNode != null ? retObjectSetAttributeNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetAttributeNode != null ? retObjectSetAttributeNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -501,10 +495,9 @@ public class XmlElement extends system.xml.XmlLinkedNode  {
         java.lang.Object retObjectCloneNode = null;
         try {
             retObjectCloneNode = classInstance.Invoke("CloneNode", deep);
-            JCObject objCloneNode = (JCObject)retObjectCloneNode;
-            return new XmlNode(objCloneNode);
+            return new XmlNode(retObjectCloneNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneNode != null ? retObjectCloneNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneNode != null ? retObjectCloneNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -531,10 +524,9 @@ public class XmlElement extends system.xml.XmlLinkedNode  {
         java.lang.Object retObjectRemoveAttributeAt = null;
         try {
             retObjectRemoveAttributeAt = classInstance.Invoke("RemoveAttributeAt", i);
-            JCObject objRemoveAttributeAt = (JCObject)retObjectRemoveAttributeAt;
-            return new XmlNode(objRemoveAttributeAt);
+            return new XmlNode(retObjectRemoveAttributeAt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveAttributeAt != null ? retObjectRemoveAttributeAt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveAttributeAt != null ? retObjectRemoveAttributeAt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -556,10 +548,9 @@ public class XmlElement extends system.xml.XmlLinkedNode  {
         java.lang.Object retObjectGetElementsByTagName = null;
         try {
             retObjectGetElementsByTagName = classInstance.Invoke("GetElementsByTagName", name);
-            JCObject objGetElementsByTagName = (JCObject)retObjectGetElementsByTagName;
-            return new XmlNodeList(objGetElementsByTagName);
+            return new XmlNodeList(retObjectGetElementsByTagName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetElementsByTagName != null ? retObjectGetElementsByTagName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetElementsByTagName != null ? retObjectGetElementsByTagName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -582,10 +573,9 @@ public class XmlElement extends system.xml.XmlLinkedNode  {
         java.lang.Object retObjectGetElementsByTagName = null;
         try {
             retObjectGetElementsByTagName = classInstance.Invoke("GetElementsByTagName", localName, namespaceURI);
-            JCObject objGetElementsByTagName = (JCObject)retObjectGetElementsByTagName;
-            return new XmlNodeList(objGetElementsByTagName);
+            return new XmlNodeList(retObjectGetElementsByTagName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetElementsByTagName != null ? retObjectGetElementsByTagName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetElementsByTagName != null ? retObjectGetElementsByTagName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

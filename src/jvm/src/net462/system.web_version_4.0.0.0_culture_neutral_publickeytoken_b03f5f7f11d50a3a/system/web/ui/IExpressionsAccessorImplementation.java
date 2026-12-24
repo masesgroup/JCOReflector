@@ -182,10 +182,9 @@ public class IExpressionsAccessorImplementation extends NetObject implements IEx
         java.lang.Object retObjectExpressions = null;
         try {
             retObjectExpressions = classInstance.Get("Expressions");
-            JCObject val = (JCObject)retObjectExpressions;
-            return new ExpressionBindingCollection(val);
+            return new ExpressionBindingCollection(retObjectExpressions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpressions != null ? retObjectExpressions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpressions != null ? retObjectExpressions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

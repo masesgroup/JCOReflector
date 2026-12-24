@@ -240,10 +240,9 @@ public class ContentUser extends NetObject  {
         java.lang.Object retObjectAuthenticationType = null;
         try {
             retObjectAuthenticationType = classInstance.Get("AuthenticationType");
-            JCObject val = (JCObject)retObjectAuthenticationType;
-            return new AuthenticationType(val);
+            return new AuthenticationType(retObjectAuthenticationType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticationType != null ? retObjectAuthenticationType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticationType != null ? retObjectAuthenticationType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -273,10 +272,9 @@ public class ContentUser extends NetObject  {
         java.lang.Object retObjectAnyoneUser = null;
         try {
             retObjectAnyoneUser = classType.Get("AnyoneUser");
-            JCObject val = (JCObject)retObjectAnyoneUser;
-            return new ContentUser(val);
+            return new ContentUser(retObjectAnyoneUser);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnyoneUser != null ? retObjectAnyoneUser.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnyoneUser != null ? retObjectAnyoneUser.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -306,10 +304,9 @@ public class ContentUser extends NetObject  {
         java.lang.Object retObjectOwnerUser = null;
         try {
             retObjectOwnerUser = classType.Get("OwnerUser");
-            JCObject val = (JCObject)retObjectOwnerUser;
-            return new ContentUser(val);
+            return new ContentUser(retObjectOwnerUser);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOwnerUser != null ? retObjectOwnerUser.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOwnerUser != null ? retObjectOwnerUser.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

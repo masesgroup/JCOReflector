@@ -192,10 +192,9 @@ public class SettingsManageabilityAttribute extends system.Attribute  {
         java.lang.Object retObjectManageability = null;
         try {
             retObjectManageability = classInstance.Get("Manageability");
-            JCObject val = (JCObject)retObjectManageability;
-            return new SettingsManageability(val);
+            return new SettingsManageability(retObjectManageability);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectManageability != null ? retObjectManageability.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectManageability != null ? retObjectManageability.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

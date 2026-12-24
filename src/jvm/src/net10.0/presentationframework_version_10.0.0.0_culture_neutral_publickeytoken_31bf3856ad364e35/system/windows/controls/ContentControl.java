@@ -286,10 +286,9 @@ public class ContentControl extends system.windows.controls.Control  {
         java.lang.Object retObjectContent = null;
         try {
             retObjectContent = classInstance.Get("Content");
-            JCObject val = (JCObject)retObjectContent;
-            return new NetObject(val);
+            return new NetObject(retObjectContent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContent != null ? retObjectContent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContent != null ? retObjectContent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -397,10 +396,9 @@ public class ContentControl extends system.windows.controls.Control  {
         java.lang.Object retObjectContentTemplateSelector = null;
         try {
             retObjectContentTemplateSelector = classInstance.Get("ContentTemplateSelector");
-            JCObject val = (JCObject)retObjectContentTemplateSelector;
-            return new DataTemplateSelector(val);
+            return new DataTemplateSelector(retObjectContentTemplateSelector);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentTemplateSelector != null ? retObjectContentTemplateSelector.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentTemplateSelector != null ? retObjectContentTemplateSelector.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -453,10 +451,9 @@ public class ContentControl extends system.windows.controls.Control  {
         java.lang.Object retObjectContentTemplate = null;
         try {
             retObjectContentTemplate = classInstance.Get("ContentTemplate");
-            JCObject val = (JCObject)retObjectContentTemplate;
-            return new DataTemplate(val);
+            return new DataTemplate(retObjectContentTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentTemplate != null ? retObjectContentTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentTemplate != null ? retObjectContentTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

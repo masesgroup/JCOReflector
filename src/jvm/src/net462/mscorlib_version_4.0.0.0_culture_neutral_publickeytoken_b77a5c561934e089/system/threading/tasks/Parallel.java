@@ -198,10 +198,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectFor = null;
         try {
             retObjectFor = classType.Invoke("For", fromInclusive, toExclusive, body);
-            JCObject objFor = (JCObject)retObjectFor;
-            return new ParallelLoopResult(objFor);
+            return new ParallelLoopResult(retObjectFor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -238,10 +237,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectFor = null;
         try {
             retObjectFor = classType.Invoke("For", fromInclusive, toExclusive, body);
-            JCObject objFor = (JCObject)retObjectFor;
-            return new ParallelLoopResult(objFor);
+            return new ParallelLoopResult(retObjectFor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -279,10 +277,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectFor = null;
         try {
             retObjectFor = classType.Invoke("For", fromInclusive, toExclusive, parallelOptions == null ? null : parallelOptions.getJCOInstance(), body);
-            JCObject objFor = (JCObject)retObjectFor;
-            return new ParallelLoopResult(objFor);
+            return new ParallelLoopResult(retObjectFor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -320,10 +317,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectFor = null;
         try {
             retObjectFor = classType.Invoke("For", fromInclusive, toExclusive, parallelOptions == null ? null : parallelOptions.getJCOInstance(), body);
-            JCObject objFor = (JCObject)retObjectFor;
-            return new ParallelLoopResult(objFor);
+            return new ParallelLoopResult(retObjectFor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -360,10 +356,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectFor = null;
         try {
             retObjectFor = classType.Invoke("For", fromInclusive, toExclusive, body);
-            JCObject objFor = (JCObject)retObjectFor;
-            return new ParallelLoopResult(objFor);
+            return new ParallelLoopResult(retObjectFor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -400,10 +395,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectFor = null;
         try {
             retObjectFor = classType.Invoke("For", fromInclusive, toExclusive, body);
-            JCObject objFor = (JCObject)retObjectFor;
-            return new ParallelLoopResult(objFor);
+            return new ParallelLoopResult(retObjectFor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -441,10 +435,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectFor = null;
         try {
             retObjectFor = classType.Invoke("For", fromInclusive, toExclusive, parallelOptions == null ? null : parallelOptions.getJCOInstance(), body);
-            JCObject objFor = (JCObject)retObjectFor;
-            return new ParallelLoopResult(objFor);
+            return new ParallelLoopResult(retObjectFor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -482,10 +475,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectFor = null;
         try {
             retObjectFor = classType.Invoke("For", fromInclusive, toExclusive, parallelOptions == null ? null : parallelOptions.getJCOInstance(), body);
-            JCObject objFor = (JCObject)retObjectFor;
-            return new ParallelLoopResult(objFor);
+            return new ParallelLoopResult(retObjectFor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -525,10 +517,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectFor = null;
         try {
             retObjectFor = classType.Invoke("For", fromInclusive, toExclusive, localInit, body, localFinally);
-            JCObject objFor = (JCObject)retObjectFor;
-            return new ParallelLoopResult(objFor);
+            return new ParallelLoopResult(retObjectFor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -569,10 +560,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectFor = null;
         try {
             retObjectFor = classType.Invoke("For", fromInclusive, toExclusive, parallelOptions == null ? null : parallelOptions.getJCOInstance(), localInit, body, localFinally);
-            JCObject objFor = (JCObject)retObjectFor;
-            return new ParallelLoopResult(objFor);
+            return new ParallelLoopResult(retObjectFor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -612,10 +602,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectFor = null;
         try {
             retObjectFor = classType.Invoke("For", fromInclusive, toExclusive, localInit, body, localFinally);
-            JCObject objFor = (JCObject)retObjectFor;
-            return new ParallelLoopResult(objFor);
+            return new ParallelLoopResult(retObjectFor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -656,10 +645,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectFor = null;
         try {
             retObjectFor = classType.Invoke("For", fromInclusive, toExclusive, parallelOptions == null ? null : parallelOptions.getJCOInstance(), localInit, body, localFinally);
-            JCObject objFor = (JCObject)retObjectFor;
-            return new ParallelLoopResult(objFor);
+            return new ParallelLoopResult(retObjectFor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFor != null ? retObjectFor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -701,10 +689,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectForEach = null;
         try {
             retObjectForEach = classType.Invoke("ForEach", source == null ? null : source.getJCOInstance(), localInit, body, localFinally);
-            JCObject objForEach = (JCObject)retObjectForEach;
-            return new ParallelLoopResult(objForEach);
+            return new ParallelLoopResult(retObjectForEach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -747,10 +734,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectForEach = null;
         try {
             retObjectForEach = classType.Invoke("ForEach", source == null ? null : source.getJCOInstance(), parallelOptions == null ? null : parallelOptions.getJCOInstance(), localInit, body, localFinally);
-            JCObject objForEach = (JCObject)retObjectForEach;
-            return new ParallelLoopResult(objForEach);
+            return new ParallelLoopResult(retObjectForEach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -792,10 +778,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectForEach = null;
         try {
             retObjectForEach = classType.Invoke("ForEach", source == null ? null : source.getJCOInstance(), localInit, body, localFinally);
-            JCObject objForEach = (JCObject)retObjectForEach;
-            return new ParallelLoopResult(objForEach);
+            return new ParallelLoopResult(retObjectForEach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -838,10 +823,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectForEach = null;
         try {
             retObjectForEach = classType.Invoke("ForEach", source == null ? null : source.getJCOInstance(), parallelOptions == null ? null : parallelOptions.getJCOInstance(), localInit, body, localFinally);
-            JCObject objForEach = (JCObject)retObjectForEach;
-            return new ParallelLoopResult(objForEach);
+            return new ParallelLoopResult(retObjectForEach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -877,10 +861,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectForEach = null;
         try {
             retObjectForEach = classType.Invoke("ForEach", source == null ? null : source.getJCOInstance(), localInit, body, localFinally);
-            JCObject objForEach = (JCObject)retObjectForEach;
-            return new ParallelLoopResult(objForEach);
+            return new ParallelLoopResult(retObjectForEach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -916,10 +899,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectForEach = null;
         try {
             retObjectForEach = classType.Invoke("ForEach", source == null ? null : source.getJCOInstance(), localInit, body, localFinally);
-            JCObject objForEach = (JCObject)retObjectForEach;
-            return new ParallelLoopResult(objForEach);
+            return new ParallelLoopResult(retObjectForEach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -956,10 +938,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectForEach = null;
         try {
             retObjectForEach = classType.Invoke("ForEach", source == null ? null : source.getJCOInstance(), parallelOptions == null ? null : parallelOptions.getJCOInstance(), localInit, body, localFinally);
-            JCObject objForEach = (JCObject)retObjectForEach;
-            return new ParallelLoopResult(objForEach);
+            return new ParallelLoopResult(retObjectForEach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -996,10 +977,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectForEach = null;
         try {
             retObjectForEach = classType.Invoke("ForEach", source == null ? null : source.getJCOInstance(), parallelOptions == null ? null : parallelOptions.getJCOInstance(), localInit, body, localFinally);
-            JCObject objForEach = (JCObject)retObjectForEach;
-            return new ParallelLoopResult(objForEach);
+            return new ParallelLoopResult(retObjectForEach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1038,10 +1018,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectForEach = null;
         try {
             retObjectForEach = classType.Invoke("ForEach", source == null ? null : source.getJCOInstance(), body);
-            JCObject objForEach = (JCObject)retObjectForEach;
-            return new ParallelLoopResult(objForEach);
+            return new ParallelLoopResult(retObjectForEach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1081,10 +1060,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectForEach = null;
         try {
             retObjectForEach = classType.Invoke("ForEach", source == null ? null : source.getJCOInstance(), parallelOptions == null ? null : parallelOptions.getJCOInstance(), body);
-            JCObject objForEach = (JCObject)retObjectForEach;
-            return new ParallelLoopResult(objForEach);
+            return new ParallelLoopResult(retObjectForEach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1123,10 +1101,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectForEach = null;
         try {
             retObjectForEach = classType.Invoke("ForEach", source == null ? null : source.getJCOInstance(), body);
-            JCObject objForEach = (JCObject)retObjectForEach;
-            return new ParallelLoopResult(objForEach);
+            return new ParallelLoopResult(retObjectForEach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1165,10 +1142,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectForEach = null;
         try {
             retObjectForEach = classType.Invoke("ForEach", source == null ? null : source.getJCOInstance(), body);
-            JCObject objForEach = (JCObject)retObjectForEach;
-            return new ParallelLoopResult(objForEach);
+            return new ParallelLoopResult(retObjectForEach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1208,10 +1184,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectForEach = null;
         try {
             retObjectForEach = classType.Invoke("ForEach", source == null ? null : source.getJCOInstance(), parallelOptions == null ? null : parallelOptions.getJCOInstance(), body);
-            JCObject objForEach = (JCObject)retObjectForEach;
-            return new ParallelLoopResult(objForEach);
+            return new ParallelLoopResult(retObjectForEach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1251,10 +1226,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectForEach = null;
         try {
             retObjectForEach = classType.Invoke("ForEach", source == null ? null : source.getJCOInstance(), parallelOptions == null ? null : parallelOptions.getJCOInstance(), body);
-            JCObject objForEach = (JCObject)retObjectForEach;
-            return new ParallelLoopResult(objForEach);
+            return new ParallelLoopResult(retObjectForEach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1287,10 +1261,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectForEach = null;
         try {
             retObjectForEach = classType.Invoke("ForEach", source == null ? null : source.getJCOInstance(), body);
-            JCObject objForEach = (JCObject)retObjectForEach;
-            return new ParallelLoopResult(objForEach);
+            return new ParallelLoopResult(retObjectForEach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1323,10 +1296,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectForEach = null;
         try {
             retObjectForEach = classType.Invoke("ForEach", source == null ? null : source.getJCOInstance(), body);
-            JCObject objForEach = (JCObject)retObjectForEach;
-            return new ParallelLoopResult(objForEach);
+            return new ParallelLoopResult(retObjectForEach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1359,10 +1331,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectForEach = null;
         try {
             retObjectForEach = classType.Invoke("ForEach", source == null ? null : source.getJCOInstance(), body);
-            JCObject objForEach = (JCObject)retObjectForEach;
-            return new ParallelLoopResult(objForEach);
+            return new ParallelLoopResult(retObjectForEach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1396,10 +1367,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectForEach = null;
         try {
             retObjectForEach = classType.Invoke("ForEach", source == null ? null : source.getJCOInstance(), parallelOptions == null ? null : parallelOptions.getJCOInstance(), body);
-            JCObject objForEach = (JCObject)retObjectForEach;
-            return new ParallelLoopResult(objForEach);
+            return new ParallelLoopResult(retObjectForEach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1433,10 +1403,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectForEach = null;
         try {
             retObjectForEach = classType.Invoke("ForEach", source == null ? null : source.getJCOInstance(), parallelOptions == null ? null : parallelOptions.getJCOInstance(), body);
-            JCObject objForEach = (JCObject)retObjectForEach;
-            return new ParallelLoopResult(objForEach);
+            return new ParallelLoopResult(retObjectForEach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1470,10 +1439,9 @@ public class Parallel extends NetObject  {
         java.lang.Object retObjectForEach = null;
         try {
             retObjectForEach = classType.Invoke("ForEach", source == null ? null : source.getJCOInstance(), parallelOptions == null ? null : parallelOptions.getJCOInstance(), body);
-            JCObject objForEach = (JCObject)retObjectForEach;
-            return new ParallelLoopResult(objForEach);
+            return new ParallelLoopResult(retObjectForEach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForEach != null ? retObjectForEach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

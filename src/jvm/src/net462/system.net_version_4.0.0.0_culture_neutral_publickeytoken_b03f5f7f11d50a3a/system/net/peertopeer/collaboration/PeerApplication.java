@@ -394,10 +394,9 @@ public class PeerApplication extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSynchronizingObject = null;
         try {
             retObjectSynchronizingObject = classInstance.Get("SynchronizingObject");
-            JCObject val = (JCObject)retObjectSynchronizingObject;
-            return new ISynchronizeInvokeImplementation(val);
+            return new ISynchronizeInvokeImplementation(retObjectSynchronizingObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSynchronizingObject != null ? retObjectSynchronizingObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSynchronizingObject != null ? retObjectSynchronizingObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -435,10 +434,9 @@ public class PeerApplication extends NetObject implements AutoCloseable {
         java.lang.Object retObjectId = null;
         try {
             retObjectId = classInstance.Get("Id");
-            JCObject val = (JCObject)retObjectId;
-            return new Guid(val);
+            return new Guid(retObjectId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectId != null ? retObjectId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectId != null ? retObjectId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -476,10 +474,9 @@ public class PeerApplication extends NetObject implements AutoCloseable {
         java.lang.Object retObjectPeerScope = null;
         try {
             retObjectPeerScope = classInstance.Get("PeerScope");
-            JCObject val = (JCObject)retObjectPeerScope;
-            return new PeerScope(val);
+            return new PeerScope(retObjectPeerScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPeerScope != null ? retObjectPeerScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPeerScope != null ? retObjectPeerScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

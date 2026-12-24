@@ -213,10 +213,9 @@ public class ValidationAttribute extends system.Attribute  {
         java.lang.Object retObjectGetValidationResult = null;
         try {
             retObjectGetValidationResult = classInstance.Invoke("GetValidationResult", value == null ? null : value.getJCOInstance(), validationContext == null ? null : validationContext.getJCOInstance());
-            JCObject objGetValidationResult = (JCObject)retObjectGetValidationResult;
-            return new ValidationResult(objGetValidationResult);
+            return new ValidationResult(retObjectGetValidationResult);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValidationResult != null ? retObjectGetValidationResult.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValidationResult != null ? retObjectGetValidationResult.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -424,10 +423,9 @@ public class ValidationAttribute extends system.Attribute  {
         java.lang.Object retObjectErrorMessageResourceType = null;
         try {
             retObjectErrorMessageResourceType = classInstance.Get("ErrorMessageResourceType");
-            JCObject val = (JCObject)retObjectErrorMessageResourceType;
-            return new NetType(val);
+            return new NetType(retObjectErrorMessageResourceType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectErrorMessageResourceType != null ? retObjectErrorMessageResourceType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectErrorMessageResourceType != null ? retObjectErrorMessageResourceType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

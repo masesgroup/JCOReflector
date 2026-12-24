@@ -392,10 +392,9 @@ public class LinkLabel extends system.windows.forms.Label  {
         java.lang.Object retObjectActiveLinkColor = null;
         try {
             retObjectActiveLinkColor = classInstance.Get("ActiveLinkColor");
-            JCObject val = (JCObject)retObjectActiveLinkColor;
-            return new Color(val);
+            return new Color(retObjectActiveLinkColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActiveLinkColor != null ? retObjectActiveLinkColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActiveLinkColor != null ? retObjectActiveLinkColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -449,10 +448,9 @@ public class LinkLabel extends system.windows.forms.Label  {
         java.lang.Object retObjectDisabledLinkColor = null;
         try {
             retObjectDisabledLinkColor = classInstance.Get("DisabledLinkColor");
-            JCObject val = (JCObject)retObjectDisabledLinkColor;
-            return new Color(val);
+            return new Color(retObjectDisabledLinkColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisabledLinkColor != null ? retObjectDisabledLinkColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisabledLinkColor != null ? retObjectDisabledLinkColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -514,10 +512,9 @@ public class LinkLabel extends system.windows.forms.Label  {
         java.lang.Object retObjectLinkColor = null;
         try {
             retObjectLinkColor = classInstance.Get("LinkColor");
-            JCObject val = (JCObject)retObjectLinkColor;
-            return new Color(val);
+            return new Color(retObjectLinkColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLinkColor != null ? retObjectLinkColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinkColor != null ? retObjectLinkColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -579,10 +576,9 @@ public class LinkLabel extends system.windows.forms.Label  {
         java.lang.Object retObjectVisitedLinkColor = null;
         try {
             retObjectVisitedLinkColor = classInstance.Get("VisitedLinkColor");
-            JCObject val = (JCObject)retObjectVisitedLinkColor;
-            return new Color(val);
+            return new Color(retObjectVisitedLinkColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVisitedLinkColor != null ? retObjectVisitedLinkColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVisitedLinkColor != null ? retObjectVisitedLinkColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -629,10 +625,9 @@ public class LinkLabel extends system.windows.forms.Label  {
         java.lang.Object retObjectFlatStyle = null;
         try {
             retObjectFlatStyle = classInstance.Get("FlatStyle");
-            JCObject val = (JCObject)retObjectFlatStyle;
-            return new FlatStyle(val);
+            return new FlatStyle(retObjectFlatStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlatStyle != null ? retObjectFlatStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlatStyle != null ? retObjectFlatStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -690,10 +685,9 @@ public class LinkLabel extends system.windows.forms.Label  {
         java.lang.Object retObjectLinkArea = null;
         try {
             retObjectLinkArea = classInstance.Get("LinkArea");
-            JCObject val = (JCObject)retObjectLinkArea;
-            return new LinkArea(val);
+            return new LinkArea(retObjectLinkArea);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLinkArea != null ? retObjectLinkArea.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinkArea != null ? retObjectLinkArea.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -741,10 +735,9 @@ public class LinkLabel extends system.windows.forms.Label  {
         java.lang.Object retObjectLinkBehavior = null;
         try {
             retObjectLinkBehavior = classInstance.Get("LinkBehavior");
-            JCObject val = (JCObject)retObjectLinkBehavior;
-            return new LinkBehavior(val);
+            return new LinkBehavior(retObjectLinkBehavior);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLinkBehavior != null ? retObjectLinkBehavior.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinkBehavior != null ? retObjectLinkBehavior.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -801,10 +794,9 @@ public class LinkLabel extends system.windows.forms.Label  {
         java.lang.Object retObjectPadding = null;
         try {
             retObjectPadding = classInstance.Get("Padding");
-            JCObject val = (JCObject)retObjectPadding;
-            return new Padding(val);
+            return new Padding(retObjectPadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

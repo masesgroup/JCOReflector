@@ -424,10 +424,9 @@ public class JsonObjectInfoValues_1<T extends IJCOBridgeReflected> extends NetOb
         java.lang.Object retObjectNumberHandling = null;
         try {
             retObjectNumberHandling = classInstance.Get("NumberHandling");
-            JCObject val = (JCObject)retObjectNumberHandling;
-            return new JsonNumberHandling(val);
+            return new JsonNumberHandling(retObjectNumberHandling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNumberHandling != null ? retObjectNumberHandling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNumberHandling != null ? retObjectNumberHandling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -463,10 +462,9 @@ public class JsonObjectInfoValues_1<T extends IJCOBridgeReflected> extends NetOb
         java.lang.Object retObjectTypeClassifierFactory = null;
         try {
             retObjectTypeClassifierFactory = classInstance.Get("TypeClassifierFactory");
-            JCObject val = (JCObject)retObjectTypeClassifierFactory;
-            return new JsonTypeClassifierFactory(val);
+            return new JsonTypeClassifierFactory(retObjectTypeClassifierFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeClassifierFactory != null ? retObjectTypeClassifierFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeClassifierFactory != null ? retObjectTypeClassifierFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -502,10 +500,9 @@ public class JsonObjectInfoValues_1<T extends IJCOBridgeReflected> extends NetOb
         java.lang.Object retObjectPolymorphismOptions = null;
         try {
             retObjectPolymorphismOptions = classInstance.Get("PolymorphismOptions");
-            JCObject val = (JCObject)retObjectPolymorphismOptions;
-            return new JsonPolymorphismOptions(val);
+            return new JsonPolymorphismOptions(retObjectPolymorphismOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPolymorphismOptions != null ? retObjectPolymorphismOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPolymorphismOptions != null ? retObjectPolymorphismOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

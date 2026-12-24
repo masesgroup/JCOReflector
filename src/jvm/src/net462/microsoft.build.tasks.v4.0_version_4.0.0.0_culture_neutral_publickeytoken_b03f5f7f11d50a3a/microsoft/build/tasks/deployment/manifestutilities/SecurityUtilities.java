@@ -198,10 +198,9 @@ public class SecurityUtilities extends NetObject  {
         java.lang.Object retObjectComputeZonePermissionSet = null;
         try {
             retObjectComputeZonePermissionSet = classType.Invoke("ComputeZonePermissionSet", targetZone, includedPermissionSet == null ? null : includedPermissionSet.getJCOInstance(), excludedPermissions);
-            JCObject objComputeZonePermissionSet = (JCObject)retObjectComputeZonePermissionSet;
-            return new PermissionSet(objComputeZonePermissionSet);
+            return new PermissionSet(retObjectComputeZonePermissionSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComputeZonePermissionSet != null ? retObjectComputeZonePermissionSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComputeZonePermissionSet != null ? retObjectComputeZonePermissionSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -246,10 +245,9 @@ public class SecurityUtilities extends NetObject  {
         java.lang.Object retObjectComputeZonePermissionSet = null;
         try {
             retObjectComputeZonePermissionSet = classType.Invoke("ComputeZonePermissionSet", dupParam0, dupParam1 == null ? null : dupParam1.getJCOInstance(), dupParam2.getJCRefOut());
-            JCObject objComputeZonePermissionSet = (JCObject)retObjectComputeZonePermissionSet;
-            return new PermissionSet(objComputeZonePermissionSet);
+            return new PermissionSet(retObjectComputeZonePermissionSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComputeZonePermissionSet != null ? retObjectComputeZonePermissionSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComputeZonePermissionSet != null ? retObjectComputeZonePermissionSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -281,10 +279,9 @@ public class SecurityUtilities extends NetObject  {
         java.lang.Object retObjectIdentityListToPermissionSet = null;
         try {
             retObjectIdentityListToPermissionSet = classType.Invoke("IdentityListToPermissionSet", (java.lang.Object)ids);
-            JCObject objIdentityListToPermissionSet = (JCObject)retObjectIdentityListToPermissionSet;
-            return new PermissionSet(objIdentityListToPermissionSet);
+            return new PermissionSet(retObjectIdentityListToPermissionSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIdentityListToPermissionSet != null ? retObjectIdentityListToPermissionSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIdentityListToPermissionSet != null ? retObjectIdentityListToPermissionSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -316,10 +313,9 @@ public class SecurityUtilities extends NetObject  {
         java.lang.Object retObjectIdentityListToPermissionSet = null;
         try {
             retObjectIdentityListToPermissionSet = classType.Invoke("IdentityListToPermissionSet", (java.lang.Object)dupParam0.getJCRefOut());
-            JCObject objIdentityListToPermissionSet = (JCObject)retObjectIdentityListToPermissionSet;
-            return new PermissionSet(objIdentityListToPermissionSet);
+            return new PermissionSet(retObjectIdentityListToPermissionSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIdentityListToPermissionSet != null ? retObjectIdentityListToPermissionSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIdentityListToPermissionSet != null ? retObjectIdentityListToPermissionSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -354,10 +350,9 @@ public class SecurityUtilities extends NetObject  {
         java.lang.Object retObjectXmlToPermissionSet = null;
         try {
             retObjectXmlToPermissionSet = classType.Invoke("XmlToPermissionSet", element == null ? null : element.getJCOInstance());
-            JCObject objXmlToPermissionSet = (JCObject)retObjectXmlToPermissionSet;
-            return new PermissionSet(objXmlToPermissionSet);
+            return new PermissionSet(retObjectXmlToPermissionSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlToPermissionSet != null ? retObjectXmlToPermissionSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlToPermissionSet != null ? retObjectXmlToPermissionSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

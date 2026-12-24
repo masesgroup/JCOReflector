@@ -533,10 +533,9 @@ public class CryptoProvider extends NetObject implements AutoCloseable {
         java.lang.Object retObjectBoundGrants = null;
         try {
             retObjectBoundGrants = classInstance.Get("BoundGrants");
-            JCObject val = (JCObject)retObjectBoundGrants;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectBoundGrants);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBoundGrants != null ? retObjectBoundGrants.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBoundGrants != null ? retObjectBoundGrants.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

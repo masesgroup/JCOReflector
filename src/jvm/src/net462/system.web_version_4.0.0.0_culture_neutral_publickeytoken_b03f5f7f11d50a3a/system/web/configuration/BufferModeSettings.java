@@ -641,10 +641,9 @@ public class BufferModeSettings extends system.configuration.ConfigurationElemen
         java.lang.Object retObjectRegularFlushInterval = null;
         try {
             retObjectRegularFlushInterval = classInstance.Get("RegularFlushInterval");
-            JCObject val = (JCObject)retObjectRegularFlushInterval;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectRegularFlushInterval);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegularFlushInterval != null ? retObjectRegularFlushInterval.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegularFlushInterval != null ? retObjectRegularFlushInterval.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -705,10 +704,9 @@ public class BufferModeSettings extends system.configuration.ConfigurationElemen
         java.lang.Object retObjectUrgentFlushInterval = null;
         try {
             retObjectUrgentFlushInterval = classInstance.Get("UrgentFlushInterval");
-            JCObject val = (JCObject)retObjectUrgentFlushInterval;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectUrgentFlushInterval);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUrgentFlushInterval != null ? retObjectUrgentFlushInterval.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUrgentFlushInterval != null ? retObjectUrgentFlushInterval.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

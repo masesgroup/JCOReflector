@@ -319,10 +319,9 @@ public class ProviderMetadata extends NetObject implements AutoCloseable {
         java.lang.Object retObjectEvents = null;
         try {
             retObjectEvents = classInstance.Get("Events");
-            JCObject val = (JCObject)retObjectEvents;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectEvents);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEvents != null ? retObjectEvents.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEvents != null ? retObjectEvents.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -364,10 +363,9 @@ public class ProviderMetadata extends NetObject implements AutoCloseable {
         java.lang.Object retObjectKeywords = null;
         try {
             retObjectKeywords = classInstance.Get("Keywords");
-            JCObject val = (JCObject)retObjectKeywords;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectKeywords);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeywords != null ? retObjectKeywords.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeywords != null ? retObjectKeywords.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -409,10 +407,9 @@ public class ProviderMetadata extends NetObject implements AutoCloseable {
         java.lang.Object retObjectLevels = null;
         try {
             retObjectLevels = classInstance.Get("Levels");
-            JCObject val = (JCObject)retObjectLevels;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectLevels);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLevels != null ? retObjectLevels.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLevels != null ? retObjectLevels.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -455,10 +452,9 @@ public class ProviderMetadata extends NetObject implements AutoCloseable {
         java.lang.Object retObjectLogLinks = null;
         try {
             retObjectLogLinks = classInstance.Get("LogLinks");
-            JCObject val = (JCObject)retObjectLogLinks;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectLogLinks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLogLinks != null ? retObjectLogLinks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLogLinks != null ? retObjectLogLinks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -500,10 +496,9 @@ public class ProviderMetadata extends NetObject implements AutoCloseable {
         java.lang.Object retObjectOpcodes = null;
         try {
             retObjectOpcodes = classInstance.Get("Opcodes");
-            JCObject val = (JCObject)retObjectOpcodes;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectOpcodes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpcodes != null ? retObjectOpcodes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpcodes != null ? retObjectOpcodes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -545,10 +540,9 @@ public class ProviderMetadata extends NetObject implements AutoCloseable {
         java.lang.Object retObjectTasks = null;
         try {
             retObjectTasks = classInstance.Get("Tasks");
-            JCObject val = (JCObject)retObjectTasks;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectTasks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTasks != null ? retObjectTasks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTasks != null ? retObjectTasks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -589,10 +583,9 @@ public class ProviderMetadata extends NetObject implements AutoCloseable {
         java.lang.Object retObjectId = null;
         try {
             retObjectId = classInstance.Get("Id");
-            JCObject val = (JCObject)retObjectId;
-            return new Guid(val);
+            return new Guid(retObjectId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectId != null ? retObjectId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectId != null ? retObjectId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -829,10 +822,9 @@ public class ProviderMetadata extends NetObject implements AutoCloseable {
         java.lang.Object retObjectHelpLink = null;
         try {
             retObjectHelpLink = classInstance.Get("HelpLink");
-            JCObject val = (JCObject)retObjectHelpLink;
-            return new Uri(val);
+            return new Uri(retObjectHelpLink);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHelpLink != null ? retObjectHelpLink.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHelpLink != null ? retObjectHelpLink.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

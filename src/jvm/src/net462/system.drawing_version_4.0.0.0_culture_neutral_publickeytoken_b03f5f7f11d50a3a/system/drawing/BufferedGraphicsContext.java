@@ -197,10 +197,9 @@ public class BufferedGraphicsContext extends NetObject implements AutoCloseable 
         java.lang.Object retObjectAllocate = null;
         try {
             retObjectAllocate = classInstance.Invoke("Allocate", targetGraphics == null ? null : targetGraphics.getJCOInstance(), targetRectangle == null ? null : targetRectangle.getJCOInstance());
-            JCObject objAllocate = (JCObject)retObjectAllocate;
-            return new BufferedGraphics(objAllocate);
+            return new BufferedGraphics(retObjectAllocate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllocate != null ? retObjectAllocate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllocate != null ? retObjectAllocate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -288,10 +287,9 @@ public class BufferedGraphicsContext extends NetObject implements AutoCloseable 
         java.lang.Object retObjectMaximumBuffer = null;
         try {
             retObjectMaximumBuffer = classInstance.Get("MaximumBuffer");
-            JCObject val = (JCObject)retObjectMaximumBuffer;
-            return new Size(val);
+            return new Size(retObjectMaximumBuffer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaximumBuffer != null ? retObjectMaximumBuffer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaximumBuffer != null ? retObjectMaximumBuffer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -183,10 +183,9 @@ public class TextOptions extends NetObject  {
         java.lang.Object retObjectGetTextFormattingMode = null;
         try {
             retObjectGetTextFormattingMode = classType.Invoke("GetTextFormattingMode", element == null ? null : element.getJCOInstance());
-            JCObject objGetTextFormattingMode = (JCObject)retObjectGetTextFormattingMode;
-            return new TextFormattingMode(objGetTextFormattingMode);
+            return new TextFormattingMode(retObjectGetTextFormattingMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTextFormattingMode != null ? retObjectGetTextFormattingMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTextFormattingMode != null ? retObjectGetTextFormattingMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +216,9 @@ public class TextOptions extends NetObject  {
         java.lang.Object retObjectGetTextHintingMode = null;
         try {
             retObjectGetTextHintingMode = classType.Invoke("GetTextHintingMode", element == null ? null : element.getJCOInstance());
-            JCObject objGetTextHintingMode = (JCObject)retObjectGetTextHintingMode;
-            return new TextHintingMode(objGetTextHintingMode);
+            return new TextHintingMode(retObjectGetTextHintingMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTextHintingMode != null ? retObjectGetTextHintingMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTextHintingMode != null ? retObjectGetTextHintingMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -251,10 +249,9 @@ public class TextOptions extends NetObject  {
         java.lang.Object retObjectGetTextRenderingMode = null;
         try {
             retObjectGetTextRenderingMode = classType.Invoke("GetTextRenderingMode", element == null ? null : element.getJCOInstance());
-            JCObject objGetTextRenderingMode = (JCObject)retObjectGetTextRenderingMode;
-            return new TextRenderingMode(objGetTextRenderingMode);
+            return new TextRenderingMode(retObjectGetTextRenderingMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTextRenderingMode != null ? retObjectGetTextRenderingMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTextRenderingMode != null ? retObjectGetTextRenderingMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -192,10 +192,9 @@ public class MonthChangedEventArgs extends NetObject  {
         java.lang.Object retObjectNewDate = null;
         try {
             retObjectNewDate = classInstance.Get("NewDate");
-            JCObject val = (JCObject)retObjectNewDate;
-            return new DateTime(val);
+            return new DateTime(retObjectNewDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewDate != null ? retObjectNewDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewDate != null ? retObjectNewDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -214,10 +213,9 @@ public class MonthChangedEventArgs extends NetObject  {
         java.lang.Object retObjectPreviousDate = null;
         try {
             retObjectPreviousDate = classInstance.Get("PreviousDate");
-            JCObject val = (JCObject)retObjectPreviousDate;
-            return new DateTime(val);
+            return new DateTime(retObjectPreviousDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreviousDate != null ? retObjectPreviousDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreviousDate != null ? retObjectPreviousDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

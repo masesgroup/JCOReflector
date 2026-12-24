@@ -1116,10 +1116,9 @@ public class UTF32Encoding extends system.text.Encoding  {
         java.lang.Object retObjectGetDecoder = null;
         try {
             retObjectGetDecoder = classInstance.Invoke("GetDecoder");
-            JCObject objGetDecoder = (JCObject)retObjectGetDecoder;
-            return new Decoder(objGetDecoder);
+            return new Decoder(retObjectGetDecoder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDecoder != null ? retObjectGetDecoder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDecoder != null ? retObjectGetDecoder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1138,10 +1137,9 @@ public class UTF32Encoding extends system.text.Encoding  {
         java.lang.Object retObjectGetEncoder = null;
         try {
             retObjectGetEncoder = classInstance.Invoke("GetEncoder");
-            JCObject objGetEncoder = (JCObject)retObjectGetEncoder;
-            return new Encoder(objGetEncoder);
+            return new Encoder(retObjectGetEncoder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEncoder != null ? retObjectGetEncoder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEncoder != null ? retObjectGetEncoder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

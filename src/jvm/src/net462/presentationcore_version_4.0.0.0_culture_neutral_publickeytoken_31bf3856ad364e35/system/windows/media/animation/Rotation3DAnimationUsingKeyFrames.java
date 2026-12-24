@@ -214,10 +214,9 @@ public class Rotation3DAnimationUsingKeyFrames extends system.windows.media.anim
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new Rotation3DAnimationUsingKeyFrames(objClone);
+            return new Rotation3DAnimationUsingKeyFrames(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -244,10 +243,9 @@ public class Rotation3DAnimationUsingKeyFrames extends system.windows.media.anim
         java.lang.Object retObjectCloneCurrentValue = null;
         try {
             retObjectCloneCurrentValue = classInstance.Invoke("CloneCurrentValue");
-            JCObject objCloneCurrentValue = (JCObject)retObjectCloneCurrentValue;
-            return new Rotation3DAnimationUsingKeyFrames(objCloneCurrentValue);
+            return new Rotation3DAnimationUsingKeyFrames(retObjectCloneCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -412,10 +410,9 @@ public class Rotation3DAnimationUsingKeyFrames extends system.windows.media.anim
         java.lang.Object retObjectKeyFrames = null;
         try {
             retObjectKeyFrames = classInstance.Get("KeyFrames");
-            JCObject val = (JCObject)retObjectKeyFrames;
-            return new Rotation3DKeyFrameCollection(val);
+            return new Rotation3DKeyFrameCollection(retObjectKeyFrames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyFrames != null ? retObjectKeyFrames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyFrames != null ? retObjectKeyFrames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

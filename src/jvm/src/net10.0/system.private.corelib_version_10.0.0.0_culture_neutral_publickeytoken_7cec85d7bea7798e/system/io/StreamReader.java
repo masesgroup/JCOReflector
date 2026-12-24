@@ -959,10 +959,9 @@ public class StreamReader extends system.io.TextReader  {
         java.lang.Object retObjectReadAsync = null;
         try {
             retObjectReadAsync = classInstance.Invoke("ReadAsync", buffer, index, count);
-            JCObject objReadAsync = (JCObject)retObjectReadAsync;
-            return new Task_1(objReadAsync);
+            return new Task_1(retObjectReadAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -998,10 +997,9 @@ public class StreamReader extends system.io.TextReader  {
         java.lang.Object retObjectReadAsync = null;
         try {
             retObjectReadAsync = classInstance.Invoke("ReadAsync", dupParam0.getJCRefOut(), dupParam1, dupParam2);
-            JCObject objReadAsync = (JCObject)retObjectReadAsync;
-            return new Task_1(objReadAsync);
+            return new Task_1(retObjectReadAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1033,10 +1031,9 @@ public class StreamReader extends system.io.TextReader  {
         java.lang.Object retObjectReadBlockAsync = null;
         try {
             retObjectReadBlockAsync = classInstance.Invoke("ReadBlockAsync", buffer, index, count);
-            JCObject objReadBlockAsync = (JCObject)retObjectReadBlockAsync;
-            return new Task_1(objReadBlockAsync);
+            return new Task_1(retObjectReadBlockAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadBlockAsync != null ? retObjectReadBlockAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadBlockAsync != null ? retObjectReadBlockAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1068,10 +1065,9 @@ public class StreamReader extends system.io.TextReader  {
         java.lang.Object retObjectReadBlockAsync = null;
         try {
             retObjectReadBlockAsync = classInstance.Invoke("ReadBlockAsync", dupParam0.getJCRefOut(), dupParam1, dupParam2);
-            JCObject objReadBlockAsync = (JCObject)retObjectReadBlockAsync;
-            return new Task_1(objReadBlockAsync);
+            return new Task_1(retObjectReadBlockAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadBlockAsync != null ? retObjectReadBlockAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadBlockAsync != null ? retObjectReadBlockAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1100,10 +1096,9 @@ public class StreamReader extends system.io.TextReader  {
         java.lang.Object retObjectReadLineAsync = null;
         try {
             retObjectReadLineAsync = classInstance.Invoke("ReadLineAsync");
-            JCObject objReadLineAsync = (JCObject)retObjectReadLineAsync;
-            return new Task_1(objReadLineAsync);
+            return new Task_1(retObjectReadLineAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadLineAsync != null ? retObjectReadLineAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadLineAsync != null ? retObjectReadLineAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1126,10 +1121,9 @@ public class StreamReader extends system.io.TextReader  {
         java.lang.Object retObjectReadToEndAsync = null;
         try {
             retObjectReadToEndAsync = classInstance.Invoke("ReadToEndAsync");
-            JCObject objReadToEndAsync = (JCObject)retObjectReadToEndAsync;
-            return new Task_1(objReadToEndAsync);
+            return new Task_1(retObjectReadToEndAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadToEndAsync != null ? retObjectReadToEndAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadToEndAsync != null ? retObjectReadToEndAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1155,10 +1149,9 @@ public class StreamReader extends system.io.TextReader  {
         java.lang.Object retObjectReadToEndAsync = null;
         try {
             retObjectReadToEndAsync = classInstance.Invoke("ReadToEndAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReadToEndAsync = (JCObject)retObjectReadToEndAsync;
-            return new Task_1(objReadToEndAsync);
+            return new Task_1(retObjectReadToEndAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadToEndAsync != null ? retObjectReadToEndAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadToEndAsync != null ? retObjectReadToEndAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1191,10 +1184,9 @@ public class StreamReader extends system.io.TextReader  {
         java.lang.Object retObjectReadAsync = null;
         try {
             retObjectReadAsync = classInstance.Invoke("ReadAsync", buffer == null ? null : buffer.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReadAsync = (JCObject)retObjectReadAsync;
-            return new ValueTask_1(objReadAsync);
+            return new ValueTask_1(retObjectReadAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1227,10 +1219,9 @@ public class StreamReader extends system.io.TextReader  {
         java.lang.Object retObjectReadBlockAsync = null;
         try {
             retObjectReadBlockAsync = classInstance.Invoke("ReadBlockAsync", buffer == null ? null : buffer.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReadBlockAsync = (JCObject)retObjectReadBlockAsync;
-            return new ValueTask_1(objReadBlockAsync);
+            return new ValueTask_1(retObjectReadBlockAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadBlockAsync != null ? retObjectReadBlockAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadBlockAsync != null ? retObjectReadBlockAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1261,10 +1252,9 @@ public class StreamReader extends system.io.TextReader  {
         java.lang.Object retObjectReadLineAsync = null;
         try {
             retObjectReadLineAsync = classInstance.Invoke("ReadLineAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReadLineAsync = (JCObject)retObjectReadLineAsync;
-            return new ValueTask_1(objReadLineAsync);
+            return new ValueTask_1(retObjectReadLineAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadLineAsync != null ? retObjectReadLineAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadLineAsync != null ? retObjectReadLineAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1357,10 +1347,9 @@ public class StreamReader extends system.io.TextReader  {
         java.lang.Object retObjectBaseStream = null;
         try {
             retObjectBaseStream = classInstance.Get("BaseStream");
-            JCObject val = (JCObject)retObjectBaseStream;
-            return new Stream(val);
+            return new Stream(retObjectBaseStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaseStream != null ? retObjectBaseStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaseStream != null ? retObjectBaseStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1379,10 +1368,9 @@ public class StreamReader extends system.io.TextReader  {
         java.lang.Object retObjectCurrentEncoding = null;
         try {
             retObjectCurrentEncoding = classInstance.Get("CurrentEncoding");
-            JCObject val = (JCObject)retObjectCurrentEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectCurrentEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentEncoding != null ? retObjectCurrentEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentEncoding != null ? retObjectCurrentEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -345,10 +345,9 @@ public class MemoryMarshal extends NetObject  {
         java.lang.Object retObjectToEnumerable = null;
         try {
             retObjectToEnumerable = classType.Invoke("ToEnumerable", memory == null ? null : memory.getJCOInstance());
-            JCObject objToEnumerable = (JCObject)retObjectToEnumerable;
-            return new IEnumerable_1Implementation(objToEnumerable);
+            return new IEnumerable_1Implementation(retObjectToEnumerable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToEnumerable != null ? retObjectToEnumerable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToEnumerable != null ? retObjectToEnumerable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -369,10 +368,9 @@ public class MemoryMarshal extends NetObject  {
         java.lang.Object retObjectAsMemory = null;
         try {
             retObjectAsMemory = classType.Invoke("AsMemory", memory == null ? null : memory.getJCOInstance());
-            JCObject objAsMemory = (JCObject)retObjectAsMemory;
-            return new Memory_1(objAsMemory);
+            return new Memory_1(retObjectAsMemory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsMemory != null ? retObjectAsMemory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsMemory != null ? retObjectAsMemory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -404,10 +402,9 @@ public class MemoryMarshal extends NetObject  {
         java.lang.Object retObjectCreateFromPinnedArray = null;
         try {
             retObjectCreateFromPinnedArray = classType.Invoke("CreateFromPinnedArray", array == null ? null : toObjectFromArray(array), start, length);
-            JCObject objCreateFromPinnedArray = (JCObject)retObjectCreateFromPinnedArray;
-            return new Memory_1(objCreateFromPinnedArray);
+            return new Memory_1(retObjectCreateFromPinnedArray);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromPinnedArray != null ? retObjectCreateFromPinnedArray.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromPinnedArray != null ? retObjectCreateFromPinnedArray.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

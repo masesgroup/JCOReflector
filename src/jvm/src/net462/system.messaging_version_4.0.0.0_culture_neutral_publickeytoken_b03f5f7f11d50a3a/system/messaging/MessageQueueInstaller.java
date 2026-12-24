@@ -769,10 +769,9 @@ public class MessageQueueInstaller extends system.configuration.install.Componen
         java.lang.Object retObjectUninstallAction = null;
         try {
             retObjectUninstallAction = classInstance.Get("UninstallAction");
-            JCObject val = (JCObject)retObjectUninstallAction;
-            return new UninstallAction(val);
+            return new UninstallAction(retObjectUninstallAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUninstallAction != null ? retObjectUninstallAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUninstallAction != null ? retObjectUninstallAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -822,10 +821,9 @@ public class MessageQueueInstaller extends system.configuration.install.Componen
         java.lang.Object retObjectCategory = null;
         try {
             retObjectCategory = classInstance.Get("Category");
-            JCObject val = (JCObject)retObjectCategory;
-            return new Guid(val);
+            return new Guid(retObjectCategory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCategory != null ? retObjectCategory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCategory != null ? retObjectCategory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -861,10 +859,9 @@ public class MessageQueueInstaller extends system.configuration.install.Componen
         java.lang.Object retObjectPermissions = null;
         try {
             retObjectPermissions = classInstance.Get("Permissions");
-            JCObject val = (JCObject)retObjectPermissions;
-            return new AccessControlList(val);
+            return new AccessControlList(retObjectPermissions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPermissions != null ? retObjectPermissions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPermissions != null ? retObjectPermissions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -900,10 +897,9 @@ public class MessageQueueInstaller extends system.configuration.install.Componen
         java.lang.Object retObjectEncryptionRequired = null;
         try {
             retObjectEncryptionRequired = classInstance.Get("EncryptionRequired");
-            JCObject val = (JCObject)retObjectEncryptionRequired;
-            return new EncryptionRequired(val);
+            return new EncryptionRequired(retObjectEncryptionRequired);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncryptionRequired != null ? retObjectEncryptionRequired.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncryptionRequired != null ? retObjectEncryptionRequired.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

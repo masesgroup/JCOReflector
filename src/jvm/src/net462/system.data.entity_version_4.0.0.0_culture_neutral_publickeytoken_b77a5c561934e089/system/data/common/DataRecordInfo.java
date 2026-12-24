@@ -207,10 +207,9 @@ public class DataRecordInfo extends NetObject  {
         java.lang.Object retObjectFieldMetadata = null;
         try {
             retObjectFieldMetadata = classInstance.Get("FieldMetadata");
-            JCObject val = (JCObject)retObjectFieldMetadata;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectFieldMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFieldMetadata != null ? retObjectFieldMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFieldMetadata != null ? retObjectFieldMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -229,10 +228,9 @@ public class DataRecordInfo extends NetObject  {
         java.lang.Object retObjectRecordType = null;
         try {
             retObjectRecordType = classInstance.Get("RecordType");
-            JCObject val = (JCObject)retObjectRecordType;
-            return new TypeUsage(val);
+            return new TypeUsage(retObjectRecordType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRecordType != null ? retObjectRecordType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRecordType != null ? retObjectRecordType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

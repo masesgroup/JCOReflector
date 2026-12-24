@@ -382,10 +382,9 @@ public class X509SubjectKeyIdentifierExtension extends system.security.cryptogra
         java.lang.Object retObjectSubjectKeyIdentifierBytes = null;
         try {
             retObjectSubjectKeyIdentifierBytes = classInstance.Get("SubjectKeyIdentifierBytes");
-            JCObject val = (JCObject)retObjectSubjectKeyIdentifierBytes;
-            return new ReadOnlyMemory_1(val);
+            return new ReadOnlyMemory_1(retObjectSubjectKeyIdentifierBytes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubjectKeyIdentifierBytes != null ? retObjectSubjectKeyIdentifierBytes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubjectKeyIdentifierBytes != null ? retObjectSubjectKeyIdentifierBytes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

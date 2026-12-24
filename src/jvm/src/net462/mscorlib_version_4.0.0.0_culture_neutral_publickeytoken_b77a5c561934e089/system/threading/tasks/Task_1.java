@@ -388,10 +388,9 @@ public class Task_1<TResult extends IJCOBridgeReflected> extends system.threadin
         java.lang.Object retObjectConfigureAwait = null;
         try {
             retObjectConfigureAwait = classInstance.Invoke("ConfigureAwait", continueOnCapturedContext);
-            JCObject objConfigureAwait = (JCObject)retObjectConfigureAwait;
-            return new ConfiguredTaskAwaitable_1(objConfigureAwait);
+            return new ConfiguredTaskAwaitable_1(retObjectConfigureAwait);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConfigureAwait != null ? retObjectConfigureAwait.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConfigureAwait != null ? retObjectConfigureAwait.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -410,10 +409,9 @@ public class Task_1<TResult extends IJCOBridgeReflected> extends system.threadin
         java.lang.Object retObjectGetAwaiter = null;
         try {
             retObjectGetAwaiter = classInstance.Invoke("GetAwaiter");
-            JCObject objGetAwaiter = (JCObject)retObjectGetAwaiter;
-            return new TaskAwaiter_1(objGetAwaiter);
+            return new TaskAwaiter_1(retObjectGetAwaiter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAwaiter != null ? retObjectGetAwaiter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAwaiter != null ? retObjectGetAwaiter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -441,10 +439,9 @@ public class Task_1<TResult extends IJCOBridgeReflected> extends system.threadin
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationAction);
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task(objContinueWith);
+            return new Task(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -473,10 +470,9 @@ public class Task_1<TResult extends IJCOBridgeReflected> extends system.threadin
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationAction, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task(objContinueWith);
+            return new Task(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -507,10 +503,9 @@ public class Task_1<TResult extends IJCOBridgeReflected> extends system.threadin
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationAction, cancellationToken == null ? null : cancellationToken.getJCOInstance(), continuationOptions == null ? null : continuationOptions.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task(objContinueWith);
+            return new Task(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -539,10 +534,9 @@ public class Task_1<TResult extends IJCOBridgeReflected> extends system.threadin
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationAction, continuationOptions == null ? null : continuationOptions.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task(objContinueWith);
+            return new Task(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -571,10 +565,9 @@ public class Task_1<TResult extends IJCOBridgeReflected> extends system.threadin
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationAction, scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task(objContinueWith);
+            return new Task(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -603,10 +596,9 @@ public class Task_1<TResult extends IJCOBridgeReflected> extends system.threadin
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationAction, state == null ? null : state.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task(objContinueWith);
+            return new Task(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -636,10 +628,9 @@ public class Task_1<TResult extends IJCOBridgeReflected> extends system.threadin
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationAction, state == null ? null : state.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task(objContinueWith);
+            return new Task(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -671,10 +662,9 @@ public class Task_1<TResult extends IJCOBridgeReflected> extends system.threadin
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationAction, state == null ? null : state.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance(), continuationOptions == null ? null : continuationOptions.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task(objContinueWith);
+            return new Task(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -704,10 +694,9 @@ public class Task_1<TResult extends IJCOBridgeReflected> extends system.threadin
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationAction, state == null ? null : state.getJCOInstance(), continuationOptions == null ? null : continuationOptions.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task(objContinueWith);
+            return new Task(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -737,10 +726,9 @@ public class Task_1<TResult extends IJCOBridgeReflected> extends system.threadin
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationAction, state == null ? null : state.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task(objContinueWith);
+            return new Task(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -770,10 +758,9 @@ public class Task_1<TResult extends IJCOBridgeReflected> extends system.threadin
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationFunction);
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task_1(objContinueWith);
+            return new Task_1(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -804,10 +791,9 @@ public class Task_1<TResult extends IJCOBridgeReflected> extends system.threadin
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationFunction, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task_1(objContinueWith);
+            return new Task_1(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -840,10 +826,9 @@ public class Task_1<TResult extends IJCOBridgeReflected> extends system.threadin
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationFunction, cancellationToken == null ? null : cancellationToken.getJCOInstance(), continuationOptions == null ? null : continuationOptions.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task_1(objContinueWith);
+            return new Task_1(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -874,10 +859,9 @@ public class Task_1<TResult extends IJCOBridgeReflected> extends system.threadin
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationFunction, continuationOptions == null ? null : continuationOptions.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task_1(objContinueWith);
+            return new Task_1(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -908,10 +892,9 @@ public class Task_1<TResult extends IJCOBridgeReflected> extends system.threadin
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationFunction, scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task_1(objContinueWith);
+            return new Task_1(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -942,10 +925,9 @@ public class Task_1<TResult extends IJCOBridgeReflected> extends system.threadin
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationFunction, state == null ? null : state.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task_1(objContinueWith);
+            return new Task_1(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -977,10 +959,9 @@ public class Task_1<TResult extends IJCOBridgeReflected> extends system.threadin
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationFunction, state == null ? null : state.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task_1(objContinueWith);
+            return new Task_1(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1014,10 +995,9 @@ public class Task_1<TResult extends IJCOBridgeReflected> extends system.threadin
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationFunction, state == null ? null : state.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance(), continuationOptions == null ? null : continuationOptions.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task_1(objContinueWith);
+            return new Task_1(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1049,10 +1029,9 @@ public class Task_1<TResult extends IJCOBridgeReflected> extends system.threadin
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationFunction, state == null ? null : state.getJCOInstance(), continuationOptions == null ? null : continuationOptions.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task_1(objContinueWith);
+            return new Task_1(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1084,10 +1063,9 @@ public class Task_1<TResult extends IJCOBridgeReflected> extends system.threadin
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationFunction, state == null ? null : state.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task_1(objContinueWith);
+            return new Task_1(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -336,10 +336,9 @@ public class Part extends system.web.ui.webcontrols.Panel implements system.web.
         java.lang.Object retObjectChromeState = null;
         try {
             retObjectChromeState = classInstance.Get("ChromeState");
-            JCObject val = (JCObject)retObjectChromeState;
-            return new PartChromeState(val);
+            return new PartChromeState(retObjectChromeState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChromeState != null ? retObjectChromeState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChromeState != null ? retObjectChromeState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -392,10 +391,9 @@ public class Part extends system.web.ui.webcontrols.Panel implements system.web.
         java.lang.Object retObjectChromeType = null;
         try {
             retObjectChromeType = classInstance.Get("ChromeType");
-            JCObject val = (JCObject)retObjectChromeType;
-            return new PartChromeType(val);
+            return new PartChromeType(retObjectChromeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChromeType != null ? retObjectChromeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChromeType != null ? retObjectChromeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

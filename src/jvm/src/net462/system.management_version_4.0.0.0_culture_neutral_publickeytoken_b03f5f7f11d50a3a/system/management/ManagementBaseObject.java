@@ -223,10 +223,9 @@ public class ManagementBaseObject extends system.componentmodel.Component  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -254,10 +253,9 @@ public class ManagementBaseObject extends system.componentmodel.Component  {
         java.lang.Object retObjectGetPropertyQualifierValue = null;
         try {
             retObjectGetPropertyQualifierValue = classInstance.Invoke("GetPropertyQualifierValue", propertyName, qualifierName);
-            JCObject objGetPropertyQualifierValue = (JCObject)retObjectGetPropertyQualifierValue;
-            return new NetObject(objGetPropertyQualifierValue);
+            return new NetObject(retObjectGetPropertyQualifierValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPropertyQualifierValue != null ? retObjectGetPropertyQualifierValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPropertyQualifierValue != null ? retObjectGetPropertyQualifierValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -287,10 +285,9 @@ public class ManagementBaseObject extends system.componentmodel.Component  {
         java.lang.Object retObjectGetPropertyValue = null;
         try {
             retObjectGetPropertyValue = classInstance.Invoke("GetPropertyValue", propertyName);
-            JCObject objGetPropertyValue = (JCObject)retObjectGetPropertyValue;
-            return new NetObject(objGetPropertyValue);
+            return new NetObject(retObjectGetPropertyValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPropertyValue != null ? retObjectGetPropertyValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPropertyValue != null ? retObjectGetPropertyValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -315,10 +312,9 @@ public class ManagementBaseObject extends system.componentmodel.Component  {
         java.lang.Object retObjectGetQualifierValue = null;
         try {
             retObjectGetQualifierValue = classInstance.Invoke("GetQualifierValue", qualifierName);
-            JCObject objGetQualifierValue = (JCObject)retObjectGetQualifierValue;
-            return new NetObject(objGetQualifierValue);
+            return new NetObject(retObjectGetQualifierValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetQualifierValue != null ? retObjectGetQualifierValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetQualifierValue != null ? retObjectGetQualifierValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -506,10 +502,9 @@ public class ManagementBaseObject extends system.componentmodel.Component  {
         java.lang.Object retObjectClassPath = null;
         try {
             retObjectClassPath = classInstance.Get("ClassPath");
-            JCObject val = (JCObject)retObjectClassPath;
-            return new ManagementPath(val);
+            return new ManagementPath(retObjectClassPath);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClassPath != null ? retObjectClassPath.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClassPath != null ? retObjectClassPath.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -528,10 +523,9 @@ public class ManagementBaseObject extends system.componentmodel.Component  {
         java.lang.Object retObjectProperties = null;
         try {
             retObjectProperties = classInstance.Get("Properties");
-            JCObject val = (JCObject)retObjectProperties;
-            return new PropertyDataCollection(val);
+            return new PropertyDataCollection(retObjectProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -550,10 +544,9 @@ public class ManagementBaseObject extends system.componentmodel.Component  {
         java.lang.Object retObjectSystemProperties = null;
         try {
             retObjectSystemProperties = classInstance.Get("SystemProperties");
-            JCObject val = (JCObject)retObjectSystemProperties;
-            return new PropertyDataCollection(val);
+            return new PropertyDataCollection(retObjectSystemProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSystemProperties != null ? retObjectSystemProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSystemProperties != null ? retObjectSystemProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -572,10 +565,9 @@ public class ManagementBaseObject extends system.componentmodel.Component  {
         java.lang.Object retObjectQualifiers = null;
         try {
             retObjectQualifiers = classInstance.Get("Qualifiers");
-            JCObject val = (JCObject)retObjectQualifiers;
-            return new QualifierDataCollection(val);
+            return new QualifierDataCollection(retObjectQualifiers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQualifiers != null ? retObjectQualifiers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQualifiers != null ? retObjectQualifiers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

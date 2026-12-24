@@ -274,10 +274,9 @@ public class Expander extends system.windows.controls.HeaderedContentControl  {
         java.lang.Object retObjectExpandDirection = null;
         try {
             retObjectExpandDirection = classInstance.Get("ExpandDirection");
-            JCObject val = (JCObject)retObjectExpandDirection;
-            return new ExpandDirection(val);
+            return new ExpandDirection(retObjectExpandDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpandDirection != null ? retObjectExpandDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpandDirection != null ? retObjectExpandDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

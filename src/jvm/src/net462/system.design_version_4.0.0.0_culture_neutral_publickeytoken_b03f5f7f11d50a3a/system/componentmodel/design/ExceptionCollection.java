@@ -245,10 +245,9 @@ public class ExceptionCollection extends NetException {
         java.lang.Object retObjectExceptions = null;
         try {
             retObjectExceptions = classInstance.Get("Exceptions");
-            JCObject val = (JCObject)retObjectExceptions;
-            return new NetArrayList(val);
+            return new NetArrayList(retObjectExceptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExceptions != null ? retObjectExceptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExceptions != null ? retObjectExceptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

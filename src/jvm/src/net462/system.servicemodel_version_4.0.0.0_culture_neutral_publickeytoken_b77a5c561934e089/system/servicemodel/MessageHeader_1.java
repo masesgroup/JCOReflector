@@ -236,10 +236,9 @@ public class MessageHeader_1<T extends IJCOBridgeReflected> extends NetObject  {
         java.lang.Object retObjectGetUntypedHeader = null;
         try {
             retObjectGetUntypedHeader = classInstance.Invoke("GetUntypedHeader", name, ns);
-            JCObject objGetUntypedHeader = (JCObject)retObjectGetUntypedHeader;
-            return new MessageHeader(objGetUntypedHeader);
+            return new MessageHeader(retObjectGetUntypedHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUntypedHeader != null ? retObjectGetUntypedHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUntypedHeader != null ? retObjectGetUntypedHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

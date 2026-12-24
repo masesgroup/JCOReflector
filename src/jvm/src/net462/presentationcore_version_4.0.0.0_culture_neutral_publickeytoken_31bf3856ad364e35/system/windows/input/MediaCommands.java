@@ -177,10 +177,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectBoostBass = null;
         try {
             retObjectBoostBass = classType.Get("BoostBass");
-            JCObject val = (JCObject)retObjectBoostBass;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectBoostBass);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBoostBass != null ? retObjectBoostBass.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBoostBass != null ? retObjectBoostBass.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -204,10 +203,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectChannelDown = null;
         try {
             retObjectChannelDown = classType.Get("ChannelDown");
-            JCObject val = (JCObject)retObjectChannelDown;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectChannelDown);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChannelDown != null ? retObjectChannelDown.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChannelDown != null ? retObjectChannelDown.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -231,10 +229,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectChannelUp = null;
         try {
             retObjectChannelUp = classType.Get("ChannelUp");
-            JCObject val = (JCObject)retObjectChannelUp;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectChannelUp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChannelUp != null ? retObjectChannelUp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChannelUp != null ? retObjectChannelUp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +255,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectDecreaseBass = null;
         try {
             retObjectDecreaseBass = classType.Get("DecreaseBass");
-            JCObject val = (JCObject)retObjectDecreaseBass;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectDecreaseBass);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecreaseBass != null ? retObjectDecreaseBass.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecreaseBass != null ? retObjectDecreaseBass.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -285,10 +281,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectDecreaseMicrophoneVolume = null;
         try {
             retObjectDecreaseMicrophoneVolume = classType.Get("DecreaseMicrophoneVolume");
-            JCObject val = (JCObject)retObjectDecreaseMicrophoneVolume;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectDecreaseMicrophoneVolume);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecreaseMicrophoneVolume != null ? retObjectDecreaseMicrophoneVolume.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecreaseMicrophoneVolume != null ? retObjectDecreaseMicrophoneVolume.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -312,10 +307,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectDecreaseTreble = null;
         try {
             retObjectDecreaseTreble = classType.Get("DecreaseTreble");
-            JCObject val = (JCObject)retObjectDecreaseTreble;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectDecreaseTreble);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecreaseTreble != null ? retObjectDecreaseTreble.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecreaseTreble != null ? retObjectDecreaseTreble.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -339,10 +333,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectDecreaseVolume = null;
         try {
             retObjectDecreaseVolume = classType.Get("DecreaseVolume");
-            JCObject val = (JCObject)retObjectDecreaseVolume;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectDecreaseVolume);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecreaseVolume != null ? retObjectDecreaseVolume.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecreaseVolume != null ? retObjectDecreaseVolume.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -366,10 +359,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectFastForward = null;
         try {
             retObjectFastForward = classType.Get("FastForward");
-            JCObject val = (JCObject)retObjectFastForward;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectFastForward);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFastForward != null ? retObjectFastForward.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFastForward != null ? retObjectFastForward.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -393,10 +385,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectIncreaseBass = null;
         try {
             retObjectIncreaseBass = classType.Get("IncreaseBass");
-            JCObject val = (JCObject)retObjectIncreaseBass;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectIncreaseBass);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIncreaseBass != null ? retObjectIncreaseBass.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIncreaseBass != null ? retObjectIncreaseBass.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -420,10 +411,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectIncreaseMicrophoneVolume = null;
         try {
             retObjectIncreaseMicrophoneVolume = classType.Get("IncreaseMicrophoneVolume");
-            JCObject val = (JCObject)retObjectIncreaseMicrophoneVolume;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectIncreaseMicrophoneVolume);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIncreaseMicrophoneVolume != null ? retObjectIncreaseMicrophoneVolume.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIncreaseMicrophoneVolume != null ? retObjectIncreaseMicrophoneVolume.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -447,10 +437,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectIncreaseTreble = null;
         try {
             retObjectIncreaseTreble = classType.Get("IncreaseTreble");
-            JCObject val = (JCObject)retObjectIncreaseTreble;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectIncreaseTreble);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIncreaseTreble != null ? retObjectIncreaseTreble.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIncreaseTreble != null ? retObjectIncreaseTreble.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -474,10 +463,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectIncreaseVolume = null;
         try {
             retObjectIncreaseVolume = classType.Get("IncreaseVolume");
-            JCObject val = (JCObject)retObjectIncreaseVolume;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectIncreaseVolume);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIncreaseVolume != null ? retObjectIncreaseVolume.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIncreaseVolume != null ? retObjectIncreaseVolume.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -501,10 +489,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectMuteMicrophoneVolume = null;
         try {
             retObjectMuteMicrophoneVolume = classType.Get("MuteMicrophoneVolume");
-            JCObject val = (JCObject)retObjectMuteMicrophoneVolume;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectMuteMicrophoneVolume);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMuteMicrophoneVolume != null ? retObjectMuteMicrophoneVolume.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMuteMicrophoneVolume != null ? retObjectMuteMicrophoneVolume.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -528,10 +515,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectMuteVolume = null;
         try {
             retObjectMuteVolume = classType.Get("MuteVolume");
-            JCObject val = (JCObject)retObjectMuteVolume;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectMuteVolume);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMuteVolume != null ? retObjectMuteVolume.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMuteVolume != null ? retObjectMuteVolume.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -555,10 +541,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectNextTrack = null;
         try {
             retObjectNextTrack = classType.Get("NextTrack");
-            JCObject val = (JCObject)retObjectNextTrack;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectNextTrack);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextTrack != null ? retObjectNextTrack.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNextTrack != null ? retObjectNextTrack.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -582,10 +567,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectPause = null;
         try {
             retObjectPause = classType.Get("Pause");
-            JCObject val = (JCObject)retObjectPause;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectPause);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPause != null ? retObjectPause.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPause != null ? retObjectPause.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -609,10 +593,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectPlay = null;
         try {
             retObjectPlay = classType.Get("Play");
-            JCObject val = (JCObject)retObjectPlay;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectPlay);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPlay != null ? retObjectPlay.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPlay != null ? retObjectPlay.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -636,10 +619,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectPreviousTrack = null;
         try {
             retObjectPreviousTrack = classType.Get("PreviousTrack");
-            JCObject val = (JCObject)retObjectPreviousTrack;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectPreviousTrack);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreviousTrack != null ? retObjectPreviousTrack.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreviousTrack != null ? retObjectPreviousTrack.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -663,10 +645,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectRecord = null;
         try {
             retObjectRecord = classType.Get("Record");
-            JCObject val = (JCObject)retObjectRecord;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectRecord);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRecord != null ? retObjectRecord.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRecord != null ? retObjectRecord.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -690,10 +671,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectRewind = null;
         try {
             retObjectRewind = classType.Get("Rewind");
-            JCObject val = (JCObject)retObjectRewind;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectRewind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRewind != null ? retObjectRewind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRewind != null ? retObjectRewind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -717,10 +697,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectSelect = null;
         try {
             retObjectSelect = classType.Get("Select");
-            JCObject val = (JCObject)retObjectSelect;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectSelect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -744,10 +723,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectStop = null;
         try {
             retObjectStop = classType.Get("Stop");
-            JCObject val = (JCObject)retObjectStop;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectStop);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStop != null ? retObjectStop.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStop != null ? retObjectStop.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -771,10 +749,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectToggleMicrophoneOnOff = null;
         try {
             retObjectToggleMicrophoneOnOff = classType.Get("ToggleMicrophoneOnOff");
-            JCObject val = (JCObject)retObjectToggleMicrophoneOnOff;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectToggleMicrophoneOnOff);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToggleMicrophoneOnOff != null ? retObjectToggleMicrophoneOnOff.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToggleMicrophoneOnOff != null ? retObjectToggleMicrophoneOnOff.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -798,10 +775,9 @@ public class MediaCommands extends NetObject  {
         java.lang.Object retObjectTogglePlayPause = null;
         try {
             retObjectTogglePlayPause = classType.Get("TogglePlayPause");
-            JCObject val = (JCObject)retObjectTogglePlayPause;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectTogglePlayPause);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTogglePlayPause != null ? retObjectTogglePlayPause.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTogglePlayPause != null ? retObjectTogglePlayPause.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

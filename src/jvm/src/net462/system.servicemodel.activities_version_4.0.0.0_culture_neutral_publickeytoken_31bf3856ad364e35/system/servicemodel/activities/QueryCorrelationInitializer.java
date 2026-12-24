@@ -189,10 +189,9 @@ public class QueryCorrelationInitializer extends system.servicemodel.activities.
         java.lang.Object retObjectMessageQuerySet = null;
         try {
             retObjectMessageQuerySet = classInstance.Get("MessageQuerySet");
-            JCObject val = (JCObject)retObjectMessageQuerySet;
-            return new MessageQuerySet(val);
+            return new MessageQuerySet(retObjectMessageQuerySet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessageQuerySet != null ? retObjectMessageQuerySet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessageQuerySet != null ? retObjectMessageQuerySet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

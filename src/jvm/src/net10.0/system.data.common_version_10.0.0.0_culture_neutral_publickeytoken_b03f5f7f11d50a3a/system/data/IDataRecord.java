@@ -37,7 +37,6 @@ import org.mases.jcobridge.*;
 import org.mases.jcobridge.netreflection.*;
 
 // Import section
-import system.Single;
 import system.data.IDataReader;
 import system.data.IDataReaderImplementation;
 import system.DateTime;
@@ -149,7 +148,7 @@ public interface IDataRecord extends IJCOBridgeReflected {
 
     public long GetInt64(int i) throws Throwable;
 
-    public Single GetFloat(int i) throws Throwable;
+    public float GetFloat(int i) throws Throwable;
 
     public IDataReader GetData(int i) throws Throwable;
 

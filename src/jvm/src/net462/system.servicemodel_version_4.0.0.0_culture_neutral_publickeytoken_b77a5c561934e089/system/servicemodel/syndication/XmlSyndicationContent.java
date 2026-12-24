@@ -307,10 +307,9 @@ public class XmlSyndicationContent extends system.servicemodel.syndication.Syndi
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new SyndicationContent(objClone);
+            return new SyndicationContent(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -340,10 +339,9 @@ public class XmlSyndicationContent extends system.servicemodel.syndication.Syndi
         java.lang.Object retObjectGetReaderAtContent = null;
         try {
             retObjectGetReaderAtContent = classInstance.Invoke("GetReaderAtContent");
-            JCObject objGetReaderAtContent = (JCObject)retObjectGetReaderAtContent;
-            return new XmlDictionaryReader(objGetReaderAtContent);
+            return new XmlDictionaryReader(retObjectGetReaderAtContent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetReaderAtContent != null ? retObjectGetReaderAtContent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetReaderAtContent != null ? retObjectGetReaderAtContent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -366,10 +364,9 @@ public class XmlSyndicationContent extends system.servicemodel.syndication.Syndi
         java.lang.Object retObjectExtension = null;
         try {
             retObjectExtension = classInstance.Get("Extension");
-            JCObject val = (JCObject)retObjectExtension;
-            return new SyndicationElementExtension(val);
+            return new SyndicationElementExtension(retObjectExtension);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtension != null ? retObjectExtension.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtension != null ? retObjectExtension.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

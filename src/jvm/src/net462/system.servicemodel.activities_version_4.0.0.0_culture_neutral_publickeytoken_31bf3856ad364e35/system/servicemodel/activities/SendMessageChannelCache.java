@@ -334,10 +334,9 @@ public class SendMessageChannelCache extends NetObject implements AutoCloseable 
         java.lang.Object retObjectChannelSettings = null;
         try {
             retObjectChannelSettings = classInstance.Get("ChannelSettings");
-            JCObject val = (JCObject)retObjectChannelSettings;
-            return new ChannelCacheSettings(val);
+            return new ChannelCacheSettings(retObjectChannelSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChannelSettings != null ? retObjectChannelSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChannelSettings != null ? retObjectChannelSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -383,10 +382,9 @@ public class SendMessageChannelCache extends NetObject implements AutoCloseable 
         java.lang.Object retObjectFactorySettings = null;
         try {
             retObjectFactorySettings = classInstance.Get("FactorySettings");
-            JCObject val = (JCObject)retObjectFactorySettings;
-            return new ChannelCacheSettings(val);
+            return new ChannelCacheSettings(retObjectFactorySettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFactorySettings != null ? retObjectFactorySettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFactorySettings != null ? retObjectFactorySettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -221,10 +221,9 @@ public class CodeLabeledStatement extends system.codedom.CodeStatement  {
         java.lang.Object retObjectStatement = null;
         try {
             retObjectStatement = classInstance.Get("Statement");
-            JCObject val = (JCObject)retObjectStatement;
-            return new CodeStatement(val);
+            return new CodeStatement(retObjectStatement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStatement != null ? retObjectStatement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStatement != null ? retObjectStatement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

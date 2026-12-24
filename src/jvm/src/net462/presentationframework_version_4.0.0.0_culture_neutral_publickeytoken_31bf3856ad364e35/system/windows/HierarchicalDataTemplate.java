@@ -342,10 +342,9 @@ public class HierarchicalDataTemplate extends system.windows.DataTemplate  {
         java.lang.Object retObjectItemTemplateSelector = null;
         try {
             retObjectItemTemplateSelector = classInstance.Get("ItemTemplateSelector");
-            JCObject val = (JCObject)retObjectItemTemplateSelector;
-            return new DataTemplateSelector(val);
+            return new DataTemplateSelector(retObjectItemTemplateSelector);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemTemplateSelector != null ? retObjectItemTemplateSelector.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemTemplateSelector != null ? retObjectItemTemplateSelector.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +388,9 @@ public class HierarchicalDataTemplate extends system.windows.DataTemplate  {
         java.lang.Object retObjectItemContainerStyleSelector = null;
         try {
             retObjectItemContainerStyleSelector = classInstance.Get("ItemContainerStyleSelector");
-            JCObject val = (JCObject)retObjectItemContainerStyleSelector;
-            return new StyleSelector(val);
+            return new StyleSelector(retObjectItemContainerStyleSelector);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemContainerStyleSelector != null ? retObjectItemContainerStyleSelector.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemContainerStyleSelector != null ? retObjectItemContainerStyleSelector.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -436,10 +434,9 @@ public class HierarchicalDataTemplate extends system.windows.DataTemplate  {
         java.lang.Object retObjectItemsSource = null;
         try {
             retObjectItemsSource = classInstance.Get("ItemsSource");
-            JCObject val = (JCObject)retObjectItemsSource;
-            return new BindingBase(val);
+            return new BindingBase(retObjectItemsSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemsSource != null ? retObjectItemsSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemsSource != null ? retObjectItemsSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -483,10 +480,9 @@ public class HierarchicalDataTemplate extends system.windows.DataTemplate  {
         java.lang.Object retObjectItemBindingGroup = null;
         try {
             retObjectItemBindingGroup = classInstance.Get("ItemBindingGroup");
-            JCObject val = (JCObject)retObjectItemBindingGroup;
-            return new BindingGroup(val);
+            return new BindingGroup(retObjectItemBindingGroup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemBindingGroup != null ? retObjectItemBindingGroup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemBindingGroup != null ? retObjectItemBindingGroup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -530,10 +526,9 @@ public class HierarchicalDataTemplate extends system.windows.DataTemplate  {
         java.lang.Object retObjectItemTemplate = null;
         try {
             retObjectItemTemplate = classInstance.Get("ItemTemplate");
-            JCObject val = (JCObject)retObjectItemTemplate;
-            return new DataTemplate(val);
+            return new DataTemplate(retObjectItemTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemTemplate != null ? retObjectItemTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemTemplate != null ? retObjectItemTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -577,10 +572,9 @@ public class HierarchicalDataTemplate extends system.windows.DataTemplate  {
         java.lang.Object retObjectItemContainerStyle = null;
         try {
             retObjectItemContainerStyle = classInstance.Get("ItemContainerStyle");
-            JCObject val = (JCObject)retObjectItemContainerStyle;
-            return new Style(val);
+            return new Style(retObjectItemContainerStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemContainerStyle != null ? retObjectItemContainerStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemContainerStyle != null ? retObjectItemContainerStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

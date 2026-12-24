@@ -197,10 +197,9 @@ public class JournalEntryUnifiedViewConverter extends NetObject  {
         java.lang.Object retObjectConvert = null;
         try {
             retObjectConvert = classInstance.Invoke("Convert", toObjectFromArray(values), targetType == null ? null : targetType.getJCOInstance(), parameter == null ? null : parameter.getJCOInstance(), culture == null ? null : culture.getJCOInstance());
-            JCObject objConvert = (JCObject)retObjectConvert;
-            return new NetObject(objConvert);
+            return new NetObject(retObjectConvert);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvert != null ? retObjectConvert.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvert != null ? retObjectConvert.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -260,10 +259,9 @@ public class JournalEntryUnifiedViewConverter extends NetObject  {
         java.lang.Object retObjectGetJournalEntryPosition = null;
         try {
             retObjectGetJournalEntryPosition = classType.Invoke("GetJournalEntryPosition", element == null ? null : element.getJCOInstance());
-            JCObject objGetJournalEntryPosition = (JCObject)retObjectGetJournalEntryPosition;
-            return new JournalEntryPosition(objGetJournalEntryPosition);
+            return new JournalEntryPosition(retObjectGetJournalEntryPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetJournalEntryPosition != null ? retObjectGetJournalEntryPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetJournalEntryPosition != null ? retObjectGetJournalEntryPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

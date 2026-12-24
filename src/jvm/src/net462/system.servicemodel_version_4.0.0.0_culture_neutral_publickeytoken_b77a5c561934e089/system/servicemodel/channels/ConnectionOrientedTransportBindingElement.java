@@ -649,10 +649,9 @@ public class ConnectionOrientedTransportBindingElement extends system.servicemod
         java.lang.Object retObjectHostNameComparisonMode = null;
         try {
             retObjectHostNameComparisonMode = classInstance.Get("HostNameComparisonMode");
-            JCObject val = (JCObject)retObjectHostNameComparisonMode;
-            return new HostNameComparisonMode(val);
+            return new HostNameComparisonMode(retObjectHostNameComparisonMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHostNameComparisonMode != null ? retObjectHostNameComparisonMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHostNameComparisonMode != null ? retObjectHostNameComparisonMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -705,10 +704,9 @@ public class ConnectionOrientedTransportBindingElement extends system.servicemod
         java.lang.Object retObjectTransferMode = null;
         try {
             retObjectTransferMode = classInstance.Get("TransferMode");
-            JCObject val = (JCObject)retObjectTransferMode;
-            return new TransferMode(val);
+            return new TransferMode(retObjectTransferMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransferMode != null ? retObjectTransferMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransferMode != null ? retObjectTransferMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -761,10 +759,9 @@ public class ConnectionOrientedTransportBindingElement extends system.servicemod
         java.lang.Object retObjectChannelInitializationTimeout = null;
         try {
             retObjectChannelInitializationTimeout = classInstance.Get("ChannelInitializationTimeout");
-            JCObject val = (JCObject)retObjectChannelInitializationTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectChannelInitializationTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChannelInitializationTimeout != null ? retObjectChannelInitializationTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChannelInitializationTimeout != null ? retObjectChannelInitializationTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -815,10 +812,9 @@ public class ConnectionOrientedTransportBindingElement extends system.servicemod
         java.lang.Object retObjectMaxOutputDelay = null;
         try {
             retObjectMaxOutputDelay = classInstance.Get("MaxOutputDelay");
-            JCObject val = (JCObject)retObjectMaxOutputDelay;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectMaxOutputDelay);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxOutputDelay != null ? retObjectMaxOutputDelay.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxOutputDelay != null ? retObjectMaxOutputDelay.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

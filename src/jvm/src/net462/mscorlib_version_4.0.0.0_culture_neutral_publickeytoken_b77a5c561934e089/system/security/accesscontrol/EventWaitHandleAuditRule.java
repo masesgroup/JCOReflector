@@ -200,10 +200,9 @@ public class EventWaitHandleAuditRule extends system.security.accesscontrol.Audi
         java.lang.Object retObjectEventWaitHandleRights = null;
         try {
             retObjectEventWaitHandleRights = classInstance.Get("EventWaitHandleRights");
-            JCObject val = (JCObject)retObjectEventWaitHandleRights;
-            return new EventWaitHandleRights(val);
+            return new EventWaitHandleRights(retObjectEventWaitHandleRights);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEventWaitHandleRights != null ? retObjectEventWaitHandleRights.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEventWaitHandleRights != null ? retObjectEventWaitHandleRights.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

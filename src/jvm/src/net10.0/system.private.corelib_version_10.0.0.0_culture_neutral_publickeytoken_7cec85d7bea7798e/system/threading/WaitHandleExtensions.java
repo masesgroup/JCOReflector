@@ -179,10 +179,9 @@ public class WaitHandleExtensions extends NetObject  {
         java.lang.Object retObjectGetSafeWaitHandle = null;
         try {
             retObjectGetSafeWaitHandle = classType.Invoke("GetSafeWaitHandle", waitHandle == null ? null : waitHandle.getJCOInstance());
-            JCObject objGetSafeWaitHandle = (JCObject)retObjectGetSafeWaitHandle;
-            return new SafeWaitHandle(objGetSafeWaitHandle);
+            return new SafeWaitHandle(retObjectGetSafeWaitHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSafeWaitHandle != null ? retObjectGetSafeWaitHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSafeWaitHandle != null ? retObjectGetSafeWaitHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -172,10 +172,9 @@ public class Menu extends system.componentmodel.Component  {
         java.lang.Object retObjectGetContextMenu = null;
         try {
             retObjectGetContextMenu = classInstance.Invoke("GetContextMenu");
-            JCObject objGetContextMenu = (JCObject)retObjectGetContextMenu;
-            return new ContextMenu(objGetContextMenu);
+            return new ContextMenu(retObjectGetContextMenu);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetContextMenu != null ? retObjectGetContextMenu.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetContextMenu != null ? retObjectGetContextMenu.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -194,10 +193,9 @@ public class Menu extends system.componentmodel.Component  {
         java.lang.Object retObjectGetMainMenu = null;
         try {
             retObjectGetMainMenu = classInstance.Invoke("GetMainMenu");
-            JCObject objGetMainMenu = (JCObject)retObjectGetMainMenu;
-            return new MainMenu(objGetMainMenu);
+            return new MainMenu(retObjectGetMainMenu);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMainMenu != null ? retObjectGetMainMenu.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMainMenu != null ? retObjectGetMainMenu.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +256,9 @@ public class Menu extends system.componentmodel.Component  {
         java.lang.Object retObjectTag = null;
         try {
             retObjectTag = classInstance.Get("Tag");
-            JCObject val = (JCObject)retObjectTag;
-            return new NetObject(val);
+            return new NetObject(retObjectTag);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -335,10 +332,9 @@ public class Menu extends system.componentmodel.Component  {
         java.lang.Object retObjectMdiListItem = null;
         try {
             retObjectMdiListItem = classInstance.Get("MdiListItem");
-            JCObject val = (JCObject)retObjectMdiListItem;
-            return new MenuItem(val);
+            return new MenuItem(retObjectMdiListItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMdiListItem != null ? retObjectMdiListItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMdiListItem != null ? retObjectMdiListItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

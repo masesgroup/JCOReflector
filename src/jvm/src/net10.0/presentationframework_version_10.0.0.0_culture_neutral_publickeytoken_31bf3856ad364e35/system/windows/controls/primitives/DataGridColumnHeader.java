@@ -339,10 +339,9 @@ public class DataGridColumnHeader extends system.windows.controls.primitives.But
         java.lang.Object retObjectSortDirection = null;
         try {
             retObjectSortDirection = classInstance.Get("SortDirection");
-            JCObject val = (JCObject)retObjectSortDirection;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectSortDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSortDirection != null ? retObjectSortDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSortDirection != null ? retObjectSortDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -364,10 +363,9 @@ public class DataGridColumnHeader extends system.windows.controls.primitives.But
         java.lang.Object retObjectColumnFloatingHeaderStyleKey = null;
         try {
             retObjectColumnFloatingHeaderStyleKey = classType.Get("ColumnFloatingHeaderStyleKey");
-            JCObject val = (JCObject)retObjectColumnFloatingHeaderStyleKey;
-            return new ComponentResourceKey(val);
+            return new ComponentResourceKey(retObjectColumnFloatingHeaderStyleKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumnFloatingHeaderStyleKey != null ? retObjectColumnFloatingHeaderStyleKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumnFloatingHeaderStyleKey != null ? retObjectColumnFloatingHeaderStyleKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +387,9 @@ public class DataGridColumnHeader extends system.windows.controls.primitives.But
         java.lang.Object retObjectColumnHeaderDropSeparatorStyleKey = null;
         try {
             retObjectColumnHeaderDropSeparatorStyleKey = classType.Get("ColumnHeaderDropSeparatorStyleKey");
-            JCObject val = (JCObject)retObjectColumnHeaderDropSeparatorStyleKey;
-            return new ComponentResourceKey(val);
+            return new ComponentResourceKey(retObjectColumnHeaderDropSeparatorStyleKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumnHeaderDropSeparatorStyleKey != null ? retObjectColumnHeaderDropSeparatorStyleKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumnHeaderDropSeparatorStyleKey != null ? retObjectColumnHeaderDropSeparatorStyleKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -411,10 +408,9 @@ public class DataGridColumnHeader extends system.windows.controls.primitives.But
         java.lang.Object retObjectColumn = null;
         try {
             retObjectColumn = classInstance.Get("Column");
-            JCObject val = (JCObject)retObjectColumn;
-            return new DataGridColumn(val);
+            return new DataGridColumn(retObjectColumn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumn != null ? retObjectColumn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumn != null ? retObjectColumn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -441,10 +437,9 @@ public class DataGridColumnHeader extends system.windows.controls.primitives.But
         java.lang.Object retObjectSeparatorBrush = null;
         try {
             retObjectSeparatorBrush = classInstance.Get("SeparatorBrush");
-            JCObject val = (JCObject)retObjectSeparatorBrush;
-            return new Brush(val);
+            return new Brush(retObjectSeparatorBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSeparatorBrush != null ? retObjectSeparatorBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSeparatorBrush != null ? retObjectSeparatorBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -497,10 +492,9 @@ public class DataGridColumnHeader extends system.windows.controls.primitives.But
         java.lang.Object retObjectSeparatorVisibility = null;
         try {
             retObjectSeparatorVisibility = classInstance.Get("SeparatorVisibility");
-            JCObject val = (JCObject)retObjectSeparatorVisibility;
-            return new Visibility(val);
+            return new Visibility(retObjectSeparatorVisibility);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSeparatorVisibility != null ? retObjectSeparatorVisibility.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSeparatorVisibility != null ? retObjectSeparatorVisibility.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

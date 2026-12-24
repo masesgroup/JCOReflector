@@ -337,10 +337,9 @@ public class Connector extends NetObject implements AutoCloseable {
         java.lang.Object retObjectConnectorSegments = null;
         try {
             retObjectConnectorSegments = classInstance.Get("ConnectorSegments");
-            JCObject val = (JCObject)retObjectConnectorSegments;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectConnectorSegments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectorSegments != null ? retObjectConnectorSegments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectorSegments != null ? retObjectConnectorSegments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -362,10 +361,9 @@ public class Connector extends NetObject implements AutoCloseable {
         java.lang.Object retObjectBounds = null;
         try {
             retObjectBounds = classInstance.Get("Bounds");
-            JCObject val = (JCObject)retObjectBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -385,10 +383,9 @@ public class Connector extends NetObject implements AutoCloseable {
         java.lang.Object retObjectAccessibilityObject = null;
         try {
             retObjectAccessibilityObject = classInstance.Get("AccessibilityObject");
-            JCObject val = (JCObject)retObjectAccessibilityObject;
-            return new AccessibleObject(val);
+            return new AccessibleObject(retObjectAccessibilityObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccessibilityObject != null ? retObjectAccessibilityObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccessibilityObject != null ? retObjectAccessibilityObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -407,10 +404,9 @@ public class Connector extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSource = null;
         try {
             retObjectSource = classInstance.Get("Source");
-            JCObject val = (JCObject)retObjectSource;
-            return new ConnectionPoint(val);
+            return new ConnectionPoint(retObjectSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSource != null ? retObjectSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSource != null ? retObjectSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -456,10 +452,9 @@ public class Connector extends NetObject implements AutoCloseable {
         java.lang.Object retObjectTarget = null;
         try {
             retObjectTarget = classInstance.Get("Target");
-            JCObject val = (JCObject)retObjectTarget;
-            return new ConnectionPoint(val);
+            return new ConnectionPoint(retObjectTarget);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTarget != null ? retObjectTarget.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTarget != null ? retObjectTarget.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -505,10 +500,9 @@ public class Connector extends NetObject implements AutoCloseable {
         java.lang.Object retObjectParentDesigner = null;
         try {
             retObjectParentDesigner = classInstance.Get("ParentDesigner");
-            JCObject val = (JCObject)retObjectParentDesigner;
-            return new FreeformActivityDesigner(val);
+            return new FreeformActivityDesigner(retObjectParentDesigner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParentDesigner != null ? retObjectParentDesigner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParentDesigner != null ? retObjectParentDesigner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

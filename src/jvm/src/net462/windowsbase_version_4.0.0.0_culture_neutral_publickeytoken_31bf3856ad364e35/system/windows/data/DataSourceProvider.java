@@ -170,10 +170,9 @@ public class DataSourceProvider extends NetObject  {
         java.lang.Object retObjectDeferRefresh = null;
         try {
             retObjectDeferRefresh = classInstance.Invoke("DeferRefresh");
-            JCObject objDeferRefresh = (JCObject)retObjectDeferRefresh;
-            return new IDisposableImplementation(objDeferRefresh);
+            return new IDisposableImplementation(retObjectDeferRefresh);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeferRefresh != null ? retObjectDeferRefresh.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeferRefresh != null ? retObjectDeferRefresh.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -290,10 +289,9 @@ public class DataSourceProvider extends NetObject  {
         java.lang.Object retObjectError = null;
         try {
             retObjectError = classInstance.Get("Error");
-            JCObject val = (JCObject)retObjectError;
-            return new NetException(val);
+            return new NetException(retObjectError);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectError != null ? retObjectError.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectError != null ? retObjectError.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -312,10 +310,9 @@ public class DataSourceProvider extends NetObject  {
         java.lang.Object retObjectData = null;
         try {
             retObjectData = classInstance.Get("Data");
-            JCObject val = (JCObject)retObjectData;
-            return new NetObject(val);
+            return new NetObject(retObjectData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectData != null ? retObjectData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectData != null ? retObjectData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -264,10 +264,9 @@ public class RuleEvaluationIncompatibleTypesException extends system.workflow.ac
         java.lang.Object retObjectOperator = null;
         try {
             retObjectOperator = classInstance.Get("Operator");
-            JCObject val = (JCObject)retObjectOperator;
-            return new CodeBinaryOperatorType(val);
+            return new CodeBinaryOperatorType(retObjectOperator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOperator != null ? retObjectOperator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOperator != null ? retObjectOperator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -303,10 +302,9 @@ public class RuleEvaluationIncompatibleTypesException extends system.workflow.ac
         java.lang.Object retObjectLeft = null;
         try {
             retObjectLeft = classInstance.Get("Left");
-            JCObject val = (JCObject)retObjectLeft;
-            return new NetType(val);
+            return new NetType(retObjectLeft);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLeft != null ? retObjectLeft.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLeft != null ? retObjectLeft.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -342,10 +340,9 @@ public class RuleEvaluationIncompatibleTypesException extends system.workflow.ac
         java.lang.Object retObjectRight = null;
         try {
             retObjectRight = classInstance.Get("Right");
-            JCObject val = (JCObject)retObjectRight;
-            return new NetType(val);
+            return new NetType(retObjectRight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRight != null ? retObjectRight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRight != null ? retObjectRight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

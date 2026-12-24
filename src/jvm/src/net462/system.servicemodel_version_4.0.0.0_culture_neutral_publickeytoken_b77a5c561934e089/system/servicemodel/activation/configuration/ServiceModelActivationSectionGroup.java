@@ -202,10 +202,9 @@ public class ServiceModelActivationSectionGroup extends system.configuration.Con
         java.lang.Object retObjectGetSectionGroup = null;
         try {
             retObjectGetSectionGroup = classType.Invoke("GetSectionGroup", config == null ? null : config.getJCOInstance());
-            JCObject objGetSectionGroup = (JCObject)retObjectGetSectionGroup;
-            return new ServiceModelActivationSectionGroup(objGetSectionGroup);
+            return new ServiceModelActivationSectionGroup(retObjectGetSectionGroup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSectionGroup != null ? retObjectGetSectionGroup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSectionGroup != null ? retObjectGetSectionGroup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -241,10 +240,9 @@ public class ServiceModelActivationSectionGroup extends system.configuration.Con
         java.lang.Object retObjectDiagnostics = null;
         try {
             retObjectDiagnostics = classInstance.Get("Diagnostics");
-            JCObject val = (JCObject)retObjectDiagnostics;
-            return new DiagnosticSection(val);
+            return new DiagnosticSection(retObjectDiagnostics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDiagnostics != null ? retObjectDiagnostics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDiagnostics != null ? retObjectDiagnostics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -276,10 +274,9 @@ public class ServiceModelActivationSectionGroup extends system.configuration.Con
         java.lang.Object retObjectNetPipe = null;
         try {
             retObjectNetPipe = classInstance.Get("NetPipe");
-            JCObject val = (JCObject)retObjectNetPipe;
-            return new NetPipeSection(val);
+            return new NetPipeSection(retObjectNetPipe);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNetPipe != null ? retObjectNetPipe.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNetPipe != null ? retObjectNetPipe.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -311,10 +308,9 @@ public class ServiceModelActivationSectionGroup extends system.configuration.Con
         java.lang.Object retObjectNetTcp = null;
         try {
             retObjectNetTcp = classInstance.Get("NetTcp");
-            JCObject val = (JCObject)retObjectNetTcp;
-            return new NetTcpSection(val);
+            return new NetTcpSection(retObjectNetTcp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNetTcp != null ? retObjectNetTcp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNetTcp != null ? retObjectNetTcp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

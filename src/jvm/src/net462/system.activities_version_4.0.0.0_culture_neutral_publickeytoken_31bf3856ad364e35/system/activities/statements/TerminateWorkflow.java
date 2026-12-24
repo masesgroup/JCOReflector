@@ -187,10 +187,9 @@ public class TerminateWorkflow extends system.activities.NativeActivity  {
         java.lang.Object retObjectException = null;
         try {
             retObjectException = classInstance.Get("Exception");
-            JCObject val = (JCObject)retObjectException;
-            return new InArgument_1(val);
+            return new InArgument_1(retObjectException);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectException != null ? retObjectException.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectException != null ? retObjectException.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -226,10 +225,9 @@ public class TerminateWorkflow extends system.activities.NativeActivity  {
         java.lang.Object retObjectReason = null;
         try {
             retObjectReason = classInstance.Get("Reason");
-            JCObject val = (JCObject)retObjectReason;
-            return new InArgument_1(val);
+            return new InArgument_1(retObjectReason);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReason != null ? retObjectReason.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReason != null ? retObjectReason.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

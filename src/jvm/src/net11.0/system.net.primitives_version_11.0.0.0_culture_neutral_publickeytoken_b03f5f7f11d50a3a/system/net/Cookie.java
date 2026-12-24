@@ -522,10 +522,9 @@ public class Cookie extends NetObject  {
         java.lang.Object retObjectExpires = null;
         try {
             retObjectExpires = classInstance.Get("Expires");
-            JCObject val = (JCObject)retObjectExpires;
-            return new DateTime(val);
+            return new DateTime(retObjectExpires);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpires != null ? retObjectExpires.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpires != null ? retObjectExpires.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -561,10 +560,9 @@ public class Cookie extends NetObject  {
         java.lang.Object retObjectTimeStamp = null;
         try {
             retObjectTimeStamp = classInstance.Get("TimeStamp");
-            JCObject val = (JCObject)retObjectTimeStamp;
-            return new DateTime(val);
+            return new DateTime(retObjectTimeStamp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimeStamp != null ? retObjectTimeStamp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimeStamp != null ? retObjectTimeStamp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -838,10 +836,9 @@ public class Cookie extends NetObject  {
         java.lang.Object retObjectCommentUri = null;
         try {
             retObjectCommentUri = classInstance.Get("CommentUri");
-            JCObject val = (JCObject)retObjectCommentUri;
-            return new Uri(val);
+            return new Uri(retObjectCommentUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommentUri != null ? retObjectCommentUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommentUri != null ? retObjectCommentUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

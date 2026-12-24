@@ -186,10 +186,9 @@ public class StatementContext extends NetObject  {
         java.lang.Object retObjectStatementCollection = null;
         try {
             retObjectStatementCollection = classInstance.Get("StatementCollection");
-            JCObject val = (JCObject)retObjectStatementCollection;
-            return new ObjectStatementCollection(val);
+            return new ObjectStatementCollection(retObjectStatementCollection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStatementCollection != null ? retObjectStatementCollection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStatementCollection != null ? retObjectStatementCollection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

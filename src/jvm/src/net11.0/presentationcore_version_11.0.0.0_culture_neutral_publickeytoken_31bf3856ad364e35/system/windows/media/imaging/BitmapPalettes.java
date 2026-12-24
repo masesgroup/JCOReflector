@@ -183,10 +183,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectBlackAndWhite = null;
         try {
             retObjectBlackAndWhite = classType.Get("BlackAndWhite");
-            JCObject val = (JCObject)retObjectBlackAndWhite;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectBlackAndWhite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBlackAndWhite != null ? retObjectBlackAndWhite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBlackAndWhite != null ? retObjectBlackAndWhite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectBlackAndWhiteTransparent = null;
         try {
             retObjectBlackAndWhiteTransparent = classType.Get("BlackAndWhiteTransparent");
-            JCObject val = (JCObject)retObjectBlackAndWhiteTransparent;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectBlackAndWhiteTransparent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBlackAndWhiteTransparent != null ? retObjectBlackAndWhiteTransparent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBlackAndWhiteTransparent != null ? retObjectBlackAndWhiteTransparent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -249,10 +247,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectGray16 = null;
         try {
             retObjectGray16 = classType.Get("Gray16");
-            JCObject val = (JCObject)retObjectGray16;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectGray16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGray16 != null ? retObjectGray16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGray16 != null ? retObjectGray16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -282,10 +279,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectGray16Transparent = null;
         try {
             retObjectGray16Transparent = classType.Get("Gray16Transparent");
-            JCObject val = (JCObject)retObjectGray16Transparent;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectGray16Transparent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGray16Transparent != null ? retObjectGray16Transparent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGray16Transparent != null ? retObjectGray16Transparent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -315,10 +311,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectGray256 = null;
         try {
             retObjectGray256 = classType.Get("Gray256");
-            JCObject val = (JCObject)retObjectGray256;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectGray256);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGray256 != null ? retObjectGray256.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGray256 != null ? retObjectGray256.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -348,10 +343,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectGray256Transparent = null;
         try {
             retObjectGray256Transparent = classType.Get("Gray256Transparent");
-            JCObject val = (JCObject)retObjectGray256Transparent;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectGray256Transparent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGray256Transparent != null ? retObjectGray256Transparent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGray256Transparent != null ? retObjectGray256Transparent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -381,10 +375,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectGray4 = null;
         try {
             retObjectGray4 = classType.Get("Gray4");
-            JCObject val = (JCObject)retObjectGray4;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectGray4);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGray4 != null ? retObjectGray4.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGray4 != null ? retObjectGray4.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -414,10 +407,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectGray4Transparent = null;
         try {
             retObjectGray4Transparent = classType.Get("Gray4Transparent");
-            JCObject val = (JCObject)retObjectGray4Transparent;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectGray4Transparent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGray4Transparent != null ? retObjectGray4Transparent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGray4Transparent != null ? retObjectGray4Transparent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -447,10 +439,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectHalftone125 = null;
         try {
             retObjectHalftone125 = classType.Get("Halftone125");
-            JCObject val = (JCObject)retObjectHalftone125;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectHalftone125);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHalftone125 != null ? retObjectHalftone125.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHalftone125 != null ? retObjectHalftone125.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -480,10 +471,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectHalftone125Transparent = null;
         try {
             retObjectHalftone125Transparent = classType.Get("Halftone125Transparent");
-            JCObject val = (JCObject)retObjectHalftone125Transparent;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectHalftone125Transparent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHalftone125Transparent != null ? retObjectHalftone125Transparent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHalftone125Transparent != null ? retObjectHalftone125Transparent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -513,10 +503,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectHalftone216 = null;
         try {
             retObjectHalftone216 = classType.Get("Halftone216");
-            JCObject val = (JCObject)retObjectHalftone216;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectHalftone216);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHalftone216 != null ? retObjectHalftone216.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHalftone216 != null ? retObjectHalftone216.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -546,10 +535,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectHalftone216Transparent = null;
         try {
             retObjectHalftone216Transparent = classType.Get("Halftone216Transparent");
-            JCObject val = (JCObject)retObjectHalftone216Transparent;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectHalftone216Transparent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHalftone216Transparent != null ? retObjectHalftone216Transparent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHalftone216Transparent != null ? retObjectHalftone216Transparent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -579,10 +567,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectHalftone252 = null;
         try {
             retObjectHalftone252 = classType.Get("Halftone252");
-            JCObject val = (JCObject)retObjectHalftone252;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectHalftone252);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHalftone252 != null ? retObjectHalftone252.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHalftone252 != null ? retObjectHalftone252.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -612,10 +599,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectHalftone252Transparent = null;
         try {
             retObjectHalftone252Transparent = classType.Get("Halftone252Transparent");
-            JCObject val = (JCObject)retObjectHalftone252Transparent;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectHalftone252Transparent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHalftone252Transparent != null ? retObjectHalftone252Transparent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHalftone252Transparent != null ? retObjectHalftone252Transparent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -645,10 +631,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectHalftone256 = null;
         try {
             retObjectHalftone256 = classType.Get("Halftone256");
-            JCObject val = (JCObject)retObjectHalftone256;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectHalftone256);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHalftone256 != null ? retObjectHalftone256.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHalftone256 != null ? retObjectHalftone256.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -678,10 +663,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectHalftone256Transparent = null;
         try {
             retObjectHalftone256Transparent = classType.Get("Halftone256Transparent");
-            JCObject val = (JCObject)retObjectHalftone256Transparent;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectHalftone256Transparent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHalftone256Transparent != null ? retObjectHalftone256Transparent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHalftone256Transparent != null ? retObjectHalftone256Transparent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -711,10 +695,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectHalftone27 = null;
         try {
             retObjectHalftone27 = classType.Get("Halftone27");
-            JCObject val = (JCObject)retObjectHalftone27;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectHalftone27);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHalftone27 != null ? retObjectHalftone27.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHalftone27 != null ? retObjectHalftone27.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -744,10 +727,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectHalftone27Transparent = null;
         try {
             retObjectHalftone27Transparent = classType.Get("Halftone27Transparent");
-            JCObject val = (JCObject)retObjectHalftone27Transparent;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectHalftone27Transparent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHalftone27Transparent != null ? retObjectHalftone27Transparent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHalftone27Transparent != null ? retObjectHalftone27Transparent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -777,10 +759,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectHalftone64 = null;
         try {
             retObjectHalftone64 = classType.Get("Halftone64");
-            JCObject val = (JCObject)retObjectHalftone64;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectHalftone64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHalftone64 != null ? retObjectHalftone64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHalftone64 != null ? retObjectHalftone64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -810,10 +791,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectHalftone64Transparent = null;
         try {
             retObjectHalftone64Transparent = classType.Get("Halftone64Transparent");
-            JCObject val = (JCObject)retObjectHalftone64Transparent;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectHalftone64Transparent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHalftone64Transparent != null ? retObjectHalftone64Transparent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHalftone64Transparent != null ? retObjectHalftone64Transparent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -843,10 +823,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectHalftone8 = null;
         try {
             retObjectHalftone8 = classType.Get("Halftone8");
-            JCObject val = (JCObject)retObjectHalftone8;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectHalftone8);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHalftone8 != null ? retObjectHalftone8.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHalftone8 != null ? retObjectHalftone8.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -876,10 +855,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectHalftone8Transparent = null;
         try {
             retObjectHalftone8Transparent = classType.Get("Halftone8Transparent");
-            JCObject val = (JCObject)retObjectHalftone8Transparent;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectHalftone8Transparent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHalftone8Transparent != null ? retObjectHalftone8Transparent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHalftone8Transparent != null ? retObjectHalftone8Transparent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -909,10 +887,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectWebPalette = null;
         try {
             retObjectWebPalette = classType.Get("WebPalette");
-            JCObject val = (JCObject)retObjectWebPalette;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectWebPalette);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWebPalette != null ? retObjectWebPalette.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWebPalette != null ? retObjectWebPalette.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -942,10 +919,9 @@ public class BitmapPalettes extends NetObject  {
         java.lang.Object retObjectWebPaletteTransparent = null;
         try {
             retObjectWebPaletteTransparent = classType.Get("WebPaletteTransparent");
-            JCObject val = (JCObject)retObjectWebPaletteTransparent;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectWebPaletteTransparent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWebPaletteTransparent != null ? retObjectWebPaletteTransparent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWebPaletteTransparent != null ? retObjectWebPaletteTransparent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

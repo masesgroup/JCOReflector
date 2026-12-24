@@ -236,10 +236,9 @@ public class HttpListener extends NetObject implements AutoCloseable {
         java.lang.Object retObjectBeginGetContext = null;
         try {
             retObjectBeginGetContext = classInstance.Invoke("BeginGetContext", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginGetContext = (JCObject)retObjectBeginGetContext;
-            return new IAsyncResultImplementation(objBeginGetContext);
+            return new IAsyncResultImplementation(retObjectBeginGetContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginGetContext != null ? retObjectBeginGetContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginGetContext != null ? retObjectBeginGetContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -279,10 +278,9 @@ public class HttpListener extends NetObject implements AutoCloseable {
         java.lang.Object retObjectEndGetContext = null;
         try {
             retObjectEndGetContext = classInstance.Invoke("EndGetContext", asyncResult == null ? null : asyncResult.getJCOInstance());
-            JCObject objEndGetContext = (JCObject)retObjectEndGetContext;
-            return new HttpListenerContext(objEndGetContext);
+            return new HttpListenerContext(retObjectEndGetContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndGetContext != null ? retObjectEndGetContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndGetContext != null ? retObjectEndGetContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -326,10 +324,9 @@ public class HttpListener extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetContext = null;
         try {
             retObjectGetContext = classInstance.Invoke("GetContext");
-            JCObject objGetContext = (JCObject)retObjectGetContext;
-            return new HttpListenerContext(objGetContext);
+            return new HttpListenerContext(retObjectGetContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetContext != null ? retObjectGetContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetContext != null ? retObjectGetContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -377,10 +374,9 @@ public class HttpListener extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetContextAsync = null;
         try {
             retObjectGetContextAsync = classInstance.Invoke("GetContextAsync");
-            JCObject objGetContextAsync = (JCObject)retObjectGetContextAsync;
-            return new Task_1(objGetContextAsync);
+            return new Task_1(retObjectGetContextAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetContextAsync != null ? retObjectGetContextAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetContextAsync != null ? retObjectGetContextAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -660,10 +656,9 @@ public class HttpListener extends NetObject implements AutoCloseable {
         java.lang.Object retObjectAuthenticationSchemes = null;
         try {
             retObjectAuthenticationSchemes = classInstance.Get("AuthenticationSchemes");
-            JCObject val = (JCObject)retObjectAuthenticationSchemes;
-            return new AuthenticationSchemes(val);
+            return new AuthenticationSchemes(retObjectAuthenticationSchemes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticationSchemes != null ? retObjectAuthenticationSchemes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticationSchemes != null ? retObjectAuthenticationSchemes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -764,10 +759,9 @@ public class HttpListener extends NetObject implements AutoCloseable {
         java.lang.Object retObjectPrefixes = null;
         try {
             retObjectPrefixes = classInstance.Get("Prefixes");
-            JCObject val = (JCObject)retObjectPrefixes;
-            return new HttpListenerPrefixCollection(val);
+            return new HttpListenerPrefixCollection(retObjectPrefixes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrefixes != null ? retObjectPrefixes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrefixes != null ? retObjectPrefixes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -795,10 +789,9 @@ public class HttpListener extends NetObject implements AutoCloseable {
         java.lang.Object retObjectTimeoutManager = null;
         try {
             retObjectTimeoutManager = classInstance.Get("TimeoutManager");
-            JCObject val = (JCObject)retObjectTimeoutManager;
-            return new HttpListenerTimeoutManager(val);
+            return new HttpListenerTimeoutManager(retObjectTimeoutManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimeoutManager != null ? retObjectTimeoutManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimeoutManager != null ? retObjectTimeoutManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -817,10 +810,9 @@ public class HttpListener extends NetObject implements AutoCloseable {
         java.lang.Object retObjectExtendedProtectionPolicy = null;
         try {
             retObjectExtendedProtectionPolicy = classInstance.Get("ExtendedProtectionPolicy");
-            JCObject val = (JCObject)retObjectExtendedProtectionPolicy;
-            return new ExtendedProtectionPolicy(val);
+            return new ExtendedProtectionPolicy(retObjectExtendedProtectionPolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtendedProtectionPolicy != null ? retObjectExtendedProtectionPolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtendedProtectionPolicy != null ? retObjectExtendedProtectionPolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -882,10 +874,9 @@ public class HttpListener extends NetObject implements AutoCloseable {
         java.lang.Object retObjectDefaultServiceNames = null;
         try {
             retObjectDefaultServiceNames = classInstance.Get("DefaultServiceNames");
-            JCObject val = (JCObject)retObjectDefaultServiceNames;
-            return new ServiceNameCollection(val);
+            return new ServiceNameCollection(retObjectDefaultServiceNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultServiceNames != null ? retObjectDefaultServiceNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultServiceNames != null ? retObjectDefaultServiceNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

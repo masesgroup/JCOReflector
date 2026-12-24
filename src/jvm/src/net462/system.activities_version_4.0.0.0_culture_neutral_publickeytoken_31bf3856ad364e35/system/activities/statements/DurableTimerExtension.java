@@ -196,10 +196,9 @@ public class DurableTimerExtension extends system.activities.statements.TimerExt
         java.lang.Object retObjectGetAdditionalExtensions = null;
         try {
             retObjectGetAdditionalExtensions = classInstance.Invoke("GetAdditionalExtensions");
-            JCObject objGetAdditionalExtensions = (JCObject)retObjectGetAdditionalExtensions;
-            return new IEnumerable_1Implementation(objGetAdditionalExtensions);
+            return new IEnumerable_1Implementation(retObjectGetAdditionalExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAdditionalExtensions != null ? retObjectGetAdditionalExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAdditionalExtensions != null ? retObjectGetAdditionalExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

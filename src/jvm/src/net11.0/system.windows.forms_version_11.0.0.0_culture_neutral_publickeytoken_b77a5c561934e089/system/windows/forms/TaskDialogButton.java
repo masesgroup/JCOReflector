@@ -454,10 +454,9 @@ public class TaskDialogButton extends system.windows.forms.TaskDialogControl  {
         java.lang.Object retObjectAbort = null;
         try {
             retObjectAbort = classType.Get("Abort");
-            JCObject val = (JCObject)retObjectAbort;
-            return new TaskDialogButton(val);
+            return new TaskDialogButton(retObjectAbort);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAbort != null ? retObjectAbort.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAbort != null ? retObjectAbort.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -477,10 +476,9 @@ public class TaskDialogButton extends system.windows.forms.TaskDialogControl  {
         java.lang.Object retObjectCancel = null;
         try {
             retObjectCancel = classType.Get("Cancel");
-            JCObject val = (JCObject)retObjectCancel;
-            return new TaskDialogButton(val);
+            return new TaskDialogButton(retObjectCancel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCancel != null ? retObjectCancel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCancel != null ? retObjectCancel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -500,10 +498,9 @@ public class TaskDialogButton extends system.windows.forms.TaskDialogControl  {
         java.lang.Object retObjectClose = null;
         try {
             retObjectClose = classType.Get("Close");
-            JCObject val = (JCObject)retObjectClose;
-            return new TaskDialogButton(val);
+            return new TaskDialogButton(retObjectClose);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClose != null ? retObjectClose.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClose != null ? retObjectClose.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -523,10 +520,9 @@ public class TaskDialogButton extends system.windows.forms.TaskDialogControl  {
         java.lang.Object retObjectContinue = null;
         try {
             retObjectContinue = classType.Get("Continue");
-            JCObject val = (JCObject)retObjectContinue;
-            return new TaskDialogButton(val);
+            return new TaskDialogButton(retObjectContinue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinue != null ? retObjectContinue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinue != null ? retObjectContinue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -546,10 +542,9 @@ public class TaskDialogButton extends system.windows.forms.TaskDialogControl  {
         java.lang.Object retObjectHelp = null;
         try {
             retObjectHelp = classType.Get("Help");
-            JCObject val = (JCObject)retObjectHelp;
-            return new TaskDialogButton(val);
+            return new TaskDialogButton(retObjectHelp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHelp != null ? retObjectHelp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHelp != null ? retObjectHelp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -569,10 +564,9 @@ public class TaskDialogButton extends system.windows.forms.TaskDialogControl  {
         java.lang.Object retObjectIgnore = null;
         try {
             retObjectIgnore = classType.Get("Ignore");
-            JCObject val = (JCObject)retObjectIgnore;
-            return new TaskDialogButton(val);
+            return new TaskDialogButton(retObjectIgnore);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIgnore != null ? retObjectIgnore.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIgnore != null ? retObjectIgnore.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -592,10 +586,9 @@ public class TaskDialogButton extends system.windows.forms.TaskDialogControl  {
         java.lang.Object retObjectNo = null;
         try {
             retObjectNo = classType.Get("No");
-            JCObject val = (JCObject)retObjectNo;
-            return new TaskDialogButton(val);
+            return new TaskDialogButton(retObjectNo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNo != null ? retObjectNo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNo != null ? retObjectNo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -615,10 +608,9 @@ public class TaskDialogButton extends system.windows.forms.TaskDialogControl  {
         java.lang.Object retObjectOK = null;
         try {
             retObjectOK = classType.Get("OK");
-            JCObject val = (JCObject)retObjectOK;
-            return new TaskDialogButton(val);
+            return new TaskDialogButton(retObjectOK);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOK != null ? retObjectOK.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOK != null ? retObjectOK.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -638,10 +630,9 @@ public class TaskDialogButton extends system.windows.forms.TaskDialogControl  {
         java.lang.Object retObjectRetry = null;
         try {
             retObjectRetry = classType.Get("Retry");
-            JCObject val = (JCObject)retObjectRetry;
-            return new TaskDialogButton(val);
+            return new TaskDialogButton(retObjectRetry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRetry != null ? retObjectRetry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRetry != null ? retObjectRetry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -661,10 +652,9 @@ public class TaskDialogButton extends system.windows.forms.TaskDialogControl  {
         java.lang.Object retObjectTryAgain = null;
         try {
             retObjectTryAgain = classType.Get("TryAgain");
-            JCObject val = (JCObject)retObjectTryAgain;
-            return new TaskDialogButton(val);
+            return new TaskDialogButton(retObjectTryAgain);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTryAgain != null ? retObjectTryAgain.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTryAgain != null ? retObjectTryAgain.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -684,10 +674,9 @@ public class TaskDialogButton extends system.windows.forms.TaskDialogControl  {
         java.lang.Object retObjectYes = null;
         try {
             retObjectYes = classType.Get("Yes");
-            JCObject val = (JCObject)retObjectYes;
-            return new TaskDialogButton(val);
+            return new TaskDialogButton(retObjectYes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectYes != null ? retObjectYes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectYes != null ? retObjectYes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

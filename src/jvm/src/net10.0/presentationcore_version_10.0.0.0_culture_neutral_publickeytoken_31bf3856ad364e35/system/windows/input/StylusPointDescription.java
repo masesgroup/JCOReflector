@@ -316,10 +316,9 @@ public class StylusPointDescription extends NetObject  {
         java.lang.Object retObjectGetStylusPointProperties = null;
         try {
             retObjectGetStylusPointProperties = classInstance.Invoke("GetStylusPointProperties");
-            JCObject objGetStylusPointProperties = (JCObject)retObjectGetStylusPointProperties;
-            return new ReadOnlyCollection_1(objGetStylusPointProperties);
+            return new ReadOnlyCollection_1(retObjectGetStylusPointProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStylusPointProperties != null ? retObjectGetStylusPointProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStylusPointProperties != null ? retObjectGetStylusPointProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -349,10 +348,9 @@ public class StylusPointDescription extends NetObject  {
         java.lang.Object retObjectGetCommonDescription = null;
         try {
             retObjectGetCommonDescription = classType.Invoke("GetCommonDescription", stylusPointDescription == null ? null : stylusPointDescription.getJCOInstance(), stylusPointDescriptionPreserveInfo == null ? null : stylusPointDescriptionPreserveInfo.getJCOInstance());
-            JCObject objGetCommonDescription = (JCObject)retObjectGetCommonDescription;
-            return new StylusPointDescription(objGetCommonDescription);
+            return new StylusPointDescription(retObjectGetCommonDescription);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCommonDescription != null ? retObjectGetCommonDescription.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCommonDescription != null ? retObjectGetCommonDescription.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -381,10 +379,9 @@ public class StylusPointDescription extends NetObject  {
         java.lang.Object retObjectGetPropertyInfo = null;
         try {
             retObjectGetPropertyInfo = classInstance.Invoke("GetPropertyInfo", stylusPointProperty == null ? null : stylusPointProperty.getJCOInstance());
-            JCObject objGetPropertyInfo = (JCObject)retObjectGetPropertyInfo;
-            return new StylusPointPropertyInfo(objGetPropertyInfo);
+            return new StylusPointPropertyInfo(retObjectGetPropertyInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPropertyInfo != null ? retObjectGetPropertyInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPropertyInfo != null ? retObjectGetPropertyInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

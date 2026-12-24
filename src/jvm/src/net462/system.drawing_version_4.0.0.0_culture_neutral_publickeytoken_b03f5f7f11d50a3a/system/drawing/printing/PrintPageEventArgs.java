@@ -273,10 +273,9 @@ public class PrintPageEventArgs extends system.EventArgs  {
         java.lang.Object retObjectGraphics = null;
         try {
             retObjectGraphics = classInstance.Get("Graphics");
-            JCObject val = (JCObject)retObjectGraphics;
-            return new Graphics(val);
+            return new Graphics(retObjectGraphics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGraphics != null ? retObjectGraphics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGraphics != null ? retObjectGraphics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -295,10 +294,9 @@ public class PrintPageEventArgs extends system.EventArgs  {
         java.lang.Object retObjectPageSettings = null;
         try {
             retObjectPageSettings = classInstance.Get("PageSettings");
-            JCObject val = (JCObject)retObjectPageSettings;
-            return new PageSettings(val);
+            return new PageSettings(retObjectPageSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPageSettings != null ? retObjectPageSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPageSettings != null ? retObjectPageSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -317,10 +315,9 @@ public class PrintPageEventArgs extends system.EventArgs  {
         java.lang.Object retObjectMarginBounds = null;
         try {
             retObjectMarginBounds = classInstance.Get("MarginBounds");
-            JCObject val = (JCObject)retObjectMarginBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectMarginBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMarginBounds != null ? retObjectMarginBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMarginBounds != null ? retObjectMarginBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -339,10 +336,9 @@ public class PrintPageEventArgs extends system.EventArgs  {
         java.lang.Object retObjectPageBounds = null;
         try {
             retObjectPageBounds = classInstance.Get("PageBounds");
-            JCObject val = (JCObject)retObjectPageBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectPageBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPageBounds != null ? retObjectPageBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPageBounds != null ? retObjectPageBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

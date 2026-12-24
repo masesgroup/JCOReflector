@@ -904,10 +904,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectConfigureAwait = null;
         try {
             retObjectConfigureAwait = classInstance.Invoke("ConfigureAwait", continueOnCapturedContext);
-            JCObject objConfigureAwait = (JCObject)retObjectConfigureAwait;
-            return new ConfiguredTaskAwaitable(objConfigureAwait);
+            return new ConfiguredTaskAwaitable(retObjectConfigureAwait);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConfigureAwait != null ? retObjectConfigureAwait.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConfigureAwait != null ? retObjectConfigureAwait.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -926,10 +925,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetAwaiter = null;
         try {
             retObjectGetAwaiter = classInstance.Invoke("GetAwaiter");
-            JCObject objGetAwaiter = (JCObject)retObjectGetAwaiter;
-            return new TaskAwaiter(objGetAwaiter);
+            return new TaskAwaiter(retObjectGetAwaiter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAwaiter != null ? retObjectGetAwaiter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAwaiter != null ? retObjectGetAwaiter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -948,10 +946,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectYield = null;
         try {
             retObjectYield = classType.Invoke("Yield");
-            JCObject objYield = (JCObject)retObjectYield;
-            return new YieldAwaitable(objYield);
+            return new YieldAwaitable(retObjectYield);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectYield != null ? retObjectYield.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectYield != null ? retObjectYield.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -979,10 +976,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationAction);
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task(objContinueWith);
+            return new Task(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1011,10 +1007,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationAction, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task(objContinueWith);
+            return new Task(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1045,10 +1040,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationAction, cancellationToken == null ? null : cancellationToken.getJCOInstance(), continuationOptions == null ? null : continuationOptions.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task(objContinueWith);
+            return new Task(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1077,10 +1071,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationAction, continuationOptions == null ? null : continuationOptions.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task(objContinueWith);
+            return new Task(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1109,10 +1102,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationAction, scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task(objContinueWith);
+            return new Task(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1141,10 +1133,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationAction, state == null ? null : state.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task(objContinueWith);
+            return new Task(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1174,10 +1165,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationAction, state == null ? null : state.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task(objContinueWith);
+            return new Task(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1209,10 +1199,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationAction, state == null ? null : state.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance(), continuationOptions == null ? null : continuationOptions.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task(objContinueWith);
+            return new Task(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1242,10 +1231,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationAction, state == null ? null : state.getJCOInstance(), continuationOptions == null ? null : continuationOptions.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task(objContinueWith);
+            return new Task(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1275,10 +1263,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationAction, state == null ? null : state.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task(objContinueWith);
+            return new Task(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1307,10 +1294,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectDelay = null;
         try {
             retObjectDelay = classType.Invoke("Delay", millisecondsDelay);
-            JCObject objDelay = (JCObject)retObjectDelay;
-            return new Task(objDelay);
+            return new Task(retObjectDelay);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDelay != null ? retObjectDelay.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDelay != null ? retObjectDelay.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1342,10 +1328,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectDelay = null;
         try {
             retObjectDelay = classType.Invoke("Delay", millisecondsDelay, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objDelay = (JCObject)retObjectDelay;
-            return new Task(objDelay);
+            return new Task(retObjectDelay);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDelay != null ? retObjectDelay.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDelay != null ? retObjectDelay.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1371,10 +1356,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectDelay = null;
         try {
             retObjectDelay = classType.Invoke("Delay", delay == null ? null : delay.getJCOInstance());
-            JCObject objDelay = (JCObject)retObjectDelay;
-            return new Task(objDelay);
+            return new Task(retObjectDelay);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDelay != null ? retObjectDelay.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDelay != null ? retObjectDelay.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1404,10 +1388,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectDelay = null;
         try {
             retObjectDelay = classType.Invoke("Delay", delay == null ? null : delay.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objDelay = (JCObject)retObjectDelay;
-            return new Task(objDelay);
+            return new Task(retObjectDelay);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDelay != null ? retObjectDelay.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDelay != null ? retObjectDelay.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1428,10 +1411,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectFromCanceled = null;
         try {
             retObjectFromCanceled = classType.Invoke("FromCanceled", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objFromCanceled = (JCObject)retObjectFromCanceled;
-            return new Task(objFromCanceled);
+            return new Task(retObjectFromCanceled);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromCanceled != null ? retObjectFromCanceled.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromCanceled != null ? retObjectFromCanceled.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1458,10 +1440,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectFromException = null;
         try {
             retObjectFromException = classType.Invoke("FromException", exception == null ? null : exception.getJCOInstance());
-            JCObject objFromException = (JCObject)retObjectFromException;
-            return new Task(objFromException);
+            return new Task(retObjectFromException);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromException != null ? retObjectFromException.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromException != null ? retObjectFromException.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1493,10 +1474,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectRun = null;
         try {
             retObjectRun = classType.Invoke("Run", action);
-            JCObject objRun = (JCObject)retObjectRun;
-            return new Task(objRun);
+            return new Task(retObjectRun);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRun != null ? retObjectRun.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRun != null ? retObjectRun.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1529,10 +1509,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectRun = null;
         try {
             retObjectRun = classType.Invoke("Run", action, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objRun = (JCObject)retObjectRun;
-            return new Task(objRun);
+            return new Task(retObjectRun);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRun != null ? retObjectRun.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRun != null ? retObjectRun.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1563,10 +1542,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectRun = null;
         try {
             retObjectRun = classType.Invoke("Run", function);
-            JCObject objRun = (JCObject)retObjectRun;
-            return new Task(objRun);
+            return new Task(retObjectRun);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRun != null ? retObjectRun.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRun != null ? retObjectRun.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1598,10 +1576,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectRun = null;
         try {
             retObjectRun = classType.Invoke("Run", function, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objRun = (JCObject)retObjectRun;
-            return new Task(objRun);
+            return new Task(retObjectRun);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRun != null ? retObjectRun.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRun != null ? retObjectRun.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1626,10 +1603,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectWhenAll = null;
         try {
             retObjectWhenAll = classType.Invoke("WhenAll", tasks == null ? null : tasks.getJCOInstance());
-            JCObject objWhenAll = (JCObject)retObjectWhenAll;
-            return new Task(objWhenAll);
+            return new Task(retObjectWhenAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWhenAll != null ? retObjectWhenAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWhenAll != null ? retObjectWhenAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1655,10 +1631,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectWhenAll = null;
         try {
             retObjectWhenAll = classType.Invoke("WhenAll", (java.lang.Object)toObjectFromArray(tasks));
-            JCObject objWhenAll = (JCObject)retObjectWhenAll;
-            return new Task(objWhenAll);
+            return new Task(retObjectWhenAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWhenAll != null ? retObjectWhenAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWhenAll != null ? retObjectWhenAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1691,10 +1666,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectWhenAny = null;
         try {
             retObjectWhenAny = classType.Invoke("WhenAny", tasks == null ? null : tasks.getJCOInstance());
-            JCObject objWhenAny = (JCObject)retObjectWhenAny;
-            return new Task_1(objWhenAny);
+            return new Task_1(retObjectWhenAny);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWhenAny != null ? retObjectWhenAny.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWhenAny != null ? retObjectWhenAny.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1727,10 +1701,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectWhenAny = null;
         try {
             retObjectWhenAny = classType.Invoke("WhenAny", (java.lang.Object)toObjectFromArray(tasks));
-            JCObject objWhenAny = (JCObject)retObjectWhenAny;
-            return new Task_1(objWhenAny);
+            return new Task_1(retObjectWhenAny);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWhenAny != null ? retObjectWhenAny.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWhenAny != null ? retObjectWhenAny.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1760,10 +1733,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectWhenAny = null;
         try {
             retObjectWhenAny = classType.Invoke("WhenAny", (java.lang.Object)toObjectFromArray(tasks));
-            JCObject objWhenAny = (JCObject)retObjectWhenAny;
-            return new Task_1(objWhenAny);
+            return new Task_1(retObjectWhenAny);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWhenAny != null ? retObjectWhenAny.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWhenAny != null ? retObjectWhenAny.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1793,10 +1765,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectWhenAll = null;
         try {
             retObjectWhenAll = classType.Invoke("WhenAll", (java.lang.Object)toObjectFromArray(tasks));
-            JCObject objWhenAll = (JCObject)retObjectWhenAll;
-            return new Task_1(objWhenAll);
+            return new Task_1(retObjectWhenAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWhenAll != null ? retObjectWhenAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWhenAll != null ? retObjectWhenAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1826,10 +1797,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationFunction);
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task_1(objContinueWith);
+            return new Task_1(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1860,10 +1830,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationFunction, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task_1(objContinueWith);
+            return new Task_1(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1896,10 +1865,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationFunction, cancellationToken == null ? null : cancellationToken.getJCOInstance(), continuationOptions == null ? null : continuationOptions.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task_1(objContinueWith);
+            return new Task_1(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1930,10 +1898,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationFunction, continuationOptions == null ? null : continuationOptions.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task_1(objContinueWith);
+            return new Task_1(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1964,10 +1931,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationFunction, scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task_1(objContinueWith);
+            return new Task_1(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1998,10 +1964,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationFunction, state == null ? null : state.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task_1(objContinueWith);
+            return new Task_1(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2033,10 +1998,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationFunction, state == null ? null : state.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task_1(objContinueWith);
+            return new Task_1(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2070,10 +2034,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationFunction, state == null ? null : state.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance(), continuationOptions == null ? null : continuationOptions.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task_1(objContinueWith);
+            return new Task_1(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2105,10 +2068,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationFunction, state == null ? null : state.getJCOInstance(), continuationOptions == null ? null : continuationOptions.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task_1(objContinueWith);
+            return new Task_1(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2140,10 +2102,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContinueWith = null;
         try {
             retObjectContinueWith = classInstance.Invoke("ContinueWith", continuationFunction, state == null ? null : state.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWith = (JCObject)retObjectContinueWith;
-            return new Task_1(objContinueWith);
+            return new Task_1(retObjectContinueWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWith != null ? retObjectContinueWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2164,10 +2125,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectFromResult = null;
         try {
             retObjectFromResult = classType.Invoke("FromResult", result == null ? null : ((IJCOBridgeReflected)result).getJCOInstance());
-            JCObject objFromResult = (JCObject)retObjectFromResult;
-            return new Task_1(objFromResult);
+            return new Task_1(retObjectFromResult);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromResult != null ? retObjectFromResult.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromResult != null ? retObjectFromResult.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2585,10 +2545,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectException = null;
         try {
             retObjectException = classInstance.Get("Exception");
-            JCObject val = (JCObject)retObjectException;
-            return new AggregateException(val);
+            return new AggregateException(retObjectException);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectException != null ? retObjectException.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectException != null ? retObjectException.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2611,10 +2570,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCurrentId = null;
         try {
             retObjectCurrentId = classType.Get("CurrentId");
-            JCObject val = (JCObject)retObjectCurrentId;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectCurrentId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentId != null ? retObjectCurrentId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentId != null ? retObjectCurrentId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2633,10 +2591,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectAsyncState = null;
         try {
             retObjectAsyncState = classInstance.Get("AsyncState");
-            JCObject val = (JCObject)retObjectAsyncState;
-            return new NetObject(val);
+            return new NetObject(retObjectAsyncState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsyncState != null ? retObjectAsyncState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsyncState != null ? retObjectAsyncState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2655,10 +2612,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCompletedTask = null;
         try {
             retObjectCompletedTask = classType.Get("CompletedTask");
-            JCObject val = (JCObject)retObjectCompletedTask;
-            return new Task(val);
+            return new Task(retObjectCompletedTask);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompletedTask != null ? retObjectCompletedTask.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompletedTask != null ? retObjectCompletedTask.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2677,10 +2633,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreationOptions = null;
         try {
             retObjectCreationOptions = classInstance.Get("CreationOptions");
-            JCObject val = (JCObject)retObjectCreationOptions;
-            return new TaskCreationOptions(val);
+            return new TaskCreationOptions(retObjectCreationOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreationOptions != null ? retObjectCreationOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreationOptions != null ? retObjectCreationOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2699,10 +2654,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectFactory = null;
         try {
             retObjectFactory = classType.Get("Factory");
-            JCObject val = (JCObject)retObjectFactory;
-            return new TaskFactory(val);
+            return new TaskFactory(retObjectFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFactory != null ? retObjectFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFactory != null ? retObjectFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2721,10 +2675,9 @@ public class Task extends NetObject implements AutoCloseable {
         java.lang.Object retObjectStatus = null;
         try {
             retObjectStatus = classInstance.Get("Status");
-            JCObject val = (JCObject)retObjectStatus;
-            return new TaskStatus(val);
+            return new TaskStatus(retObjectStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStatus != null ? retObjectStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStatus != null ? retObjectStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

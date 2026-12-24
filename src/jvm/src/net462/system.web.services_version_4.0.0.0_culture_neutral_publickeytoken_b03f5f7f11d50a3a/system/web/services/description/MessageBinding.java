@@ -173,10 +173,9 @@ public class MessageBinding extends system.web.services.description.NamedItem  {
         java.lang.Object retObjectOperationBinding = null;
         try {
             retObjectOperationBinding = classInstance.Get("OperationBinding");
-            JCObject val = (JCObject)retObjectOperationBinding;
-            return new OperationBinding(val);
+            return new OperationBinding(retObjectOperationBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOperationBinding != null ? retObjectOperationBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOperationBinding != null ? retObjectOperationBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

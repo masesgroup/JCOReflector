@@ -213,10 +213,9 @@ public class CodeIterationStatement extends system.codedom.CodeStatement  {
         java.lang.Object retObjectTestExpression = null;
         try {
             retObjectTestExpression = classInstance.Get("TestExpression");
-            JCObject val = (JCObject)retObjectTestExpression;
-            return new CodeExpression(val);
+            return new CodeExpression(retObjectTestExpression);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTestExpression != null ? retObjectTestExpression.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTestExpression != null ? retObjectTestExpression.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -252,10 +251,9 @@ public class CodeIterationStatement extends system.codedom.CodeStatement  {
         java.lang.Object retObjectIncrementStatement = null;
         try {
             retObjectIncrementStatement = classInstance.Get("IncrementStatement");
-            JCObject val = (JCObject)retObjectIncrementStatement;
-            return new CodeStatement(val);
+            return new CodeStatement(retObjectIncrementStatement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIncrementStatement != null ? retObjectIncrementStatement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIncrementStatement != null ? retObjectIncrementStatement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -291,10 +289,9 @@ public class CodeIterationStatement extends system.codedom.CodeStatement  {
         java.lang.Object retObjectInitStatement = null;
         try {
             retObjectInitStatement = classInstance.Get("InitStatement");
-            JCObject val = (JCObject)retObjectInitStatement;
-            return new CodeStatement(val);
+            return new CodeStatement(retObjectInitStatement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInitStatement != null ? retObjectInitStatement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInitStatement != null ? retObjectInitStatement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -330,10 +327,9 @@ public class CodeIterationStatement extends system.codedom.CodeStatement  {
         java.lang.Object retObjectStatements = null;
         try {
             retObjectStatements = classInstance.Get("Statements");
-            JCObject val = (JCObject)retObjectStatements;
-            return new CodeStatementCollection(val);
+            return new CodeStatementCollection(retObjectStatements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStatements != null ? retObjectStatements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStatements != null ? retObjectStatements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

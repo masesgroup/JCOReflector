@@ -626,10 +626,9 @@ public class AutomationPeer extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectGetChildren = null;
         try {
             retObjectGetChildren = classInstance.Invoke("GetChildren");
-            JCObject objGetChildren = (JCObject)retObjectGetChildren;
-            return new List_1(objGetChildren);
+            return new List_1(retObjectGetChildren);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetChildren != null ? retObjectGetChildren.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetChildren != null ? retObjectGetChildren.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -659,10 +658,9 @@ public class AutomationPeer extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectGetControlledPeers = null;
         try {
             retObjectGetControlledPeers = classInstance.Invoke("GetControlledPeers");
-            JCObject objGetControlledPeers = (JCObject)retObjectGetControlledPeers;
-            return new List_1(objGetControlledPeers);
+            return new List_1(retObjectGetControlledPeers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetControlledPeers != null ? retObjectGetControlledPeers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetControlledPeers != null ? retObjectGetControlledPeers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -682,10 +680,9 @@ public class AutomationPeer extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectGetPattern = null;
         try {
             retObjectGetPattern = classInstance.Invoke("GetPattern", patternInterface == null ? null : patternInterface.getJCOInstance());
-            JCObject objGetPattern = (JCObject)retObjectGetPattern;
-            return new NetObject(objGetPattern);
+            return new NetObject(retObjectGetPattern);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPattern != null ? retObjectGetPattern.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPattern != null ? retObjectGetPattern.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1003,10 +1000,9 @@ public class AutomationPeer extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectGetHeadingLevel = null;
         try {
             retObjectGetHeadingLevel = classInstance.Invoke("GetHeadingLevel");
-            JCObject objGetHeadingLevel = (JCObject)retObjectGetHeadingLevel;
-            return new AutomationHeadingLevel(objGetHeadingLevel);
+            return new AutomationHeadingLevel(retObjectGetHeadingLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHeadingLevel != null ? retObjectGetHeadingLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHeadingLevel != null ? retObjectGetHeadingLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1036,10 +1032,9 @@ public class AutomationPeer extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectGetLiveSetting = null;
         try {
             retObjectGetLiveSetting = classInstance.Invoke("GetLiveSetting");
-            JCObject objGetLiveSetting = (JCObject)retObjectGetLiveSetting;
-            return new AutomationLiveSetting(objGetLiveSetting);
+            return new AutomationLiveSetting(retObjectGetLiveSetting);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLiveSetting != null ? retObjectGetLiveSetting.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLiveSetting != null ? retObjectGetLiveSetting.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1069,10 +1064,9 @@ public class AutomationPeer extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectGetAutomationControlType = null;
         try {
             retObjectGetAutomationControlType = classInstance.Invoke("GetAutomationControlType");
-            JCObject objGetAutomationControlType = (JCObject)retObjectGetAutomationControlType;
-            return new AutomationControlType(objGetAutomationControlType);
+            return new AutomationControlType(retObjectGetAutomationControlType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAutomationControlType != null ? retObjectGetAutomationControlType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAutomationControlType != null ? retObjectGetAutomationControlType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1102,10 +1096,9 @@ public class AutomationPeer extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectGetOrientation = null;
         try {
             retObjectGetOrientation = classInstance.Invoke("GetOrientation");
-            JCObject objGetOrientation = (JCObject)retObjectGetOrientation;
-            return new AutomationOrientation(objGetOrientation);
+            return new AutomationOrientation(retObjectGetOrientation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOrientation != null ? retObjectGetOrientation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOrientation != null ? retObjectGetOrientation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1135,10 +1128,9 @@ public class AutomationPeer extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectGetLabeledBy = null;
         try {
             retObjectGetLabeledBy = classInstance.Invoke("GetLabeledBy");
-            JCObject objGetLabeledBy = (JCObject)retObjectGetLabeledBy;
-            return new AutomationPeer(objGetLabeledBy);
+            return new AutomationPeer(retObjectGetLabeledBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLabeledBy != null ? retObjectGetLabeledBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLabeledBy != null ? retObjectGetLabeledBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1157,10 +1149,9 @@ public class AutomationPeer extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectGetParent = null;
         try {
             retObjectGetParent = classInstance.Invoke("GetParent");
-            JCObject objGetParent = (JCObject)retObjectGetParent;
-            return new AutomationPeer(objGetParent);
+            return new AutomationPeer(retObjectGetParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetParent != null ? retObjectGetParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetParent != null ? retObjectGetParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1188,10 +1179,9 @@ public class AutomationPeer extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectGetPeerFromPoint = null;
         try {
             retObjectGetPeerFromPoint = classInstance.Invoke("GetPeerFromPoint", point == null ? null : point.getJCOInstance());
-            JCObject objGetPeerFromPoint = (JCObject)retObjectGetPeerFromPoint;
-            return new AutomationPeer(objGetPeerFromPoint);
+            return new AutomationPeer(retObjectGetPeerFromPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPeerFromPoint != null ? retObjectGetPeerFromPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPeerFromPoint != null ? retObjectGetPeerFromPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1221,10 +1211,9 @@ public class AutomationPeer extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectGetClickablePoint = null;
         try {
             retObjectGetClickablePoint = classInstance.Invoke("GetClickablePoint");
-            JCObject objGetClickablePoint = (JCObject)retObjectGetClickablePoint;
-            return new Point(objGetClickablePoint);
+            return new Point(retObjectGetClickablePoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetClickablePoint != null ? retObjectGetClickablePoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetClickablePoint != null ? retObjectGetClickablePoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1254,10 +1243,9 @@ public class AutomationPeer extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectGetBoundingRectangle = null;
         try {
             retObjectGetBoundingRectangle = classInstance.Invoke("GetBoundingRectangle");
-            JCObject objGetBoundingRectangle = (JCObject)retObjectGetBoundingRectangle;
-            return new Rect(objGetBoundingRectangle);
+            return new Rect(retObjectGetBoundingRectangle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBoundingRectangle != null ? retObjectGetBoundingRectangle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBoundingRectangle != null ? retObjectGetBoundingRectangle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1489,10 +1477,9 @@ public class AutomationPeer extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectEventsSource = null;
         try {
             retObjectEventsSource = classInstance.Get("EventsSource");
-            JCObject val = (JCObject)retObjectEventsSource;
-            return new AutomationPeer(val);
+            return new AutomationPeer(retObjectEventsSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEventsSource != null ? retObjectEventsSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEventsSource != null ? retObjectEventsSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

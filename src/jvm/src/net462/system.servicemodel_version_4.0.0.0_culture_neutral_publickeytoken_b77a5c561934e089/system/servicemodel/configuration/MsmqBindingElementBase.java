@@ -855,10 +855,9 @@ public class MsmqBindingElementBase extends system.servicemodel.configuration.St
         java.lang.Object retObjectDeadLetterQueue = null;
         try {
             retObjectDeadLetterQueue = classInstance.Get("DeadLetterQueue");
-            JCObject val = (JCObject)retObjectDeadLetterQueue;
-            return new DeadLetterQueue(val);
+            return new DeadLetterQueue(retObjectDeadLetterQueue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeadLetterQueue != null ? retObjectDeadLetterQueue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeadLetterQueue != null ? retObjectDeadLetterQueue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -929,10 +928,9 @@ public class MsmqBindingElementBase extends system.servicemodel.configuration.St
         java.lang.Object retObjectReceiveErrorHandling = null;
         try {
             retObjectReceiveErrorHandling = classInstance.Get("ReceiveErrorHandling");
-            JCObject val = (JCObject)retObjectReceiveErrorHandling;
-            return new ReceiveErrorHandling(val);
+            return new ReceiveErrorHandling(retObjectReceiveErrorHandling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReceiveErrorHandling != null ? retObjectReceiveErrorHandling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReceiveErrorHandling != null ? retObjectReceiveErrorHandling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1003,10 +1001,9 @@ public class MsmqBindingElementBase extends system.servicemodel.configuration.St
         java.lang.Object retObjectRetryCycleDelay = null;
         try {
             retObjectRetryCycleDelay = classInstance.Get("RetryCycleDelay");
-            JCObject val = (JCObject)retObjectRetryCycleDelay;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectRetryCycleDelay);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRetryCycleDelay != null ? retObjectRetryCycleDelay.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRetryCycleDelay != null ? retObjectRetryCycleDelay.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1077,10 +1074,9 @@ public class MsmqBindingElementBase extends system.servicemodel.configuration.St
         java.lang.Object retObjectTimeToLive = null;
         try {
             retObjectTimeToLive = classInstance.Get("TimeToLive");
-            JCObject val = (JCObject)retObjectTimeToLive;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectTimeToLive);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimeToLive != null ? retObjectTimeToLive.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimeToLive != null ? retObjectTimeToLive.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1151,10 +1147,9 @@ public class MsmqBindingElementBase extends system.servicemodel.configuration.St
         java.lang.Object retObjectValidityDuration = null;
         try {
             retObjectValidityDuration = classInstance.Get("ValidityDuration");
-            JCObject val = (JCObject)retObjectValidityDuration;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectValidityDuration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidityDuration != null ? retObjectValidityDuration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidityDuration != null ? retObjectValidityDuration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1225,10 +1220,9 @@ public class MsmqBindingElementBase extends system.servicemodel.configuration.St
         java.lang.Object retObjectCustomDeadLetterQueue = null;
         try {
             retObjectCustomDeadLetterQueue = classInstance.Get("CustomDeadLetterQueue");
-            JCObject val = (JCObject)retObjectCustomDeadLetterQueue;
-            return new Uri(val);
+            return new Uri(retObjectCustomDeadLetterQueue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCustomDeadLetterQueue != null ? retObjectCustomDeadLetterQueue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCustomDeadLetterQueue != null ? retObjectCustomDeadLetterQueue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

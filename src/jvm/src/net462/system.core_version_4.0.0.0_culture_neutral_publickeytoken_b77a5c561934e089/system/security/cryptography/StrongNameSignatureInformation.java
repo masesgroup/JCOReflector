@@ -243,10 +243,9 @@ public class StrongNameSignatureInformation extends NetObject  {
         java.lang.Object retObjectPublicKey = null;
         try {
             retObjectPublicKey = classInstance.Get("PublicKey");
-            JCObject val = (JCObject)retObjectPublicKey;
-            return new AsymmetricAlgorithm(val);
+            return new AsymmetricAlgorithm(retObjectPublicKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPublicKey != null ? retObjectPublicKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPublicKey != null ? retObjectPublicKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -265,10 +264,9 @@ public class StrongNameSignatureInformation extends NetObject  {
         java.lang.Object retObjectVerificationResult = null;
         try {
             retObjectVerificationResult = classInstance.Get("VerificationResult");
-            JCObject val = (JCObject)retObjectVerificationResult;
-            return new SignatureVerificationResult(val);
+            return new SignatureVerificationResult(retObjectVerificationResult);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerificationResult != null ? retObjectVerificationResult.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerificationResult != null ? retObjectVerificationResult.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

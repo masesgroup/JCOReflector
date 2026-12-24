@@ -268,10 +268,9 @@ public class TextExpressionCompiler extends NetObject  {
         java.lang.Object retObjectCompile = null;
         try {
             retObjectCompile = classInstance.Invoke("Compile");
-            JCObject objCompile = (JCObject)retObjectCompile;
-            return new TextExpressionCompilerResults(objCompile);
+            return new TextExpressionCompilerResults(retObjectCompile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompile != null ? retObjectCompile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompile != null ? retObjectCompile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

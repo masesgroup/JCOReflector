@@ -201,10 +201,9 @@ public class CustomModifiersEncoder extends system.ValueType  {
         java.lang.Object retObjectAddModifier = null;
         try {
             retObjectAddModifier = classInstance.Invoke("AddModifier", type == null ? null : type.getJCOInstance(), isOptional);
-            JCObject objAddModifier = (JCObject)retObjectAddModifier;
-            return new CustomModifiersEncoder(objAddModifier);
+            return new CustomModifiersEncoder(retObjectAddModifier);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddModifier != null ? retObjectAddModifier.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddModifier != null ? retObjectAddModifier.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -227,10 +226,9 @@ public class CustomModifiersEncoder extends system.ValueType  {
         java.lang.Object retObjectBuilder = null;
         try {
             retObjectBuilder = classInstance.Get("Builder");
-            JCObject val = (JCObject)retObjectBuilder;
-            return new BlobBuilder(val);
+            return new BlobBuilder(retObjectBuilder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuilder != null ? retObjectBuilder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuilder != null ? retObjectBuilder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

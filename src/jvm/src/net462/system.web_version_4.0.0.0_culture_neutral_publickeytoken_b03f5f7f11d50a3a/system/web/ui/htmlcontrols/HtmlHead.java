@@ -347,10 +347,9 @@ public class HtmlHead extends system.web.ui.htmlcontrols.HtmlGenericControl  {
         java.lang.Object retObjectStyleSheet = null;
         try {
             retObjectStyleSheet = classInstance.Get("StyleSheet");
-            JCObject val = (JCObject)retObjectStyleSheet;
-            return new IStyleSheetImplementation(val);
+            return new IStyleSheetImplementation(retObjectStyleSheet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStyleSheet != null ? retObjectStyleSheet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStyleSheet != null ? retObjectStyleSheet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

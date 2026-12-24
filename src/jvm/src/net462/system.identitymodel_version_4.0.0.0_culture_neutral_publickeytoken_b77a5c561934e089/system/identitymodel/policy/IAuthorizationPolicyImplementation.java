@@ -187,10 +187,9 @@ public class IAuthorizationPolicyImplementation extends NetObject implements IAu
         java.lang.Object retObjectIssuer = null;
         try {
             retObjectIssuer = classInstance.Get("Issuer");
-            JCObject val = (JCObject)retObjectIssuer;
-            return new ClaimSet(val);
+            return new ClaimSet(retObjectIssuer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIssuer != null ? retObjectIssuer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIssuer != null ? retObjectIssuer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

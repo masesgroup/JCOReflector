@@ -331,10 +331,9 @@ public class SystemCommands extends NetObject  {
         java.lang.Object retObjectCloseWindowCommand = null;
         try {
             retObjectCloseWindowCommand = classType.Get("CloseWindowCommand");
-            JCObject val = (JCObject)retObjectCloseWindowCommand;
-            return new RoutedCommand(val);
+            return new RoutedCommand(retObjectCloseWindowCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloseWindowCommand != null ? retObjectCloseWindowCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloseWindowCommand != null ? retObjectCloseWindowCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -370,10 +369,9 @@ public class SystemCommands extends NetObject  {
         java.lang.Object retObjectMaximizeWindowCommand = null;
         try {
             retObjectMaximizeWindowCommand = classType.Get("MaximizeWindowCommand");
-            JCObject val = (JCObject)retObjectMaximizeWindowCommand;
-            return new RoutedCommand(val);
+            return new RoutedCommand(retObjectMaximizeWindowCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaximizeWindowCommand != null ? retObjectMaximizeWindowCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaximizeWindowCommand != null ? retObjectMaximizeWindowCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -409,10 +407,9 @@ public class SystemCommands extends NetObject  {
         java.lang.Object retObjectMinimizeWindowCommand = null;
         try {
             retObjectMinimizeWindowCommand = classType.Get("MinimizeWindowCommand");
-            JCObject val = (JCObject)retObjectMinimizeWindowCommand;
-            return new RoutedCommand(val);
+            return new RoutedCommand(retObjectMinimizeWindowCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinimizeWindowCommand != null ? retObjectMinimizeWindowCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinimizeWindowCommand != null ? retObjectMinimizeWindowCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -448,10 +445,9 @@ public class SystemCommands extends NetObject  {
         java.lang.Object retObjectRestoreWindowCommand = null;
         try {
             retObjectRestoreWindowCommand = classType.Get("RestoreWindowCommand");
-            JCObject val = (JCObject)retObjectRestoreWindowCommand;
-            return new RoutedCommand(val);
+            return new RoutedCommand(retObjectRestoreWindowCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRestoreWindowCommand != null ? retObjectRestoreWindowCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRestoreWindowCommand != null ? retObjectRestoreWindowCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -487,10 +483,9 @@ public class SystemCommands extends NetObject  {
         java.lang.Object retObjectShowSystemMenuCommand = null;
         try {
             retObjectShowSystemMenuCommand = classType.Get("ShowSystemMenuCommand");
-            JCObject val = (JCObject)retObjectShowSystemMenuCommand;
-            return new RoutedCommand(val);
+            return new RoutedCommand(retObjectShowSystemMenuCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShowSystemMenuCommand != null ? retObjectShowSystemMenuCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShowSystemMenuCommand != null ? retObjectShowSystemMenuCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

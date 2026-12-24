@@ -246,10 +246,9 @@ public class ConfigurationElement extends NetObject  {
         java.lang.Object retObjectCurrentConfiguration = null;
         try {
             retObjectCurrentConfiguration = classInstance.Get("CurrentConfiguration");
-            JCObject val = (JCObject)retObjectCurrentConfiguration;
-            return new Configuration(val);
+            return new Configuration(retObjectCurrentConfiguration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentConfiguration != null ? retObjectCurrentConfiguration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentConfiguration != null ? retObjectCurrentConfiguration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -276,10 +275,9 @@ public class ConfigurationElement extends NetObject  {
         java.lang.Object retObjectLockAllAttributesExcept = null;
         try {
             retObjectLockAllAttributesExcept = classInstance.Get("LockAllAttributesExcept");
-            JCObject val = (JCObject)retObjectLockAllAttributesExcept;
-            return new ConfigurationLockCollection(val);
+            return new ConfigurationLockCollection(retObjectLockAllAttributesExcept);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLockAllAttributesExcept != null ? retObjectLockAllAttributesExcept.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLockAllAttributesExcept != null ? retObjectLockAllAttributesExcept.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -306,10 +304,9 @@ public class ConfigurationElement extends NetObject  {
         java.lang.Object retObjectLockAllElementsExcept = null;
         try {
             retObjectLockAllElementsExcept = classInstance.Get("LockAllElementsExcept");
-            JCObject val = (JCObject)retObjectLockAllElementsExcept;
-            return new ConfigurationLockCollection(val);
+            return new ConfigurationLockCollection(retObjectLockAllElementsExcept);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLockAllElementsExcept != null ? retObjectLockAllElementsExcept.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLockAllElementsExcept != null ? retObjectLockAllElementsExcept.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -337,10 +334,9 @@ public class ConfigurationElement extends NetObject  {
         java.lang.Object retObjectLockAttributes = null;
         try {
             retObjectLockAttributes = classInstance.Get("LockAttributes");
-            JCObject val = (JCObject)retObjectLockAttributes;
-            return new ConfigurationLockCollection(val);
+            return new ConfigurationLockCollection(retObjectLockAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLockAttributes != null ? retObjectLockAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLockAttributes != null ? retObjectLockAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -368,10 +364,9 @@ public class ConfigurationElement extends NetObject  {
         java.lang.Object retObjectLockElements = null;
         try {
             retObjectLockElements = classInstance.Get("LockElements");
-            JCObject val = (JCObject)retObjectLockElements;
-            return new ConfigurationLockCollection(val);
+            return new ConfigurationLockCollection(retObjectLockElements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLockElements != null ? retObjectLockElements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLockElements != null ? retObjectLockElements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -390,10 +385,9 @@ public class ConfigurationElement extends NetObject  {
         java.lang.Object retObjectElementInformation = null;
         try {
             retObjectElementInformation = classInstance.Get("ElementInformation");
-            JCObject val = (JCObject)retObjectElementInformation;
-            return new ElementInformation(val);
+            return new ElementInformation(retObjectElementInformation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectElementInformation != null ? retObjectElementInformation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectElementInformation != null ? retObjectElementInformation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -323,10 +323,9 @@ public class JsonReaderOptions extends system.ValueType  {
         java.lang.Object retObjectCommentHandling = null;
         try {
             retObjectCommentHandling = classInstance.Get("CommentHandling");
-            JCObject val = (JCObject)retObjectCommentHandling;
-            return new JsonCommentHandling(val);
+            return new JsonCommentHandling(retObjectCommentHandling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommentHandling != null ? retObjectCommentHandling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommentHandling != null ? retObjectCommentHandling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

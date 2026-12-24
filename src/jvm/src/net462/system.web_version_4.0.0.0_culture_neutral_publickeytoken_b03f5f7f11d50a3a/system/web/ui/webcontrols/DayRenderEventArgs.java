@@ -233,10 +233,9 @@ public class DayRenderEventArgs extends NetObject  {
         java.lang.Object retObjectDay = null;
         try {
             retObjectDay = classInstance.Get("Day");
-            JCObject val = (JCObject)retObjectDay;
-            return new CalendarDay(val);
+            return new CalendarDay(retObjectDay);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDay != null ? retObjectDay.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDay != null ? retObjectDay.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -255,10 +254,9 @@ public class DayRenderEventArgs extends NetObject  {
         java.lang.Object retObjectCell = null;
         try {
             retObjectCell = classInstance.Get("Cell");
-            JCObject val = (JCObject)retObjectCell;
-            return new TableCell(val);
+            return new TableCell(retObjectCell);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCell != null ? retObjectCell.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCell != null ? retObjectCell.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

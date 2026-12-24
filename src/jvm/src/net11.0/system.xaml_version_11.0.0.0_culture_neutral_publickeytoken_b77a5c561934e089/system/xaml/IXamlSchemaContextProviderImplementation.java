@@ -161,10 +161,9 @@ public class IXamlSchemaContextProviderImplementation extends NetObject implemen
         java.lang.Object retObjectSchemaContext = null;
         try {
             retObjectSchemaContext = classInstance.Get("SchemaContext");
-            JCObject val = (JCObject)retObjectSchemaContext;
-            return new XamlSchemaContext(val);
+            return new XamlSchemaContext(retObjectSchemaContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchemaContext != null ? retObjectSchemaContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchemaContext != null ? retObjectSchemaContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

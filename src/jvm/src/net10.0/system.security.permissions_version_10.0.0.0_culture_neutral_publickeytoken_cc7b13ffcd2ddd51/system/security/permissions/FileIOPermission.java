@@ -310,10 +310,9 @@ public class FileIOPermission extends system.security.CodeAccessPermission  {
         java.lang.Object retObjectCopy = null;
         try {
             retObjectCopy = classInstance.Invoke("Copy");
-            JCObject objCopy = (JCObject)retObjectCopy;
-            return new IPermissionImplementation(objCopy);
+            return new IPermissionImplementation(retObjectCopy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopy != null ? retObjectCopy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopy != null ? retObjectCopy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -333,10 +332,9 @@ public class FileIOPermission extends system.security.CodeAccessPermission  {
         java.lang.Object retObjectIntersect = null;
         try {
             retObjectIntersect = classInstance.Invoke("Intersect", target == null ? null : target.getJCOInstance());
-            JCObject objIntersect = (JCObject)retObjectIntersect;
-            return new IPermissionImplementation(objIntersect);
+            return new IPermissionImplementation(retObjectIntersect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIntersect != null ? retObjectIntersect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntersect != null ? retObjectIntersect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -356,10 +354,9 @@ public class FileIOPermission extends system.security.CodeAccessPermission  {
         java.lang.Object retObjectUnion = null;
         try {
             retObjectUnion = classInstance.Invoke("Union", other == null ? null : other.getJCOInstance());
-            JCObject objUnion = (JCObject)retObjectUnion;
-            return new IPermissionImplementation(objUnion);
+            return new IPermissionImplementation(retObjectUnion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnion != null ? retObjectUnion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnion != null ? retObjectUnion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -378,10 +375,9 @@ public class FileIOPermission extends system.security.CodeAccessPermission  {
         java.lang.Object retObjectToXml = null;
         try {
             retObjectToXml = classInstance.Invoke("ToXml");
-            JCObject objToXml = (JCObject)retObjectToXml;
-            return new SecurityElement(objToXml);
+            return new SecurityElement(retObjectToXml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToXml != null ? retObjectToXml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToXml != null ? retObjectToXml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -560,10 +556,9 @@ public class FileIOPermission extends system.security.CodeAccessPermission  {
         java.lang.Object retObjectAllFiles = null;
         try {
             retObjectAllFiles = classInstance.Get("AllFiles");
-            JCObject val = (JCObject)retObjectAllFiles;
-            return new FileIOPermissionAccess(val);
+            return new FileIOPermissionAccess(retObjectAllFiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllFiles != null ? retObjectAllFiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllFiles != null ? retObjectAllFiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -599,10 +594,9 @@ public class FileIOPermission extends system.security.CodeAccessPermission  {
         java.lang.Object retObjectAllLocalFiles = null;
         try {
             retObjectAllLocalFiles = classInstance.Get("AllLocalFiles");
-            JCObject val = (JCObject)retObjectAllLocalFiles;
-            return new FileIOPermissionAccess(val);
+            return new FileIOPermissionAccess(retObjectAllLocalFiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllLocalFiles != null ? retObjectAllLocalFiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllLocalFiles != null ? retObjectAllLocalFiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

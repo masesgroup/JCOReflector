@@ -461,10 +461,9 @@ public class DirectoryEntryConfiguration extends NetObject  {
         java.lang.Object retObjectPasswordEncoding = null;
         try {
             retObjectPasswordEncoding = classInstance.Get("PasswordEncoding");
-            JCObject val = (JCObject)retObjectPasswordEncoding;
-            return new PasswordEncodingMethod(val);
+            return new PasswordEncodingMethod(retObjectPasswordEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPasswordEncoding != null ? retObjectPasswordEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPasswordEncoding != null ? retObjectPasswordEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -528,10 +527,9 @@ public class DirectoryEntryConfiguration extends NetObject  {
         java.lang.Object retObjectReferral = null;
         try {
             retObjectReferral = classInstance.Get("Referral");
-            JCObject val = (JCObject)retObjectReferral;
-            return new ReferralChasingOption(val);
+            return new ReferralChasingOption(retObjectReferral);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReferral != null ? retObjectReferral.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReferral != null ? retObjectReferral.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -595,10 +593,9 @@ public class DirectoryEntryConfiguration extends NetObject  {
         java.lang.Object retObjectSecurityMasks = null;
         try {
             retObjectSecurityMasks = classInstance.Get("SecurityMasks");
-            JCObject val = (JCObject)retObjectSecurityMasks;
-            return new SecurityMasks(val);
+            return new SecurityMasks(retObjectSecurityMasks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityMasks != null ? retObjectSecurityMasks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityMasks != null ? retObjectSecurityMasks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

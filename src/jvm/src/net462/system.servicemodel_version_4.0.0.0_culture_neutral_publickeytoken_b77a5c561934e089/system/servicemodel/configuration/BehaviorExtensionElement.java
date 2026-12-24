@@ -172,10 +172,9 @@ public class BehaviorExtensionElement extends system.servicemodel.configuration.
         java.lang.Object retObjectBehaviorType = null;
         try {
             retObjectBehaviorType = classInstance.Get("BehaviorType");
-            JCObject val = (JCObject)retObjectBehaviorType;
-            return new NetType(val);
+            return new NetType(retObjectBehaviorType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBehaviorType != null ? retObjectBehaviorType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBehaviorType != null ? retObjectBehaviorType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

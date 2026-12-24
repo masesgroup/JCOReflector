@@ -229,10 +229,9 @@ public class ActivityDesignerThemeAttribute extends system.Attribute  {
         java.lang.Object retObjectDesignerThemeType = null;
         try {
             retObjectDesignerThemeType = classInstance.Get("DesignerThemeType");
-            JCObject val = (JCObject)retObjectDesignerThemeType;
-            return new NetType(val);
+            return new NetType(retObjectDesignerThemeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerThemeType != null ? retObjectDesignerThemeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerThemeType != null ? retObjectDesignerThemeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

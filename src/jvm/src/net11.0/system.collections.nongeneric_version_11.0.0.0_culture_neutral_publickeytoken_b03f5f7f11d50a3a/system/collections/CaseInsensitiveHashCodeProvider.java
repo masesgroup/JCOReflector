@@ -282,10 +282,9 @@ public class CaseInsensitiveHashCodeProvider extends NetObject  {
         java.lang.Object retObjectDefault = null;
         try {
             retObjectDefault = classType.Get("Default");
-            JCObject val = (JCObject)retObjectDefault;
-            return new CaseInsensitiveHashCodeProvider(val);
+            return new CaseInsensitiveHashCodeProvider(retObjectDefault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -315,10 +314,9 @@ public class CaseInsensitiveHashCodeProvider extends NetObject  {
         java.lang.Object retObjectDefaultInvariant = null;
         try {
             retObjectDefaultInvariant = classType.Get("DefaultInvariant");
-            JCObject val = (JCObject)retObjectDefaultInvariant;
-            return new CaseInsensitiveHashCodeProvider(val);
+            return new CaseInsensitiveHashCodeProvider(retObjectDefaultInvariant);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultInvariant != null ? retObjectDefaultInvariant.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultInvariant != null ? retObjectDefaultInvariant.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

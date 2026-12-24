@@ -185,10 +185,9 @@ public class AttributeInfo extends NetObject  {
         java.lang.Object retObjectCreateAttribute = null;
         try {
             retObjectCreateAttribute = classInstance.Invoke("CreateAttribute");
-            JCObject objCreateAttribute = (JCObject)retObjectCreateAttribute;
-            return new Attribute(objCreateAttribute);
+            return new Attribute(retObjectCreateAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateAttribute != null ? retObjectCreateAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAttribute != null ? retObjectCreateAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -225,10 +224,9 @@ public class AttributeInfo extends NetObject  {
         java.lang.Object retObjectGetArgumentValueAs = null;
         try {
             retObjectGetArgumentValueAs = classInstance.Invoke("GetArgumentValueAs", serviceProvider == null ? null : serviceProvider.getJCOInstance(), argumentIndex, requestedType == null ? null : requestedType.getJCOInstance());
-            JCObject objGetArgumentValueAs = (JCObject)retObjectGetArgumentValueAs;
-            return new NetObject(objGetArgumentValueAs);
+            return new NetObject(retObjectGetArgumentValueAs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetArgumentValueAs != null ? retObjectGetArgumentValueAs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetArgumentValueAs != null ? retObjectGetArgumentValueAs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +272,9 @@ public class AttributeInfo extends NetObject  {
         java.lang.Object retObjectArgumentValues = null;
         try {
             retObjectArgumentValues = classInstance.Get("ArgumentValues");
-            JCObject val = (JCObject)retObjectArgumentValues;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectArgumentValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectArgumentValues != null ? retObjectArgumentValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectArgumentValues != null ? retObjectArgumentValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -296,10 +293,9 @@ public class AttributeInfo extends NetObject  {
         java.lang.Object retObjectAttributeType = null;
         try {
             retObjectAttributeType = classInstance.Get("AttributeType");
-            JCObject val = (JCObject)retObjectAttributeType;
-            return new NetType(val);
+            return new NetType(retObjectAttributeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributeType != null ? retObjectAttributeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributeType != null ? retObjectAttributeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

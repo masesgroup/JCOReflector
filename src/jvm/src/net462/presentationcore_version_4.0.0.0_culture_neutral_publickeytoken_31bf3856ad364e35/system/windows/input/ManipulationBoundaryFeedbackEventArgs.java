@@ -183,10 +183,9 @@ public class ManipulationBoundaryFeedbackEventArgs extends system.windows.input.
         java.lang.Object retObjectManipulators = null;
         try {
             retObjectManipulators = classInstance.Get("Manipulators");
-            JCObject val = (JCObject)retObjectManipulators;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectManipulators);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectManipulators != null ? retObjectManipulators.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectManipulators != null ? retObjectManipulators.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -205,10 +204,9 @@ public class ManipulationBoundaryFeedbackEventArgs extends system.windows.input.
         java.lang.Object retObjectManipulationContainer = null;
         try {
             retObjectManipulationContainer = classInstance.Get("ManipulationContainer");
-            JCObject val = (JCObject)retObjectManipulationContainer;
-            return new IInputElementImplementation(val);
+            return new IInputElementImplementation(retObjectManipulationContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectManipulationContainer != null ? retObjectManipulationContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectManipulationContainer != null ? retObjectManipulationContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -244,10 +242,9 @@ public class ManipulationBoundaryFeedbackEventArgs extends system.windows.input.
         java.lang.Object retObjectBoundaryFeedback = null;
         try {
             retObjectBoundaryFeedback = classInstance.Get("BoundaryFeedback");
-            JCObject val = (JCObject)retObjectBoundaryFeedback;
-            return new ManipulationDelta(val);
+            return new ManipulationDelta(retObjectBoundaryFeedback);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBoundaryFeedback != null ? retObjectBoundaryFeedback.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBoundaryFeedback != null ? retObjectBoundaryFeedback.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

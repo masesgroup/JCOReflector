@@ -219,10 +219,9 @@ public class Xml extends system.web.ui.Control  {
         java.lang.Object retObjectFindControl = null;
         try {
             retObjectFindControl = classInstance.Invoke("FindControl", id);
-            JCObject objFindControl = (JCObject)retObjectFindControl;
-            return new Control(objFindControl);
+            return new Control(retObjectFindControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindControl != null ? retObjectFindControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindControl != null ? retObjectFindControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -415,10 +414,9 @@ public class Xml extends system.web.ui.Control  {
         java.lang.Object retObjectDocument = null;
         try {
             retObjectDocument = classInstance.Get("Document");
-            JCObject val = (JCObject)retObjectDocument;
-            return new XmlDocument(val);
+            return new XmlDocument(retObjectDocument);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocument != null ? retObjectDocument.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocument != null ? retObjectDocument.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -454,10 +452,9 @@ public class Xml extends system.web.ui.Control  {
         java.lang.Object retObjectXPathNavigator = null;
         try {
             retObjectXPathNavigator = classInstance.Get("XPathNavigator");
-            JCObject val = (JCObject)retObjectXPathNavigator;
-            return new XPathNavigator(val);
+            return new XPathNavigator(retObjectXPathNavigator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXPathNavigator != null ? retObjectXPathNavigator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXPathNavigator != null ? retObjectXPathNavigator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -493,10 +490,9 @@ public class Xml extends system.web.ui.Control  {
         java.lang.Object retObjectTransformArgumentList = null;
         try {
             retObjectTransformArgumentList = classInstance.Get("TransformArgumentList");
-            JCObject val = (JCObject)retObjectTransformArgumentList;
-            return new XsltArgumentList(val);
+            return new XsltArgumentList(retObjectTransformArgumentList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransformArgumentList != null ? retObjectTransformArgumentList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransformArgumentList != null ? retObjectTransformArgumentList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -543,10 +539,9 @@ public class Xml extends system.web.ui.Control  {
         java.lang.Object retObjectTransform = null;
         try {
             retObjectTransform = classInstance.Get("Transform");
-            JCObject val = (JCObject)retObjectTransform;
-            return new XslTransform(val);
+            return new XslTransform(retObjectTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

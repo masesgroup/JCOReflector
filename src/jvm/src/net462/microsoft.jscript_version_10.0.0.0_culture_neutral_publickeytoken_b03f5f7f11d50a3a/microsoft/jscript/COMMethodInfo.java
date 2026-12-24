@@ -195,10 +195,9 @@ public class COMMethodInfo extends microsoft.jscript.JSMethod  {
         java.lang.Object retObjectGetCOMMemberInfo = null;
         try {
             retObjectGetCOMMemberInfo = classInstance.Invoke("GetCOMMemberInfo");
-            JCObject objGetCOMMemberInfo = (JCObject)retObjectGetCOMMemberInfo;
-            return new COMMemberInfoImplementation(objGetCOMMemberInfo);
+            return new COMMemberInfoImplementation(retObjectGetCOMMemberInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCOMMemberInfo != null ? retObjectGetCOMMemberInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCOMMemberInfo != null ? retObjectGetCOMMemberInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -222,10 +221,9 @@ public class COMMethodInfo extends microsoft.jscript.JSMethod  {
         java.lang.Object retObjectInvoke = null;
         try {
             retObjectInvoke = classInstance.Invoke("Invoke", obj == null ? null : obj.getJCOInstance(), invokeAttr == null ? null : invokeAttr.getJCOInstance(), binder == null ? null : binder.getJCOInstance(), toObjectFromArray(parameters), culture == null ? null : culture.getJCOInstance());
-            JCObject objInvoke = (JCObject)retObjectInvoke;
-            return new NetObject(objInvoke);
+            return new NetObject(retObjectInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -244,10 +242,9 @@ public class COMMethodInfo extends microsoft.jscript.JSMethod  {
         java.lang.Object retObjectGetMethodImplementationFlags = null;
         try {
             retObjectGetMethodImplementationFlags = classInstance.Invoke("GetMethodImplementationFlags");
-            JCObject objGetMethodImplementationFlags = (JCObject)retObjectGetMethodImplementationFlags;
-            return new MethodImplAttributes(objGetMethodImplementationFlags);
+            return new MethodImplAttributes(retObjectGetMethodImplementationFlags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMethodImplementationFlags != null ? retObjectGetMethodImplementationFlags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMethodImplementationFlags != null ? retObjectGetMethodImplementationFlags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +263,9 @@ public class COMMethodInfo extends microsoft.jscript.JSMethod  {
         java.lang.Object retObjectGetBaseDefinition = null;
         try {
             retObjectGetBaseDefinition = classInstance.Invoke("GetBaseDefinition");
-            JCObject objGetBaseDefinition = (JCObject)retObjectGetBaseDefinition;
-            return new MethodInfo(objGetBaseDefinition);
+            return new MethodInfo(retObjectGetBaseDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBaseDefinition != null ? retObjectGetBaseDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBaseDefinition != null ? retObjectGetBaseDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

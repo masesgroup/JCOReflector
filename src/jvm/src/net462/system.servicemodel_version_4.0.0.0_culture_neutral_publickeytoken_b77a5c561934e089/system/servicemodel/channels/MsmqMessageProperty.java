@@ -186,10 +186,9 @@ public class MsmqMessageProperty extends NetObject  {
         java.lang.Object retObjectGet = null;
         try {
             retObjectGet = classType.Invoke("Get", message == null ? null : message.getJCOInstance());
-            JCObject objGet = (JCObject)retObjectGet;
-            return new MsmqMessageProperty(objGet);
+            return new MsmqMessageProperty(retObjectGet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -354,10 +353,9 @@ public class MsmqMessageProperty extends NetObject  {
         java.lang.Object retObjectDeliveryFailure = null;
         try {
             retObjectDeliveryFailure = classInstance.Get("DeliveryFailure");
-            JCObject val = (JCObject)retObjectDeliveryFailure;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectDeliveryFailure);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeliveryFailure != null ? retObjectDeliveryFailure.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeliveryFailure != null ? retObjectDeliveryFailure.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +387,9 @@ public class MsmqMessageProperty extends NetObject  {
         java.lang.Object retObjectDeliveryStatus = null;
         try {
             retObjectDeliveryStatus = classInstance.Get("DeliveryStatus");
-            JCObject val = (JCObject)retObjectDeliveryStatus;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectDeliveryStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeliveryStatus != null ? retObjectDeliveryStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeliveryStatus != null ? retObjectDeliveryStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

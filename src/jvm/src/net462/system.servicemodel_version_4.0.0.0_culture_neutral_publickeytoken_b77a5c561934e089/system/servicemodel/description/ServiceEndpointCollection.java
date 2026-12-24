@@ -186,10 +186,9 @@ public class ServiceEndpointCollection extends system.collections.objectmodel.Co
         java.lang.Object retObjectFindAll = null;
         try {
             retObjectFindAll = classInstance.Invoke("FindAll", contractType == null ? null : contractType.getJCOInstance());
-            JCObject objFindAll = (JCObject)retObjectFindAll;
-            return new Collection_1(objFindAll);
+            return new Collection_1(retObjectFindAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindAll != null ? retObjectFindAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindAll != null ? retObjectFindAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -221,10 +220,9 @@ public class ServiceEndpointCollection extends system.collections.objectmodel.Co
         java.lang.Object retObjectFindAll = null;
         try {
             retObjectFindAll = classInstance.Invoke("FindAll", contractName == null ? null : contractName.getJCOInstance());
-            JCObject objFindAll = (JCObject)retObjectFindAll;
-            return new Collection_1(objFindAll);
+            return new Collection_1(retObjectFindAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindAll != null ? retObjectFindAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindAll != null ? retObjectFindAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -255,10 +253,9 @@ public class ServiceEndpointCollection extends system.collections.objectmodel.Co
         java.lang.Object retObjectFind = null;
         try {
             retObjectFind = classInstance.Invoke("Find", contractType == null ? null : contractType.getJCOInstance());
-            JCObject objFind = (JCObject)retObjectFind;
-            return new ServiceEndpoint(objFind);
+            return new ServiceEndpoint(retObjectFind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -290,10 +287,9 @@ public class ServiceEndpointCollection extends system.collections.objectmodel.Co
         java.lang.Object retObjectFind = null;
         try {
             retObjectFind = classInstance.Invoke("Find", contractType == null ? null : contractType.getJCOInstance(), bindingName == null ? null : bindingName.getJCOInstance());
-            JCObject objFind = (JCObject)retObjectFind;
-            return new ServiceEndpoint(objFind);
+            return new ServiceEndpoint(retObjectFind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -324,10 +320,9 @@ public class ServiceEndpointCollection extends system.collections.objectmodel.Co
         java.lang.Object retObjectFind = null;
         try {
             retObjectFind = classInstance.Invoke("Find", address == null ? null : address.getJCOInstance());
-            JCObject objFind = (JCObject)retObjectFind;
-            return new ServiceEndpoint(objFind);
+            return new ServiceEndpoint(retObjectFind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -359,10 +354,9 @@ public class ServiceEndpointCollection extends system.collections.objectmodel.Co
         java.lang.Object retObjectFind = null;
         try {
             retObjectFind = classInstance.Invoke("Find", contractName == null ? null : contractName.getJCOInstance());
-            JCObject objFind = (JCObject)retObjectFind;
-            return new ServiceEndpoint(objFind);
+            return new ServiceEndpoint(retObjectFind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -395,10 +389,9 @@ public class ServiceEndpointCollection extends system.collections.objectmodel.Co
         java.lang.Object retObjectFind = null;
         try {
             retObjectFind = classInstance.Invoke("Find", contractName == null ? null : contractName.getJCOInstance(), bindingName == null ? null : bindingName.getJCOInstance());
-            JCObject objFind = (JCObject)retObjectFind;
-            return new ServiceEndpoint(objFind);
+            return new ServiceEndpoint(retObjectFind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

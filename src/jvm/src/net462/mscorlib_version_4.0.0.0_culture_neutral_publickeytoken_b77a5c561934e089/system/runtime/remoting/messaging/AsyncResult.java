@@ -176,10 +176,9 @@ public class AsyncResult extends NetObject  {
         java.lang.Object retObjectGetReplyMessage = null;
         try {
             retObjectGetReplyMessage = classInstance.Invoke("GetReplyMessage");
-            JCObject objGetReplyMessage = (JCObject)retObjectGetReplyMessage;
-            return new IMessageImplementation(objGetReplyMessage);
+            return new IMessageImplementation(retObjectGetReplyMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetReplyMessage != null ? retObjectGetReplyMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetReplyMessage != null ? retObjectGetReplyMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -215,10 +214,9 @@ public class AsyncResult extends NetObject  {
         java.lang.Object retObjectSyncProcessMessage = null;
         try {
             retObjectSyncProcessMessage = classInstance.Invoke("SyncProcessMessage", msg == null ? null : msg.getJCOInstance());
-            JCObject objSyncProcessMessage = (JCObject)retObjectSyncProcessMessage;
-            return new IMessageImplementation(objSyncProcessMessage);
+            return new IMessageImplementation(retObjectSyncProcessMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSyncProcessMessage != null ? retObjectSyncProcessMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSyncProcessMessage != null ? retObjectSyncProcessMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -240,10 +238,9 @@ public class AsyncResult extends NetObject  {
         java.lang.Object retObjectAsyncProcessMessage = null;
         try {
             retObjectAsyncProcessMessage = classInstance.Invoke("AsyncProcessMessage", msg == null ? null : msg.getJCOInstance(), replySink == null ? null : replySink.getJCOInstance());
-            JCObject objAsyncProcessMessage = (JCObject)retObjectAsyncProcessMessage;
-            return new IMessageCtrlImplementation(objAsyncProcessMessage);
+            return new IMessageCtrlImplementation(retObjectAsyncProcessMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsyncProcessMessage != null ? retObjectAsyncProcessMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsyncProcessMessage != null ? retObjectAsyncProcessMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -363,10 +360,9 @@ public class AsyncResult extends NetObject  {
         java.lang.Object retObjectAsyncDelegate = null;
         try {
             retObjectAsyncDelegate = classInstance.Get("AsyncDelegate");
-            JCObject val = (JCObject)retObjectAsyncDelegate;
-            return new NetObject(val);
+            return new NetObject(retObjectAsyncDelegate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsyncDelegate != null ? retObjectAsyncDelegate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsyncDelegate != null ? retObjectAsyncDelegate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -385,10 +381,9 @@ public class AsyncResult extends NetObject  {
         java.lang.Object retObjectAsyncState = null;
         try {
             retObjectAsyncState = classInstance.Get("AsyncState");
-            JCObject val = (JCObject)retObjectAsyncState;
-            return new NetObject(val);
+            return new NetObject(retObjectAsyncState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsyncState != null ? retObjectAsyncState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsyncState != null ? retObjectAsyncState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -407,10 +402,9 @@ public class AsyncResult extends NetObject  {
         java.lang.Object retObjectNextSink = null;
         try {
             retObjectNextSink = classInstance.Get("NextSink");
-            JCObject val = (JCObject)retObjectNextSink;
-            return new IMessageSinkImplementation(val);
+            return new IMessageSinkImplementation(retObjectNextSink);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextSink != null ? retObjectNextSink.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNextSink != null ? retObjectNextSink.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -442,10 +436,9 @@ public class AsyncResult extends NetObject  {
         java.lang.Object retObjectAsyncWaitHandle = null;
         try {
             retObjectAsyncWaitHandle = classInstance.Get("AsyncWaitHandle");
-            JCObject val = (JCObject)retObjectAsyncWaitHandle;
-            return new WaitHandle(val);
+            return new WaitHandle(retObjectAsyncWaitHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsyncWaitHandle != null ? retObjectAsyncWaitHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsyncWaitHandle != null ? retObjectAsyncWaitHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

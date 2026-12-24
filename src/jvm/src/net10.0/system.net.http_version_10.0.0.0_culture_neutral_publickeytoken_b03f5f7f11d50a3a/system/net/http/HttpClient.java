@@ -276,10 +276,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectSend = null;
         try {
             retObjectSend = classInstance.Invoke("Send", request == null ? null : request.getJCOInstance(), completionOption == null ? null : completionOption.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objSend = (JCObject)retObjectSend;
-            return new HttpResponseMessage(objSend);
+            return new HttpResponseMessage(retObjectSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -314,10 +313,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectSend = null;
         try {
             retObjectSend = classInstance.Invoke("Send", request == null ? null : request.getJCOInstance(), completionOption == null ? null : completionOption.getJCOInstance());
-            JCObject objSend = (JCObject)retObjectSend;
-            return new HttpResponseMessage(objSend);
+            return new HttpResponseMessage(retObjectSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -352,10 +350,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectSend = null;
         try {
             retObjectSend = classInstance.Invoke("Send", request == null ? null : request.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objSend = (JCObject)retObjectSend;
-            return new HttpResponseMessage(objSend);
+            return new HttpResponseMessage(retObjectSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +386,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectSend = null;
         try {
             retObjectSend = classInstance.Invoke("Send", request == null ? null : request.getJCOInstance());
-            JCObject objSend = (JCObject)retObjectSend;
-            return new HttpResponseMessage(objSend);
+            return new HttpResponseMessage(retObjectSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -425,10 +421,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectGetByteArrayAsync = null;
         try {
             retObjectGetByteArrayAsync = classInstance.Invoke("GetByteArrayAsync", requestUri, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objGetByteArrayAsync = (JCObject)retObjectGetByteArrayAsync;
-            return new Task_1(objGetByteArrayAsync);
+            return new Task_1(retObjectGetByteArrayAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetByteArrayAsync != null ? retObjectGetByteArrayAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetByteArrayAsync != null ? retObjectGetByteArrayAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -460,10 +455,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectGetByteArrayAsync = null;
         try {
             retObjectGetByteArrayAsync = classInstance.Invoke("GetByteArrayAsync", requestUri);
-            JCObject objGetByteArrayAsync = (JCObject)retObjectGetByteArrayAsync;
-            return new Task_1(objGetByteArrayAsync);
+            return new Task_1(retObjectGetByteArrayAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetByteArrayAsync != null ? retObjectGetByteArrayAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetByteArrayAsync != null ? retObjectGetByteArrayAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -496,10 +490,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectGetByteArrayAsync = null;
         try {
             retObjectGetByteArrayAsync = classInstance.Invoke("GetByteArrayAsync", requestUri == null ? null : requestUri.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objGetByteArrayAsync = (JCObject)retObjectGetByteArrayAsync;
-            return new Task_1(objGetByteArrayAsync);
+            return new Task_1(retObjectGetByteArrayAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetByteArrayAsync != null ? retObjectGetByteArrayAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetByteArrayAsync != null ? retObjectGetByteArrayAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -530,10 +523,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectGetByteArrayAsync = null;
         try {
             retObjectGetByteArrayAsync = classInstance.Invoke("GetByteArrayAsync", requestUri == null ? null : requestUri.getJCOInstance());
-            JCObject objGetByteArrayAsync = (JCObject)retObjectGetByteArrayAsync;
-            return new Task_1(objGetByteArrayAsync);
+            return new Task_1(retObjectGetByteArrayAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetByteArrayAsync != null ? retObjectGetByteArrayAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetByteArrayAsync != null ? retObjectGetByteArrayAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -566,10 +558,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectGetStreamAsync = null;
         try {
             retObjectGetStreamAsync = classInstance.Invoke("GetStreamAsync", requestUri, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objGetStreamAsync = (JCObject)retObjectGetStreamAsync;
-            return new Task_1(objGetStreamAsync);
+            return new Task_1(retObjectGetStreamAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStreamAsync != null ? retObjectGetStreamAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStreamAsync != null ? retObjectGetStreamAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -601,10 +592,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectGetStreamAsync = null;
         try {
             retObjectGetStreamAsync = classInstance.Invoke("GetStreamAsync", requestUri);
-            JCObject objGetStreamAsync = (JCObject)retObjectGetStreamAsync;
-            return new Task_1(objGetStreamAsync);
+            return new Task_1(retObjectGetStreamAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStreamAsync != null ? retObjectGetStreamAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStreamAsync != null ? retObjectGetStreamAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -637,10 +627,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectGetStreamAsync = null;
         try {
             retObjectGetStreamAsync = classInstance.Invoke("GetStreamAsync", requestUri == null ? null : requestUri.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objGetStreamAsync = (JCObject)retObjectGetStreamAsync;
-            return new Task_1(objGetStreamAsync);
+            return new Task_1(retObjectGetStreamAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStreamAsync != null ? retObjectGetStreamAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStreamAsync != null ? retObjectGetStreamAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -671,10 +660,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectGetStreamAsync = null;
         try {
             retObjectGetStreamAsync = classInstance.Invoke("GetStreamAsync", requestUri == null ? null : requestUri.getJCOInstance());
-            JCObject objGetStreamAsync = (JCObject)retObjectGetStreamAsync;
-            return new Task_1(objGetStreamAsync);
+            return new Task_1(retObjectGetStreamAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStreamAsync != null ? retObjectGetStreamAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStreamAsync != null ? retObjectGetStreamAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -705,10 +693,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectDeleteAsync = null;
         try {
             retObjectDeleteAsync = classInstance.Invoke("DeleteAsync", requestUri, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objDeleteAsync = (JCObject)retObjectDeleteAsync;
-            return new Task_1(objDeleteAsync);
+            return new Task_1(retObjectDeleteAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeleteAsync != null ? retObjectDeleteAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeleteAsync != null ? retObjectDeleteAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -738,10 +725,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectDeleteAsync = null;
         try {
             retObjectDeleteAsync = classInstance.Invoke("DeleteAsync", requestUri);
-            JCObject objDeleteAsync = (JCObject)retObjectDeleteAsync;
-            return new Task_1(objDeleteAsync);
+            return new Task_1(retObjectDeleteAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeleteAsync != null ? retObjectDeleteAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeleteAsync != null ? retObjectDeleteAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -767,10 +753,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectDeleteAsync = null;
         try {
             retObjectDeleteAsync = classInstance.Invoke("DeleteAsync", requestUri == null ? null : requestUri.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objDeleteAsync = (JCObject)retObjectDeleteAsync;
-            return new Task_1(objDeleteAsync);
+            return new Task_1(retObjectDeleteAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeleteAsync != null ? retObjectDeleteAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeleteAsync != null ? retObjectDeleteAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -793,10 +778,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectDeleteAsync = null;
         try {
             retObjectDeleteAsync = classInstance.Invoke("DeleteAsync", requestUri == null ? null : requestUri.getJCOInstance());
-            JCObject objDeleteAsync = (JCObject)retObjectDeleteAsync;
-            return new Task_1(objDeleteAsync);
+            return new Task_1(retObjectDeleteAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeleteAsync != null ? retObjectDeleteAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeleteAsync != null ? retObjectDeleteAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -830,10 +814,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectGetAsync = null;
         try {
             retObjectGetAsync = classInstance.Invoke("GetAsync", requestUri, completionOption == null ? null : completionOption.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objGetAsync = (JCObject)retObjectGetAsync;
-            return new Task_1(objGetAsync);
+            return new Task_1(retObjectGetAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAsync != null ? retObjectGetAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAsync != null ? retObjectGetAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -865,10 +848,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectGetAsync = null;
         try {
             retObjectGetAsync = classInstance.Invoke("GetAsync", requestUri, completionOption == null ? null : completionOption.getJCOInstance());
-            JCObject objGetAsync = (JCObject)retObjectGetAsync;
-            return new Task_1(objGetAsync);
+            return new Task_1(retObjectGetAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAsync != null ? retObjectGetAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAsync != null ? retObjectGetAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -900,10 +882,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectGetAsync = null;
         try {
             retObjectGetAsync = classInstance.Invoke("GetAsync", requestUri, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objGetAsync = (JCObject)retObjectGetAsync;
-            return new Task_1(objGetAsync);
+            return new Task_1(retObjectGetAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAsync != null ? retObjectGetAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAsync != null ? retObjectGetAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -933,10 +914,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectGetAsync = null;
         try {
             retObjectGetAsync = classInstance.Invoke("GetAsync", requestUri);
-            JCObject objGetAsync = (JCObject)retObjectGetAsync;
-            return new Task_1(objGetAsync);
+            return new Task_1(retObjectGetAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAsync != null ? retObjectGetAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAsync != null ? retObjectGetAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -971,10 +951,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectGetAsync = null;
         try {
             retObjectGetAsync = classInstance.Invoke("GetAsync", requestUri == null ? null : requestUri.getJCOInstance(), completionOption == null ? null : completionOption.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objGetAsync = (JCObject)retObjectGetAsync;
-            return new Task_1(objGetAsync);
+            return new Task_1(retObjectGetAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAsync != null ? retObjectGetAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAsync != null ? retObjectGetAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1005,10 +984,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectGetAsync = null;
         try {
             retObjectGetAsync = classInstance.Invoke("GetAsync", requestUri == null ? null : requestUri.getJCOInstance(), completionOption == null ? null : completionOption.getJCOInstance());
-            JCObject objGetAsync = (JCObject)retObjectGetAsync;
-            return new Task_1(objGetAsync);
+            return new Task_1(retObjectGetAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAsync != null ? retObjectGetAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAsync != null ? retObjectGetAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1039,10 +1017,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectGetAsync = null;
         try {
             retObjectGetAsync = classInstance.Invoke("GetAsync", requestUri == null ? null : requestUri.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objGetAsync = (JCObject)retObjectGetAsync;
-            return new Task_1(objGetAsync);
+            return new Task_1(retObjectGetAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAsync != null ? retObjectGetAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAsync != null ? retObjectGetAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1071,10 +1048,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectGetAsync = null;
         try {
             retObjectGetAsync = classInstance.Invoke("GetAsync", requestUri == null ? null : requestUri.getJCOInstance());
-            JCObject objGetAsync = (JCObject)retObjectGetAsync;
-            return new Task_1(objGetAsync);
+            return new Task_1(retObjectGetAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAsync != null ? retObjectGetAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAsync != null ? retObjectGetAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1108,10 +1084,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectPatchAsync = null;
         try {
             retObjectPatchAsync = classInstance.Invoke("PatchAsync", requestUri, content == null ? null : content.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objPatchAsync = (JCObject)retObjectPatchAsync;
-            return new Task_1(objPatchAsync);
+            return new Task_1(retObjectPatchAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPatchAsync != null ? retObjectPatchAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPatchAsync != null ? retObjectPatchAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1144,10 +1119,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectPatchAsync = null;
         try {
             retObjectPatchAsync = classInstance.Invoke("PatchAsync", requestUri, content == null ? null : content.getJCOInstance());
-            JCObject objPatchAsync = (JCObject)retObjectPatchAsync;
-            return new Task_1(objPatchAsync);
+            return new Task_1(retObjectPatchAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPatchAsync != null ? retObjectPatchAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPatchAsync != null ? retObjectPatchAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1179,10 +1153,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectPatchAsync = null;
         try {
             retObjectPatchAsync = classInstance.Invoke("PatchAsync", requestUri == null ? null : requestUri.getJCOInstance(), content == null ? null : content.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objPatchAsync = (JCObject)retObjectPatchAsync;
-            return new Task_1(objPatchAsync);
+            return new Task_1(retObjectPatchAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPatchAsync != null ? retObjectPatchAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPatchAsync != null ? retObjectPatchAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1209,10 +1182,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectPatchAsync = null;
         try {
             retObjectPatchAsync = classInstance.Invoke("PatchAsync", requestUri == null ? null : requestUri.getJCOInstance(), content == null ? null : content.getJCOInstance());
-            JCObject objPatchAsync = (JCObject)retObjectPatchAsync;
-            return new Task_1(objPatchAsync);
+            return new Task_1(retObjectPatchAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPatchAsync != null ? retObjectPatchAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPatchAsync != null ? retObjectPatchAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1246,10 +1218,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectPostAsync = null;
         try {
             retObjectPostAsync = classInstance.Invoke("PostAsync", requestUri, content == null ? null : content.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objPostAsync = (JCObject)retObjectPostAsync;
-            return new Task_1(objPostAsync);
+            return new Task_1(retObjectPostAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPostAsync != null ? retObjectPostAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPostAsync != null ? retObjectPostAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1282,10 +1253,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectPostAsync = null;
         try {
             retObjectPostAsync = classInstance.Invoke("PostAsync", requestUri, content == null ? null : content.getJCOInstance());
-            JCObject objPostAsync = (JCObject)retObjectPostAsync;
-            return new Task_1(objPostAsync);
+            return new Task_1(retObjectPostAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPostAsync != null ? retObjectPostAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPostAsync != null ? retObjectPostAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1317,10 +1287,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectPostAsync = null;
         try {
             retObjectPostAsync = classInstance.Invoke("PostAsync", requestUri == null ? null : requestUri.getJCOInstance(), content == null ? null : content.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objPostAsync = (JCObject)retObjectPostAsync;
-            return new Task_1(objPostAsync);
+            return new Task_1(retObjectPostAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPostAsync != null ? retObjectPostAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPostAsync != null ? retObjectPostAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1347,10 +1316,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectPostAsync = null;
         try {
             retObjectPostAsync = classInstance.Invoke("PostAsync", requestUri == null ? null : requestUri.getJCOInstance(), content == null ? null : content.getJCOInstance());
-            JCObject objPostAsync = (JCObject)retObjectPostAsync;
-            return new Task_1(objPostAsync);
+            return new Task_1(retObjectPostAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPostAsync != null ? retObjectPostAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPostAsync != null ? retObjectPostAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1384,10 +1352,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectPutAsync = null;
         try {
             retObjectPutAsync = classInstance.Invoke("PutAsync", requestUri, content == null ? null : content.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objPutAsync = (JCObject)retObjectPutAsync;
-            return new Task_1(objPutAsync);
+            return new Task_1(retObjectPutAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPutAsync != null ? retObjectPutAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPutAsync != null ? retObjectPutAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1420,10 +1387,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectPutAsync = null;
         try {
             retObjectPutAsync = classInstance.Invoke("PutAsync", requestUri, content == null ? null : content.getJCOInstance());
-            JCObject objPutAsync = (JCObject)retObjectPutAsync;
-            return new Task_1(objPutAsync);
+            return new Task_1(retObjectPutAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPutAsync != null ? retObjectPutAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPutAsync != null ? retObjectPutAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1455,10 +1421,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectPutAsync = null;
         try {
             retObjectPutAsync = classInstance.Invoke("PutAsync", requestUri == null ? null : requestUri.getJCOInstance(), content == null ? null : content.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objPutAsync = (JCObject)retObjectPutAsync;
-            return new Task_1(objPutAsync);
+            return new Task_1(retObjectPutAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPutAsync != null ? retObjectPutAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPutAsync != null ? retObjectPutAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1485,10 +1450,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectPutAsync = null;
         try {
             retObjectPutAsync = classInstance.Invoke("PutAsync", requestUri == null ? null : requestUri.getJCOInstance(), content == null ? null : content.getJCOInstance());
-            JCObject objPutAsync = (JCObject)retObjectPutAsync;
-            return new Task_1(objPutAsync);
+            return new Task_1(retObjectPutAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPutAsync != null ? retObjectPutAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPutAsync != null ? retObjectPutAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1523,10 +1487,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectSendAsync = null;
         try {
             retObjectSendAsync = classInstance.Invoke("SendAsync", request == null ? null : request.getJCOInstance(), completionOption == null ? null : completionOption.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objSendAsync = (JCObject)retObjectSendAsync;
-            return new Task_1(objSendAsync);
+            return new Task_1(retObjectSendAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1560,10 +1523,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectSendAsync = null;
         try {
             retObjectSendAsync = classInstance.Invoke("SendAsync", request == null ? null : request.getJCOInstance(), completionOption == null ? null : completionOption.getJCOInstance());
-            JCObject objSendAsync = (JCObject)retObjectSendAsync;
-            return new Task_1(objSendAsync);
+            return new Task_1(retObjectSendAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1597,10 +1559,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectSendAsync = null;
         try {
             retObjectSendAsync = classInstance.Invoke("SendAsync", request == null ? null : request.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objSendAsync = (JCObject)retObjectSendAsync;
-            return new Task_1(objSendAsync);
+            return new Task_1(retObjectSendAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1633,10 +1594,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectSendAsync = null;
         try {
             retObjectSendAsync = classInstance.Invoke("SendAsync", request == null ? null : request.getJCOInstance());
-            JCObject objSendAsync = (JCObject)retObjectSendAsync;
-            return new Task_1(objSendAsync);
+            return new Task_1(retObjectSendAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1669,10 +1629,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectGetStringAsync = null;
         try {
             retObjectGetStringAsync = classInstance.Invoke("GetStringAsync", requestUri, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objGetStringAsync = (JCObject)retObjectGetStringAsync;
-            return new Task_1(objGetStringAsync);
+            return new Task_1(retObjectGetStringAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStringAsync != null ? retObjectGetStringAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStringAsync != null ? retObjectGetStringAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1704,10 +1663,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectGetStringAsync = null;
         try {
             retObjectGetStringAsync = classInstance.Invoke("GetStringAsync", requestUri);
-            JCObject objGetStringAsync = (JCObject)retObjectGetStringAsync;
-            return new Task_1(objGetStringAsync);
+            return new Task_1(retObjectGetStringAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStringAsync != null ? retObjectGetStringAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStringAsync != null ? retObjectGetStringAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1740,10 +1698,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectGetStringAsync = null;
         try {
             retObjectGetStringAsync = classInstance.Invoke("GetStringAsync", requestUri == null ? null : requestUri.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objGetStringAsync = (JCObject)retObjectGetStringAsync;
-            return new Task_1(objGetStringAsync);
+            return new Task_1(retObjectGetStringAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStringAsync != null ? retObjectGetStringAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStringAsync != null ? retObjectGetStringAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1774,10 +1731,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectGetStringAsync = null;
         try {
             retObjectGetStringAsync = classInstance.Invoke("GetStringAsync", requestUri == null ? null : requestUri.getJCOInstance());
-            JCObject objGetStringAsync = (JCObject)retObjectGetStringAsync;
-            return new Task_1(objGetStringAsync);
+            return new Task_1(retObjectGetStringAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStringAsync != null ? retObjectGetStringAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStringAsync != null ? retObjectGetStringAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1899,10 +1855,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectDefaultRequestHeaders = null;
         try {
             retObjectDefaultRequestHeaders = classInstance.Get("DefaultRequestHeaders");
-            JCObject val = (JCObject)retObjectDefaultRequestHeaders;
-            return new HttpRequestHeaders(val);
+            return new HttpRequestHeaders(retObjectDefaultRequestHeaders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultRequestHeaders != null ? retObjectDefaultRequestHeaders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultRequestHeaders != null ? retObjectDefaultRequestHeaders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1921,10 +1876,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectDefaultVersionPolicy = null;
         try {
             retObjectDefaultVersionPolicy = classInstance.Get("DefaultVersionPolicy");
-            JCObject val = (JCObject)retObjectDefaultVersionPolicy;
-            return new HttpVersionPolicy(val);
+            return new HttpVersionPolicy(retObjectDefaultVersionPolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultVersionPolicy != null ? retObjectDefaultVersionPolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultVersionPolicy != null ? retObjectDefaultVersionPolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1977,10 +1931,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectDefaultProxy = null;
         try {
             retObjectDefaultProxy = classType.Get("DefaultProxy");
-            JCObject val = (JCObject)retObjectDefaultProxy;
-            return new IWebProxyImplementation(val);
+            return new IWebProxyImplementation(retObjectDefaultProxy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultProxy != null ? retObjectDefaultProxy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultProxy != null ? retObjectDefaultProxy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2025,10 +1978,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectTimeout = null;
         try {
             retObjectTimeout = classInstance.Get("Timeout");
-            JCObject val = (JCObject)retObjectTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimeout != null ? retObjectTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimeout != null ? retObjectTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2075,10 +2027,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectBaseAddress = null;
         try {
             retObjectBaseAddress = classInstance.Get("BaseAddress");
-            JCObject val = (JCObject)retObjectBaseAddress;
-            return new Uri(val);
+            return new Uri(retObjectBaseAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaseAddress != null ? retObjectBaseAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaseAddress != null ? retObjectBaseAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2126,10 +2077,9 @@ public class HttpClient extends system.net.http.HttpMessageInvoker  {
         java.lang.Object retObjectDefaultRequestVersion = null;
         try {
             retObjectDefaultRequestVersion = classInstance.Get("DefaultRequestVersion");
-            JCObject val = (JCObject)retObjectDefaultRequestVersion;
-            return new Version(val);
+            return new Version(retObjectDefaultRequestVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultRequestVersion != null ? retObjectDefaultRequestVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultRequestVersion != null ? retObjectDefaultRequestVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

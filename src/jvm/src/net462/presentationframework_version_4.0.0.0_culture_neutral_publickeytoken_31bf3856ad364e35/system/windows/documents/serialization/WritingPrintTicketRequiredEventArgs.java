@@ -241,10 +241,9 @@ public class WritingPrintTicketRequiredEventArgs extends system.EventArgs  {
         java.lang.Object retObjectCurrentPrintTicket = null;
         try {
             retObjectCurrentPrintTicket = classInstance.Get("CurrentPrintTicket");
-            JCObject val = (JCObject)retObjectCurrentPrintTicket;
-            return new PrintTicket(val);
+            return new PrintTicket(retObjectCurrentPrintTicket);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentPrintTicket != null ? retObjectCurrentPrintTicket.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentPrintTicket != null ? retObjectCurrentPrintTicket.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +279,9 @@ public class WritingPrintTicketRequiredEventArgs extends system.EventArgs  {
         java.lang.Object retObjectCurrentPrintTicketLevel = null;
         try {
             retObjectCurrentPrintTicketLevel = classInstance.Get("CurrentPrintTicketLevel");
-            JCObject val = (JCObject)retObjectCurrentPrintTicketLevel;
-            return new PrintTicketLevel(val);
+            return new PrintTicketLevel(retObjectCurrentPrintTicketLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentPrintTicketLevel != null ? retObjectCurrentPrintTicketLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentPrintTicketLevel != null ? retObjectCurrentPrintTicketLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

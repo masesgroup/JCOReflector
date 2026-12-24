@@ -201,10 +201,9 @@ public class PostOrPrefixOperator extends microsoft.jscript.UnaryOp  {
         java.lang.Object retObjectEvaluatePostOrPrefix = null;
         try {
             retObjectEvaluatePostOrPrefix = classInstance.Invoke("EvaluatePostOrPrefix", v.getJCRefOut());
-            JCObject objEvaluatePostOrPrefix = (JCObject)retObjectEvaluatePostOrPrefix;
-            return new NetObject(objEvaluatePostOrPrefix);
+            return new NetObject(retObjectEvaluatePostOrPrefix);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEvaluatePostOrPrefix != null ? retObjectEvaluatePostOrPrefix.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEvaluatePostOrPrefix != null ? retObjectEvaluatePostOrPrefix.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

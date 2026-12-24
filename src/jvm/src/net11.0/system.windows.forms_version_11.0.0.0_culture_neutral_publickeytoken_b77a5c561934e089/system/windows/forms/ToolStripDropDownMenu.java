@@ -294,10 +294,9 @@ public class ToolStripDropDownMenu extends system.windows.forms.ToolStripDropDow
         java.lang.Object retObjectLayoutStyle = null;
         try {
             retObjectLayoutStyle = classInstance.Get("LayoutStyle");
-            JCObject val = (JCObject)retObjectLayoutStyle;
-            return new ToolStripLayoutStyle(val);
+            return new ToolStripLayoutStyle(retObjectLayoutStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLayoutStyle != null ? retObjectLayoutStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLayoutStyle != null ? retObjectLayoutStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

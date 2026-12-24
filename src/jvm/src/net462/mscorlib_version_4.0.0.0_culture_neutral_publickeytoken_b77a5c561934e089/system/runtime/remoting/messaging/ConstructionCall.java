@@ -236,10 +236,9 @@ public class ConstructionCall extends system.runtime.remoting.messaging.MethodCa
         java.lang.Object retObjectContextProperties = null;
         try {
             retObjectContextProperties = classInstance.Get("ContextProperties");
-            JCObject val = (JCObject)retObjectContextProperties;
-            return new IListImplementation(val);
+            return new IListImplementation(retObjectContextProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextProperties != null ? retObjectContextProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextProperties != null ? retObjectContextProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +285,9 @@ public class ConstructionCall extends system.runtime.remoting.messaging.MethodCa
         java.lang.Object retObjectActivator = null;
         try {
             retObjectActivator = classInstance.Get("Activator");
-            JCObject val = (JCObject)retObjectActivator;
-            return new IActivatorImplementation(val);
+            return new IActivatorImplementation(retObjectActivator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivator != null ? retObjectActivator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivator != null ? retObjectActivator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -355,10 +353,9 @@ public class ConstructionCall extends system.runtime.remoting.messaging.MethodCa
         java.lang.Object retObjectActivationType = null;
         try {
             retObjectActivationType = classInstance.Get("ActivationType");
-            JCObject val = (JCObject)retObjectActivationType;
-            return new NetType(val);
+            return new NetType(retObjectActivationType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivationType != null ? retObjectActivationType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivationType != null ? retObjectActivationType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

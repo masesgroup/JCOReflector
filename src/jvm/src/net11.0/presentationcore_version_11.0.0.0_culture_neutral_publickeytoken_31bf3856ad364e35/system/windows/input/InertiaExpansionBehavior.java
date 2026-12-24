@@ -317,10 +317,9 @@ public class InertiaExpansionBehavior extends NetObject  {
         java.lang.Object retObjectDesiredExpansion = null;
         try {
             retObjectDesiredExpansion = classInstance.Get("DesiredExpansion");
-            JCObject val = (JCObject)retObjectDesiredExpansion;
-            return new Vector(val);
+            return new Vector(retObjectDesiredExpansion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesiredExpansion != null ? retObjectDesiredExpansion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesiredExpansion != null ? retObjectDesiredExpansion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -356,10 +355,9 @@ public class InertiaExpansionBehavior extends NetObject  {
         java.lang.Object retObjectInitialVelocity = null;
         try {
             retObjectInitialVelocity = classInstance.Get("InitialVelocity");
-            JCObject val = (JCObject)retObjectInitialVelocity;
-            return new Vector(val);
+            return new Vector(retObjectInitialVelocity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInitialVelocity != null ? retObjectInitialVelocity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInitialVelocity != null ? retObjectInitialVelocity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

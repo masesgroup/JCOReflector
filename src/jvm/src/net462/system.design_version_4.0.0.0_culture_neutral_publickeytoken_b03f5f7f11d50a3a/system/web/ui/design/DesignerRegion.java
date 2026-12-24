@@ -211,10 +211,9 @@ public class DesignerRegion extends system.web.ui.design.DesignerObject  {
         java.lang.Object retObjectGetBounds = null;
         try {
             retObjectGetBounds = classInstance.Invoke("GetBounds");
-            JCObject objGetBounds = (JCObject)retObjectGetBounds;
-            return new Rectangle(objGetBounds);
+            return new Rectangle(retObjectGetBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +388,9 @@ public class DesignerRegion extends system.web.ui.design.DesignerObject  {
         java.lang.Object retObjectUserData = null;
         try {
             retObjectUserData = classInstance.Get("UserData");
-            JCObject val = (JCObject)retObjectUserData;
-            return new NetObject(val);
+            return new NetObject(retObjectUserData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUserData != null ? retObjectUserData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUserData != null ? retObjectUserData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

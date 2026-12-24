@@ -496,10 +496,9 @@ public class FrozenSet_1<T extends IJCOBridgeReflected> extends NetObjectEnumera
         java.lang.Object retObjectComparer = null;
         try {
             retObjectComparer = classInstance.Get("Comparer");
-            JCObject val = (JCObject)retObjectComparer;
-            return new IEqualityComparer_1Implementation(val);
+            return new IEqualityComparer_1Implementation(retObjectComparer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComparer != null ? retObjectComparer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComparer != null ? retObjectComparer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -518,10 +517,9 @@ public class FrozenSet_1<T extends IJCOBridgeReflected> extends NetObjectEnumera
         java.lang.Object retObjectItems = null;
         try {
             retObjectItems = classInstance.Get("Items");
-            JCObject val = (JCObject)retObjectItems;
-            return new ImmutableArray_1(val);
+            return new ImmutableArray_1(retObjectItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

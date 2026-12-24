@@ -175,10 +175,9 @@ public class EnvironmentLocationValue_1<T extends IJCOBridgeReflected> extends s
         java.lang.Object retObjectLocationReference = null;
         try {
             retObjectLocationReference = classInstance.Get("LocationReference");
-            JCObject val = (JCObject)retObjectLocationReference;
-            return new LocationReference(val);
+            return new LocationReference(retObjectLocationReference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocationReference != null ? retObjectLocationReference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocationReference != null ? retObjectLocationReference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

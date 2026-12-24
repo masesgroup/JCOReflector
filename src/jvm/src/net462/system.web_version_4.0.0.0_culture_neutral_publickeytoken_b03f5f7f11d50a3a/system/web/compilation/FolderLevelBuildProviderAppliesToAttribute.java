@@ -192,10 +192,9 @@ public class FolderLevelBuildProviderAppliesToAttribute extends system.Attribute
         java.lang.Object retObjectAppliesTo = null;
         try {
             retObjectAppliesTo = classInstance.Get("AppliesTo");
-            JCObject val = (JCObject)retObjectAppliesTo;
-            return new FolderLevelBuildProviderAppliesTo(val);
+            return new FolderLevelBuildProviderAppliesTo(retObjectAppliesTo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAppliesTo != null ? retObjectAppliesTo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAppliesTo != null ? retObjectAppliesTo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

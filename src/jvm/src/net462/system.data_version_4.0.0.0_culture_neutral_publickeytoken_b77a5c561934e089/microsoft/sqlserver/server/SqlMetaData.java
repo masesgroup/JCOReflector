@@ -42,7 +42,6 @@ import system.data.SqlDbType;
 import system.data.sqlclient.SortOrder;
 import system.data.sqltypes.SqlCompareOptions;
 import microsoft.sqlserver.server.SqlMetaData;
-import system.Single;
 import system.data.sqltypes.SqlBinary;
 import system.data.sqltypes.SqlBoolean;
 import system.data.sqltypes.SqlByte;
@@ -1135,10 +1134,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectInferFromValue = null;
         try {
             retObjectInferFromValue = classType.Invoke("InferFromValue", value == null ? null : value.getJCOInstance(), name);
-            JCObject objInferFromValue = (JCObject)retObjectInferFromValue;
-            return new SqlMetaData(objInferFromValue);
+            return new SqlMetaData(retObjectInferFromValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInferFromValue != null ? retObjectInferFromValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInferFromValue != null ? retObjectInferFromValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1147,7 +1145,7 @@ public class SqlMetaData extends NetObject  {
     /**
      * Invokes the .NET member Adjust.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -1161,16 +1159,41 @@ public class SqlMetaData extends NetObject  {
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.SqlServer.Server.SqlMetaData.Adjust" target="_top">.NET documentation</a>
      */
-    public Single Adjust(Single value) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public float Adjust(float value) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectAdjust = null;
         try {
-            retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new Single(objAdjust);
+            retObjectAdjust = classInstance.Invoke("Adjust", value);
+            return (float)retObjectAdjust;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            boolean reportAdjustError = true;
+            java.lang.String retObjectAdjust_ToString = retObjectAdjust == null ? "null" : retObjectAdjust.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectAdjust != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectAdjustClass = retObjectAdjust.getClass();
+                    // java.lang.reflect.Method retObjectAdjustMethod = retObjectAdjustClass.getMethod("floatValue");
+                    // return (float)retObjectAdjustMethod.invoke(retObjectAdjust);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectAdjustNumber = java.text.NumberFormat.getInstance().parse(retObjectAdjust_ToString);
+                    return retObjectAdjustNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportAdjustError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectAdjust != null ? retObjectAdjust.getClass() : "null", retObjectAdjust_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportAdjustError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1200,10 +1223,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectAdjust = null;
         try {
             retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new SqlBinary(objAdjust);
+            return new SqlBinary(retObjectAdjust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1232,10 +1254,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectAdjust = null;
         try {
             retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new SqlBoolean(objAdjust);
+            return new SqlBoolean(retObjectAdjust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1264,10 +1285,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectAdjust = null;
         try {
             retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new SqlByte(objAdjust);
+            return new SqlByte(retObjectAdjust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1298,10 +1318,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectAdjust = null;
         try {
             retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new SqlBytes(objAdjust);
+            return new SqlBytes(retObjectAdjust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1332,10 +1351,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectAdjust = null;
         try {
             retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new SqlChars(objAdjust);
+            return new SqlChars(retObjectAdjust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1365,10 +1383,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectAdjust = null;
         try {
             retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new SqlDateTime(objAdjust);
+            return new SqlDateTime(retObjectAdjust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1402,10 +1419,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectAdjust = null;
         try {
             retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new SqlDecimal(objAdjust);
+            return new SqlDecimal(retObjectAdjust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1434,10 +1450,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectAdjust = null;
         try {
             retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new SqlDouble(objAdjust);
+            return new SqlDouble(retObjectAdjust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1466,10 +1481,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectAdjust = null;
         try {
             retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new SqlGuid(objAdjust);
+            return new SqlGuid(retObjectAdjust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1498,10 +1512,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectAdjust = null;
         try {
             retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new SqlInt16(objAdjust);
+            return new SqlInt16(retObjectAdjust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1530,10 +1543,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectAdjust = null;
         try {
             retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new SqlInt32(objAdjust);
+            return new SqlInt32(retObjectAdjust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1562,10 +1574,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectAdjust = null;
         try {
             retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new SqlInt64(objAdjust);
+            return new SqlInt64(retObjectAdjust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1595,10 +1606,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectAdjust = null;
         try {
             retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new SqlMoney(objAdjust);
+            return new SqlMoney(retObjectAdjust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1627,10 +1637,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectAdjust = null;
         try {
             retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new SqlSingle(objAdjust);
+            return new SqlSingle(retObjectAdjust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1663,10 +1672,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectAdjust = null;
         try {
             retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new SqlString(objAdjust);
+            return new SqlString(retObjectAdjust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1695,10 +1703,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectAdjust = null;
         try {
             retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new SqlXml(objAdjust);
+            return new SqlXml(retObjectAdjust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1725,10 +1732,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectAdjust = null;
         try {
             retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new DateTime(objAdjust);
+            return new DateTime(retObjectAdjust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1757,10 +1763,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectAdjust = null;
         try {
             retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new DateTimeOffset(objAdjust);
+            return new DateTimeOffset(retObjectAdjust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1794,10 +1799,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectAdjust = null;
         try {
             retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new Decimal(objAdjust);
+            return new Decimal(retObjectAdjust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1826,10 +1830,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectAdjust = null;
         try {
             retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new Guid(objAdjust);
+            return new Guid(retObjectAdjust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1863,10 +1866,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectAdjust = null;
         try {
             retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new NetObject(objAdjust);
+            return new NetObject(retObjectAdjust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1926,10 +1928,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectAdjust = null;
         try {
             retObjectAdjust = classInstance.Invoke("Adjust", value == null ? null : value.getJCOInstance());
-            JCObject objAdjust = (JCObject)retObjectAdjust;
-            return new TimeSpan(objAdjust);
+            return new TimeSpan(retObjectAdjust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjust != null ? retObjectAdjust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2276,10 +2277,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectDbType = null;
         try {
             retObjectDbType = classInstance.Get("DbType");
-            JCObject val = (JCObject)retObjectDbType;
-            return new DbType(val);
+            return new DbType(retObjectDbType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDbType != null ? retObjectDbType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDbType != null ? retObjectDbType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2298,10 +2298,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectSortOrder = null;
         try {
             retObjectSortOrder = classInstance.Get("SortOrder");
-            JCObject val = (JCObject)retObjectSortOrder;
-            return new SortOrder(val);
+            return new SortOrder(retObjectSortOrder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSortOrder != null ? retObjectSortOrder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSortOrder != null ? retObjectSortOrder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2320,10 +2319,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectSqlDbType = null;
         try {
             retObjectSqlDbType = classInstance.Get("SqlDbType");
-            JCObject val = (JCObject)retObjectSqlDbType;
-            return new SqlDbType(val);
+            return new SqlDbType(retObjectSqlDbType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSqlDbType != null ? retObjectSqlDbType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSqlDbType != null ? retObjectSqlDbType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2342,10 +2340,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectCompareOptions = null;
         try {
             retObjectCompareOptions = classInstance.Get("CompareOptions");
-            JCObject val = (JCObject)retObjectCompareOptions;
-            return new SqlCompareOptions(val);
+            return new SqlCompareOptions(retObjectCompareOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompareOptions != null ? retObjectCompareOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompareOptions != null ? retObjectCompareOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2469,10 +2466,9 @@ public class SqlMetaData extends NetObject  {
         java.lang.Object retObjectType = null;
         try {
             retObjectType = classInstance.Get("Type");
-            JCObject val = (JCObject)retObjectType;
-            return new NetType(val);
+            return new NetType(retObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectType != null ? retObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectType != null ? retObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

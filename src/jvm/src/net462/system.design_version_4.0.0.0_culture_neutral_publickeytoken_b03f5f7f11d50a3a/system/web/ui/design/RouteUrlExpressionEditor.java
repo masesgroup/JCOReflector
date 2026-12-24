@@ -201,10 +201,9 @@ public class RouteUrlExpressionEditor extends system.web.ui.design.ExpressionEdi
         java.lang.Object retObjectEvaluateExpression = null;
         try {
             retObjectEvaluateExpression = classInstance.Invoke("EvaluateExpression", expression, parseTimeData == null ? null : parseTimeData.getJCOInstance(), propertyType == null ? null : propertyType.getJCOInstance(), serviceProvider == null ? null : serviceProvider.getJCOInstance());
-            JCObject objEvaluateExpression = (JCObject)retObjectEvaluateExpression;
-            return new NetObject(objEvaluateExpression);
+            return new NetObject(retObjectEvaluateExpression);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEvaluateExpression != null ? retObjectEvaluateExpression.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEvaluateExpression != null ? retObjectEvaluateExpression.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -234,10 +233,9 @@ public class RouteUrlExpressionEditor extends system.web.ui.design.ExpressionEdi
         java.lang.Object retObjectGetExpressionEditorSheet = null;
         try {
             retObjectGetExpressionEditorSheet = classInstance.Invoke("GetExpressionEditorSheet", expression, serviceProvider == null ? null : serviceProvider.getJCOInstance());
-            JCObject objGetExpressionEditorSheet = (JCObject)retObjectGetExpressionEditorSheet;
-            return new ExpressionEditorSheet(objGetExpressionEditorSheet);
+            return new ExpressionEditorSheet(retObjectGetExpressionEditorSheet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetExpressionEditorSheet != null ? retObjectGetExpressionEditorSheet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetExpressionEditorSheet != null ? retObjectGetExpressionEditorSheet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

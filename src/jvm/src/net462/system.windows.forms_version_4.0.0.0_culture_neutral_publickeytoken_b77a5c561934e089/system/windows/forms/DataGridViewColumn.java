@@ -41,7 +41,6 @@ import java.util.ArrayList;
 import system.windows.forms.DataGridViewBand;
 import system.windows.forms.DataGridViewCell;
 import system.windows.forms.DataGridViewAutoSizeColumnMode;
-import system.Single;
 import system.componentmodel.ISite;
 import system.componentmodel.ISiteImplementation;
 import system.windows.forms.ContextMenuStrip;
@@ -322,10 +321,9 @@ public class DataGridViewColumn extends system.windows.forms.DataGridViewBand  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -690,16 +688,41 @@ public class DataGridViewColumn extends system.windows.forms.DataGridViewBand  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Forms.DataGridViewColumn.FillWeight" target="_top">.NET documentation</a>
      */
-    public Single getFillWeight() throws Throwable {
+    public float getFillWeight() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectFillWeight = null;
         try {
             retObjectFillWeight = classInstance.Get("FillWeight");
-            JCObject val = (JCObject)retObjectFillWeight;
-            return new Single(val);
+            return (float)retObjectFillWeight;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFillWeight != null ? retObjectFillWeight.getClass() : "null"), cce);
+            boolean reportFillWeightError = true;
+            java.lang.String retObjectFillWeight_ToString = retObjectFillWeight == null ? "null" : retObjectFillWeight.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectFillWeight != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectFillWeightClass = retObjectFillWeight.getClass();
+                    // java.lang.reflect.Method retObjectFillWeightMethod = retObjectFillWeightClass.getMethod("floatValue");
+                    // return (float)retObjectFillWeightMethod.invoke(retObjectFillWeight);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectFillWeightNumber = java.text.NumberFormat.getInstance().parse(retObjectFillWeight_ToString);
+                    return retObjectFillWeightNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportFillWeightError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectFillWeight != null ? retObjectFillWeight.getClass() : "null", retObjectFillWeight_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportFillWeightError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -730,11 +753,11 @@ public class DataGridViewColumn extends system.windows.forms.DataGridViewBand  {
      * @throws system.security.SecurityException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Forms.DataGridViewColumn.FillWeight" target="_top">.NET documentation</a>
      */
-    public void setFillWeight(Single FillWeight) throws Throwable, system.ArgumentNullException, system.TypeLoadException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotSupportedException, system.globalization.CultureNotFoundException, system.ArgumentOutOfRangeException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.componentmodel.Win32Exception, system.OutOfMemoryException, system.componentmodel.InvalidEnumArgumentException, system.ArithmeticException, system.RankException, system.security.SecurityException {
+    public void setFillWeight(float FillWeight) throws Throwable, system.ArgumentNullException, system.TypeLoadException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotSupportedException, system.globalization.CultureNotFoundException, system.ArgumentOutOfRangeException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.componentmodel.Win32Exception, system.OutOfMemoryException, system.componentmodel.InvalidEnumArgumentException, system.ArithmeticException, system.RankException, system.security.SecurityException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Set("FillWeight", FillWeight == null ? null : FillWeight.getJCOInstance());
+            classInstance.Set("FillWeight", FillWeight);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -753,10 +776,9 @@ public class DataGridViewColumn extends system.windows.forms.DataGridViewBand  {
         java.lang.Object retObjectSite = null;
         try {
             retObjectSite = classInstance.Get("Site");
-            JCObject val = (JCObject)retObjectSite;
-            return new ISiteImplementation(val);
+            return new ISiteImplementation(retObjectSite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSite != null ? retObjectSite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSite != null ? retObjectSite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1024,10 +1046,9 @@ public class DataGridViewColumn extends system.windows.forms.DataGridViewBand  {
         java.lang.Object retObjectCellType = null;
         try {
             retObjectCellType = classInstance.Get("CellType");
-            JCObject val = (JCObject)retObjectCellType;
-            return new NetType(val);
+            return new NetType(retObjectCellType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCellType != null ? retObjectCellType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCellType != null ? retObjectCellType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1046,10 +1067,9 @@ public class DataGridViewColumn extends system.windows.forms.DataGridViewBand  {
         java.lang.Object retObjectValueType = null;
         try {
             retObjectValueType = classInstance.Get("ValueType");
-            JCObject val = (JCObject)retObjectValueType;
-            return new NetType(val);
+            return new NetType(retObjectValueType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValueType != null ? retObjectValueType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValueType != null ? retObjectValueType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1085,10 +1105,9 @@ public class DataGridViewColumn extends system.windows.forms.DataGridViewBand  {
         java.lang.Object retObjectAutoSizeMode = null;
         try {
             retObjectAutoSizeMode = classInstance.Get("AutoSizeMode");
-            JCObject val = (JCObject)retObjectAutoSizeMode;
-            return new DataGridViewAutoSizeColumnMode(val);
+            return new DataGridViewAutoSizeColumnMode(retObjectAutoSizeMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoSizeMode != null ? retObjectAutoSizeMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoSizeMode != null ? retObjectAutoSizeMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1140,10 +1159,9 @@ public class DataGridViewColumn extends system.windows.forms.DataGridViewBand  {
         java.lang.Object retObjectInheritedAutoSizeMode = null;
         try {
             retObjectInheritedAutoSizeMode = classInstance.Get("InheritedAutoSizeMode");
-            JCObject val = (JCObject)retObjectInheritedAutoSizeMode;
-            return new DataGridViewAutoSizeColumnMode(val);
+            return new DataGridViewAutoSizeColumnMode(retObjectInheritedAutoSizeMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInheritedAutoSizeMode != null ? retObjectInheritedAutoSizeMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInheritedAutoSizeMode != null ? retObjectInheritedAutoSizeMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1162,10 +1180,9 @@ public class DataGridViewColumn extends system.windows.forms.DataGridViewBand  {
         java.lang.Object retObjectCellTemplate = null;
         try {
             retObjectCellTemplate = classInstance.Get("CellTemplate");
-            JCObject val = (JCObject)retObjectCellTemplate;
-            return new DataGridViewCell(val);
+            return new DataGridViewCell(retObjectCellTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCellTemplate != null ? retObjectCellTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCellTemplate != null ? retObjectCellTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1210,10 +1227,9 @@ public class DataGridViewColumn extends system.windows.forms.DataGridViewBand  {
         java.lang.Object retObjectHeaderCell = null;
         try {
             retObjectHeaderCell = classInstance.Get("HeaderCell");
-            JCObject val = (JCObject)retObjectHeaderCell;
-            return new DataGridViewColumnHeaderCell(val);
+            return new DataGridViewColumnHeaderCell(retObjectHeaderCell);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderCell != null ? retObjectHeaderCell.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderCell != null ? retObjectHeaderCell.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1261,10 +1277,9 @@ public class DataGridViewColumn extends system.windows.forms.DataGridViewBand  {
         java.lang.Object retObjectSortMode = null;
         try {
             retObjectSortMode = classInstance.Get("SortMode");
-            JCObject val = (JCObject)retObjectSortMode;
-            return new DataGridViewColumnSortMode(val);
+            return new DataGridViewColumnSortMode(retObjectSortMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSortMode != null ? retObjectSortMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSortMode != null ? retObjectSortMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

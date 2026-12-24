@@ -189,10 +189,9 @@ public class PortType extends system.web.services.description.NamedItem  {
         java.lang.Object retObjectOperations = null;
         try {
             retObjectOperations = classInstance.Get("Operations");
-            JCObject val = (JCObject)retObjectOperations;
-            return new OperationCollection(val);
+            return new OperationCollection(retObjectOperations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOperations != null ? retObjectOperations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOperations != null ? retObjectOperations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -211,10 +210,9 @@ public class PortType extends system.web.services.description.NamedItem  {
         java.lang.Object retObjectServiceDescription = null;
         try {
             retObjectServiceDescription = classInstance.Get("ServiceDescription");
-            JCObject val = (JCObject)retObjectServiceDescription;
-            return new ServiceDescription(val);
+            return new ServiceDescription(retObjectServiceDescription);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServiceDescription != null ? retObjectServiceDescription.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServiceDescription != null ? retObjectServiceDescription.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

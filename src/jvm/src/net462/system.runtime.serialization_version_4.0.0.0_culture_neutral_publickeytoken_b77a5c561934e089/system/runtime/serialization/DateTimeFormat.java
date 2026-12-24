@@ -239,10 +239,9 @@ public class DateTimeFormat extends NetObject  {
         java.lang.Object retObjectDateTimeStyles = null;
         try {
             retObjectDateTimeStyles = classInstance.Get("DateTimeStyles");
-            JCObject val = (JCObject)retObjectDateTimeStyles;
-            return new DateTimeStyles(val);
+            return new DateTimeStyles(retObjectDateTimeStyles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDateTimeStyles != null ? retObjectDateTimeStyles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDateTimeStyles != null ? retObjectDateTimeStyles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -278,10 +277,9 @@ public class DateTimeFormat extends NetObject  {
         java.lang.Object retObjectFormatProvider = null;
         try {
             retObjectFormatProvider = classInstance.Get("FormatProvider");
-            JCObject val = (JCObject)retObjectFormatProvider;
-            return new IFormatProviderImplementation(val);
+            return new IFormatProviderImplementation(retObjectFormatProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFormatProvider != null ? retObjectFormatProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFormatProvider != null ? retObjectFormatProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

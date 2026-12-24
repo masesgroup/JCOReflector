@@ -180,10 +180,9 @@ public class ActivationContext extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreatePartialActivationContext = null;
         try {
             retObjectCreatePartialActivationContext = classType.Invoke("CreatePartialActivationContext", identity == null ? null : identity.getJCOInstance());
-            JCObject objCreatePartialActivationContext = (JCObject)retObjectCreatePartialActivationContext;
-            return new ActivationContext(objCreatePartialActivationContext);
+            return new ActivationContext(retObjectCreatePartialActivationContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePartialActivationContext != null ? retObjectCreatePartialActivationContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePartialActivationContext != null ? retObjectCreatePartialActivationContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -208,10 +207,9 @@ public class ActivationContext extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreatePartialActivationContext = null;
         try {
             retObjectCreatePartialActivationContext = classType.Invoke("CreatePartialActivationContext", identity == null ? null : identity.getJCOInstance(), manifestPaths);
-            JCObject objCreatePartialActivationContext = (JCObject)retObjectCreatePartialActivationContext;
-            return new ActivationContext(objCreatePartialActivationContext);
+            return new ActivationContext(retObjectCreatePartialActivationContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePartialActivationContext != null ? retObjectCreatePartialActivationContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePartialActivationContext != null ? retObjectCreatePartialActivationContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -236,10 +234,9 @@ public class ActivationContext extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreatePartialActivationContext = null;
         try {
             retObjectCreatePartialActivationContext = classType.Invoke("CreatePartialActivationContext", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1.getJCRefOut());
-            JCObject objCreatePartialActivationContext = (JCObject)retObjectCreatePartialActivationContext;
-            return new ActivationContext(objCreatePartialActivationContext);
+            return new ActivationContext(retObjectCreatePartialActivationContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePartialActivationContext != null ? retObjectCreatePartialActivationContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePartialActivationContext != null ? retObjectCreatePartialActivationContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -397,10 +394,9 @@ public class ActivationContext extends NetObject implements AutoCloseable {
         java.lang.Object retObjectIdentity = null;
         try {
             retObjectIdentity = classInstance.Get("Identity");
-            JCObject val = (JCObject)retObjectIdentity;
-            return new ApplicationIdentity(val);
+            return new ApplicationIdentity(retObjectIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIdentity != null ? retObjectIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIdentity != null ? retObjectIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

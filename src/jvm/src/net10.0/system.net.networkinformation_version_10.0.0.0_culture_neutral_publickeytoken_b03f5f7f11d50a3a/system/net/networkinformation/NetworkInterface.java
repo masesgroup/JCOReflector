@@ -248,10 +248,9 @@ public class NetworkInterface extends NetObject  {
         java.lang.Object retObjectGetIPProperties = null;
         try {
             retObjectGetIPProperties = classInstance.Invoke("GetIPProperties");
-            JCObject objGetIPProperties = (JCObject)retObjectGetIPProperties;
-            return new IPInterfaceProperties(objGetIPProperties);
+            return new IPInterfaceProperties(retObjectGetIPProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIPProperties != null ? retObjectGetIPProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIPProperties != null ? retObjectGetIPProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -278,10 +277,9 @@ public class NetworkInterface extends NetObject  {
         java.lang.Object retObjectGetIPStatistics = null;
         try {
             retObjectGetIPStatistics = classInstance.Invoke("GetIPStatistics");
-            JCObject objGetIPStatistics = (JCObject)retObjectGetIPStatistics;
-            return new IPInterfaceStatistics(objGetIPStatistics);
+            return new IPInterfaceStatistics(retObjectGetIPStatistics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIPStatistics != null ? retObjectGetIPStatistics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIPStatistics != null ? retObjectGetIPStatistics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -308,10 +306,9 @@ public class NetworkInterface extends NetObject  {
         java.lang.Object retObjectGetIPv4Statistics = null;
         try {
             retObjectGetIPv4Statistics = classInstance.Invoke("GetIPv4Statistics");
-            JCObject objGetIPv4Statistics = (JCObject)retObjectGetIPv4Statistics;
-            return new IPv4InterfaceStatistics(objGetIPv4Statistics);
+            return new IPv4InterfaceStatistics(retObjectGetIPv4Statistics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIPv4Statistics != null ? retObjectGetIPv4Statistics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIPv4Statistics != null ? retObjectGetIPv4Statistics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -376,10 +373,9 @@ public class NetworkInterface extends NetObject  {
         java.lang.Object retObjectGetPhysicalAddress = null;
         try {
             retObjectGetPhysicalAddress = classInstance.Invoke("GetPhysicalAddress");
-            JCObject objGetPhysicalAddress = (JCObject)retObjectGetPhysicalAddress;
-            return new PhysicalAddress(objGetPhysicalAddress);
+            return new PhysicalAddress(retObjectGetPhysicalAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPhysicalAddress != null ? retObjectGetPhysicalAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPhysicalAddress != null ? retObjectGetPhysicalAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -629,10 +625,9 @@ public class NetworkInterface extends NetObject  {
         java.lang.Object retObjectNetworkInterfaceType = null;
         try {
             retObjectNetworkInterfaceType = classInstance.Get("NetworkInterfaceType");
-            JCObject val = (JCObject)retObjectNetworkInterfaceType;
-            return new NetworkInterfaceType(val);
+            return new NetworkInterfaceType(retObjectNetworkInterfaceType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNetworkInterfaceType != null ? retObjectNetworkInterfaceType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNetworkInterfaceType != null ? retObjectNetworkInterfaceType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -659,10 +654,9 @@ public class NetworkInterface extends NetObject  {
         java.lang.Object retObjectOperationalStatus = null;
         try {
             retObjectOperationalStatus = classInstance.Get("OperationalStatus");
-            JCObject val = (JCObject)retObjectOperationalStatus;
-            return new OperationalStatus(val);
+            return new OperationalStatus(retObjectOperationalStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOperationalStatus != null ? retObjectOperationalStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOperationalStatus != null ? retObjectOperationalStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

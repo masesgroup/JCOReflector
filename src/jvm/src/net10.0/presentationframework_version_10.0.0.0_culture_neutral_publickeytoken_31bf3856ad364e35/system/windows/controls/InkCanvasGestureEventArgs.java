@@ -211,10 +211,9 @@ public class InkCanvasGestureEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectGetGestureRecognitionResults = null;
         try {
             retObjectGetGestureRecognitionResults = classInstance.Invoke("GetGestureRecognitionResults");
-            JCObject objGetGestureRecognitionResults = (JCObject)retObjectGetGestureRecognitionResults;
-            return new ReadOnlyCollection_1(objGetGestureRecognitionResults);
+            return new ReadOnlyCollection_1(retObjectGetGestureRecognitionResults);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGestureRecognitionResults != null ? retObjectGetGestureRecognitionResults.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGestureRecognitionResults != null ? retObjectGetGestureRecognitionResults.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -275,10 +274,9 @@ public class InkCanvasGestureEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectStrokes = null;
         try {
             retObjectStrokes = classInstance.Get("Strokes");
-            JCObject val = (JCObject)retObjectStrokes;
-            return new StrokeCollection(val);
+            return new StrokeCollection(retObjectStrokes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStrokes != null ? retObjectStrokes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStrokes != null ? retObjectStrokes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

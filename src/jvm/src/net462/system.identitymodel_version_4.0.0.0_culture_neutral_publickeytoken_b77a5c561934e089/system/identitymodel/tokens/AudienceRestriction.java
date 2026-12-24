@@ -205,10 +205,9 @@ public class AudienceRestriction extends NetObject  {
         java.lang.Object retObjectAllowedAudienceUris = null;
         try {
             retObjectAllowedAudienceUris = classInstance.Get("AllowedAudienceUris");
-            JCObject val = (JCObject)retObjectAllowedAudienceUris;
-            return new Collection_1(val);
+            return new Collection_1(retObjectAllowedAudienceUris);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllowedAudienceUris != null ? retObjectAllowedAudienceUris.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllowedAudienceUris != null ? retObjectAllowedAudienceUris.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -227,10 +226,9 @@ public class AudienceRestriction extends NetObject  {
         java.lang.Object retObjectAudienceMode = null;
         try {
             retObjectAudienceMode = classInstance.Get("AudienceMode");
-            JCObject val = (JCObject)retObjectAudienceMode;
-            return new AudienceUriMode(val);
+            return new AudienceUriMode(retObjectAudienceMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAudienceMode != null ? retObjectAudienceMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAudienceMode != null ? retObjectAudienceMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -169,10 +169,9 @@ public class ReferenceHandler extends NetObject  {
         java.lang.Object retObjectCreateResolver = null;
         try {
             retObjectCreateResolver = classInstance.Invoke("CreateResolver");
-            JCObject objCreateResolver = (JCObject)retObjectCreateResolver;
-            return new ReferenceResolver(objCreateResolver);
+            return new ReferenceResolver(retObjectCreateResolver);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateResolver != null ? retObjectCreateResolver.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateResolver != null ? retObjectCreateResolver.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -195,10 +194,9 @@ public class ReferenceHandler extends NetObject  {
         java.lang.Object retObjectIgnoreCycles = null;
         try {
             retObjectIgnoreCycles = classType.Get("IgnoreCycles");
-            JCObject val = (JCObject)retObjectIgnoreCycles;
-            return new ReferenceHandler(val);
+            return new ReferenceHandler(retObjectIgnoreCycles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIgnoreCycles != null ? retObjectIgnoreCycles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIgnoreCycles != null ? retObjectIgnoreCycles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +215,9 @@ public class ReferenceHandler extends NetObject  {
         java.lang.Object retObjectPreserve = null;
         try {
             retObjectPreserve = classType.Get("Preserve");
-            JCObject val = (JCObject)retObjectPreserve;
-            return new ReferenceHandler(val);
+            return new ReferenceHandler(retObjectPreserve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreserve != null ? retObjectPreserve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreserve != null ? retObjectPreserve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

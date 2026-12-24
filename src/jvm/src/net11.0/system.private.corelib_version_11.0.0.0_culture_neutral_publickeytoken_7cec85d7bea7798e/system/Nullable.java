@@ -250,10 +250,9 @@ public class Nullable extends NetObject  {
         java.lang.Object retObjectGetUnderlyingType = null;
         try {
             retObjectGetUnderlyingType = classType.Invoke("GetUnderlyingType", nullableType == null ? null : nullableType.getJCOInstance());
-            JCObject objGetUnderlyingType = (JCObject)retObjectGetUnderlyingType;
-            return new NetType(objGetUnderlyingType);
+            return new NetType(retObjectGetUnderlyingType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUnderlyingType != null ? retObjectGetUnderlyingType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUnderlyingType != null ? retObjectGetUnderlyingType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

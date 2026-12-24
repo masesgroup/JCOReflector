@@ -338,10 +338,9 @@ public class LinkedResource extends system.net.mail.AttachmentBase  {
         java.lang.Object retObjectCreateLinkedResourceFromString = null;
         try {
             retObjectCreateLinkedResourceFromString = classType.Invoke("CreateLinkedResourceFromString", content, contentType == null ? null : contentType.getJCOInstance());
-            JCObject objCreateLinkedResourceFromString = (JCObject)retObjectCreateLinkedResourceFromString;
-            return new LinkedResource(objCreateLinkedResourceFromString);
+            return new LinkedResource(retObjectCreateLinkedResourceFromString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateLinkedResourceFromString != null ? retObjectCreateLinkedResourceFromString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateLinkedResourceFromString != null ? retObjectCreateLinkedResourceFromString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -374,10 +373,9 @@ public class LinkedResource extends system.net.mail.AttachmentBase  {
         java.lang.Object retObjectCreateLinkedResourceFromString = null;
         try {
             retObjectCreateLinkedResourceFromString = classType.Invoke("CreateLinkedResourceFromString", content, contentEncoding == null ? null : contentEncoding.getJCOInstance(), mediaType);
-            JCObject objCreateLinkedResourceFromString = (JCObject)retObjectCreateLinkedResourceFromString;
-            return new LinkedResource(objCreateLinkedResourceFromString);
+            return new LinkedResource(retObjectCreateLinkedResourceFromString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateLinkedResourceFromString != null ? retObjectCreateLinkedResourceFromString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateLinkedResourceFromString != null ? retObjectCreateLinkedResourceFromString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -408,10 +406,9 @@ public class LinkedResource extends system.net.mail.AttachmentBase  {
         java.lang.Object retObjectCreateLinkedResourceFromString = null;
         try {
             retObjectCreateLinkedResourceFromString = classType.Invoke("CreateLinkedResourceFromString", content);
-            JCObject objCreateLinkedResourceFromString = (JCObject)retObjectCreateLinkedResourceFromString;
-            return new LinkedResource(objCreateLinkedResourceFromString);
+            return new LinkedResource(retObjectCreateLinkedResourceFromString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateLinkedResourceFromString != null ? retObjectCreateLinkedResourceFromString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateLinkedResourceFromString != null ? retObjectCreateLinkedResourceFromString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -446,10 +443,9 @@ public class LinkedResource extends system.net.mail.AttachmentBase  {
         java.lang.Object retObjectContentLink = null;
         try {
             retObjectContentLink = classInstance.Get("ContentLink");
-            JCObject val = (JCObject)retObjectContentLink;
-            return new Uri(val);
+            return new Uri(retObjectContentLink);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentLink != null ? retObjectContentLink.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentLink != null ? retObjectContentLink.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

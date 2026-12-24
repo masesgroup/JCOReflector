@@ -353,10 +353,9 @@ public class Binding extends NetObject  {
         java.lang.Object retObjectCreateBindingElements = null;
         try {
             retObjectCreateBindingElements = classInstance.Invoke("CreateBindingElements");
-            JCObject objCreateBindingElements = (JCObject)retObjectCreateBindingElements;
-            return new BindingElementCollection(objCreateBindingElements);
+            return new BindingElementCollection(retObjectCreateBindingElements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBindingElements != null ? retObjectCreateBindingElements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBindingElements != null ? retObjectCreateBindingElements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -391,10 +390,9 @@ public class Binding extends NetObject  {
         java.lang.Object retObjectBuildChannelFactory = null;
         try {
             retObjectBuildChannelFactory = classInstance.Invoke("BuildChannelFactory", (java.lang.Object)toObjectFromArray(parameters));
-            JCObject objBuildChannelFactory = (JCObject)retObjectBuildChannelFactory;
-            return new IChannelFactory_1Implementation(objBuildChannelFactory);
+            return new IChannelFactory_1Implementation(retObjectBuildChannelFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildChannelFactory != null ? retObjectBuildChannelFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildChannelFactory != null ? retObjectBuildChannelFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -427,10 +425,9 @@ public class Binding extends NetObject  {
         java.lang.Object retObjectBuildChannelFactory = null;
         try {
             retObjectBuildChannelFactory = classInstance.Invoke("BuildChannelFactory", parameters == null ? null : parameters.getJCOInstance());
-            JCObject objBuildChannelFactory = (JCObject)retObjectBuildChannelFactory;
-            return new IChannelFactory_1Implementation(objBuildChannelFactory);
+            return new IChannelFactory_1Implementation(retObjectBuildChannelFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildChannelFactory != null ? retObjectBuildChannelFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildChannelFactory != null ? retObjectBuildChannelFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -471,10 +468,9 @@ public class Binding extends NetObject  {
         java.lang.Object retObjectBuildChannelListener = null;
         try {
             retObjectBuildChannelListener = classInstance.Invoke("BuildChannelListener", (java.lang.Object)toObjectFromArray(parameters));
-            JCObject objBuildChannelListener = (JCObject)retObjectBuildChannelListener;
-            return new IChannelListener_1Implementation(objBuildChannelListener);
+            return new IChannelListener_1Implementation(retObjectBuildChannelListener);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildChannelListener != null ? retObjectBuildChannelListener.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildChannelListener != null ? retObjectBuildChannelListener.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -514,10 +510,9 @@ public class Binding extends NetObject  {
         java.lang.Object retObjectBuildChannelListener = null;
         try {
             retObjectBuildChannelListener = classInstance.Invoke("BuildChannelListener", parameters == null ? null : parameters.getJCOInstance());
-            JCObject objBuildChannelListener = (JCObject)retObjectBuildChannelListener;
-            return new IChannelListener_1Implementation(objBuildChannelListener);
+            return new IChannelListener_1Implementation(retObjectBuildChannelListener);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildChannelListener != null ? retObjectBuildChannelListener.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildChannelListener != null ? retObjectBuildChannelListener.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -552,10 +547,9 @@ public class Binding extends NetObject  {
         java.lang.Object retObjectBuildChannelListener = null;
         try {
             retObjectBuildChannelListener = classInstance.Invoke("BuildChannelListener", listenUriBaseAddress == null ? null : listenUriBaseAddress.getJCOInstance(), toObjectFromArray(parameters));
-            JCObject objBuildChannelListener = (JCObject)retObjectBuildChannelListener;
-            return new IChannelListener_1Implementation(objBuildChannelListener);
+            return new IChannelListener_1Implementation(retObjectBuildChannelListener);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildChannelListener != null ? retObjectBuildChannelListener.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildChannelListener != null ? retObjectBuildChannelListener.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -588,10 +582,9 @@ public class Binding extends NetObject  {
         java.lang.Object retObjectBuildChannelListener = null;
         try {
             retObjectBuildChannelListener = classInstance.Invoke("BuildChannelListener", listenUriBaseAddress == null ? null : listenUriBaseAddress.getJCOInstance(), parameters == null ? null : parameters.getJCOInstance());
-            JCObject objBuildChannelListener = (JCObject)retObjectBuildChannelListener;
-            return new IChannelListener_1Implementation(objBuildChannelListener);
+            return new IChannelListener_1Implementation(retObjectBuildChannelListener);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildChannelListener != null ? retObjectBuildChannelListener.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildChannelListener != null ? retObjectBuildChannelListener.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -627,10 +620,9 @@ public class Binding extends NetObject  {
         java.lang.Object retObjectBuildChannelListener = null;
         try {
             retObjectBuildChannelListener = classInstance.Invoke("BuildChannelListener", listenUriBaseAddress == null ? null : listenUriBaseAddress.getJCOInstance(), listenUriRelativeAddress, toObjectFromArray(parameters));
-            JCObject objBuildChannelListener = (JCObject)retObjectBuildChannelListener;
-            return new IChannelListener_1Implementation(objBuildChannelListener);
+            return new IChannelListener_1Implementation(retObjectBuildChannelListener);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildChannelListener != null ? retObjectBuildChannelListener.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildChannelListener != null ? retObjectBuildChannelListener.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -664,10 +656,9 @@ public class Binding extends NetObject  {
         java.lang.Object retObjectBuildChannelListener = null;
         try {
             retObjectBuildChannelListener = classInstance.Invoke("BuildChannelListener", listenUriBaseAddress == null ? null : listenUriBaseAddress.getJCOInstance(), listenUriRelativeAddress, parameters == null ? null : parameters.getJCOInstance());
-            JCObject objBuildChannelListener = (JCObject)retObjectBuildChannelListener;
-            return new IChannelListener_1Implementation(objBuildChannelListener);
+            return new IChannelListener_1Implementation(retObjectBuildChannelListener);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildChannelListener != null ? retObjectBuildChannelListener.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildChannelListener != null ? retObjectBuildChannelListener.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -705,10 +696,9 @@ public class Binding extends NetObject  {
         java.lang.Object retObjectBuildChannelListener = null;
         try {
             retObjectBuildChannelListener = classInstance.Invoke("BuildChannelListener", listenUriBaseAddress == null ? null : listenUriBaseAddress.getJCOInstance(), listenUriRelativeAddress, listenUriMode == null ? null : listenUriMode.getJCOInstance(), toObjectFromArray(parameters));
-            JCObject objBuildChannelListener = (JCObject)retObjectBuildChannelListener;
-            return new IChannelListener_1Implementation(objBuildChannelListener);
+            return new IChannelListener_1Implementation(retObjectBuildChannelListener);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildChannelListener != null ? retObjectBuildChannelListener.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildChannelListener != null ? retObjectBuildChannelListener.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -744,10 +734,9 @@ public class Binding extends NetObject  {
         java.lang.Object retObjectBuildChannelListener = null;
         try {
             retObjectBuildChannelListener = classInstance.Invoke("BuildChannelListener", listenUriBaseAddress == null ? null : listenUriBaseAddress.getJCOInstance(), listenUriRelativeAddress, listenUriMode == null ? null : listenUriMode.getJCOInstance(), parameters == null ? null : parameters.getJCOInstance());
-            JCObject objBuildChannelListener = (JCObject)retObjectBuildChannelListener;
-            return new IChannelListener_1Implementation(objBuildChannelListener);
+            return new IChannelListener_1Implementation(retObjectBuildChannelListener);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildChannelListener != null ? retObjectBuildChannelListener.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildChannelListener != null ? retObjectBuildChannelListener.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -777,10 +766,9 @@ public class Binding extends NetObject  {
         java.lang.Object retObjectMessageVersion = null;
         try {
             retObjectMessageVersion = classInstance.Get("MessageVersion");
-            JCObject val = (JCObject)retObjectMessageVersion;
-            return new MessageVersion(val);
+            return new MessageVersion(retObjectMessageVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessageVersion != null ? retObjectMessageVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessageVersion != null ? retObjectMessageVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -926,10 +914,9 @@ public class Binding extends NetObject  {
         java.lang.Object retObjectCloseTimeout = null;
         try {
             retObjectCloseTimeout = classInstance.Get("CloseTimeout");
-            JCObject val = (JCObject)retObjectCloseTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectCloseTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloseTimeout != null ? retObjectCloseTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloseTimeout != null ? retObjectCloseTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -980,10 +967,9 @@ public class Binding extends NetObject  {
         java.lang.Object retObjectOpenTimeout = null;
         try {
             retObjectOpenTimeout = classInstance.Get("OpenTimeout");
-            JCObject val = (JCObject)retObjectOpenTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectOpenTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenTimeout != null ? retObjectOpenTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenTimeout != null ? retObjectOpenTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1034,10 +1020,9 @@ public class Binding extends NetObject  {
         java.lang.Object retObjectReceiveTimeout = null;
         try {
             retObjectReceiveTimeout = classInstance.Get("ReceiveTimeout");
-            JCObject val = (JCObject)retObjectReceiveTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectReceiveTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReceiveTimeout != null ? retObjectReceiveTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReceiveTimeout != null ? retObjectReceiveTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1088,10 +1073,9 @@ public class Binding extends NetObject  {
         java.lang.Object retObjectSendTimeout = null;
         try {
             retObjectSendTimeout = classInstance.Get("SendTimeout");
-            JCObject val = (JCObject)retObjectSendTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectSendTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendTimeout != null ? retObjectSendTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendTimeout != null ? retObjectSendTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

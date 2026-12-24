@@ -232,10 +232,9 @@ public class DataContractSerializerOperationBehavior extends NetObject  {
         java.lang.Object retObjectCreateSerializer = null;
         try {
             retObjectCreateSerializer = classInstance.Invoke("CreateSerializer", type == null ? null : type.getJCOInstance(), name, ns, knownTypes == null ? null : knownTypes.getJCOInstance());
-            JCObject objCreateSerializer = (JCObject)retObjectCreateSerializer;
-            return new XmlObjectSerializer(objCreateSerializer);
+            return new XmlObjectSerializer(retObjectCreateSerializer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSerializer != null ? retObjectCreateSerializer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSerializer != null ? retObjectCreateSerializer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -263,10 +262,9 @@ public class DataContractSerializerOperationBehavior extends NetObject  {
         java.lang.Object retObjectCreateSerializer = null;
         try {
             retObjectCreateSerializer = classInstance.Invoke("CreateSerializer", type == null ? null : type.getJCOInstance(), name == null ? null : name.getJCOInstance(), ns == null ? null : ns.getJCOInstance(), knownTypes == null ? null : knownTypes.getJCOInstance());
-            JCObject objCreateSerializer = (JCObject)retObjectCreateSerializer;
-            return new XmlObjectSerializer(objCreateSerializer);
+            return new XmlObjectSerializer(retObjectCreateSerializer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSerializer != null ? retObjectCreateSerializer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSerializer != null ? retObjectCreateSerializer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -474,10 +472,9 @@ public class DataContractSerializerOperationBehavior extends NetObject  {
         java.lang.Object retObjectDataContractResolver = null;
         try {
             retObjectDataContractResolver = classInstance.Get("DataContractResolver");
-            JCObject val = (JCObject)retObjectDataContractResolver;
-            return new DataContractResolver(val);
+            return new DataContractResolver(retObjectDataContractResolver);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataContractResolver != null ? retObjectDataContractResolver.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataContractResolver != null ? retObjectDataContractResolver.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -513,10 +510,9 @@ public class DataContractSerializerOperationBehavior extends NetObject  {
         java.lang.Object retObjectDataContractSurrogate = null;
         try {
             retObjectDataContractSurrogate = classInstance.Get("DataContractSurrogate");
-            JCObject val = (JCObject)retObjectDataContractSurrogate;
-            return new IDataContractSurrogateImplementation(val);
+            return new IDataContractSurrogateImplementation(retObjectDataContractSurrogate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataContractSurrogate != null ? retObjectDataContractSurrogate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataContractSurrogate != null ? retObjectDataContractSurrogate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -552,10 +548,9 @@ public class DataContractSerializerOperationBehavior extends NetObject  {
         java.lang.Object retObjectDataContractFormatAttribute = null;
         try {
             retObjectDataContractFormatAttribute = classInstance.Get("DataContractFormatAttribute");
-            JCObject val = (JCObject)retObjectDataContractFormatAttribute;
-            return new DataContractFormatAttribute(val);
+            return new DataContractFormatAttribute(retObjectDataContractFormatAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataContractFormatAttribute != null ? retObjectDataContractFormatAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataContractFormatAttribute != null ? retObjectDataContractFormatAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

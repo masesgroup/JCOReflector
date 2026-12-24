@@ -158,10 +158,9 @@ public class IObjectReferenceImplementation extends NetObject implements IObject
         java.lang.Object retObjectGetRealObject = null;
         try {
             retObjectGetRealObject = classInstance.Invoke("GetRealObject", context == null ? null : context.getJCOInstance());
-            JCObject objGetRealObject = (JCObject)retObjectGetRealObject;
-            return new NetObject(objGetRealObject);
+            return new NetObject(retObjectGetRealObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRealObject != null ? retObjectGetRealObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRealObject != null ? retObjectGetRealObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

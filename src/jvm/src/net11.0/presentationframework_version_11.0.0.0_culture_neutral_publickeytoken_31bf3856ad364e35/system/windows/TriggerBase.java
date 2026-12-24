@@ -179,10 +179,9 @@ public class TriggerBase extends system.windows.DependencyObject  {
         java.lang.Object retObjectEnterActions = null;
         try {
             retObjectEnterActions = classInstance.Get("EnterActions");
-            JCObject val = (JCObject)retObjectEnterActions;
-            return new TriggerActionCollection(val);
+            return new TriggerActionCollection(retObjectEnterActions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnterActions != null ? retObjectEnterActions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnterActions != null ? retObjectEnterActions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -207,10 +206,9 @@ public class TriggerBase extends system.windows.DependencyObject  {
         java.lang.Object retObjectExitActions = null;
         try {
             retObjectExitActions = classInstance.Get("ExitActions");
-            JCObject val = (JCObject)retObjectExitActions;
-            return new TriggerActionCollection(val);
+            return new TriggerActionCollection(retObjectExitActions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExitActions != null ? retObjectExitActions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExitActions != null ? retObjectExitActions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -45,7 +45,6 @@ import system.ValueTuple_2;
 import system.ConsoleColor;
 import system.io.TextWriter;
 import system.io.TextReader;
-import system.Single;
 import system.Decimal;
 import system.UInt32;
 import system.UInt64;
@@ -234,10 +233,9 @@ public class Console extends NetObject  {
         java.lang.Object retObjectOpenStandardErrorHandle = null;
         try {
             retObjectOpenStandardErrorHandle = classType.Invoke("OpenStandardErrorHandle");
-            JCObject objOpenStandardErrorHandle = (JCObject)retObjectOpenStandardErrorHandle;
-            return new SafeFileHandle(objOpenStandardErrorHandle);
+            return new SafeFileHandle(retObjectOpenStandardErrorHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenStandardErrorHandle != null ? retObjectOpenStandardErrorHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenStandardErrorHandle != null ? retObjectOpenStandardErrorHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +256,9 @@ public class Console extends NetObject  {
         java.lang.Object retObjectOpenStandardInputHandle = null;
         try {
             retObjectOpenStandardInputHandle = classType.Invoke("OpenStandardInputHandle");
-            JCObject objOpenStandardInputHandle = (JCObject)retObjectOpenStandardInputHandle;
-            return new SafeFileHandle(objOpenStandardInputHandle);
+            return new SafeFileHandle(retObjectOpenStandardInputHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenStandardInputHandle != null ? retObjectOpenStandardInputHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenStandardInputHandle != null ? retObjectOpenStandardInputHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -282,10 +279,9 @@ public class Console extends NetObject  {
         java.lang.Object retObjectOpenStandardOutputHandle = null;
         try {
             retObjectOpenStandardOutputHandle = classType.Invoke("OpenStandardOutputHandle");
-            JCObject objOpenStandardOutputHandle = (JCObject)retObjectOpenStandardOutputHandle;
-            return new SafeFileHandle(objOpenStandardOutputHandle);
+            return new SafeFileHandle(retObjectOpenStandardOutputHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenStandardOutputHandle != null ? retObjectOpenStandardOutputHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenStandardOutputHandle != null ? retObjectOpenStandardOutputHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -313,10 +309,9 @@ public class Console extends NetObject  {
         java.lang.Object retObjectReadKey = null;
         try {
             retObjectReadKey = classType.Invoke("ReadKey");
-            JCObject objReadKey = (JCObject)retObjectReadKey;
-            return new ConsoleKeyInfo(objReadKey);
+            return new ConsoleKeyInfo(retObjectReadKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadKey != null ? retObjectReadKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadKey != null ? retObjectReadKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -345,10 +340,9 @@ public class Console extends NetObject  {
         java.lang.Object retObjectReadKey = null;
         try {
             retObjectReadKey = classType.Invoke("ReadKey", intercept);
-            JCObject objReadKey = (JCObject)retObjectReadKey;
-            return new ConsoleKeyInfo(objReadKey);
+            return new ConsoleKeyInfo(retObjectReadKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadKey != null ? retObjectReadKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadKey != null ? retObjectReadKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -371,10 +365,9 @@ public class Console extends NetObject  {
         java.lang.Object retObjectOpenStandardError = null;
         try {
             retObjectOpenStandardError = classType.Invoke("OpenStandardError");
-            JCObject objOpenStandardError = (JCObject)retObjectOpenStandardError;
-            return new Stream(objOpenStandardError);
+            return new Stream(retObjectOpenStandardError);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenStandardError != null ? retObjectOpenStandardError.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenStandardError != null ? retObjectOpenStandardError.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -404,10 +397,9 @@ public class Console extends NetObject  {
         java.lang.Object retObjectOpenStandardError = null;
         try {
             retObjectOpenStandardError = classType.Invoke("OpenStandardError", bufferSize);
-            JCObject objOpenStandardError = (JCObject)retObjectOpenStandardError;
-            return new Stream(objOpenStandardError);
+            return new Stream(retObjectOpenStandardError);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenStandardError != null ? retObjectOpenStandardError.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenStandardError != null ? retObjectOpenStandardError.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -430,10 +422,9 @@ public class Console extends NetObject  {
         java.lang.Object retObjectOpenStandardInput = null;
         try {
             retObjectOpenStandardInput = classType.Invoke("OpenStandardInput");
-            JCObject objOpenStandardInput = (JCObject)retObjectOpenStandardInput;
-            return new Stream(objOpenStandardInput);
+            return new Stream(retObjectOpenStandardInput);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenStandardInput != null ? retObjectOpenStandardInput.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenStandardInput != null ? retObjectOpenStandardInput.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -463,10 +454,9 @@ public class Console extends NetObject  {
         java.lang.Object retObjectOpenStandardInput = null;
         try {
             retObjectOpenStandardInput = classType.Invoke("OpenStandardInput", bufferSize);
-            JCObject objOpenStandardInput = (JCObject)retObjectOpenStandardInput;
-            return new Stream(objOpenStandardInput);
+            return new Stream(retObjectOpenStandardInput);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenStandardInput != null ? retObjectOpenStandardInput.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenStandardInput != null ? retObjectOpenStandardInput.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -489,10 +479,9 @@ public class Console extends NetObject  {
         java.lang.Object retObjectOpenStandardOutput = null;
         try {
             retObjectOpenStandardOutput = classType.Invoke("OpenStandardOutput");
-            JCObject objOpenStandardOutput = (JCObject)retObjectOpenStandardOutput;
-            return new Stream(objOpenStandardOutput);
+            return new Stream(retObjectOpenStandardOutput);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenStandardOutput != null ? retObjectOpenStandardOutput.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenStandardOutput != null ? retObjectOpenStandardOutput.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -522,10 +511,9 @@ public class Console extends NetObject  {
         java.lang.Object retObjectOpenStandardOutput = null;
         try {
             retObjectOpenStandardOutput = classType.Invoke("OpenStandardOutput", bufferSize);
-            JCObject objOpenStandardOutput = (JCObject)retObjectOpenStandardOutput;
-            return new Stream(objOpenStandardOutput);
+            return new Stream(retObjectOpenStandardOutput);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenStandardOutput != null ? retObjectOpenStandardOutput.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenStandardOutput != null ? retObjectOpenStandardOutput.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -581,10 +569,9 @@ public class Console extends NetObject  {
         java.lang.Object retObjectGetCursorPosition = null;
         try {
             retObjectGetCursorPosition = classType.Invoke("GetCursorPosition");
-            JCObject objGetCursorPosition = (JCObject)retObjectGetCursorPosition;
-            return new ValueTuple_2(objGetCursorPosition);
+            return new ValueTuple_2(retObjectGetCursorPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCursorPosition != null ? retObjectGetCursorPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCursorPosition != null ? retObjectGetCursorPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1187,7 +1174,7 @@ public class Console extends NetObject  {
     /**
      * Invokes the .NET member Write.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
      * @throws system.NotSupportedException if the .NET member raises it
@@ -1204,11 +1191,11 @@ public class Console extends NetObject  {
      * @throws system.diagnostics.UnreachableException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Console.Write" target="_top">.NET documentation</a>
      */
-    public static void Write(Single value) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ObjectDisposedException, system.ArrayTypeMismatchException, system.globalization.CultureNotFoundException, system.NullReferenceException, system.IndexOutOfRangeException, system.FormatException, system.diagnostics.UnreachableException {
+    public static void Write(float value) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ObjectDisposedException, system.ArrayTypeMismatchException, system.globalization.CultureNotFoundException, system.NullReferenceException, system.IndexOutOfRangeException, system.FormatException, system.diagnostics.UnreachableException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Write", value == null ? null : value.getJCOInstance());
+            classType.Invoke("Write", value);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1738,7 +1725,7 @@ public class Console extends NetObject  {
     /**
      * Invokes the .NET member WriteLine.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
      * @throws system.NotSupportedException if the .NET member raises it
@@ -1755,11 +1742,11 @@ public class Console extends NetObject  {
      * @throws system.diagnostics.UnreachableException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Console.WriteLine" target="_top">.NET documentation</a>
      */
-    public static void WriteLine(Single value) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ObjectDisposedException, system.ArrayTypeMismatchException, system.globalization.CultureNotFoundException, system.NullReferenceException, system.IndexOutOfRangeException, system.FormatException, system.diagnostics.UnreachableException {
+    public static void WriteLine(float value) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ObjectDisposedException, system.ArrayTypeMismatchException, system.globalization.CultureNotFoundException, system.NullReferenceException, system.IndexOutOfRangeException, system.FormatException, system.diagnostics.UnreachableException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("WriteLine", value == null ? null : value.getJCOInstance());
+            classType.Invoke("WriteLine", value);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3139,10 +3126,9 @@ public class Console extends NetObject  {
         java.lang.Object retObjectBackgroundColor = null;
         try {
             retObjectBackgroundColor = classType.Get("BackgroundColor");
-            JCObject val = (JCObject)retObjectBackgroundColor;
-            return new ConsoleColor(val);
+            return new ConsoleColor(retObjectBackgroundColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBackgroundColor != null ? retObjectBackgroundColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBackgroundColor != null ? retObjectBackgroundColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3194,10 +3180,9 @@ public class Console extends NetObject  {
         java.lang.Object retObjectForegroundColor = null;
         try {
             retObjectForegroundColor = classType.Get("ForegroundColor");
-            JCObject val = (JCObject)retObjectForegroundColor;
-            return new ConsoleColor(val);
+            return new ConsoleColor(retObjectForegroundColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForegroundColor != null ? retObjectForegroundColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForegroundColor != null ? retObjectForegroundColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3247,10 +3232,9 @@ public class Console extends NetObject  {
         java.lang.Object retObjectIn = null;
         try {
             retObjectIn = classType.Get("In");
-            JCObject val = (JCObject)retObjectIn;
-            return new TextReader(val);
+            return new TextReader(retObjectIn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIn != null ? retObjectIn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIn != null ? retObjectIn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3276,10 +3260,9 @@ public class Console extends NetObject  {
         java.lang.Object retObjectError = null;
         try {
             retObjectError = classType.Get("Error");
-            JCObject val = (JCObject)retObjectError;
-            return new TextWriter(val);
+            return new TextWriter(retObjectError);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectError != null ? retObjectError.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectError != null ? retObjectError.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3305,10 +3288,9 @@ public class Console extends NetObject  {
         java.lang.Object retObjectOut = null;
         try {
             retObjectOut = classType.Get("Out");
-            JCObject val = (JCObject)retObjectOut;
-            return new TextWriter(val);
+            return new TextWriter(retObjectOut);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOut != null ? retObjectOut.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOut != null ? retObjectOut.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3392,10 +3374,9 @@ public class Console extends NetObject  {
         java.lang.Object retObjectInputEncoding = null;
         try {
             retObjectInputEncoding = classType.Get("InputEncoding");
-            JCObject val = (JCObject)retObjectInputEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectInputEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInputEncoding != null ? retObjectInputEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInputEncoding != null ? retObjectInputEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3447,10 +3428,9 @@ public class Console extends NetObject  {
         java.lang.Object retObjectOutputEncoding = null;
         try {
             retObjectOutputEncoding = classType.Get("OutputEncoding");
-            JCObject val = (JCObject)retObjectOutputEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectOutputEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutputEncoding != null ? retObjectOutputEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutputEncoding != null ? retObjectOutputEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

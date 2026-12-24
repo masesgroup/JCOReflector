@@ -172,10 +172,9 @@ public class ClientWebSocketFactory extends NetObject  {
         java.lang.Object retObjectCreateWebSocket = null;
         try {
             retObjectCreateWebSocket = classInstance.Invoke("CreateWebSocket", connection == null ? null : connection.getJCOInstance(), settings == null ? null : settings.getJCOInstance());
-            JCObject objCreateWebSocket = (JCObject)retObjectCreateWebSocket;
-            return new WebSocket(objCreateWebSocket);
+            return new WebSocket(retObjectCreateWebSocket);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateWebSocket != null ? retObjectCreateWebSocket.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateWebSocket != null ? retObjectCreateWebSocket.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

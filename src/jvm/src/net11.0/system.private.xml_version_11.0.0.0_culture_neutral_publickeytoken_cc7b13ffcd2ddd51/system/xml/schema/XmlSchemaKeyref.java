@@ -187,10 +187,9 @@ public class XmlSchemaKeyref extends system.xml.schema.XmlSchemaIdentityConstrai
         java.lang.Object retObjectRefer = null;
         try {
             retObjectRefer = classInstance.Get("Refer");
-            JCObject val = (JCObject)retObjectRefer;
-            return new XmlQualifiedName(val);
+            return new XmlQualifiedName(retObjectRefer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRefer != null ? retObjectRefer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRefer != null ? retObjectRefer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

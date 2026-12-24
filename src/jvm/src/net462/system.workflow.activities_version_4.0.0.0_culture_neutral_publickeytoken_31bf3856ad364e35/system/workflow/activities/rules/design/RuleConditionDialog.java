@@ -266,10 +266,9 @@ public class RuleConditionDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectExpression = null;
         try {
             retObjectExpression = classInstance.Get("Expression");
-            JCObject val = (JCObject)retObjectExpression;
-            return new CodeExpression(val);
+            return new CodeExpression(retObjectExpression);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpression != null ? retObjectExpression.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpression != null ? retObjectExpression.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -278,10 +278,9 @@ public class FaultReason extends NetObject  {
         java.lang.Object retObjectGetMatchingTranslation = null;
         try {
             retObjectGetMatchingTranslation = classInstance.Invoke("GetMatchingTranslation");
-            JCObject objGetMatchingTranslation = (JCObject)retObjectGetMatchingTranslation;
-            return new FaultReasonText(objGetMatchingTranslation);
+            return new FaultReasonText(retObjectGetMatchingTranslation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMatchingTranslation != null ? retObjectGetMatchingTranslation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMatchingTranslation != null ? retObjectGetMatchingTranslation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -312,10 +311,9 @@ public class FaultReason extends NetObject  {
         java.lang.Object retObjectGetMatchingTranslation = null;
         try {
             retObjectGetMatchingTranslation = classInstance.Invoke("GetMatchingTranslation", cultureInfo == null ? null : cultureInfo.getJCOInstance());
-            JCObject objGetMatchingTranslation = (JCObject)retObjectGetMatchingTranslation;
-            return new FaultReasonText(objGetMatchingTranslation);
+            return new FaultReasonText(retObjectGetMatchingTranslation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMatchingTranslation != null ? retObjectGetMatchingTranslation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMatchingTranslation != null ? retObjectGetMatchingTranslation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -338,10 +336,9 @@ public class FaultReason extends NetObject  {
         java.lang.Object retObjectTranslations = null;
         try {
             retObjectTranslations = classInstance.Get("Translations");
-            JCObject val = (JCObject)retObjectTranslations;
-            return new SynchronizedReadOnlyCollection_1(val);
+            return new SynchronizedReadOnlyCollection_1(retObjectTranslations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTranslations != null ? retObjectTranslations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTranslations != null ? retObjectTranslations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

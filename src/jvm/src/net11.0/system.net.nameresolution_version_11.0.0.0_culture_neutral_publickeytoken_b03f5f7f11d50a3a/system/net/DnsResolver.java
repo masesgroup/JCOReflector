@@ -242,10 +242,9 @@ public class DnsResolver extends NetObject implements AutoCloseable {
         java.lang.Object retObjectResolveAddresses = null;
         try {
             retObjectResolveAddresses = classInstance.Invoke("ResolveAddresses", name, addressFamily == null ? null : addressFamily.getJCOInstance());
-            JCObject objResolveAddresses = (JCObject)retObjectResolveAddresses;
-            return new DnsResult_1(objResolveAddresses);
+            return new DnsResult_1(retObjectResolveAddresses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveAddresses != null ? retObjectResolveAddresses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveAddresses != null ? retObjectResolveAddresses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -277,10 +276,9 @@ public class DnsResolver extends NetObject implements AutoCloseable {
         java.lang.Object retObjectResolveAddresses = null;
         try {
             retObjectResolveAddresses = classInstance.Invoke("ResolveAddresses", name);
-            JCObject objResolveAddresses = (JCObject)retObjectResolveAddresses;
-            return new DnsResult_1(objResolveAddresses);
+            return new DnsResult_1(retObjectResolveAddresses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveAddresses != null ? retObjectResolveAddresses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveAddresses != null ? retObjectResolveAddresses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -312,10 +310,9 @@ public class DnsResolver extends NetObject implements AutoCloseable {
         java.lang.Object retObjectResolveCName = null;
         try {
             retObjectResolveCName = classInstance.Invoke("ResolveCName", name);
-            JCObject objResolveCName = (JCObject)retObjectResolveCName;
-            return new DnsResult_1(objResolveCName);
+            return new DnsResult_1(retObjectResolveCName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveCName != null ? retObjectResolveCName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveCName != null ? retObjectResolveCName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -347,10 +344,9 @@ public class DnsResolver extends NetObject implements AutoCloseable {
         java.lang.Object retObjectResolveMx = null;
         try {
             retObjectResolveMx = classInstance.Invoke("ResolveMx", name);
-            JCObject objResolveMx = (JCObject)retObjectResolveMx;
-            return new DnsResult_1(objResolveMx);
+            return new DnsResult_1(retObjectResolveMx);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveMx != null ? retObjectResolveMx.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveMx != null ? retObjectResolveMx.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -382,10 +378,9 @@ public class DnsResolver extends NetObject implements AutoCloseable {
         java.lang.Object retObjectResolveNs = null;
         try {
             retObjectResolveNs = classInstance.Invoke("ResolveNs", name);
-            JCObject objResolveNs = (JCObject)retObjectResolveNs;
-            return new DnsResult_1(objResolveNs);
+            return new DnsResult_1(retObjectResolveNs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveNs != null ? retObjectResolveNs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveNs != null ? retObjectResolveNs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -420,10 +415,9 @@ public class DnsResolver extends NetObject implements AutoCloseable {
         java.lang.Object retObjectResolvePtr = null;
         try {
             retObjectResolvePtr = classInstance.Invoke("ResolvePtr", address == null ? null : address.getJCOInstance());
-            JCObject objResolvePtr = (JCObject)retObjectResolvePtr;
-            return new DnsResult_1(objResolvePtr);
+            return new DnsResult_1(retObjectResolvePtr);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolvePtr != null ? retObjectResolvePtr.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolvePtr != null ? retObjectResolvePtr.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -455,10 +449,9 @@ public class DnsResolver extends NetObject implements AutoCloseable {
         java.lang.Object retObjectResolvePtr = null;
         try {
             retObjectResolvePtr = classInstance.Invoke("ResolvePtr", name);
-            JCObject objResolvePtr = (JCObject)retObjectResolvePtr;
-            return new DnsResult_1(objResolvePtr);
+            return new DnsResult_1(retObjectResolvePtr);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolvePtr != null ? retObjectResolvePtr.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolvePtr != null ? retObjectResolvePtr.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -492,10 +485,9 @@ public class DnsResolver extends NetObject implements AutoCloseable {
         java.lang.Object retObjectResolveSrv = null;
         try {
             retObjectResolveSrv = classInstance.Invoke("ResolveSrv", name);
-            JCObject objResolveSrv = (JCObject)retObjectResolveSrv;
-            return new DnsResult_1(objResolveSrv);
+            return new DnsResult_1(retObjectResolveSrv);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveSrv != null ? retObjectResolveSrv.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveSrv != null ? retObjectResolveSrv.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -532,10 +524,9 @@ public class DnsResolver extends NetObject implements AutoCloseable {
         java.lang.Object retObjectResolveTxt = null;
         try {
             retObjectResolveTxt = classInstance.Invoke("ResolveTxt", name);
-            JCObject objResolveTxt = (JCObject)retObjectResolveTxt;
-            return new DnsResult_1(objResolveTxt);
+            return new DnsResult_1(retObjectResolveTxt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveTxt != null ? retObjectResolveTxt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveTxt != null ? retObjectResolveTxt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -572,10 +563,9 @@ public class DnsResolver extends NetObject implements AutoCloseable {
         java.lang.Object retObjectResolveAddressesAsync = null;
         try {
             retObjectResolveAddressesAsync = classInstance.Invoke("ResolveAddressesAsync", name, addressFamily == null ? null : addressFamily.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objResolveAddressesAsync = (JCObject)retObjectResolveAddressesAsync;
-            return new Task_1(objResolveAddressesAsync);
+            return new Task_1(retObjectResolveAddressesAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveAddressesAsync != null ? retObjectResolveAddressesAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveAddressesAsync != null ? retObjectResolveAddressesAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -608,10 +598,9 @@ public class DnsResolver extends NetObject implements AutoCloseable {
         java.lang.Object retObjectResolveAddressesAsync = null;
         try {
             retObjectResolveAddressesAsync = classInstance.Invoke("ResolveAddressesAsync", name, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objResolveAddressesAsync = (JCObject)retObjectResolveAddressesAsync;
-            return new Task_1(objResolveAddressesAsync);
+            return new Task_1(retObjectResolveAddressesAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveAddressesAsync != null ? retObjectResolveAddressesAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveAddressesAsync != null ? retObjectResolveAddressesAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -644,10 +633,9 @@ public class DnsResolver extends NetObject implements AutoCloseable {
         java.lang.Object retObjectResolveCNameAsync = null;
         try {
             retObjectResolveCNameAsync = classInstance.Invoke("ResolveCNameAsync", name, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objResolveCNameAsync = (JCObject)retObjectResolveCNameAsync;
-            return new Task_1(objResolveCNameAsync);
+            return new Task_1(retObjectResolveCNameAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveCNameAsync != null ? retObjectResolveCNameAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveCNameAsync != null ? retObjectResolveCNameAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -680,10 +668,9 @@ public class DnsResolver extends NetObject implements AutoCloseable {
         java.lang.Object retObjectResolveMxAsync = null;
         try {
             retObjectResolveMxAsync = classInstance.Invoke("ResolveMxAsync", name, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objResolveMxAsync = (JCObject)retObjectResolveMxAsync;
-            return new Task_1(objResolveMxAsync);
+            return new Task_1(retObjectResolveMxAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveMxAsync != null ? retObjectResolveMxAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveMxAsync != null ? retObjectResolveMxAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -716,10 +703,9 @@ public class DnsResolver extends NetObject implements AutoCloseable {
         java.lang.Object retObjectResolveNsAsync = null;
         try {
             retObjectResolveNsAsync = classInstance.Invoke("ResolveNsAsync", name, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objResolveNsAsync = (JCObject)retObjectResolveNsAsync;
-            return new Task_1(objResolveNsAsync);
+            return new Task_1(retObjectResolveNsAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveNsAsync != null ? retObjectResolveNsAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveNsAsync != null ? retObjectResolveNsAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -755,10 +741,9 @@ public class DnsResolver extends NetObject implements AutoCloseable {
         java.lang.Object retObjectResolvePtrAsync = null;
         try {
             retObjectResolvePtrAsync = classInstance.Invoke("ResolvePtrAsync", address == null ? null : address.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objResolvePtrAsync = (JCObject)retObjectResolvePtrAsync;
-            return new Task_1(objResolvePtrAsync);
+            return new Task_1(retObjectResolvePtrAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolvePtrAsync != null ? retObjectResolvePtrAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolvePtrAsync != null ? retObjectResolvePtrAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -791,10 +776,9 @@ public class DnsResolver extends NetObject implements AutoCloseable {
         java.lang.Object retObjectResolvePtrAsync = null;
         try {
             retObjectResolvePtrAsync = classInstance.Invoke("ResolvePtrAsync", name, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objResolvePtrAsync = (JCObject)retObjectResolvePtrAsync;
-            return new Task_1(objResolvePtrAsync);
+            return new Task_1(retObjectResolvePtrAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolvePtrAsync != null ? retObjectResolvePtrAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolvePtrAsync != null ? retObjectResolvePtrAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -829,10 +813,9 @@ public class DnsResolver extends NetObject implements AutoCloseable {
         java.lang.Object retObjectResolveSrvAsync = null;
         try {
             retObjectResolveSrvAsync = classInstance.Invoke("ResolveSrvAsync", name, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objResolveSrvAsync = (JCObject)retObjectResolveSrvAsync;
-            return new Task_1(objResolveSrvAsync);
+            return new Task_1(retObjectResolveSrvAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveSrvAsync != null ? retObjectResolveSrvAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveSrvAsync != null ? retObjectResolveSrvAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -870,10 +853,9 @@ public class DnsResolver extends NetObject implements AutoCloseable {
         java.lang.Object retObjectResolveTxtAsync = null;
         try {
             retObjectResolveTxtAsync = classInstance.Invoke("ResolveTxtAsync", name, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objResolveTxtAsync = (JCObject)retObjectResolveTxtAsync;
-            return new Task_1(objResolveTxtAsync);
+            return new Task_1(retObjectResolveTxtAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveTxtAsync != null ? retObjectResolveTxtAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveTxtAsync != null ? retObjectResolveTxtAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -892,10 +874,9 @@ public class DnsResolver extends NetObject implements AutoCloseable {
         java.lang.Object retObjectDisposeAsync = null;
         try {
             retObjectDisposeAsync = classInstance.Invoke("DisposeAsync");
-            JCObject objDisposeAsync = (JCObject)retObjectDisposeAsync;
-            return new ValueTask(objDisposeAsync);
+            return new ValueTask(retObjectDisposeAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisposeAsync != null ? retObjectDisposeAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisposeAsync != null ? retObjectDisposeAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

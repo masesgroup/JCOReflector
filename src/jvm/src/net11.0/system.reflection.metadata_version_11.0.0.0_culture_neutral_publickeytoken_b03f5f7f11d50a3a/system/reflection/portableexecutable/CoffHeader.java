@@ -410,10 +410,9 @@ public class CoffHeader extends NetObject  {
         java.lang.Object retObjectCharacteristics = null;
         try {
             retObjectCharacteristics = classInstance.Get("Characteristics");
-            JCObject val = (JCObject)retObjectCharacteristics;
-            return new Characteristics(val);
+            return new Characteristics(retObjectCharacteristics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCharacteristics != null ? retObjectCharacteristics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCharacteristics != null ? retObjectCharacteristics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -432,10 +431,9 @@ public class CoffHeader extends NetObject  {
         java.lang.Object retObjectMachine = null;
         try {
             retObjectMachine = classInstance.Get("Machine");
-            JCObject val = (JCObject)retObjectMachine;
-            return new Machine(val);
+            return new Machine(retObjectMachine);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMachine != null ? retObjectMachine.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMachine != null ? retObjectMachine.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

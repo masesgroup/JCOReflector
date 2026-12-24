@@ -171,10 +171,9 @@ public class BYOT extends NetObject  {
         java.lang.Object retObjectCreateWithTipTransaction = null;
         try {
             retObjectCreateWithTipTransaction = classType.Invoke("CreateWithTipTransaction", url, t == null ? null : t.getJCOInstance());
-            JCObject objCreateWithTipTransaction = (JCObject)retObjectCreateWithTipTransaction;
-            return new NetObject(objCreateWithTipTransaction);
+            return new NetObject(retObjectCreateWithTipTransaction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateWithTipTransaction != null ? retObjectCreateWithTipTransaction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateWithTipTransaction != null ? retObjectCreateWithTipTransaction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -212,10 +211,9 @@ public class BYOT extends NetObject  {
         java.lang.Object retObjectCreateWithTransaction = null;
         try {
             retObjectCreateWithTransaction = classType.Invoke("CreateWithTransaction", transaction == null ? null : transaction.getJCOInstance(), t == null ? null : t.getJCOInstance());
-            JCObject objCreateWithTransaction = (JCObject)retObjectCreateWithTransaction;
-            return new NetObject(objCreateWithTransaction);
+            return new NetObject(retObjectCreateWithTransaction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateWithTransaction != null ? retObjectCreateWithTransaction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateWithTransaction != null ? retObjectCreateWithTransaction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

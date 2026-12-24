@@ -108,8 +108,8 @@ public class MessageEnumerator extends NetObject implements Iterator<Message> {
      *
      * @param instance the underlying bridge object: it must be a {@code JCObject}
      */
-    public MessageEnumerator(JCObject instance) {
-        classInstance = instance.iterator();
+    public MessageEnumerator(java.lang.Object instance) {
+        classInstance = ((JCObject) instance).iterator();
     }
 
     public String getJCOAssemblyName() {

@@ -194,10 +194,9 @@ public class ComputerInfo extends NetObject  {
         java.lang.Object retObjectInstalledUICulture = null;
         try {
             retObjectInstalledUICulture = classInstance.Get("InstalledUICulture");
-            JCObject val = (JCObject)retObjectInstalledUICulture;
-            return new CultureInfo(val);
+            return new CultureInfo(retObjectInstalledUICulture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstalledUICulture != null ? retObjectInstalledUICulture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstalledUICulture != null ? retObjectInstalledUICulture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -324,10 +323,9 @@ public class ComputerInfo extends NetObject  {
         java.lang.Object retObjectAvailablePhysicalMemory = null;
         try {
             retObjectAvailablePhysicalMemory = classInstance.Get("AvailablePhysicalMemory");
-            JCObject val = (JCObject)retObjectAvailablePhysicalMemory;
-            return new UInt64(val);
+            return new UInt64(retObjectAvailablePhysicalMemory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAvailablePhysicalMemory != null ? retObjectAvailablePhysicalMemory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAvailablePhysicalMemory != null ? retObjectAvailablePhysicalMemory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -354,10 +352,9 @@ public class ComputerInfo extends NetObject  {
         java.lang.Object retObjectAvailableVirtualMemory = null;
         try {
             retObjectAvailableVirtualMemory = classInstance.Get("AvailableVirtualMemory");
-            JCObject val = (JCObject)retObjectAvailableVirtualMemory;
-            return new UInt64(val);
+            return new UInt64(retObjectAvailableVirtualMemory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAvailableVirtualMemory != null ? retObjectAvailableVirtualMemory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAvailableVirtualMemory != null ? retObjectAvailableVirtualMemory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -384,10 +381,9 @@ public class ComputerInfo extends NetObject  {
         java.lang.Object retObjectTotalPhysicalMemory = null;
         try {
             retObjectTotalPhysicalMemory = classInstance.Get("TotalPhysicalMemory");
-            JCObject val = (JCObject)retObjectTotalPhysicalMemory;
-            return new UInt64(val);
+            return new UInt64(retObjectTotalPhysicalMemory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTotalPhysicalMemory != null ? retObjectTotalPhysicalMemory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTotalPhysicalMemory != null ? retObjectTotalPhysicalMemory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -414,10 +410,9 @@ public class ComputerInfo extends NetObject  {
         java.lang.Object retObjectTotalVirtualMemory = null;
         try {
             retObjectTotalVirtualMemory = classInstance.Get("TotalVirtualMemory");
-            JCObject val = (JCObject)retObjectTotalVirtualMemory;
-            return new UInt64(val);
+            return new UInt64(retObjectTotalVirtualMemory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTotalVirtualMemory != null ? retObjectTotalVirtualMemory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTotalVirtualMemory != null ? retObjectTotalVirtualMemory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

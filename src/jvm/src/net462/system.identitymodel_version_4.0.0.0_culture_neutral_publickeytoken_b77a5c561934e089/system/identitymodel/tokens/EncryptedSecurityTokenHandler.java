@@ -257,10 +257,9 @@ public class EncryptedSecurityTokenHandler extends system.identitymodel.tokens.S
         java.lang.Object retObjectReadKeyIdentifierClause = null;
         try {
             retObjectReadKeyIdentifierClause = classInstance.Invoke("ReadKeyIdentifierClause", reader == null ? null : reader.getJCOInstance());
-            JCObject objReadKeyIdentifierClause = (JCObject)retObjectReadKeyIdentifierClause;
-            return new SecurityKeyIdentifierClause(objReadKeyIdentifierClause);
+            return new SecurityKeyIdentifierClause(retObjectReadKeyIdentifierClause);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadKeyIdentifierClause != null ? retObjectReadKeyIdentifierClause.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadKeyIdentifierClause != null ? retObjectReadKeyIdentifierClause.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -295,10 +294,9 @@ public class EncryptedSecurityTokenHandler extends system.identitymodel.tokens.S
         java.lang.Object retObjectReadToken = null;
         try {
             retObjectReadToken = classInstance.Invoke("ReadToken", reader == null ? null : reader.getJCOInstance());
-            JCObject objReadToken = (JCObject)retObjectReadToken;
-            return new SecurityToken(objReadToken);
+            return new SecurityToken(retObjectReadToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadToken != null ? retObjectReadToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadToken != null ? retObjectReadToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +387,9 @@ public class EncryptedSecurityTokenHandler extends system.identitymodel.tokens.S
         java.lang.Object retObjectKeyInfoSerializer = null;
         try {
             retObjectKeyInfoSerializer = classInstance.Get("KeyInfoSerializer");
-            JCObject val = (JCObject)retObjectKeyInfoSerializer;
-            return new SecurityTokenSerializer(val);
+            return new SecurityTokenSerializer(retObjectKeyInfoSerializer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyInfoSerializer != null ? retObjectKeyInfoSerializer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyInfoSerializer != null ? retObjectKeyInfoSerializer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

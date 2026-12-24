@@ -314,10 +314,9 @@ public class ObjectAce extends system.security.accesscontrol.QualifiedAce  {
         java.lang.Object retObjectInheritedObjectAceType = null;
         try {
             retObjectInheritedObjectAceType = classInstance.Get("InheritedObjectAceType");
-            JCObject val = (JCObject)retObjectInheritedObjectAceType;
-            return new Guid(val);
+            return new Guid(retObjectInheritedObjectAceType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInheritedObjectAceType != null ? retObjectInheritedObjectAceType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInheritedObjectAceType != null ? retObjectInheritedObjectAceType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -353,10 +352,9 @@ public class ObjectAce extends system.security.accesscontrol.QualifiedAce  {
         java.lang.Object retObjectObjectAceType = null;
         try {
             retObjectObjectAceType = classInstance.Get("ObjectAceType");
-            JCObject val = (JCObject)retObjectObjectAceType;
-            return new Guid(val);
+            return new Guid(retObjectObjectAceType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectObjectAceType != null ? retObjectObjectAceType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectObjectAceType != null ? retObjectObjectAceType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -392,10 +390,9 @@ public class ObjectAce extends system.security.accesscontrol.QualifiedAce  {
         java.lang.Object retObjectObjectAceFlags = null;
         try {
             retObjectObjectAceFlags = classInstance.Get("ObjectAceFlags");
-            JCObject val = (JCObject)retObjectObjectAceFlags;
-            return new ObjectAceFlags(val);
+            return new ObjectAceFlags(retObjectObjectAceFlags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectObjectAceFlags != null ? retObjectObjectAceFlags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectObjectAceFlags != null ? retObjectObjectAceFlags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

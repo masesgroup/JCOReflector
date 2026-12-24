@@ -208,10 +208,9 @@ public class ApplicationHost extends NetObject  {
         java.lang.Object retObjectCreateApplicationHost = null;
         try {
             retObjectCreateApplicationHost = classType.Invoke("CreateApplicationHost", hostType == null ? null : hostType.getJCOInstance(), virtualDir, physicalDir);
-            JCObject objCreateApplicationHost = (JCObject)retObjectCreateApplicationHost;
-            return new NetObject(objCreateApplicationHost);
+            return new NetObject(retObjectCreateApplicationHost);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateApplicationHost != null ? retObjectCreateApplicationHost.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateApplicationHost != null ? retObjectCreateApplicationHost.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

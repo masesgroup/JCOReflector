@@ -311,10 +311,9 @@ public class FileSystemProxy extends NetObject  {
         java.lang.Object retObjectOpenTextFieldParser = null;
         try {
             retObjectOpenTextFieldParser = classInstance.Invoke("OpenTextFieldParser", file, fieldWidths);
-            JCObject objOpenTextFieldParser = (JCObject)retObjectOpenTextFieldParser;
-            return new TextFieldParser(objOpenTextFieldParser);
+            return new TextFieldParser(retObjectOpenTextFieldParser);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenTextFieldParser != null ? retObjectOpenTextFieldParser.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenTextFieldParser != null ? retObjectOpenTextFieldParser.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -350,10 +349,9 @@ public class FileSystemProxy extends NetObject  {
         java.lang.Object retObjectOpenTextFieldParser = null;
         try {
             retObjectOpenTextFieldParser = classInstance.Invoke("OpenTextFieldParser", dupParam0, dupParam1.getJCRefOut());
-            JCObject objOpenTextFieldParser = (JCObject)retObjectOpenTextFieldParser;
-            return new TextFieldParser(objOpenTextFieldParser);
+            return new TextFieldParser(retObjectOpenTextFieldParser);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenTextFieldParser != null ? retObjectOpenTextFieldParser.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenTextFieldParser != null ? retObjectOpenTextFieldParser.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +387,9 @@ public class FileSystemProxy extends NetObject  {
         java.lang.Object retObjectOpenTextFieldParser = null;
         try {
             retObjectOpenTextFieldParser = classInstance.Invoke("OpenTextFieldParser", file, delimiters);
-            JCObject objOpenTextFieldParser = (JCObject)retObjectOpenTextFieldParser;
-            return new TextFieldParser(objOpenTextFieldParser);
+            return new TextFieldParser(retObjectOpenTextFieldParser);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenTextFieldParser != null ? retObjectOpenTextFieldParser.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenTextFieldParser != null ? retObjectOpenTextFieldParser.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -426,10 +423,9 @@ public class FileSystemProxy extends NetObject  {
         java.lang.Object retObjectOpenTextFieldParser = null;
         try {
             retObjectOpenTextFieldParser = classInstance.Invoke("OpenTextFieldParser", file);
-            JCObject objOpenTextFieldParser = (JCObject)retObjectOpenTextFieldParser;
-            return new TextFieldParser(objOpenTextFieldParser);
+            return new TextFieldParser(retObjectOpenTextFieldParser);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenTextFieldParser != null ? retObjectOpenTextFieldParser.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenTextFieldParser != null ? retObjectOpenTextFieldParser.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -465,10 +461,9 @@ public class FileSystemProxy extends NetObject  {
         java.lang.Object retObjectFindInFiles = null;
         try {
             retObjectFindInFiles = classInstance.Invoke("FindInFiles", directory, containsText, ignoreCase, searchType == null ? null : searchType.getJCOInstance(), fileWildcards);
-            JCObject objFindInFiles = (JCObject)retObjectFindInFiles;
-            return new ReadOnlyCollection_1(objFindInFiles);
+            return new ReadOnlyCollection_1(retObjectFindInFiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindInFiles != null ? retObjectFindInFiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindInFiles != null ? retObjectFindInFiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -504,10 +499,9 @@ public class FileSystemProxy extends NetObject  {
         java.lang.Object retObjectFindInFiles = null;
         try {
             retObjectFindInFiles = classInstance.Invoke("FindInFiles", dupParam0, dupParam1, dupParam2, dupParam3 == null ? null : dupParam3.getJCOInstance(), dupParam4.getJCRefOut());
-            JCObject objFindInFiles = (JCObject)retObjectFindInFiles;
-            return new ReadOnlyCollection_1(objFindInFiles);
+            return new ReadOnlyCollection_1(retObjectFindInFiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindInFiles != null ? retObjectFindInFiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindInFiles != null ? retObjectFindInFiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -542,10 +536,9 @@ public class FileSystemProxy extends NetObject  {
         java.lang.Object retObjectFindInFiles = null;
         try {
             retObjectFindInFiles = classInstance.Invoke("FindInFiles", directory, containsText, ignoreCase, searchType == null ? null : searchType.getJCOInstance());
-            JCObject objFindInFiles = (JCObject)retObjectFindInFiles;
-            return new ReadOnlyCollection_1(objFindInFiles);
+            return new ReadOnlyCollection_1(retObjectFindInFiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindInFiles != null ? retObjectFindInFiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindInFiles != null ? retObjectFindInFiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -574,10 +567,9 @@ public class FileSystemProxy extends NetObject  {
         java.lang.Object retObjectGetDirectories = null;
         try {
             retObjectGetDirectories = classInstance.Invoke("GetDirectories", directory, searchType == null ? null : searchType.getJCOInstance(), wildcards);
-            JCObject objGetDirectories = (JCObject)retObjectGetDirectories;
-            return new ReadOnlyCollection_1(objGetDirectories);
+            return new ReadOnlyCollection_1(retObjectGetDirectories);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDirectories != null ? retObjectGetDirectories.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDirectories != null ? retObjectGetDirectories.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -606,10 +598,9 @@ public class FileSystemProxy extends NetObject  {
         java.lang.Object retObjectGetDirectories = null;
         try {
             retObjectGetDirectories = classInstance.Invoke("GetDirectories", dupParam0, dupParam1 == null ? null : dupParam1.getJCOInstance(), dupParam2.getJCRefOut());
-            JCObject objGetDirectories = (JCObject)retObjectGetDirectories;
-            return new ReadOnlyCollection_1(objGetDirectories);
+            return new ReadOnlyCollection_1(retObjectGetDirectories);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDirectories != null ? retObjectGetDirectories.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDirectories != null ? retObjectGetDirectories.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -636,10 +627,9 @@ public class FileSystemProxy extends NetObject  {
         java.lang.Object retObjectGetDirectories = null;
         try {
             retObjectGetDirectories = classInstance.Invoke("GetDirectories", directory);
-            JCObject objGetDirectories = (JCObject)retObjectGetDirectories;
-            return new ReadOnlyCollection_1(objGetDirectories);
+            return new ReadOnlyCollection_1(retObjectGetDirectories);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDirectories != null ? retObjectGetDirectories.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDirectories != null ? retObjectGetDirectories.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -668,10 +658,9 @@ public class FileSystemProxy extends NetObject  {
         java.lang.Object retObjectGetFiles = null;
         try {
             retObjectGetFiles = classInstance.Invoke("GetFiles", directory, searchType == null ? null : searchType.getJCOInstance(), wildcards);
-            JCObject objGetFiles = (JCObject)retObjectGetFiles;
-            return new ReadOnlyCollection_1(objGetFiles);
+            return new ReadOnlyCollection_1(retObjectGetFiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFiles != null ? retObjectGetFiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFiles != null ? retObjectGetFiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -700,10 +689,9 @@ public class FileSystemProxy extends NetObject  {
         java.lang.Object retObjectGetFiles = null;
         try {
             retObjectGetFiles = classInstance.Invoke("GetFiles", dupParam0, dupParam1 == null ? null : dupParam1.getJCOInstance(), dupParam2.getJCRefOut());
-            JCObject objGetFiles = (JCObject)retObjectGetFiles;
-            return new ReadOnlyCollection_1(objGetFiles);
+            return new ReadOnlyCollection_1(retObjectGetFiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFiles != null ? retObjectGetFiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFiles != null ? retObjectGetFiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -730,10 +718,9 @@ public class FileSystemProxy extends NetObject  {
         java.lang.Object retObjectGetFiles = null;
         try {
             retObjectGetFiles = classInstance.Invoke("GetFiles", directory);
-            JCObject objGetFiles = (JCObject)retObjectGetFiles;
-            return new ReadOnlyCollection_1(objGetFiles);
+            return new ReadOnlyCollection_1(retObjectGetFiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFiles != null ? retObjectGetFiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFiles != null ? retObjectGetFiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -761,10 +748,9 @@ public class FileSystemProxy extends NetObject  {
         java.lang.Object retObjectGetDirectoryInfo = null;
         try {
             retObjectGetDirectoryInfo = classInstance.Invoke("GetDirectoryInfo", directory);
-            JCObject objGetDirectoryInfo = (JCObject)retObjectGetDirectoryInfo;
-            return new DirectoryInfo(objGetDirectoryInfo);
+            return new DirectoryInfo(retObjectGetDirectoryInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDirectoryInfo != null ? retObjectGetDirectoryInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDirectoryInfo != null ? retObjectGetDirectoryInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -793,10 +779,9 @@ public class FileSystemProxy extends NetObject  {
         java.lang.Object retObjectGetDriveInfo = null;
         try {
             retObjectGetDriveInfo = classInstance.Invoke("GetDriveInfo", drive);
-            JCObject objGetDriveInfo = (JCObject)retObjectGetDriveInfo;
-            return new DriveInfo(objGetDriveInfo);
+            return new DriveInfo(retObjectGetDriveInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDriveInfo != null ? retObjectGetDriveInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDriveInfo != null ? retObjectGetDriveInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -829,10 +814,9 @@ public class FileSystemProxy extends NetObject  {
         java.lang.Object retObjectGetFileInfo = null;
         try {
             retObjectGetFileInfo = classInstance.Invoke("GetFileInfo", file);
-            JCObject objGetFileInfo = (JCObject)retObjectGetFileInfo;
-            return new FileInfo(objGetFileInfo);
+            return new FileInfo(retObjectGetFileInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFileInfo != null ? retObjectGetFileInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFileInfo != null ? retObjectGetFileInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -866,10 +850,9 @@ public class FileSystemProxy extends NetObject  {
         java.lang.Object retObjectOpenTextFileReader = null;
         try {
             retObjectOpenTextFileReader = classInstance.Invoke("OpenTextFileReader", file, encoding == null ? null : encoding.getJCOInstance());
-            JCObject objOpenTextFileReader = (JCObject)retObjectOpenTextFileReader;
-            return new StreamReader(objOpenTextFileReader);
+            return new StreamReader(retObjectOpenTextFileReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenTextFileReader != null ? retObjectOpenTextFileReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenTextFileReader != null ? retObjectOpenTextFileReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -896,10 +879,9 @@ public class FileSystemProxy extends NetObject  {
         java.lang.Object retObjectOpenTextFileReader = null;
         try {
             retObjectOpenTextFileReader = classInstance.Invoke("OpenTextFileReader", file);
-            JCObject objOpenTextFileReader = (JCObject)retObjectOpenTextFileReader;
-            return new StreamReader(objOpenTextFileReader);
+            return new StreamReader(retObjectOpenTextFileReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenTextFileReader != null ? retObjectOpenTextFileReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenTextFileReader != null ? retObjectOpenTextFileReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -934,10 +916,9 @@ public class FileSystemProxy extends NetObject  {
         java.lang.Object retObjectOpenTextFileWriter = null;
         try {
             retObjectOpenTextFileWriter = classInstance.Invoke("OpenTextFileWriter", file, append, encoding == null ? null : encoding.getJCOInstance());
-            JCObject objOpenTextFileWriter = (JCObject)retObjectOpenTextFileWriter;
-            return new StreamWriter(objOpenTextFileWriter);
+            return new StreamWriter(retObjectOpenTextFileWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenTextFileWriter != null ? retObjectOpenTextFileWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenTextFileWriter != null ? retObjectOpenTextFileWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -965,10 +946,9 @@ public class FileSystemProxy extends NetObject  {
         java.lang.Object retObjectOpenTextFileWriter = null;
         try {
             retObjectOpenTextFileWriter = classInstance.Invoke("OpenTextFileWriter", file, append);
-            JCObject objOpenTextFileWriter = (JCObject)retObjectOpenTextFileWriter;
-            return new StreamWriter(objOpenTextFileWriter);
+            return new StreamWriter(retObjectOpenTextFileWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenTextFileWriter != null ? retObjectOpenTextFileWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenTextFileWriter != null ? retObjectOpenTextFileWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2226,10 +2206,9 @@ public class FileSystemProxy extends NetObject  {
         java.lang.Object retObjectSpecialDirectories = null;
         try {
             retObjectSpecialDirectories = classInstance.Get("SpecialDirectories");
-            JCObject val = (JCObject)retObjectSpecialDirectories;
-            return new SpecialDirectoriesProxy(val);
+            return new SpecialDirectoriesProxy(retObjectSpecialDirectories);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSpecialDirectories != null ? retObjectSpecialDirectories.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSpecialDirectories != null ? retObjectSpecialDirectories.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2254,10 +2233,9 @@ public class FileSystemProxy extends NetObject  {
         java.lang.Object retObjectDrives = null;
         try {
             retObjectDrives = classInstance.Get("Drives");
-            JCObject val = (JCObject)retObjectDrives;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectDrives);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDrives != null ? retObjectDrives.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDrives != null ? retObjectDrives.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

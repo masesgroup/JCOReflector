@@ -176,10 +176,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectXamlNamespaces = null;
         try {
             retObjectXamlNamespaces = classType.Get("XamlNamespaces");
-            JCObject val = (JCObject)retObjectXamlNamespaces;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectXamlNamespaces);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXamlNamespaces != null ? retObjectXamlNamespaces.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXamlNamespaces != null ? retObjectXamlNamespaces.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -198,10 +197,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectXmlNamespaces = null;
         try {
             retObjectXmlNamespaces = classType.Get("XmlNamespaces");
-            JCObject val = (JCObject)retObjectXmlNamespaces;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectXmlNamespaces);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlNamespaces != null ? retObjectXmlNamespaces.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlNamespaces != null ? retObjectXmlNamespaces.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -227,10 +225,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectAllDirectives = null;
         try {
             retObjectAllDirectives = classType.Get("AllDirectives");
-            JCObject val = (JCObject)retObjectAllDirectives;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectAllDirectives);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllDirectives != null ? retObjectAllDirectives.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllDirectives != null ? retObjectAllDirectives.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -256,10 +253,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectAllTypes = null;
         try {
             retObjectAllTypes = classType.Get("AllTypes");
-            JCObject val = (JCObject)retObjectAllTypes;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectAllTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllTypes != null ? retObjectAllTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllTypes != null ? retObjectAllTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -285,10 +281,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectArguments = null;
         try {
             retObjectArguments = classType.Get("Arguments");
-            JCObject val = (JCObject)retObjectArguments;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectArguments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectArguments != null ? retObjectArguments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectArguments != null ? retObjectArguments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -314,10 +309,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectAsyncRecords = null;
         try {
             retObjectAsyncRecords = classType.Get("AsyncRecords");
-            JCObject val = (JCObject)retObjectAsyncRecords;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectAsyncRecords);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsyncRecords != null ? retObjectAsyncRecords.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsyncRecords != null ? retObjectAsyncRecords.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -343,10 +337,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectBase = null;
         try {
             retObjectBase = classType.Get("Base");
-            JCObject val = (JCObject)retObjectBase;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectBase);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBase != null ? retObjectBase.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBase != null ? retObjectBase.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -372,10 +365,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectClass = null;
         try {
             retObjectClass = classType.Get("Class");
-            JCObject val = (JCObject)retObjectClass;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectClass);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClass != null ? retObjectClass.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClass != null ? retObjectClass.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -401,10 +393,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectClassAttributes = null;
         try {
             retObjectClassAttributes = classType.Get("ClassAttributes");
-            JCObject val = (JCObject)retObjectClassAttributes;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectClassAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClassAttributes != null ? retObjectClassAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClassAttributes != null ? retObjectClassAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -430,10 +421,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectClassModifier = null;
         try {
             retObjectClassModifier = classType.Get("ClassModifier");
-            JCObject val = (JCObject)retObjectClassModifier;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectClassModifier);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClassModifier != null ? retObjectClassModifier.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClassModifier != null ? retObjectClassModifier.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -459,10 +449,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectCode = null;
         try {
             retObjectCode = classType.Get("Code");
-            JCObject val = (JCObject)retObjectCode;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCode != null ? retObjectCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCode != null ? retObjectCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -488,10 +477,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectConnectionId = null;
         try {
             retObjectConnectionId = classType.Get("ConnectionId");
-            JCObject val = (JCObject)retObjectConnectionId;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectConnectionId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectionId != null ? retObjectConnectionId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectionId != null ? retObjectConnectionId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -517,10 +505,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectFactoryMethod = null;
         try {
             retObjectFactoryMethod = classType.Get("FactoryMethod");
-            JCObject val = (JCObject)retObjectFactoryMethod;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectFactoryMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFactoryMethod != null ? retObjectFactoryMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFactoryMethod != null ? retObjectFactoryMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -546,10 +533,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectFieldModifier = null;
         try {
             retObjectFieldModifier = classType.Get("FieldModifier");
-            JCObject val = (JCObject)retObjectFieldModifier;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectFieldModifier);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFieldModifier != null ? retObjectFieldModifier.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFieldModifier != null ? retObjectFieldModifier.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -575,10 +561,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectInitialization = null;
         try {
             retObjectInitialization = classType.Get("Initialization");
-            JCObject val = (JCObject)retObjectInitialization;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectInitialization);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInitialization != null ? retObjectInitialization.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInitialization != null ? retObjectInitialization.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -604,10 +589,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectItems = null;
         try {
             retObjectItems = classType.Get("Items");
-            JCObject val = (JCObject)retObjectItems;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -633,10 +617,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectKey = null;
         try {
             retObjectKey = classType.Get("Key");
-            JCObject val = (JCObject)retObjectKey;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKey != null ? retObjectKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKey != null ? retObjectKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -662,10 +645,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectLang = null;
         try {
             retObjectLang = classType.Get("Lang");
-            JCObject val = (JCObject)retObjectLang;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectLang);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLang != null ? retObjectLang.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLang != null ? retObjectLang.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -691,10 +673,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectMembers = null;
         try {
             retObjectMembers = classType.Get("Members");
-            JCObject val = (JCObject)retObjectMembers;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectMembers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMembers != null ? retObjectMembers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMembers != null ? retObjectMembers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -720,10 +701,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectName = null;
         try {
             retObjectName = classType.Get("Name");
-            JCObject val = (JCObject)retObjectName;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectName != null ? retObjectName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectName != null ? retObjectName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -749,10 +729,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectPositionalParameters = null;
         try {
             retObjectPositionalParameters = classType.Get("PositionalParameters");
-            JCObject val = (JCObject)retObjectPositionalParameters;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectPositionalParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPositionalParameters != null ? retObjectPositionalParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPositionalParameters != null ? retObjectPositionalParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -778,10 +757,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectShared = null;
         try {
             retObjectShared = classType.Get("Shared");
-            JCObject val = (JCObject)retObjectShared;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectShared);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShared != null ? retObjectShared.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShared != null ? retObjectShared.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -807,10 +785,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectSpace = null;
         try {
             retObjectSpace = classType.Get("Space");
-            JCObject val = (JCObject)retObjectSpace;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectSpace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSpace != null ? retObjectSpace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSpace != null ? retObjectSpace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -836,10 +813,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectSubclass = null;
         try {
             retObjectSubclass = classType.Get("Subclass");
-            JCObject val = (JCObject)retObjectSubclass;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectSubclass);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubclass != null ? retObjectSubclass.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubclass != null ? retObjectSubclass.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -865,10 +841,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectSynchronousMode = null;
         try {
             retObjectSynchronousMode = classType.Get("SynchronousMode");
-            JCObject val = (JCObject)retObjectSynchronousMode;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectSynchronousMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSynchronousMode != null ? retObjectSynchronousMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSynchronousMode != null ? retObjectSynchronousMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -894,10 +869,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectTypeArguments = null;
         try {
             retObjectTypeArguments = classType.Get("TypeArguments");
-            JCObject val = (JCObject)retObjectTypeArguments;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectTypeArguments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeArguments != null ? retObjectTypeArguments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeArguments != null ? retObjectTypeArguments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -923,10 +897,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectUid = null;
         try {
             retObjectUid = classType.Get("Uid");
-            JCObject val = (JCObject)retObjectUid;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectUid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUid != null ? retObjectUid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUid != null ? retObjectUid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -952,10 +925,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectUnknownContent = null;
         try {
             retObjectUnknownContent = classType.Get("UnknownContent");
-            JCObject val = (JCObject)retObjectUnknownContent;
-            return new XamlDirective(val);
+            return new XamlDirective(retObjectUnknownContent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnknownContent != null ? retObjectUnknownContent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnknownContent != null ? retObjectUnknownContent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -981,10 +953,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectArray = null;
         try {
             retObjectArray = classType.Get("Array");
-            JCObject val = (JCObject)retObjectArray;
-            return new XamlType(val);
+            return new XamlType(retObjectArray);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectArray != null ? retObjectArray.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectArray != null ? retObjectArray.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1010,10 +981,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectBoolean = null;
         try {
             retObjectBoolean = classType.Get("Boolean");
-            JCObject val = (JCObject)retObjectBoolean;
-            return new XamlType(val);
+            return new XamlType(retObjectBoolean);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBoolean != null ? retObjectBoolean.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBoolean != null ? retObjectBoolean.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1039,10 +1009,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectByte = null;
         try {
             retObjectByte = classType.Get("Byte");
-            JCObject val = (JCObject)retObjectByte;
-            return new XamlType(val);
+            return new XamlType(retObjectByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectByte != null ? retObjectByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectByte != null ? retObjectByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1068,10 +1037,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectChar = null;
         try {
             retObjectChar = classType.Get("Char");
-            JCObject val = (JCObject)retObjectChar;
-            return new XamlType(val);
+            return new XamlType(retObjectChar);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChar != null ? retObjectChar.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChar != null ? retObjectChar.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1097,10 +1065,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectDecimal = null;
         try {
             retObjectDecimal = classType.Get("Decimal");
-            JCObject val = (JCObject)retObjectDecimal;
-            return new XamlType(val);
+            return new XamlType(retObjectDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecimal != null ? retObjectDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecimal != null ? retObjectDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1126,10 +1093,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectDouble = null;
         try {
             retObjectDouble = classType.Get("Double");
-            JCObject val = (JCObject)retObjectDouble;
-            return new XamlType(val);
+            return new XamlType(retObjectDouble);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDouble != null ? retObjectDouble.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDouble != null ? retObjectDouble.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1155,10 +1121,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectInt16 = null;
         try {
             retObjectInt16 = classType.Get("Int16");
-            JCObject val = (JCObject)retObjectInt16;
-            return new XamlType(val);
+            return new XamlType(retObjectInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInt16 != null ? retObjectInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInt16 != null ? retObjectInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1184,10 +1149,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectInt32 = null;
         try {
             retObjectInt32 = classType.Get("Int32");
-            JCObject val = (JCObject)retObjectInt32;
-            return new XamlType(val);
+            return new XamlType(retObjectInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInt32 != null ? retObjectInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInt32 != null ? retObjectInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1213,10 +1177,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectInt64 = null;
         try {
             retObjectInt64 = classType.Get("Int64");
-            JCObject val = (JCObject)retObjectInt64;
-            return new XamlType(val);
+            return new XamlType(retObjectInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInt64 != null ? retObjectInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInt64 != null ? retObjectInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1242,10 +1205,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectMember = null;
         try {
             retObjectMember = classType.Get("Member");
-            JCObject val = (JCObject)retObjectMember;
-            return new XamlType(val);
+            return new XamlType(retObjectMember);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMember != null ? retObjectMember.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMember != null ? retObjectMember.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1271,10 +1233,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectNull = null;
         try {
             retObjectNull = classType.Get("Null");
-            JCObject val = (JCObject)retObjectNull;
-            return new XamlType(val);
+            return new XamlType(retObjectNull);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNull != null ? retObjectNull.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNull != null ? retObjectNull.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1300,10 +1261,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectObject = null;
         try {
             retObjectObject = classType.Get("Object");
-            JCObject val = (JCObject)retObjectObject;
-            return new XamlType(val);
+            return new XamlType(retObjectObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectObject != null ? retObjectObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectObject != null ? retObjectObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1329,10 +1289,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectProperty = null;
         try {
             retObjectProperty = classType.Get("Property");
-            JCObject val = (JCObject)retObjectProperty;
-            return new XamlType(val);
+            return new XamlType(retObjectProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperty != null ? retObjectProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperty != null ? retObjectProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1358,10 +1317,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectReference = null;
         try {
             retObjectReference = classType.Get("Reference");
-            JCObject val = (JCObject)retObjectReference;
-            return new XamlType(val);
+            return new XamlType(retObjectReference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReference != null ? retObjectReference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReference != null ? retObjectReference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1387,10 +1345,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectSingle = null;
         try {
             retObjectSingle = classType.Get("Single");
-            JCObject val = (JCObject)retObjectSingle;
-            return new XamlType(val);
+            return new XamlType(retObjectSingle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSingle != null ? retObjectSingle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSingle != null ? retObjectSingle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1416,10 +1373,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectStatic = null;
         try {
             retObjectStatic = classType.Get("Static");
-            JCObject val = (JCObject)retObjectStatic;
-            return new XamlType(val);
+            return new XamlType(retObjectStatic);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStatic != null ? retObjectStatic.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStatic != null ? retObjectStatic.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1445,10 +1401,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectString = null;
         try {
             retObjectString = classType.Get("String");
-            JCObject val = (JCObject)retObjectString;
-            return new XamlType(val);
+            return new XamlType(retObjectString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectString != null ? retObjectString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectString != null ? retObjectString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1474,10 +1429,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectTimeSpan = null;
         try {
             retObjectTimeSpan = classType.Get("TimeSpan");
-            JCObject val = (JCObject)retObjectTimeSpan;
-            return new XamlType(val);
+            return new XamlType(retObjectTimeSpan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimeSpan != null ? retObjectTimeSpan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimeSpan != null ? retObjectTimeSpan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1503,10 +1457,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectType = null;
         try {
             retObjectType = classType.Get("Type");
-            JCObject val = (JCObject)retObjectType;
-            return new XamlType(val);
+            return new XamlType(retObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectType != null ? retObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectType != null ? retObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1532,10 +1485,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectUri = null;
         try {
             retObjectUri = classType.Get("Uri");
-            JCObject val = (JCObject)retObjectUri;
-            return new XamlType(val);
+            return new XamlType(retObjectUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUri != null ? retObjectUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUri != null ? retObjectUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1561,10 +1513,9 @@ public class XamlLanguage extends NetObject  {
         java.lang.Object retObjectXData = null;
         try {
             retObjectXData = classType.Get("XData");
-            JCObject val = (JCObject)retObjectXData;
-            return new XamlType(val);
+            return new XamlType(retObjectXData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXData != null ? retObjectXData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXData != null ? retObjectXData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

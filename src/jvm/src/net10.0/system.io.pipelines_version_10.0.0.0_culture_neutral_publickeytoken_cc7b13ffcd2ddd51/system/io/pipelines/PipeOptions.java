@@ -363,10 +363,9 @@ public class PipeOptions extends NetObject  {
         java.lang.Object retObjectPool = null;
         try {
             retObjectPool = classInstance.Get("Pool");
-            JCObject val = (JCObject)retObjectPool;
-            return new MemoryPool_1(val);
+            return new MemoryPool_1(retObjectPool);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPool != null ? retObjectPool.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPool != null ? retObjectPool.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -385,10 +384,9 @@ public class PipeOptions extends NetObject  {
         java.lang.Object retObjectDefault = null;
         try {
             retObjectDefault = classType.Get("Default");
-            JCObject val = (JCObject)retObjectDefault;
-            return new PipeOptions(val);
+            return new PipeOptions(retObjectDefault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -407,10 +405,9 @@ public class PipeOptions extends NetObject  {
         java.lang.Object retObjectReaderScheduler = null;
         try {
             retObjectReaderScheduler = classInstance.Get("ReaderScheduler");
-            JCObject val = (JCObject)retObjectReaderScheduler;
-            return new PipeScheduler(val);
+            return new PipeScheduler(retObjectReaderScheduler);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReaderScheduler != null ? retObjectReaderScheduler.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReaderScheduler != null ? retObjectReaderScheduler.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -429,10 +426,9 @@ public class PipeOptions extends NetObject  {
         java.lang.Object retObjectWriterScheduler = null;
         try {
             retObjectWriterScheduler = classInstance.Get("WriterScheduler");
-            JCObject val = (JCObject)retObjectWriterScheduler;
-            return new PipeScheduler(val);
+            return new PipeScheduler(retObjectWriterScheduler);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriterScheduler != null ? retObjectWriterScheduler.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriterScheduler != null ? retObjectWriterScheduler.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

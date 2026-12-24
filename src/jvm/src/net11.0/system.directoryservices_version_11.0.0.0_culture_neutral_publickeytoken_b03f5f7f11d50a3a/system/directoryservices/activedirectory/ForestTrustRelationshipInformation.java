@@ -227,10 +227,9 @@ public class ForestTrustRelationshipInformation extends system.directoryservices
         java.lang.Object retObjectExcludedTopLevelNames = null;
         try {
             retObjectExcludedTopLevelNames = classInstance.Get("ExcludedTopLevelNames");
-            JCObject val = (JCObject)retObjectExcludedTopLevelNames;
-            return new StringCollection(val);
+            return new StringCollection(retObjectExcludedTopLevelNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExcludedTopLevelNames != null ? retObjectExcludedTopLevelNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExcludedTopLevelNames != null ? retObjectExcludedTopLevelNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -268,10 +267,9 @@ public class ForestTrustRelationshipInformation extends system.directoryservices
         java.lang.Object retObjectTrustedDomainInformation = null;
         try {
             retObjectTrustedDomainInformation = classInstance.Get("TrustedDomainInformation");
-            JCObject val = (JCObject)retObjectTrustedDomainInformation;
-            return new ForestTrustDomainInfoCollection(val);
+            return new ForestTrustDomainInfoCollection(retObjectTrustedDomainInformation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrustedDomainInformation != null ? retObjectTrustedDomainInformation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrustedDomainInformation != null ? retObjectTrustedDomainInformation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -309,10 +307,9 @@ public class ForestTrustRelationshipInformation extends system.directoryservices
         java.lang.Object retObjectTopLevelNames = null;
         try {
             retObjectTopLevelNames = classInstance.Get("TopLevelNames");
-            JCObject val = (JCObject)retObjectTopLevelNames;
-            return new TopLevelNameCollection(val);
+            return new TopLevelNameCollection(retObjectTopLevelNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTopLevelNames != null ? retObjectTopLevelNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTopLevelNames != null ? retObjectTopLevelNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

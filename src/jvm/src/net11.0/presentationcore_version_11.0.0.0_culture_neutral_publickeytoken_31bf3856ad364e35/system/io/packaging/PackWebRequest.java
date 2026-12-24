@@ -188,10 +188,9 @@ public class PackWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectGetRequestStream = null;
         try {
             retObjectGetRequestStream = classInstance.Invoke("GetRequestStream");
-            JCObject objGetRequestStream = (JCObject)retObjectGetRequestStream;
-            return new Stream(objGetRequestStream);
+            return new Stream(retObjectGetRequestStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRequestStream != null ? retObjectGetRequestStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRequestStream != null ? retObjectGetRequestStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -229,10 +228,9 @@ public class PackWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectGetInnerRequest = null;
         try {
             retObjectGetInnerRequest = classInstance.Invoke("GetInnerRequest");
-            JCObject objGetInnerRequest = (JCObject)retObjectGetInnerRequest;
-            return new WebRequest(objGetInnerRequest);
+            return new WebRequest(retObjectGetInnerRequest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInnerRequest != null ? retObjectGetInnerRequest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInnerRequest != null ? retObjectGetInnerRequest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -273,10 +271,9 @@ public class PackWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectGetResponse = null;
         try {
             retObjectGetResponse = classInstance.Invoke("GetResponse");
-            JCObject objGetResponse = (JCObject)retObjectGetResponse;
-            return new WebResponse(objGetResponse);
+            return new WebResponse(retObjectGetResponse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetResponse != null ? retObjectGetResponse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetResponse != null ? retObjectGetResponse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

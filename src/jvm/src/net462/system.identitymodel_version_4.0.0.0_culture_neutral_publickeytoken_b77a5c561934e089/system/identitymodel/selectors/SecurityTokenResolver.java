@@ -290,10 +290,9 @@ public class SecurityTokenResolver extends NetObject  {
         java.lang.Object retObjectCreateDefaultSecurityTokenResolver = null;
         try {
             retObjectCreateDefaultSecurityTokenResolver = classType.Invoke("CreateDefaultSecurityTokenResolver", tokens == null ? null : tokens.getJCOInstance(), canMatchLocalId);
-            JCObject objCreateDefaultSecurityTokenResolver = (JCObject)retObjectCreateDefaultSecurityTokenResolver;
-            return new SecurityTokenResolver(objCreateDefaultSecurityTokenResolver);
+            return new SecurityTokenResolver(retObjectCreateDefaultSecurityTokenResolver);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDefaultSecurityTokenResolver != null ? retObjectCreateDefaultSecurityTokenResolver.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDefaultSecurityTokenResolver != null ? retObjectCreateDefaultSecurityTokenResolver.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -324,10 +323,9 @@ public class SecurityTokenResolver extends NetObject  {
         java.lang.Object retObjectResolveSecurityKey = null;
         try {
             retObjectResolveSecurityKey = classInstance.Invoke("ResolveSecurityKey", keyIdentifierClause == null ? null : keyIdentifierClause.getJCOInstance());
-            JCObject objResolveSecurityKey = (JCObject)retObjectResolveSecurityKey;
-            return new SecurityKey(objResolveSecurityKey);
+            return new SecurityKey(retObjectResolveSecurityKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveSecurityKey != null ? retObjectResolveSecurityKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveSecurityKey != null ? retObjectResolveSecurityKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -358,10 +356,9 @@ public class SecurityTokenResolver extends NetObject  {
         java.lang.Object retObjectResolveToken = null;
         try {
             retObjectResolveToken = classInstance.Invoke("ResolveToken", keyIdentifier == null ? null : keyIdentifier.getJCOInstance());
-            JCObject objResolveToken = (JCObject)retObjectResolveToken;
-            return new SecurityToken(objResolveToken);
+            return new SecurityToken(retObjectResolveToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveToken != null ? retObjectResolveToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveToken != null ? retObjectResolveToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -392,10 +389,9 @@ public class SecurityTokenResolver extends NetObject  {
         java.lang.Object retObjectResolveToken = null;
         try {
             retObjectResolveToken = classInstance.Invoke("ResolveToken", keyIdentifierClause == null ? null : keyIdentifierClause.getJCOInstance());
-            JCObject objResolveToken = (JCObject)retObjectResolveToken;
-            return new SecurityToken(objResolveToken);
+            return new SecurityToken(retObjectResolveToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveToken != null ? retObjectResolveToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveToken != null ? retObjectResolveToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

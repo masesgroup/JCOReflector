@@ -285,10 +285,9 @@ public class ComponentDispatcher extends NetObject  {
         java.lang.Object retObjectCurrentKeyboardMessage = null;
         try {
             retObjectCurrentKeyboardMessage = classType.Get("CurrentKeyboardMessage");
-            JCObject val = (JCObject)retObjectCurrentKeyboardMessage;
-            return new MSG(val);
+            return new MSG(retObjectCurrentKeyboardMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentKeyboardMessage != null ? retObjectCurrentKeyboardMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentKeyboardMessage != null ? retObjectCurrentKeyboardMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

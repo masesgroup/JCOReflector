@@ -170,10 +170,9 @@ public class ImmutableQueue_1<T extends IJCOBridgeReflected> extends NetObjectEn
         java.lang.Object retObjectClear = null;
         try {
             retObjectClear = classInstance.Invoke("Clear");
-            JCObject objClear = (JCObject)retObjectClear;
-            return new ImmutableQueue_1(objClear);
+            return new ImmutableQueue_1(retObjectClear);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClear != null ? retObjectClear.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClear != null ? retObjectClear.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -200,10 +199,9 @@ public class ImmutableQueue_1<T extends IJCOBridgeReflected> extends NetObjectEn
         java.lang.Object retObjectDequeue = null;
         try {
             retObjectDequeue = classInstance.Invoke("Dequeue");
-            JCObject objDequeue = (JCObject)retObjectDequeue;
-            return new ImmutableQueue_1(objDequeue);
+            return new ImmutableQueue_1(retObjectDequeue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDequeue != null ? retObjectDequeue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDequeue != null ? retObjectDequeue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -231,10 +229,9 @@ public class ImmutableQueue_1<T extends IJCOBridgeReflected> extends NetObjectEn
         java.lang.Object retObjectDequeue = null;
         try {
             retObjectDequeue = classInstance.Invoke("Dequeue", value.getJCRefOut());
-            JCObject objDequeue = (JCObject)retObjectDequeue;
-            return new ImmutableQueue_1(objDequeue);
+            return new ImmutableQueue_1(retObjectDequeue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDequeue != null ? retObjectDequeue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDequeue != null ? retObjectDequeue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -254,10 +251,9 @@ public class ImmutableQueue_1<T extends IJCOBridgeReflected> extends NetObjectEn
         java.lang.Object retObjectEnqueue = null;
         try {
             retObjectEnqueue = classInstance.Invoke("Enqueue", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
-            JCObject objEnqueue = (JCObject)retObjectEnqueue;
-            return new ImmutableQueue_1(objEnqueue);
+            return new ImmutableQueue_1(retObjectEnqueue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnqueue != null ? retObjectEnqueue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnqueue != null ? retObjectEnqueue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -313,13 +309,12 @@ public class ImmutableQueue_1<T extends IJCOBridgeReflected> extends NetObjectEn
         java.lang.Object retObjectPeekRef = null;
         try {
             retObjectPeekRef = classInstance.Invoke("PeekRef");
-            JCObject objPeekRef = (JCObject)retObjectPeekRef;
             // "new T(...)" is never legal Java when
             // T is a class-level generic parameter (erasure);
             // build it reflectively instead, via the Class<T> captured at construction time.
-            return this.<T>instantiateGenericArgument(0, objPeekRef);
+            return this.<T>instantiateGenericArgument(0, retObjectPeekRef);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPeekRef != null ? retObjectPeekRef.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPeekRef != null ? retObjectPeekRef.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

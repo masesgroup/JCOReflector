@@ -227,10 +227,9 @@ public class PublishLicense extends NetObject  {
         java.lang.Object retObjectDecryptUnsignedPublishLicense = null;
         try {
             retObjectDecryptUnsignedPublishLicense = classInstance.Invoke("DecryptUnsignedPublishLicense", cryptoProvider == null ? null : cryptoProvider.getJCOInstance());
-            JCObject objDecryptUnsignedPublishLicense = (JCObject)retObjectDecryptUnsignedPublishLicense;
-            return new UnsignedPublishLicense(objDecryptUnsignedPublishLicense);
+            return new UnsignedPublishLicense(retObjectDecryptUnsignedPublishLicense);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecryptUnsignedPublishLicense != null ? retObjectDecryptUnsignedPublishLicense.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecryptUnsignedPublishLicense != null ? retObjectDecryptUnsignedPublishLicense.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -268,10 +267,9 @@ public class PublishLicense extends NetObject  {
         java.lang.Object retObjectAcquireUseLicense = null;
         try {
             retObjectAcquireUseLicense = classInstance.Invoke("AcquireUseLicense", secureEnvironment == null ? null : secureEnvironment.getJCOInstance());
-            JCObject objAcquireUseLicense = (JCObject)retObjectAcquireUseLicense;
-            return new UseLicense(objAcquireUseLicense);
+            return new UseLicense(retObjectAcquireUseLicense);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcquireUseLicense != null ? retObjectAcquireUseLicense.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcquireUseLicense != null ? retObjectAcquireUseLicense.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -309,10 +307,9 @@ public class PublishLicense extends NetObject  {
         java.lang.Object retObjectAcquireUseLicenseNoUI = null;
         try {
             retObjectAcquireUseLicenseNoUI = classInstance.Invoke("AcquireUseLicenseNoUI", secureEnvironment == null ? null : secureEnvironment.getJCOInstance());
-            JCObject objAcquireUseLicenseNoUI = (JCObject)retObjectAcquireUseLicenseNoUI;
-            return new UseLicense(objAcquireUseLicenseNoUI);
+            return new UseLicense(retObjectAcquireUseLicenseNoUI);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcquireUseLicenseNoUI != null ? retObjectAcquireUseLicenseNoUI.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcquireUseLicenseNoUI != null ? retObjectAcquireUseLicenseNoUI.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -335,10 +332,9 @@ public class PublishLicense extends NetObject  {
         java.lang.Object retObjectContentId = null;
         try {
             retObjectContentId = classInstance.Get("ContentId");
-            JCObject val = (JCObject)retObjectContentId;
-            return new Guid(val);
+            return new Guid(retObjectContentId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentId != null ? retObjectContentId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentId != null ? retObjectContentId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -378,10 +374,9 @@ public class PublishLicense extends NetObject  {
         java.lang.Object retObjectReferralInfoUri = null;
         try {
             retObjectReferralInfoUri = classInstance.Get("ReferralInfoUri");
-            JCObject val = (JCObject)retObjectReferralInfoUri;
-            return new Uri(val);
+            return new Uri(retObjectReferralInfoUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReferralInfoUri != null ? retObjectReferralInfoUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReferralInfoUri != null ? retObjectReferralInfoUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -400,10 +395,9 @@ public class PublishLicense extends NetObject  {
         java.lang.Object retObjectUseLicenseAcquisitionUrl = null;
         try {
             retObjectUseLicenseAcquisitionUrl = classInstance.Get("UseLicenseAcquisitionUrl");
-            JCObject val = (JCObject)retObjectUseLicenseAcquisitionUrl;
-            return new Uri(val);
+            return new Uri(retObjectUseLicenseAcquisitionUrl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUseLicenseAcquisitionUrl != null ? retObjectUseLicenseAcquisitionUrl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUseLicenseAcquisitionUrl != null ? retObjectUseLicenseAcquisitionUrl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

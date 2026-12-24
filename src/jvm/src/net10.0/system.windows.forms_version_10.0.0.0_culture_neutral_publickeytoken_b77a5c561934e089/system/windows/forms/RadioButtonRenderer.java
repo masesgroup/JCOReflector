@@ -215,10 +215,9 @@ public class RadioButtonRenderer extends NetObject  {
         java.lang.Object retObjectGetGlyphSize = null;
         try {
             retObjectGetGlyphSize = classType.Invoke("GetGlyphSize", g == null ? null : g.getJCOInstance(), state == null ? null : state.getJCOInstance());
-            JCObject objGetGlyphSize = (JCObject)retObjectGetGlyphSize;
-            return new Size(objGetGlyphSize);
+            return new Size(retObjectGetGlyphSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGlyphSize != null ? retObjectGetGlyphSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGlyphSize != null ? retObjectGetGlyphSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

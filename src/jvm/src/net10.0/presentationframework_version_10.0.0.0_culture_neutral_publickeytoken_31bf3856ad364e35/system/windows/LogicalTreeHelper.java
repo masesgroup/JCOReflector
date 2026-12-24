@@ -180,10 +180,9 @@ public class LogicalTreeHelper extends NetObject  {
         java.lang.Object retObjectGetChildren = null;
         try {
             retObjectGetChildren = classType.Invoke("GetChildren", current == null ? null : current.getJCOInstance());
-            JCObject objGetChildren = (JCObject)retObjectGetChildren;
-            return new IEnumerableImplementation(objGetChildren);
+            return new IEnumerableImplementation(retObjectGetChildren);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetChildren != null ? retObjectGetChildren.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetChildren != null ? retObjectGetChildren.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -212,10 +211,9 @@ public class LogicalTreeHelper extends NetObject  {
         java.lang.Object retObjectGetChildren = null;
         try {
             retObjectGetChildren = classType.Invoke("GetChildren", current == null ? null : current.getJCOInstance());
-            JCObject objGetChildren = (JCObject)retObjectGetChildren;
-            return new IEnumerableImplementation(objGetChildren);
+            return new IEnumerableImplementation(retObjectGetChildren);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetChildren != null ? retObjectGetChildren.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetChildren != null ? retObjectGetChildren.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -244,10 +242,9 @@ public class LogicalTreeHelper extends NetObject  {
         java.lang.Object retObjectGetChildren = null;
         try {
             retObjectGetChildren = classType.Invoke("GetChildren", current == null ? null : current.getJCOInstance());
-            JCObject objGetChildren = (JCObject)retObjectGetChildren;
-            return new IEnumerableImplementation(objGetChildren);
+            return new IEnumerableImplementation(retObjectGetChildren);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetChildren != null ? retObjectGetChildren.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetChildren != null ? retObjectGetChildren.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -277,10 +274,9 @@ public class LogicalTreeHelper extends NetObject  {
         java.lang.Object retObjectFindLogicalNode = null;
         try {
             retObjectFindLogicalNode = classType.Invoke("FindLogicalNode", logicalTreeNode == null ? null : logicalTreeNode.getJCOInstance(), elementName);
-            JCObject objFindLogicalNode = (JCObject)retObjectFindLogicalNode;
-            return new DependencyObject(objFindLogicalNode);
+            return new DependencyObject(retObjectFindLogicalNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindLogicalNode != null ? retObjectFindLogicalNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindLogicalNode != null ? retObjectFindLogicalNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -309,10 +305,9 @@ public class LogicalTreeHelper extends NetObject  {
         java.lang.Object retObjectGetParent = null;
         try {
             retObjectGetParent = classType.Invoke("GetParent", current == null ? null : current.getJCOInstance());
-            JCObject objGetParent = (JCObject)retObjectGetParent;
-            return new DependencyObject(objGetParent);
+            return new DependencyObject(retObjectGetParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetParent != null ? retObjectGetParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetParent != null ? retObjectGetParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

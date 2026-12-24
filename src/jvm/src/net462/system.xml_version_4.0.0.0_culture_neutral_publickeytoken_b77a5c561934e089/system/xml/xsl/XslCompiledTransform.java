@@ -243,10 +243,9 @@ public class XslCompiledTransform extends NetObject  {
         java.lang.Object retObjectCompileToType = null;
         try {
             retObjectCompileToType = classType.Invoke("CompileToType", stylesheet == null ? null : stylesheet.getJCOInstance(), settings == null ? null : settings.getJCOInstance(), stylesheetResolver == null ? null : stylesheetResolver.getJCOInstance(), debug, typeBuilder == null ? null : typeBuilder.getJCOInstance(), scriptAssemblyPath);
-            JCObject objCompileToType = (JCObject)retObjectCompileToType;
-            return new CompilerErrorCollection(objCompileToType);
+            return new CompilerErrorCollection(retObjectCompileToType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompileToType != null ? retObjectCompileToType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompileToType != null ? retObjectCompileToType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1081,10 +1080,9 @@ public class XslCompiledTransform extends NetObject  {
         java.lang.Object retObjectTemporaryFiles = null;
         try {
             retObjectTemporaryFiles = classInstance.Get("TemporaryFiles");
-            JCObject val = (JCObject)retObjectTemporaryFiles;
-            return new TempFileCollection(val);
+            return new TempFileCollection(retObjectTemporaryFiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTemporaryFiles != null ? retObjectTemporaryFiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTemporaryFiles != null ? retObjectTemporaryFiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1103,10 +1101,9 @@ public class XslCompiledTransform extends NetObject  {
         java.lang.Object retObjectOutputSettings = null;
         try {
             retObjectOutputSettings = classInstance.Get("OutputSettings");
-            JCObject val = (JCObject)retObjectOutputSettings;
-            return new XmlWriterSettings(val);
+            return new XmlWriterSettings(retObjectOutputSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutputSettings != null ? retObjectOutputSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutputSettings != null ? retObjectOutputSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

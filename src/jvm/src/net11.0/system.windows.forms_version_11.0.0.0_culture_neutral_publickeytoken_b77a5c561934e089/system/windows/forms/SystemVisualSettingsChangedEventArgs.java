@@ -176,10 +176,9 @@ public class SystemVisualSettingsChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectNewSettings = null;
         try {
             retObjectNewSettings = classInstance.Get("NewSettings");
-            JCObject val = (JCObject)retObjectNewSettings;
-            return new SystemVisualSettings(val);
+            return new SystemVisualSettings(retObjectNewSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewSettings != null ? retObjectNewSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewSettings != null ? retObjectNewSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -198,10 +197,9 @@ public class SystemVisualSettingsChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectOldSettings = null;
         try {
             retObjectOldSettings = classInstance.Get("OldSettings");
-            JCObject val = (JCObject)retObjectOldSettings;
-            return new SystemVisualSettings(val);
+            return new SystemVisualSettings(retObjectOldSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOldSettings != null ? retObjectOldSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOldSettings != null ? retObjectOldSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -220,10 +218,9 @@ public class SystemVisualSettingsChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectChanged = null;
         try {
             retObjectChanged = classInstance.Get("Changed");
-            JCObject val = (JCObject)retObjectChanged;
-            return new SystemVisualSettingsCategories(val);
+            return new SystemVisualSettingsCategories(retObjectChanged);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChanged != null ? retObjectChanged.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChanged != null ? retObjectChanged.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

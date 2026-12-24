@@ -164,10 +164,9 @@ public class ISerializationSurrogateImplementation extends NetObject implements 
         java.lang.Object retObjectSetObjectData = null;
         try {
             retObjectSetObjectData = classInstance.Invoke("SetObjectData", obj == null ? null : obj.getJCOInstance(), info == null ? null : info.getJCOInstance(), context == null ? null : context.getJCOInstance(), selector == null ? null : selector.getJCOInstance());
-            JCObject objSetObjectData = (JCObject)retObjectSetObjectData;
-            return new NetObject(objSetObjectData);
+            return new NetObject(retObjectSetObjectData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetObjectData != null ? retObjectSetObjectData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetObjectData != null ? retObjectSetObjectData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

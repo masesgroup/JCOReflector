@@ -246,10 +246,9 @@ public class TouchDevice extends system.windows.input.InputDevice  {
         java.lang.Object retObjectGetTouchPoint = null;
         try {
             retObjectGetTouchPoint = classInstance.Invoke("GetTouchPoint", relativeTo == null ? null : relativeTo.getJCOInstance());
-            JCObject objGetTouchPoint = (JCObject)retObjectGetTouchPoint;
-            return new TouchPoint(objGetTouchPoint);
+            return new TouchPoint(retObjectGetTouchPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTouchPoint != null ? retObjectGetTouchPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTouchPoint != null ? retObjectGetTouchPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +268,9 @@ public class TouchDevice extends system.windows.input.InputDevice  {
         java.lang.Object retObjectGetIntermediateTouchPoints = null;
         try {
             retObjectGetIntermediateTouchPoints = classInstance.Invoke("GetIntermediateTouchPoints", relativeTo == null ? null : relativeTo.getJCOInstance());
-            JCObject objGetIntermediateTouchPoints = (JCObject)retObjectGetIntermediateTouchPoints;
-            return new TouchPointCollection(objGetIntermediateTouchPoints);
+            return new TouchPointCollection(retObjectGetIntermediateTouchPoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIntermediateTouchPoints != null ? retObjectGetIntermediateTouchPoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIntermediateTouchPoints != null ? retObjectGetIntermediateTouchPoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -414,10 +412,9 @@ public class TouchDevice extends system.windows.input.InputDevice  {
         java.lang.Object retObjectCaptured = null;
         try {
             retObjectCaptured = classInstance.Get("Captured");
-            JCObject val = (JCObject)retObjectCaptured;
-            return new IInputElementImplementation(val);
+            return new IInputElementImplementation(retObjectCaptured);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCaptured != null ? retObjectCaptured.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCaptured != null ? retObjectCaptured.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -436,10 +433,9 @@ public class TouchDevice extends system.windows.input.InputDevice  {
         java.lang.Object retObjectDirectlyOver = null;
         try {
             retObjectDirectlyOver = classInstance.Get("DirectlyOver");
-            JCObject val = (JCObject)retObjectDirectlyOver;
-            return new IInputElementImplementation(val);
+            return new IInputElementImplementation(retObjectDirectlyOver);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDirectlyOver != null ? retObjectDirectlyOver.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDirectlyOver != null ? retObjectDirectlyOver.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -458,10 +454,9 @@ public class TouchDevice extends system.windows.input.InputDevice  {
         java.lang.Object retObjectCaptureMode = null;
         try {
             retObjectCaptureMode = classInstance.Get("CaptureMode");
-            JCObject val = (JCObject)retObjectCaptureMode;
-            return new CaptureMode(val);
+            return new CaptureMode(retObjectCaptureMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCaptureMode != null ? retObjectCaptureMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCaptureMode != null ? retObjectCaptureMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

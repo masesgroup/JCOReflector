@@ -187,10 +187,9 @@ public class IMultipleDragEnabledCompositeViewImplementation extends NetObject i
         java.lang.Object retObjectSortSelectedItems = null;
         try {
             retObjectSortSelectedItems = classInstance.Invoke("SortSelectedItems", selectedItems == null ? null : selectedItems.getJCOInstance());
-            JCObject objSortSelectedItems = (JCObject)retObjectSortSelectedItems;
-            return new List_1(objSortSelectedItems);
+            return new List_1(retObjectSortSelectedItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSortSelectedItems != null ? retObjectSortSelectedItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSortSelectedItems != null ? retObjectSortSelectedItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -210,10 +209,9 @@ public class IMultipleDragEnabledCompositeViewImplementation extends NetObject i
         java.lang.Object retObjectOnItemsCopied = null;
         try {
             retObjectOnItemsCopied = classInstance.Invoke("OnItemsCopied", itemsToCopy == null ? null : itemsToCopy.getJCOInstance());
-            JCObject objOnItemsCopied = (JCObject)retObjectOnItemsCopied;
-            return new NetObject(objOnItemsCopied);
+            return new NetObject(retObjectOnItemsCopied);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOnItemsCopied != null ? retObjectOnItemsCopied.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOnItemsCopied != null ? retObjectOnItemsCopied.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -233,10 +231,9 @@ public class IMultipleDragEnabledCompositeViewImplementation extends NetObject i
         java.lang.Object retObjectOnItemsCut = null;
         try {
             retObjectOnItemsCut = classInstance.Invoke("OnItemsCut", itemsToCut == null ? null : itemsToCut.getJCOInstance());
-            JCObject objOnItemsCut = (JCObject)retObjectOnItemsCut;
-            return new NetObject(objOnItemsCut);
+            return new NetObject(retObjectOnItemsCut);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOnItemsCut != null ? retObjectOnItemsCut.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOnItemsCut != null ? retObjectOnItemsCut.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -351,10 +348,9 @@ public class IMultipleDragEnabledCompositeViewImplementation extends NetObject i
         java.lang.Object retObjectDroppingTypeResolvingOptions = null;
         try {
             retObjectDroppingTypeResolvingOptions = classInstance.Get("DroppingTypeResolvingOptions");
-            JCObject val = (JCObject)retObjectDroppingTypeResolvingOptions;
-            return new TypeResolvingOptions(val);
+            return new TypeResolvingOptions(retObjectDroppingTypeResolvingOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDroppingTypeResolvingOptions != null ? retObjectDroppingTypeResolvingOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDroppingTypeResolvingOptions != null ? retObjectDroppingTypeResolvingOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

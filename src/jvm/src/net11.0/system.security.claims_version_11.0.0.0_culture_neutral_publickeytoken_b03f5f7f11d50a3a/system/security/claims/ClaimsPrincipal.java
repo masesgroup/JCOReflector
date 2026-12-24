@@ -401,10 +401,9 @@ public class ClaimsPrincipal extends NetObject  {
         java.lang.Object retObjectFindAll = null;
         try {
             retObjectFindAll = classInstance.Invoke("FindAll", match);
-            JCObject objFindAll = (JCObject)retObjectFindAll;
-            return new IEnumerable_1Implementation(objFindAll);
+            return new IEnumerable_1Implementation(retObjectFindAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindAll != null ? retObjectFindAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindAll != null ? retObjectFindAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -431,10 +430,9 @@ public class ClaimsPrincipal extends NetObject  {
         java.lang.Object retObjectFindAll = null;
         try {
             retObjectFindAll = classInstance.Invoke("FindAll", type);
-            JCObject objFindAll = (JCObject)retObjectFindAll;
-            return new IEnumerable_1Implementation(objFindAll);
+            return new IEnumerable_1Implementation(retObjectFindAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindAll != null ? retObjectFindAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindAll != null ? retObjectFindAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -461,10 +459,9 @@ public class ClaimsPrincipal extends NetObject  {
         java.lang.Object retObjectFindFirst = null;
         try {
             retObjectFindFirst = classInstance.Invoke("FindFirst", match);
-            JCObject objFindFirst = (JCObject)retObjectFindFirst;
-            return new Claim(objFindFirst);
+            return new Claim(retObjectFindFirst);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindFirst != null ? retObjectFindFirst.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindFirst != null ? retObjectFindFirst.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -496,10 +493,9 @@ public class ClaimsPrincipal extends NetObject  {
         java.lang.Object retObjectFindFirst = null;
         try {
             retObjectFindFirst = classInstance.Invoke("FindFirst", type);
-            JCObject objFindFirst = (JCObject)retObjectFindFirst;
-            return new Claim(objFindFirst);
+            return new Claim(retObjectFindFirst);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindFirst != null ? retObjectFindFirst.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindFirst != null ? retObjectFindFirst.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -523,10 +519,9 @@ public class ClaimsPrincipal extends NetObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new ClaimsPrincipal(objClone);
+            return new ClaimsPrincipal(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -628,10 +623,9 @@ public class ClaimsPrincipal extends NetObject  {
         java.lang.Object retObjectClaims = null;
         try {
             retObjectClaims = classInstance.Get("Claims");
-            JCObject val = (JCObject)retObjectClaims;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectClaims);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClaims != null ? retObjectClaims.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClaims != null ? retObjectClaims.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -650,10 +644,9 @@ public class ClaimsPrincipal extends NetObject  {
         java.lang.Object retObjectIdentities = null;
         try {
             retObjectIdentities = classInstance.Get("Identities");
-            JCObject val = (JCObject)retObjectIdentities;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectIdentities);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIdentities != null ? retObjectIdentities.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIdentities != null ? retObjectIdentities.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -755,10 +748,9 @@ public class ClaimsPrincipal extends NetObject  {
         java.lang.Object retObjectCurrent = null;
         try {
             retObjectCurrent = classType.Get("Current");
-            JCObject val = (JCObject)retObjectCurrent;
-            return new ClaimsPrincipal(val);
+            return new ClaimsPrincipal(retObjectCurrent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrent != null ? retObjectCurrent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrent != null ? retObjectCurrent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -782,10 +774,9 @@ public class ClaimsPrincipal extends NetObject  {
         java.lang.Object retObjectIdentity = null;
         try {
             retObjectIdentity = classInstance.Get("Identity");
-            JCObject val = (JCObject)retObjectIdentity;
-            return new IIdentityImplementation(val);
+            return new IIdentityImplementation(retObjectIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIdentity != null ? retObjectIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIdentity != null ? retObjectIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

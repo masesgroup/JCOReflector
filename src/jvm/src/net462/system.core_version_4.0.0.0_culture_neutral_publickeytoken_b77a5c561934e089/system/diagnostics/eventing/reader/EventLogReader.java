@@ -333,10 +333,9 @@ public class EventLogReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadEvent = null;
         try {
             retObjectReadEvent = classInstance.Invoke("ReadEvent");
-            JCObject objReadEvent = (JCObject)retObjectReadEvent;
-            return new EventRecord(objReadEvent);
+            return new EventRecord(retObjectReadEvent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadEvent != null ? retObjectReadEvent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadEvent != null ? retObjectReadEvent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -373,10 +372,9 @@ public class EventLogReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReadEvent = null;
         try {
             retObjectReadEvent = classInstance.Invoke("ReadEvent", timeout == null ? null : timeout.getJCOInstance());
-            JCObject objReadEvent = (JCObject)retObjectReadEvent;
-            return new EventRecord(objReadEvent);
+            return new EventRecord(retObjectReadEvent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadEvent != null ? retObjectReadEvent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadEvent != null ? retObjectReadEvent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -662,10 +660,9 @@ public class EventLogReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectLogStatus = null;
         try {
             retObjectLogStatus = classInstance.Get("LogStatus");
-            JCObject val = (JCObject)retObjectLogStatus;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectLogStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLogStatus != null ? retObjectLogStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLogStatus != null ? retObjectLogStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

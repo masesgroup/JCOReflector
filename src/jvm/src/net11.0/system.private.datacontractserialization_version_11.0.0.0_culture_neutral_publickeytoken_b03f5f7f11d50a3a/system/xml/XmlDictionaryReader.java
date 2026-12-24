@@ -40,7 +40,6 @@ import java.util.ArrayList;
 // Import section
 import system.xml.XmlReader;
 import system.xml.XmlDictionaryString;
-import system.Single;
 import system.DateTime;
 import system.Decimal;
 import system.Guid;
@@ -1529,7 +1528,7 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
      *
      * @param localName the argument of type {@code java.lang.String}
      * @param namespaceUri the argument of type {@code java.lang.String}
-     * @param array the argument of type {@code Single[]}
+     * @param array the argument of type {@code float[]}
      * @param offset the argument of type {@code int}
      * @param count the argument of type {@code int}
      * @return the value returned by the .NET member
@@ -1548,12 +1547,12 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
      * @throws system.NullReferenceException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Xml.XmlDictionaryReader.ReadArray" target="_top">.NET documentation</a>
      */
-    public int ReadArray(java.lang.String localName, java.lang.String namespaceUri, Single[] array, int offset, int count) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.FormatException, system.OutOfMemoryException, system.xml.XmlException, system.ArrayTypeMismatchException, system.NullReferenceException {
+    public int ReadArray(java.lang.String localName, java.lang.String namespaceUri, float[] array, int offset, int count) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.FormatException, system.OutOfMemoryException, system.xml.XmlException, system.ArrayTypeMismatchException, system.NullReferenceException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectReadArray = null;
         try {
-            retObjectReadArray = classInstance.Invoke("ReadArray", localName, namespaceUri, toObjectFromArray(array), offset, count);
+            retObjectReadArray = classInstance.Invoke("ReadArray", localName, namespaceUri, array, offset, count);
             return (int)retObjectReadArray;
         } catch (java.lang.ClassCastException cce) {
             boolean reportReadArrayError = true;
@@ -2228,7 +2227,7 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
      *
      * @param localName the argument of type {@code XmlDictionaryString}
      * @param namespaceUri the argument of type {@code XmlDictionaryString}
-     * @param array the argument of type {@code Single[]}
+     * @param array the argument of type {@code float[]}
      * @param offset the argument of type {@code int}
      * @param count the argument of type {@code int}
      * @return the value returned by the .NET member
@@ -2246,12 +2245,12 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
      * @throws system.NullReferenceException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Xml.XmlDictionaryReader.ReadArray" target="_top">.NET documentation</a>
      */
-    public int ReadArray(XmlDictionaryString localName, XmlDictionaryString namespaceUri, Single[] array, int offset, int count) throws Throwable, system.NotSupportedException, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.FormatException, system.xml.XmlException, system.ArrayTypeMismatchException, system.OutOfMemoryException, system.NullReferenceException {
+    public int ReadArray(XmlDictionaryString localName, XmlDictionaryString namespaceUri, float[] array, int offset, int count) throws Throwable, system.NotSupportedException, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.FormatException, system.xml.XmlException, system.ArrayTypeMismatchException, system.OutOfMemoryException, system.NullReferenceException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectReadArray = null;
         try {
-            retObjectReadArray = classInstance.Invoke("ReadArray", localName == null ? null : localName.getJCOInstance(), namespaceUri == null ? null : namespaceUri.getJCOInstance(), toObjectFromArray(array), offset, count);
+            retObjectReadArray = classInstance.Invoke("ReadArray", localName == null ? null : localName.getJCOInstance(), namespaceUri == null ? null : namespaceUri.getJCOInstance(), array, offset, count);
             return (int)retObjectReadArray;
         } catch (java.lang.ClassCastException cce) {
             boolean reportReadArrayError = true;
@@ -3087,16 +3086,41 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
      * @throws system.xml.XmlException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Xml.XmlDictionaryReader.ReadContentAsFloat" target="_top">.NET documentation</a>
      */
-    public Single ReadContentAsFloat() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.FormatException, system.OutOfMemoryException, system.ArrayTypeMismatchException, system.NotSupportedException, system.NullReferenceException, system.xml.XmlException {
+    public float ReadContentAsFloat() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.FormatException, system.OutOfMemoryException, system.ArrayTypeMismatchException, system.NotSupportedException, system.NullReferenceException, system.xml.XmlException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectReadContentAsFloat = null;
         try {
             retObjectReadContentAsFloat = classInstance.Invoke("ReadContentAsFloat");
-            JCObject objReadContentAsFloat = (JCObject)retObjectReadContentAsFloat;
-            return new Single(objReadContentAsFloat);
+            return (float)retObjectReadContentAsFloat;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadContentAsFloat != null ? retObjectReadContentAsFloat.getClass() : "null"), cce);
+            boolean reportReadContentAsFloatError = true;
+            java.lang.String retObjectReadContentAsFloat_ToString = retObjectReadContentAsFloat == null ? "null" : retObjectReadContentAsFloat.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectReadContentAsFloat != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectReadContentAsFloatClass = retObjectReadContentAsFloat.getClass();
+                    // java.lang.reflect.Method retObjectReadContentAsFloatMethod = retObjectReadContentAsFloatClass.getMethod("floatValue");
+                    // return (float)retObjectReadContentAsFloatMethod.invoke(retObjectReadContentAsFloat);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectReadContentAsFloatNumber = java.text.NumberFormat.getInstance().parse(retObjectReadContentAsFloat_ToString);
+                    return retObjectReadContentAsFloatNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportReadContentAsFloatError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectReadContentAsFloat != null ? retObjectReadContentAsFloat.getClass() : "null", retObjectReadContentAsFloat_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportReadContentAsFloatError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3121,16 +3145,41 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
      * @throws system.OutOfMemoryException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Xml.XmlDictionaryReader.ReadElementContentAsFloat" target="_top">.NET documentation</a>
      */
-    public Single ReadElementContentAsFloat() throws Throwable, system.NotSupportedException, system.ArgumentException, system.ArgumentNullException, system.IndexOutOfRangeException, system.PlatformNotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.NullReferenceException, system.FormatException, system.xml.XmlException, system.ArrayTypeMismatchException, system.OutOfMemoryException {
+    public float ReadElementContentAsFloat() throws Throwable, system.NotSupportedException, system.ArgumentException, system.ArgumentNullException, system.IndexOutOfRangeException, system.PlatformNotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.NullReferenceException, system.FormatException, system.xml.XmlException, system.ArrayTypeMismatchException, system.OutOfMemoryException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectReadElementContentAsFloat = null;
         try {
             retObjectReadElementContentAsFloat = classInstance.Invoke("ReadElementContentAsFloat");
-            JCObject objReadElementContentAsFloat = (JCObject)retObjectReadElementContentAsFloat;
-            return new Single(objReadElementContentAsFloat);
+            return (float)retObjectReadElementContentAsFloat;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAsFloat != null ? retObjectReadElementContentAsFloat.getClass() : "null"), cce);
+            boolean reportReadElementContentAsFloatError = true;
+            java.lang.String retObjectReadElementContentAsFloat_ToString = retObjectReadElementContentAsFloat == null ? "null" : retObjectReadElementContentAsFloat.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectReadElementContentAsFloat != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectReadElementContentAsFloatClass = retObjectReadElementContentAsFloat.getClass();
+                    // java.lang.reflect.Method retObjectReadElementContentAsFloatMethod = retObjectReadElementContentAsFloatClass.getMethod("floatValue");
+                    // return (float)retObjectReadElementContentAsFloatMethod.invoke(retObjectReadElementContentAsFloat);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectReadElementContentAsFloatNumber = java.text.NumberFormat.getInstance().parse(retObjectReadElementContentAsFloat_ToString);
+                    return retObjectReadElementContentAsFloatNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportReadElementContentAsFloatError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectReadElementContentAsFloat != null ? retObjectReadElementContentAsFloat.getClass() : "null", retObjectReadElementContentAsFloat_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportReadElementContentAsFloatError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3157,22 +3206,24 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
      * @throws system.xml.XmlException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Xml.XmlDictionaryReader.ReadSingleArray" target="_top">.NET documentation</a>
      */
-    public Single[] ReadSingleArray(java.lang.String localName, java.lang.String namespaceUri) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.NullReferenceException, system.NotSupportedException, system.FormatException, system.diagnostics.UnreachableException, system.ArrayTypeMismatchException, system.OutOfMemoryException, system.xml.XmlException {
+    public float[] ReadSingleArray(java.lang.String localName, java.lang.String namespaceUri) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.NullReferenceException, system.NotSupportedException, system.FormatException, system.diagnostics.UnreachableException, system.ArrayTypeMismatchException, system.OutOfMemoryException, system.xml.XmlException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectReadSingleArray = null;
         try {
-            ArrayList<Single> resultingArrayList = new ArrayList<Single>();
+            ArrayList<java.lang.Object> resultingArrayList = new ArrayList<java.lang.Object>();
             retObjectReadSingleArray = classInstance.Invoke("ReadSingleArray", localName, namespaceUri);
             JCObject resultingObjects = (JCObject)retObjectReadSingleArray;
             for (java.lang.Object resultingObject : resultingObjects) {
-			    resultingArrayList.add(new Single(resultingObject));
+			    resultingArrayList.add(resultingObject);
             }
-            Single[] resultingArray = new Single[resultingArrayList.size()];
-            resultingArray = resultingArrayList.toArray(resultingArray);
+            float[] resultingArray = new float[resultingArrayList.size()];
+            for(int indexReadSingleArray = 0; indexReadSingleArray < resultingArrayList.size(); indexReadSingleArray++ ) {
+				resultingArray[indexReadSingleArray] = (float)resultingArrayList.get(indexReadSingleArray);
+            }
             return resultingArray;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadSingleArray != null ? retObjectReadSingleArray.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into float", retObjectReadSingleArray != null ? retObjectReadSingleArray.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3199,22 +3250,24 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
      * @throws system.xml.XmlException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Xml.XmlDictionaryReader.ReadSingleArray" target="_top">.NET documentation</a>
      */
-    public Single[] ReadSingleArray(XmlDictionaryString localName, XmlDictionaryString namespaceUri) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.NullReferenceException, system.NotSupportedException, system.FormatException, system.diagnostics.UnreachableException, system.ArrayTypeMismatchException, system.OutOfMemoryException, system.xml.XmlException {
+    public float[] ReadSingleArray(XmlDictionaryString localName, XmlDictionaryString namespaceUri) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.NullReferenceException, system.NotSupportedException, system.FormatException, system.diagnostics.UnreachableException, system.ArrayTypeMismatchException, system.OutOfMemoryException, system.xml.XmlException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectReadSingleArray = null;
         try {
-            ArrayList<Single> resultingArrayList = new ArrayList<Single>();
+            ArrayList<java.lang.Object> resultingArrayList = new ArrayList<java.lang.Object>();
             retObjectReadSingleArray = classInstance.Invoke("ReadSingleArray", localName == null ? null : localName.getJCOInstance(), namespaceUri == null ? null : namespaceUri.getJCOInstance());
             JCObject resultingObjects = (JCObject)retObjectReadSingleArray;
             for (java.lang.Object resultingObject : resultingObjects) {
-			    resultingArrayList.add(new Single(resultingObject));
+			    resultingArrayList.add(resultingObject);
             }
-            Single[] resultingArray = new Single[resultingArrayList.size()];
-            resultingArray = resultingArrayList.toArray(resultingArray);
+            float[] resultingArray = new float[resultingArrayList.size()];
+            for(int indexReadSingleArray = 0; indexReadSingleArray < resultingArrayList.size(); indexReadSingleArray++ ) {
+				resultingArray[indexReadSingleArray] = (float)resultingArrayList.get(indexReadSingleArray);
+            }
             return resultingArray;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadSingleArray != null ? retObjectReadSingleArray.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into float", retObjectReadSingleArray != null ? retObjectReadSingleArray.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3245,10 +3298,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectReadElementContentAsDateTime = null;
         try {
             retObjectReadElementContentAsDateTime = classInstance.Invoke("ReadElementContentAsDateTime");
-            JCObject objReadElementContentAsDateTime = (JCObject)retObjectReadElementContentAsDateTime;
-            return new DateTime(objReadElementContentAsDateTime);
+            return new DateTime(retObjectReadElementContentAsDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAsDateTime != null ? retObjectReadElementContentAsDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementContentAsDateTime != null ? retObjectReadElementContentAsDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3365,10 +3417,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectReadContentAsDecimal = null;
         try {
             retObjectReadContentAsDecimal = classInstance.Invoke("ReadContentAsDecimal");
-            JCObject objReadContentAsDecimal = (JCObject)retObjectReadContentAsDecimal;
-            return new Decimal(objReadContentAsDecimal);
+            return new Decimal(retObjectReadContentAsDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadContentAsDecimal != null ? retObjectReadContentAsDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadContentAsDecimal != null ? retObjectReadContentAsDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3400,10 +3451,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectReadElementContentAsDecimal = null;
         try {
             retObjectReadElementContentAsDecimal = classInstance.Invoke("ReadElementContentAsDecimal");
-            JCObject objReadElementContentAsDecimal = (JCObject)retObjectReadElementContentAsDecimal;
-            return new Decimal(objReadElementContentAsDecimal);
+            return new Decimal(retObjectReadElementContentAsDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAsDecimal != null ? retObjectReadElementContentAsDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementContentAsDecimal != null ? retObjectReadElementContentAsDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3519,10 +3569,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectReadContentAsGuid = null;
         try {
             retObjectReadContentAsGuid = classInstance.Invoke("ReadContentAsGuid");
-            JCObject objReadContentAsGuid = (JCObject)retObjectReadContentAsGuid;
-            return new Guid(objReadContentAsGuid);
+            return new Guid(retObjectReadContentAsGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadContentAsGuid != null ? retObjectReadContentAsGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadContentAsGuid != null ? retObjectReadContentAsGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3554,10 +3603,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectReadElementContentAsGuid = null;
         try {
             retObjectReadElementContentAsGuid = classInstance.Invoke("ReadElementContentAsGuid");
-            JCObject objReadElementContentAsGuid = (JCObject)retObjectReadElementContentAsGuid;
-            return new Guid(objReadElementContentAsGuid);
+            return new Guid(retObjectReadElementContentAsGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAsGuid != null ? retObjectReadElementContentAsGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementContentAsGuid != null ? retObjectReadElementContentAsGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3675,10 +3723,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectReadContentAs = null;
         try {
             retObjectReadContentAs = classInstance.Invoke("ReadContentAs", type == null ? null : type.getJCOInstance(), namespaceResolver == null ? null : namespaceResolver.getJCOInstance());
-            JCObject objReadContentAs = (JCObject)retObjectReadContentAs;
-            return new NetObject(objReadContentAs);
+            return new NetObject(retObjectReadContentAs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadContentAs != null ? retObjectReadContentAs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadContentAs != null ? retObjectReadContentAs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3897,10 +3944,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectReadContentAsTimeSpan = null;
         try {
             retObjectReadContentAsTimeSpan = classInstance.Invoke("ReadContentAsTimeSpan");
-            JCObject objReadContentAsTimeSpan = (JCObject)retObjectReadContentAsTimeSpan;
-            return new TimeSpan(objReadContentAsTimeSpan);
+            return new TimeSpan(retObjectReadContentAsTimeSpan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadContentAsTimeSpan != null ? retObjectReadContentAsTimeSpan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadContentAsTimeSpan != null ? retObjectReadContentAsTimeSpan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3925,10 +3971,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectReadElementContentAsTimeSpan = null;
         try {
             retObjectReadElementContentAsTimeSpan = classInstance.Invoke("ReadElementContentAsTimeSpan");
-            JCObject objReadElementContentAsTimeSpan = (JCObject)retObjectReadElementContentAsTimeSpan;
-            return new TimeSpan(objReadElementContentAsTimeSpan);
+            return new TimeSpan(retObjectReadElementContentAsTimeSpan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAsTimeSpan != null ? retObjectReadElementContentAsTimeSpan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementContentAsTimeSpan != null ? retObjectReadElementContentAsTimeSpan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4042,10 +4087,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectReadContentAsUniqueId = null;
         try {
             retObjectReadContentAsUniqueId = classInstance.Invoke("ReadContentAsUniqueId");
-            JCObject objReadContentAsUniqueId = (JCObject)retObjectReadContentAsUniqueId;
-            return new UniqueId(objReadContentAsUniqueId);
+            return new UniqueId(retObjectReadContentAsUniqueId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadContentAsUniqueId != null ? retObjectReadContentAsUniqueId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadContentAsUniqueId != null ? retObjectReadContentAsUniqueId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4075,10 +4119,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectReadElementContentAsUniqueId = null;
         try {
             retObjectReadElementContentAsUniqueId = classInstance.Invoke("ReadElementContentAsUniqueId");
-            JCObject objReadElementContentAsUniqueId = (JCObject)retObjectReadElementContentAsUniqueId;
-            return new UniqueId(objReadElementContentAsUniqueId);
+            return new UniqueId(retObjectReadElementContentAsUniqueId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementContentAsUniqueId != null ? retObjectReadElementContentAsUniqueId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementContentAsUniqueId != null ? retObjectReadElementContentAsUniqueId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4112,10 +4155,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateBinaryReader = null;
         try {
             retObjectCreateBinaryReader = classType.Invoke("CreateBinaryReader", buffer, offset, count, dictionary == null ? null : dictionary.getJCOInstance(), quotas == null ? null : quotas.getJCOInstance(), session == null ? null : session.getJCOInstance(), onClose);
-            JCObject objCreateBinaryReader = (JCObject)retObjectCreateBinaryReader;
-            return new XmlDictionaryReader(objCreateBinaryReader);
+            return new XmlDictionaryReader(retObjectCreateBinaryReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4149,10 +4191,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateBinaryReader = null;
         try {
             retObjectCreateBinaryReader = classType.Invoke("CreateBinaryReader", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3 == null ? null : dupParam3.getJCOInstance(), dupParam4 == null ? null : dupParam4.getJCOInstance(), dupParam5 == null ? null : dupParam5.getJCOInstance(), dupParam6);
-            JCObject objCreateBinaryReader = (JCObject)retObjectCreateBinaryReader;
-            return new XmlDictionaryReader(objCreateBinaryReader);
+            return new XmlDictionaryReader(retObjectCreateBinaryReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4184,10 +4225,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateBinaryReader = null;
         try {
             retObjectCreateBinaryReader = classType.Invoke("CreateBinaryReader", buffer, offset, count, dictionary == null ? null : dictionary.getJCOInstance(), quotas == null ? null : quotas.getJCOInstance(), session == null ? null : session.getJCOInstance());
-            JCObject objCreateBinaryReader = (JCObject)retObjectCreateBinaryReader;
-            return new XmlDictionaryReader(objCreateBinaryReader);
+            return new XmlDictionaryReader(retObjectCreateBinaryReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4219,10 +4259,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateBinaryReader = null;
         try {
             retObjectCreateBinaryReader = classType.Invoke("CreateBinaryReader", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3 == null ? null : dupParam3.getJCOInstance(), dupParam4 == null ? null : dupParam4.getJCOInstance(), dupParam5 == null ? null : dupParam5.getJCOInstance());
-            JCObject objCreateBinaryReader = (JCObject)retObjectCreateBinaryReader;
-            return new XmlDictionaryReader(objCreateBinaryReader);
+            return new XmlDictionaryReader(retObjectCreateBinaryReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4250,10 +4289,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateBinaryReader = null;
         try {
             retObjectCreateBinaryReader = classType.Invoke("CreateBinaryReader", buffer, offset, count, dictionary == null ? null : dictionary.getJCOInstance(), quotas == null ? null : quotas.getJCOInstance());
-            JCObject objCreateBinaryReader = (JCObject)retObjectCreateBinaryReader;
-            return new XmlDictionaryReader(objCreateBinaryReader);
+            return new XmlDictionaryReader(retObjectCreateBinaryReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4281,10 +4319,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateBinaryReader = null;
         try {
             retObjectCreateBinaryReader = classType.Invoke("CreateBinaryReader", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3 == null ? null : dupParam3.getJCOInstance(), dupParam4 == null ? null : dupParam4.getJCOInstance());
-            JCObject objCreateBinaryReader = (JCObject)retObjectCreateBinaryReader;
-            return new XmlDictionaryReader(objCreateBinaryReader);
+            return new XmlDictionaryReader(retObjectCreateBinaryReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4312,10 +4349,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateBinaryReader = null;
         try {
             retObjectCreateBinaryReader = classType.Invoke("CreateBinaryReader", buffer, offset, count, quotas == null ? null : quotas.getJCOInstance());
-            JCObject objCreateBinaryReader = (JCObject)retObjectCreateBinaryReader;
-            return new XmlDictionaryReader(objCreateBinaryReader);
+            return new XmlDictionaryReader(retObjectCreateBinaryReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4343,10 +4379,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateBinaryReader = null;
         try {
             retObjectCreateBinaryReader = classType.Invoke("CreateBinaryReader", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3 == null ? null : dupParam3.getJCOInstance());
-            JCObject objCreateBinaryReader = (JCObject)retObjectCreateBinaryReader;
-            return new XmlDictionaryReader(objCreateBinaryReader);
+            return new XmlDictionaryReader(retObjectCreateBinaryReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4374,10 +4409,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateBinaryReader = null;
         try {
             retObjectCreateBinaryReader = classType.Invoke("CreateBinaryReader", buffer, quotas == null ? null : quotas.getJCOInstance());
-            JCObject objCreateBinaryReader = (JCObject)retObjectCreateBinaryReader;
-            return new XmlDictionaryReader(objCreateBinaryReader);
+            return new XmlDictionaryReader(retObjectCreateBinaryReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4405,10 +4439,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateBinaryReader = null;
         try {
             retObjectCreateBinaryReader = classType.Invoke("CreateBinaryReader", dupParam0.getJCRefOut(), dupParam1 == null ? null : dupParam1.getJCOInstance());
-            JCObject objCreateBinaryReader = (JCObject)retObjectCreateBinaryReader;
-            return new XmlDictionaryReader(objCreateBinaryReader);
+            return new XmlDictionaryReader(retObjectCreateBinaryReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4437,10 +4470,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateBinaryReader = null;
         try {
             retObjectCreateBinaryReader = classType.Invoke("CreateBinaryReader", stream == null ? null : stream.getJCOInstance(), dictionary == null ? null : dictionary.getJCOInstance(), quotas == null ? null : quotas.getJCOInstance(), session == null ? null : session.getJCOInstance(), onClose);
-            JCObject objCreateBinaryReader = (JCObject)retObjectCreateBinaryReader;
-            return new XmlDictionaryReader(objCreateBinaryReader);
+            return new XmlDictionaryReader(retObjectCreateBinaryReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4466,10 +4498,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateBinaryReader = null;
         try {
             retObjectCreateBinaryReader = classType.Invoke("CreateBinaryReader", stream == null ? null : stream.getJCOInstance(), dictionary == null ? null : dictionary.getJCOInstance(), quotas == null ? null : quotas.getJCOInstance(), session == null ? null : session.getJCOInstance());
-            JCObject objCreateBinaryReader = (JCObject)retObjectCreateBinaryReader;
-            return new XmlDictionaryReader(objCreateBinaryReader);
+            return new XmlDictionaryReader(retObjectCreateBinaryReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4492,10 +4523,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateBinaryReader = null;
         try {
             retObjectCreateBinaryReader = classType.Invoke("CreateBinaryReader", stream == null ? null : stream.getJCOInstance(), dictionary == null ? null : dictionary.getJCOInstance(), quotas == null ? null : quotas.getJCOInstance());
-            JCObject objCreateBinaryReader = (JCObject)retObjectCreateBinaryReader;
-            return new XmlDictionaryReader(objCreateBinaryReader);
+            return new XmlDictionaryReader(retObjectCreateBinaryReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4517,10 +4547,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateBinaryReader = null;
         try {
             retObjectCreateBinaryReader = classType.Invoke("CreateBinaryReader", stream == null ? null : stream.getJCOInstance(), quotas == null ? null : quotas.getJCOInstance());
-            JCObject objCreateBinaryReader = (JCObject)retObjectCreateBinaryReader;
-            return new XmlDictionaryReader(objCreateBinaryReader);
+            return new XmlDictionaryReader(retObjectCreateBinaryReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBinaryReader != null ? retObjectCreateBinaryReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4547,10 +4576,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateDictionaryReader = null;
         try {
             retObjectCreateDictionaryReader = classType.Invoke("CreateDictionaryReader", reader == null ? null : reader.getJCOInstance());
-            JCObject objCreateDictionaryReader = (JCObject)retObjectCreateDictionaryReader;
-            return new XmlDictionaryReader(objCreateDictionaryReader);
+            return new XmlDictionaryReader(retObjectCreateDictionaryReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDictionaryReader != null ? retObjectCreateDictionaryReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDictionaryReader != null ? retObjectCreateDictionaryReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4581,10 +4609,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateMtomReader = null;
         try {
             retObjectCreateMtomReader = classType.Invoke("CreateMtomReader", buffer, offset, count, encoding == null ? null : encoding.getJCOInstance(), quotas == null ? null : quotas.getJCOInstance());
-            JCObject objCreateMtomReader = (JCObject)retObjectCreateMtomReader;
-            return new XmlDictionaryReader(objCreateMtomReader);
+            return new XmlDictionaryReader(retObjectCreateMtomReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4615,10 +4642,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateMtomReader = null;
         try {
             retObjectCreateMtomReader = classType.Invoke("CreateMtomReader", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3 == null ? null : dupParam3.getJCOInstance(), dupParam4 == null ? null : dupParam4.getJCOInstance());
-            JCObject objCreateMtomReader = (JCObject)retObjectCreateMtomReader;
-            return new XmlDictionaryReader(objCreateMtomReader);
+            return new XmlDictionaryReader(retObjectCreateMtomReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4653,10 +4679,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateMtomReader = null;
         try {
             retObjectCreateMtomReader = classType.Invoke("CreateMtomReader", buffer, offset, count, toObjectFromArray(encodings), contentType, quotas == null ? null : quotas.getJCOInstance(), maxBufferSize, onClose);
-            JCObject objCreateMtomReader = (JCObject)retObjectCreateMtomReader;
-            return new XmlDictionaryReader(objCreateMtomReader);
+            return new XmlDictionaryReader(retObjectCreateMtomReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4691,10 +4716,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateMtomReader = null;
         try {
             retObjectCreateMtomReader = classType.Invoke("CreateMtomReader", dupParam0.getJCRefOut(), dupParam1, dupParam2, toObjectFromArray(dupParam3), dupParam4, dupParam5 == null ? null : dupParam5.getJCOInstance(), dupParam6, dupParam7);
-            JCObject objCreateMtomReader = (JCObject)retObjectCreateMtomReader;
-            return new XmlDictionaryReader(objCreateMtomReader);
+            return new XmlDictionaryReader(retObjectCreateMtomReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4727,10 +4751,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateMtomReader = null;
         try {
             retObjectCreateMtomReader = classType.Invoke("CreateMtomReader", buffer, offset, count, toObjectFromArray(encodings), contentType, quotas == null ? null : quotas.getJCOInstance());
-            JCObject objCreateMtomReader = (JCObject)retObjectCreateMtomReader;
-            return new XmlDictionaryReader(objCreateMtomReader);
+            return new XmlDictionaryReader(retObjectCreateMtomReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4763,10 +4786,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateMtomReader = null;
         try {
             retObjectCreateMtomReader = classType.Invoke("CreateMtomReader", dupParam0.getJCRefOut(), dupParam1, dupParam2, toObjectFromArray(dupParam3), dupParam4, dupParam5 == null ? null : dupParam5.getJCOInstance());
-            JCObject objCreateMtomReader = (JCObject)retObjectCreateMtomReader;
-            return new XmlDictionaryReader(objCreateMtomReader);
+            return new XmlDictionaryReader(retObjectCreateMtomReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4795,10 +4817,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateMtomReader = null;
         try {
             retObjectCreateMtomReader = classType.Invoke("CreateMtomReader", buffer, offset, count, toObjectFromArray(encodings), quotas == null ? null : quotas.getJCOInstance());
-            JCObject objCreateMtomReader = (JCObject)retObjectCreateMtomReader;
-            return new XmlDictionaryReader(objCreateMtomReader);
+            return new XmlDictionaryReader(retObjectCreateMtomReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4827,10 +4848,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateMtomReader = null;
         try {
             retObjectCreateMtomReader = classType.Invoke("CreateMtomReader", dupParam0.getJCRefOut(), dupParam1, dupParam2, toObjectFromArray(dupParam3), dupParam4 == null ? null : dupParam4.getJCOInstance());
-            JCObject objCreateMtomReader = (JCObject)retObjectCreateMtomReader;
-            return new XmlDictionaryReader(objCreateMtomReader);
+            return new XmlDictionaryReader(retObjectCreateMtomReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4859,10 +4879,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateMtomReader = null;
         try {
             retObjectCreateMtomReader = classType.Invoke("CreateMtomReader", stream == null ? null : stream.getJCOInstance(), encoding == null ? null : encoding.getJCOInstance(), quotas == null ? null : quotas.getJCOInstance());
-            JCObject objCreateMtomReader = (JCObject)retObjectCreateMtomReader;
-            return new XmlDictionaryReader(objCreateMtomReader);
+            return new XmlDictionaryReader(retObjectCreateMtomReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4895,10 +4914,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateMtomReader = null;
         try {
             retObjectCreateMtomReader = classType.Invoke("CreateMtomReader", stream == null ? null : stream.getJCOInstance(), toObjectFromArray(encodings), contentType, quotas == null ? null : quotas.getJCOInstance(), maxBufferSize, onClose);
-            JCObject objCreateMtomReader = (JCObject)retObjectCreateMtomReader;
-            return new XmlDictionaryReader(objCreateMtomReader);
+            return new XmlDictionaryReader(retObjectCreateMtomReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4929,10 +4947,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateMtomReader = null;
         try {
             retObjectCreateMtomReader = classType.Invoke("CreateMtomReader", stream == null ? null : stream.getJCOInstance(), toObjectFromArray(encodings), contentType, quotas == null ? null : quotas.getJCOInstance());
-            JCObject objCreateMtomReader = (JCObject)retObjectCreateMtomReader;
-            return new XmlDictionaryReader(objCreateMtomReader);
+            return new XmlDictionaryReader(retObjectCreateMtomReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4959,10 +4976,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateMtomReader = null;
         try {
             retObjectCreateMtomReader = classType.Invoke("CreateMtomReader", stream == null ? null : stream.getJCOInstance(), toObjectFromArray(encodings), quotas == null ? null : quotas.getJCOInstance());
-            JCObject objCreateMtomReader = (JCObject)retObjectCreateMtomReader;
-            return new XmlDictionaryReader(objCreateMtomReader);
+            return new XmlDictionaryReader(retObjectCreateMtomReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMtomReader != null ? retObjectCreateMtomReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4998,10 +5014,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateTextReader = null;
         try {
             retObjectCreateTextReader = classType.Invoke("CreateTextReader", buffer, offset, count, encoding == null ? null : encoding.getJCOInstance(), quotas == null ? null : quotas.getJCOInstance(), onClose);
-            JCObject objCreateTextReader = (JCObject)retObjectCreateTextReader;
-            return new XmlDictionaryReader(objCreateTextReader);
+            return new XmlDictionaryReader(retObjectCreateTextReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTextReader != null ? retObjectCreateTextReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTextReader != null ? retObjectCreateTextReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5037,10 +5052,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateTextReader = null;
         try {
             retObjectCreateTextReader = classType.Invoke("CreateTextReader", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3 == null ? null : dupParam3.getJCOInstance(), dupParam4 == null ? null : dupParam4.getJCOInstance(), dupParam5);
-            JCObject objCreateTextReader = (JCObject)retObjectCreateTextReader;
-            return new XmlDictionaryReader(objCreateTextReader);
+            return new XmlDictionaryReader(retObjectCreateTextReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTextReader != null ? retObjectCreateTextReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTextReader != null ? retObjectCreateTextReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5073,10 +5087,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateTextReader = null;
         try {
             retObjectCreateTextReader = classType.Invoke("CreateTextReader", buffer, offset, count, quotas == null ? null : quotas.getJCOInstance());
-            JCObject objCreateTextReader = (JCObject)retObjectCreateTextReader;
-            return new XmlDictionaryReader(objCreateTextReader);
+            return new XmlDictionaryReader(retObjectCreateTextReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTextReader != null ? retObjectCreateTextReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTextReader != null ? retObjectCreateTextReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5109,10 +5122,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateTextReader = null;
         try {
             retObjectCreateTextReader = classType.Invoke("CreateTextReader", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3 == null ? null : dupParam3.getJCOInstance());
-            JCObject objCreateTextReader = (JCObject)retObjectCreateTextReader;
-            return new XmlDictionaryReader(objCreateTextReader);
+            return new XmlDictionaryReader(retObjectCreateTextReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTextReader != null ? retObjectCreateTextReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTextReader != null ? retObjectCreateTextReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5141,10 +5153,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateTextReader = null;
         try {
             retObjectCreateTextReader = classType.Invoke("CreateTextReader", buffer, quotas == null ? null : quotas.getJCOInstance());
-            JCObject objCreateTextReader = (JCObject)retObjectCreateTextReader;
-            return new XmlDictionaryReader(objCreateTextReader);
+            return new XmlDictionaryReader(retObjectCreateTextReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTextReader != null ? retObjectCreateTextReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTextReader != null ? retObjectCreateTextReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5173,10 +5184,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateTextReader = null;
         try {
             retObjectCreateTextReader = classType.Invoke("CreateTextReader", dupParam0.getJCRefOut(), dupParam1 == null ? null : dupParam1.getJCOInstance());
-            JCObject objCreateTextReader = (JCObject)retObjectCreateTextReader;
-            return new XmlDictionaryReader(objCreateTextReader);
+            return new XmlDictionaryReader(retObjectCreateTextReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTextReader != null ? retObjectCreateTextReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTextReader != null ? retObjectCreateTextReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5210,10 +5220,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateTextReader = null;
         try {
             retObjectCreateTextReader = classType.Invoke("CreateTextReader", stream == null ? null : stream.getJCOInstance(), encoding == null ? null : encoding.getJCOInstance(), quotas == null ? null : quotas.getJCOInstance(), onClose);
-            JCObject objCreateTextReader = (JCObject)retObjectCreateTextReader;
-            return new XmlDictionaryReader(objCreateTextReader);
+            return new XmlDictionaryReader(retObjectCreateTextReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTextReader != null ? retObjectCreateTextReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTextReader != null ? retObjectCreateTextReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5243,10 +5252,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectCreateTextReader = null;
         try {
             retObjectCreateTextReader = classType.Invoke("CreateTextReader", stream == null ? null : stream.getJCOInstance(), quotas == null ? null : quotas.getJCOInstance());
-            JCObject objCreateTextReader = (JCObject)retObjectCreateTextReader;
-            return new XmlDictionaryReader(objCreateTextReader);
+            return new XmlDictionaryReader(retObjectCreateTextReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTextReader != null ? retObjectCreateTextReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTextReader != null ? retObjectCreateTextReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5659,10 +5667,9 @@ public class XmlDictionaryReader extends system.xml.XmlReader  {
         java.lang.Object retObjectQuotas = null;
         try {
             retObjectQuotas = classInstance.Get("Quotas");
-            JCObject val = (JCObject)retObjectQuotas;
-            return new XmlDictionaryReaderQuotas(val);
+            return new XmlDictionaryReaderQuotas(retObjectQuotas);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQuotas != null ? retObjectQuotas.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQuotas != null ? retObjectQuotas.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

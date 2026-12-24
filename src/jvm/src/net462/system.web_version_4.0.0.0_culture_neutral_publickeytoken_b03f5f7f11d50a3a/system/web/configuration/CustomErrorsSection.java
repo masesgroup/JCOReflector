@@ -332,10 +332,9 @@ public class CustomErrorsSection extends system.configuration.ConfigurationSecti
         java.lang.Object retObjectErrors = null;
         try {
             retObjectErrors = classInstance.Get("Errors");
-            JCObject val = (JCObject)retObjectErrors;
-            return new CustomErrorCollection(val);
+            return new CustomErrorCollection(retObjectErrors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectErrors != null ? retObjectErrors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectErrors != null ? retObjectErrors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -367,10 +366,9 @@ public class CustomErrorsSection extends system.configuration.ConfigurationSecti
         java.lang.Object retObjectMode = null;
         try {
             retObjectMode = classInstance.Get("Mode");
-            JCObject val = (JCObject)retObjectMode;
-            return new CustomErrorsMode(val);
+            return new CustomErrorsMode(retObjectMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -431,10 +429,9 @@ public class CustomErrorsSection extends system.configuration.ConfigurationSecti
         java.lang.Object retObjectRedirectMode = null;
         try {
             retObjectRedirectMode = classInstance.Get("RedirectMode");
-            JCObject val = (JCObject)retObjectRedirectMode;
-            return new CustomErrorsRedirectMode(val);
+            return new CustomErrorsRedirectMode(retObjectRedirectMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRedirectMode != null ? retObjectRedirectMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRedirectMode != null ? retObjectRedirectMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

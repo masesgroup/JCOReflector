@@ -350,10 +350,9 @@ public class XmlDataContract extends system.runtime.serialization.datacontracts.
         java.lang.Object retObjectXsdType = null;
         try {
             retObjectXsdType = classInstance.Get("XsdType");
-            JCObject val = (JCObject)retObjectXsdType;
-            return new XmlSchemaType(val);
+            return new XmlSchemaType(retObjectXsdType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXsdType != null ? retObjectXsdType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXsdType != null ? retObjectXsdType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -232,10 +232,9 @@ public class HeaderedItemsControl extends system.windows.controls.ItemsControl  
         java.lang.Object retObjectHeader = null;
         try {
             retObjectHeader = classInstance.Get("Header");
-            JCObject val = (JCObject)retObjectHeader;
-            return new NetObject(val);
+            return new NetObject(retObjectHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeader != null ? retObjectHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeader != null ? retObjectHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -341,10 +340,9 @@ public class HeaderedItemsControl extends system.windows.controls.ItemsControl  
         java.lang.Object retObjectHeaderTemplateSelector = null;
         try {
             retObjectHeaderTemplateSelector = classInstance.Get("HeaderTemplateSelector");
-            JCObject val = (JCObject)retObjectHeaderTemplateSelector;
-            return new DataTemplateSelector(val);
+            return new DataTemplateSelector(retObjectHeaderTemplateSelector);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderTemplateSelector != null ? retObjectHeaderTemplateSelector.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderTemplateSelector != null ? retObjectHeaderTemplateSelector.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -396,10 +394,9 @@ public class HeaderedItemsControl extends system.windows.controls.ItemsControl  
         java.lang.Object retObjectHeaderTemplate = null;
         try {
             retObjectHeaderTemplate = classInstance.Get("HeaderTemplate");
-            JCObject val = (JCObject)retObjectHeaderTemplate;
-            return new DataTemplate(val);
+            return new DataTemplate(retObjectHeaderTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderTemplate != null ? retObjectHeaderTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderTemplate != null ? retObjectHeaderTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

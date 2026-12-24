@@ -183,10 +183,9 @@ public class ConditionalExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectUpdate = null;
         try {
             retObjectUpdate = classInstance.Invoke("Update", test == null ? null : test.getJCOInstance(), ifTrue == null ? null : ifTrue.getJCOInstance(), ifFalse == null ? null : ifFalse.getJCOInstance());
-            JCObject objUpdate = (JCObject)retObjectUpdate;
-            return new ConditionalExpression(objUpdate);
+            return new ConditionalExpression(retObjectUpdate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUpdate != null ? retObjectUpdate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUpdate != null ? retObjectUpdate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -209,10 +208,9 @@ public class ConditionalExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectIfFalse = null;
         try {
             retObjectIfFalse = classInstance.Get("IfFalse");
-            JCObject val = (JCObject)retObjectIfFalse;
-            return new Expression(val);
+            return new Expression(retObjectIfFalse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIfFalse != null ? retObjectIfFalse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIfFalse != null ? retObjectIfFalse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -231,10 +229,9 @@ public class ConditionalExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectIfTrue = null;
         try {
             retObjectIfTrue = classInstance.Get("IfTrue");
-            JCObject val = (JCObject)retObjectIfTrue;
-            return new Expression(val);
+            return new Expression(retObjectIfTrue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIfTrue != null ? retObjectIfTrue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIfTrue != null ? retObjectIfTrue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +250,9 @@ public class ConditionalExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectTest = null;
         try {
             retObjectTest = classInstance.Get("Test");
-            JCObject val = (JCObject)retObjectTest;
-            return new Expression(val);
+            return new Expression(retObjectTest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTest != null ? retObjectTest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTest != null ? retObjectTest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

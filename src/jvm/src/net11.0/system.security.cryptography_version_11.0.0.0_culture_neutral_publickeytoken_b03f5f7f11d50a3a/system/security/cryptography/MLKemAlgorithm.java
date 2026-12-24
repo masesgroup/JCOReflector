@@ -433,10 +433,9 @@ public class MLKemAlgorithm extends NetObject  {
         java.lang.Object retObjectMLKem1024 = null;
         try {
             retObjectMLKem1024 = classType.Get("MLKem1024");
-            JCObject val = (JCObject)retObjectMLKem1024;
-            return new MLKemAlgorithm(val);
+            return new MLKemAlgorithm(retObjectMLKem1024);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLKem1024 != null ? retObjectMLKem1024.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLKem1024 != null ? retObjectMLKem1024.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -455,10 +454,9 @@ public class MLKemAlgorithm extends NetObject  {
         java.lang.Object retObjectMLKem512 = null;
         try {
             retObjectMLKem512 = classType.Get("MLKem512");
-            JCObject val = (JCObject)retObjectMLKem512;
-            return new MLKemAlgorithm(val);
+            return new MLKemAlgorithm(retObjectMLKem512);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLKem512 != null ? retObjectMLKem512.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLKem512 != null ? retObjectMLKem512.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -477,10 +475,9 @@ public class MLKemAlgorithm extends NetObject  {
         java.lang.Object retObjectMLKem768 = null;
         try {
             retObjectMLKem768 = classType.Get("MLKem768");
-            JCObject val = (JCObject)retObjectMLKem768;
-            return new MLKemAlgorithm(val);
+            return new MLKemAlgorithm(retObjectMLKem768);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLKem768 != null ? retObjectMLKem768.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLKem768 != null ? retObjectMLKem768.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

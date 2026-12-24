@@ -217,10 +217,9 @@ public class IdentityVerifier extends NetObject  {
         java.lang.Object retObjectCreateDefault = null;
         try {
             retObjectCreateDefault = classType.Invoke("CreateDefault");
-            JCObject objCreateDefault = (JCObject)retObjectCreateDefault;
-            return new IdentityVerifier(objCreateDefault);
+            return new IdentityVerifier(retObjectCreateDefault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDefault != null ? retObjectCreateDefault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDefault != null ? retObjectCreateDefault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

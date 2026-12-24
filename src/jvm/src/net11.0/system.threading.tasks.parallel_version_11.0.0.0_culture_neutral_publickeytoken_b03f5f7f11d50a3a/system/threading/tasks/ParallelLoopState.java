@@ -302,10 +302,9 @@ public class ParallelLoopState extends NetObject  {
         java.lang.Object retObjectLowestBreakIteration = null;
         try {
             retObjectLowestBreakIteration = classInstance.Get("LowestBreakIteration");
-            JCObject val = (JCObject)retObjectLowestBreakIteration;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectLowestBreakIteration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLowestBreakIteration != null ? retObjectLowestBreakIteration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLowestBreakIteration != null ? retObjectLowestBreakIteration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

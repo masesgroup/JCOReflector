@@ -251,10 +251,9 @@ public class XmlSchemaValidationException extends system.xml.schema.XmlSchemaExc
         java.lang.Object retObjectSourceObject = null;
         try {
             retObjectSourceObject = classInstance.Get("SourceObject");
-            JCObject val = (JCObject)retObjectSourceObject;
-            return new NetObject(val);
+            return new NetObject(retObjectSourceObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSourceObject != null ? retObjectSourceObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSourceObject != null ? retObjectSourceObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

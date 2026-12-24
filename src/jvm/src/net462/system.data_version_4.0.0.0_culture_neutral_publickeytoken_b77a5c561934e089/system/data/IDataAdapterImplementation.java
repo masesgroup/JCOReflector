@@ -323,10 +323,9 @@ public class IDataAdapterImplementation extends NetObject implements IDataAdapte
         java.lang.Object retObjectTableMappings = null;
         try {
             retObjectTableMappings = classInstance.Get("TableMappings");
-            JCObject val = (JCObject)retObjectTableMappings;
-            return new ITableMappingCollectionImplementation(val);
+            return new ITableMappingCollectionImplementation(retObjectTableMappings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTableMappings != null ? retObjectTableMappings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTableMappings != null ? retObjectTableMappings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -345,10 +344,9 @@ public class IDataAdapterImplementation extends NetObject implements IDataAdapte
         java.lang.Object retObjectMissingMappingAction = null;
         try {
             retObjectMissingMappingAction = classInstance.Get("MissingMappingAction");
-            JCObject val = (JCObject)retObjectMissingMappingAction;
-            return new MissingMappingAction(val);
+            return new MissingMappingAction(retObjectMissingMappingAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMissingMappingAction != null ? retObjectMissingMappingAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMissingMappingAction != null ? retObjectMissingMappingAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -384,10 +382,9 @@ public class IDataAdapterImplementation extends NetObject implements IDataAdapte
         java.lang.Object retObjectMissingSchemaAction = null;
         try {
             retObjectMissingSchemaAction = classInstance.Get("MissingSchemaAction");
-            JCObject val = (JCObject)retObjectMissingSchemaAction;
-            return new MissingSchemaAction(val);
+            return new MissingSchemaAction(retObjectMissingSchemaAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMissingSchemaAction != null ? retObjectMissingSchemaAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMissingSchemaAction != null ? retObjectMissingSchemaAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

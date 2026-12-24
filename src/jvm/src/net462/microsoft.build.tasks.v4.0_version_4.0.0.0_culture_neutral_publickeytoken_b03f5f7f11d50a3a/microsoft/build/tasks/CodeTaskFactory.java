@@ -252,10 +252,9 @@ public class CodeTaskFactory extends NetObject  {
         java.lang.Object retObjectCreateTask = null;
         try {
             retObjectCreateTask = classInstance.Invoke("CreateTask", loggingHost == null ? null : loggingHost.getJCOInstance());
-            JCObject objCreateTask = (JCObject)retObjectCreateTask;
-            return new ITaskImplementation(objCreateTask);
+            return new ITaskImplementation(retObjectCreateTask);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTask != null ? retObjectCreateTask.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTask != null ? retObjectCreateTask.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -350,10 +349,9 @@ public class CodeTaskFactory extends NetObject  {
         java.lang.Object retObjectTaskType = null;
         try {
             retObjectTaskType = classInstance.Get("TaskType");
-            JCObject val = (JCObject)retObjectTaskType;
-            return new NetType(val);
+            return new NetType(retObjectTaskType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTaskType != null ? retObjectTaskType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTaskType != null ? retObjectTaskType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

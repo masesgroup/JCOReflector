@@ -193,10 +193,9 @@ public class SslClientHelloInfo extends system.ValueType  {
         java.lang.Object retObjectSslProtocols = null;
         try {
             retObjectSslProtocols = classInstance.Get("SslProtocols");
-            JCObject val = (JCObject)retObjectSslProtocols;
-            return new SslProtocols(val);
+            return new SslProtocols(retObjectSslProtocols);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSslProtocols != null ? retObjectSslProtocols.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSslProtocols != null ? retObjectSslProtocols.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

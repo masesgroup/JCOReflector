@@ -460,10 +460,9 @@ public class RsaSignatureCookieTransform extends system.identitymodel.CookieTran
         java.lang.Object retObjectSigningKey = null;
         try {
             retObjectSigningKey = classInstance.Get("SigningKey");
-            JCObject val = (JCObject)retObjectSigningKey;
-            return new RSA(val);
+            return new RSA(retObjectSigningKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSigningKey != null ? retObjectSigningKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSigningKey != null ? retObjectSigningKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

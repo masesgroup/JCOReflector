@@ -108,8 +108,8 @@ public class AsnEncodedDataEnumerator extends NetObject implements Iterator<AsnE
      *
      * @param instance the underlying bridge object: it must be a {@code JCObject}
      */
-    public AsnEncodedDataEnumerator(JCObject instance) {
-        classInstance = instance.iterator();
+    public AsnEncodedDataEnumerator(java.lang.Object instance) {
+        classInstance = ((JCObject) instance).iterator();
     }
 
     public String getJCOAssemblyName() {

@@ -221,10 +221,9 @@ public class BuildEventArgs extends system.EventArgs  {
         java.lang.Object retObjectBuildEventContext = null;
         try {
             retObjectBuildEventContext = classInstance.Get("BuildEventContext");
-            JCObject val = (JCObject)retObjectBuildEventContext;
-            return new BuildEventContext(val);
+            return new BuildEventContext(retObjectBuildEventContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildEventContext != null ? retObjectBuildEventContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildEventContext != null ? retObjectBuildEventContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -265,10 +264,9 @@ public class BuildEventArgs extends system.EventArgs  {
         java.lang.Object retObjectTimestamp = null;
         try {
             retObjectTimestamp = classInstance.Get("Timestamp");
-            JCObject val = (JCObject)retObjectTimestamp;
-            return new DateTime(val);
+            return new DateTime(retObjectTimestamp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimestamp != null ? retObjectTimestamp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimestamp != null ? retObjectTimestamp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

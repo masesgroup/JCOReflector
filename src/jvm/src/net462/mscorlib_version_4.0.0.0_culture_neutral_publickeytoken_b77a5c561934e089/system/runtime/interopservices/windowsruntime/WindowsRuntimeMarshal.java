@@ -181,10 +181,9 @@ public class WindowsRuntimeMarshal extends NetObject  {
         java.lang.Object retObjectGetActivationFactory = null;
         try {
             retObjectGetActivationFactory = classType.Invoke("GetActivationFactory", type == null ? null : type.getJCOInstance());
-            JCObject objGetActivationFactory = (JCObject)retObjectGetActivationFactory;
-            return new IActivationFactoryImplementation(objGetActivationFactory);
+            return new IActivationFactoryImplementation(retObjectGetActivationFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetActivationFactory != null ? retObjectGetActivationFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetActivationFactory != null ? retObjectGetActivationFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

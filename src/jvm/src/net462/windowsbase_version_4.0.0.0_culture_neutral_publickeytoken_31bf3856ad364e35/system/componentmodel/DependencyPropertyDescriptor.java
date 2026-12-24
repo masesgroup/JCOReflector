@@ -260,10 +260,9 @@ public class DependencyPropertyDescriptor extends system.componentmodel.Property
         java.lang.Object retObjectFromName = null;
         try {
             retObjectFromName = classType.Invoke("FromName", name, ownerType == null ? null : ownerType.getJCOInstance(), targetType == null ? null : targetType.getJCOInstance());
-            JCObject objFromName = (JCObject)retObjectFromName;
-            return new DependencyPropertyDescriptor(objFromName);
+            return new DependencyPropertyDescriptor(retObjectFromName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromName != null ? retObjectFromName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromName != null ? retObjectFromName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -296,10 +295,9 @@ public class DependencyPropertyDescriptor extends system.componentmodel.Property
         java.lang.Object retObjectFromName = null;
         try {
             retObjectFromName = classType.Invoke("FromName", name, ownerType == null ? null : ownerType.getJCOInstance(), targetType == null ? null : targetType.getJCOInstance(), ignorePropertyType);
-            JCObject objFromName = (JCObject)retObjectFromName;
-            return new DependencyPropertyDescriptor(objFromName);
+            return new DependencyPropertyDescriptor(retObjectFromName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromName != null ? retObjectFromName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromName != null ? retObjectFromName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -328,10 +326,9 @@ public class DependencyPropertyDescriptor extends system.componentmodel.Property
         java.lang.Object retObjectFromProperty = null;
         try {
             retObjectFromProperty = classType.Invoke("FromProperty", property == null ? null : property.getJCOInstance());
-            JCObject objFromProperty = (JCObject)retObjectFromProperty;
-            return new DependencyPropertyDescriptor(objFromProperty);
+            return new DependencyPropertyDescriptor(retObjectFromProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromProperty != null ? retObjectFromProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromProperty != null ? retObjectFromProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -363,10 +360,9 @@ public class DependencyPropertyDescriptor extends system.componentmodel.Property
         java.lang.Object retObjectFromProperty = null;
         try {
             retObjectFromProperty = classType.Invoke("FromProperty", dependencyProperty == null ? null : dependencyProperty.getJCOInstance(), targetType == null ? null : targetType.getJCOInstance());
-            JCObject objFromProperty = (JCObject)retObjectFromProperty;
-            return new DependencyPropertyDescriptor(objFromProperty);
+            return new DependencyPropertyDescriptor(retObjectFromProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromProperty != null ? retObjectFromProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromProperty != null ? retObjectFromProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -399,10 +395,9 @@ public class DependencyPropertyDescriptor extends system.componentmodel.Property
         java.lang.Object retObjectGetChildProperties = null;
         try {
             retObjectGetChildProperties = classInstance.Invoke("GetChildProperties", instance == null ? null : instance.getJCOInstance(), toObjectFromArray(filter));
-            JCObject objGetChildProperties = (JCObject)retObjectGetChildProperties;
-            return new PropertyDescriptorCollection(objGetChildProperties);
+            return new PropertyDescriptorCollection(retObjectGetChildProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetChildProperties != null ? retObjectGetChildProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetChildProperties != null ? retObjectGetChildProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -436,10 +431,9 @@ public class DependencyPropertyDescriptor extends system.componentmodel.Property
         java.lang.Object retObjectGetEditor = null;
         try {
             retObjectGetEditor = classInstance.Invoke("GetEditor", editorBaseType == null ? null : editorBaseType.getJCOInstance());
-            JCObject objGetEditor = (JCObject)retObjectGetEditor;
-            return new NetObject(objGetEditor);
+            return new NetObject(retObjectGetEditor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEditor != null ? retObjectGetEditor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEditor != null ? retObjectGetEditor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -471,10 +465,9 @@ public class DependencyPropertyDescriptor extends system.componentmodel.Property
         java.lang.Object retObjectGetValue = null;
         try {
             retObjectGetValue = classInstance.Invoke("GetValue", component == null ? null : component.getJCOInstance());
-            JCObject objGetValue = (JCObject)retObjectGetValue;
-            return new NetObject(objGetValue);
+            return new NetObject(retObjectGetValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValue != null ? retObjectGetValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValue != null ? retObjectGetValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -684,10 +677,9 @@ public class DependencyPropertyDescriptor extends system.componentmodel.Property
         java.lang.Object retObjectDependencyProperty = null;
         try {
             retObjectDependencyProperty = classInstance.Get("DependencyProperty");
-            JCObject val = (JCObject)retObjectDependencyProperty;
-            return new DependencyProperty(val);
+            return new DependencyProperty(retObjectDependencyProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDependencyProperty != null ? retObjectDependencyProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDependencyProperty != null ? retObjectDependencyProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -706,10 +698,9 @@ public class DependencyPropertyDescriptor extends system.componentmodel.Property
         java.lang.Object retObjectMetadata = null;
         try {
             retObjectMetadata = classInstance.Get("Metadata");
-            JCObject val = (JCObject)retObjectMetadata;
-            return new PropertyMetadata(val);
+            return new PropertyMetadata(retObjectMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMetadata != null ? retObjectMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMetadata != null ? retObjectMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

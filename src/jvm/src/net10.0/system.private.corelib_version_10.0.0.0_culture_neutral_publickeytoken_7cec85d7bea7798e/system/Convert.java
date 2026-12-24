@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.SByte;
-import system.Single;
 import system.DateTime;
 import system.Decimal;
 import system.IFormatProvider;
@@ -367,17 +366,17 @@ public class Convert extends NetObject  {
     /**
      * Invokes the .NET member ToBoolean.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToBoolean" target="_top">.NET documentation</a>
      */
-    public static boolean ToBoolean(Single value) throws Throwable {
+    public static boolean ToBoolean(float value) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToBoolean = null;
         try {
-            retObjectToBoolean = classType.Invoke("ToBoolean", value == null ? null : value.getJCOInstance());
+            retObjectToBoolean = classType.Invoke("ToBoolean", value);
             return (boolean)retObjectToBoolean;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectToBoolean != null ? retObjectToBoolean.getClass() : "null"), cce);
@@ -1057,7 +1056,7 @@ public class Convert extends NetObject  {
     /**
      * Invokes the .NET member ToByte.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
@@ -1073,12 +1072,12 @@ public class Convert extends NetObject  {
      * @throws system.OverflowException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToByte" target="_top">.NET documentation</a>
      */
-    public static byte ToByte(Single value) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.ArrayTypeMismatchException, system.NotSupportedException, system.ObjectDisposedException, system.RankException, system.IndexOutOfRangeException, system.OverflowException {
+    public static byte ToByte(float value) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.ArrayTypeMismatchException, system.NotSupportedException, system.ObjectDisposedException, system.RankException, system.IndexOutOfRangeException, system.OverflowException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToByte = null;
         try {
-            retObjectToByte = classType.Invoke("ToByte", value == null ? null : value.getJCOInstance());
+            retObjectToByte = classType.Invoke("ToByte", value);
             return (byte)retObjectToByte;
         } catch (java.lang.ClassCastException cce) {
             boolean reportToByteError = true;
@@ -2061,17 +2060,17 @@ public class Convert extends NetObject  {
     /**
      * Invokes the .NET member ToChar.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToChar" target="_top">.NET documentation</a>
      */
-    public static char ToChar(Single value) throws Throwable {
+    public static char ToChar(float value) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToChar = null;
         try {
-            retObjectToChar = classType.Invoke("ToChar", value == null ? null : value.getJCOInstance());
+            retObjectToChar = classType.Invoke("ToChar", value);
             return (char)retObjectToChar;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into char", retObjectToChar != null ? retObjectToChar.getClass() : "null"), cce);
@@ -2705,17 +2704,17 @@ public class Convert extends NetObject  {
     /**
      * Invokes the .NET member ToDouble.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToDouble" target="_top">.NET documentation</a>
      */
-    public static double ToDouble(Single value) throws Throwable {
+    public static double ToDouble(float value) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToDouble = null;
         try {
-            retObjectToDouble = classType.Invoke("ToDouble", value == null ? null : value.getJCOInstance());
+            retObjectToDouble = classType.Invoke("ToDouble", value);
             return (double)retObjectToDouble;
         } catch (java.lang.ClassCastException cce) {
             boolean reportToDoubleError = true;
@@ -3635,7 +3634,7 @@ public class Convert extends NetObject  {
     /**
      * Invokes the .NET member ToInt16.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
@@ -3651,12 +3650,12 @@ public class Convert extends NetObject  {
      * @throws system.OverflowException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToInt16" target="_top">.NET documentation</a>
      */
-    public static short ToInt16(Single value) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.ArrayTypeMismatchException, system.NotSupportedException, system.ObjectDisposedException, system.RankException, system.IndexOutOfRangeException, system.OverflowException {
+    public static short ToInt16(float value) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.ArrayTypeMismatchException, system.NotSupportedException, system.ObjectDisposedException, system.RankException, system.IndexOutOfRangeException, system.OverflowException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToInt16 = null;
         try {
-            retObjectToInt16 = classType.Invoke("ToInt16", value == null ? null : value.getJCOInstance());
+            retObjectToInt16 = classType.Invoke("ToInt16", value);
             return (short)retObjectToInt16;
         } catch (java.lang.ClassCastException cce) {
             boolean reportToInt16Error = true;
@@ -4912,7 +4911,7 @@ public class Convert extends NetObject  {
     /**
      * Invokes the .NET member ToInt32.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
@@ -4927,12 +4926,12 @@ public class Convert extends NetObject  {
      * @throws system.OverflowException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToInt32" target="_top">.NET documentation</a>
      */
-    public static int ToInt32(Single value) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.NotSupportedException, system.ArrayTypeMismatchException, system.globalization.CultureNotFoundException, system.ObjectDisposedException, system.OverflowException {
+    public static int ToInt32(float value) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.NotSupportedException, system.ArrayTypeMismatchException, system.globalization.CultureNotFoundException, system.ObjectDisposedException, system.OverflowException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToInt32 = null;
         try {
-            retObjectToInt32 = classType.Invoke("ToInt32", value == null ? null : value.getJCOInstance());
+            retObjectToInt32 = classType.Invoke("ToInt32", value);
             return (int)retObjectToInt32;
         } catch (java.lang.ClassCastException cce) {
             boolean reportToInt32Error = true;
@@ -5900,19 +5899,19 @@ public class Convert extends NetObject  {
     /**
      * Invokes the .NET member ToInt64.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.NotSupportedException if the .NET member raises it
      * @throws system.PlatformNotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToInt64" target="_top">.NET documentation</a>
      */
-    public static long ToInt64(Single value) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
+    public static long ToInt64(float value) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToInt64 = null;
         try {
-            retObjectToInt64 = classType.Invoke("ToInt64", value == null ? null : value.getJCOInstance());
+            retObjectToInt64 = classType.Invoke("ToInt64", value);
             return (long)retObjectToInt64;
         } catch (java.lang.ClassCastException cce) {
             boolean reportToInt64Error = true;
@@ -6495,10 +6494,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToSByte = null;
         try {
             retObjectToSByte = classType.Invoke("ToSByte", value);
-            JCObject objToSByte = (JCObject)retObjectToSByte;
-            return new SByte(objToSByte);
+            return new SByte(retObjectToSByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -6528,10 +6526,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToSByte = null;
         try {
             retObjectToSByte = classType.Invoke("ToSByte", value);
-            JCObject objToSByte = (JCObject)retObjectToSByte;
-            return new SByte(objToSByte);
+            return new SByte(retObjectToSByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -6561,10 +6558,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToSByte = null;
         try {
             retObjectToSByte = classType.Invoke("ToSByte", value);
-            JCObject objToSByte = (JCObject)retObjectToSByte;
-            return new SByte(objToSByte);
+            return new SByte(retObjectToSByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -6594,10 +6590,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToSByte = null;
         try {
             retObjectToSByte = classType.Invoke("ToSByte", value);
-            JCObject objToSByte = (JCObject)retObjectToSByte;
-            return new SByte(objToSByte);
+            return new SByte(retObjectToSByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -6627,10 +6622,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToSByte = null;
         try {
             retObjectToSByte = classType.Invoke("ToSByte", value);
-            JCObject objToSByte = (JCObject)retObjectToSByte;
-            return new SByte(objToSByte);
+            return new SByte(retObjectToSByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -6660,10 +6654,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToSByte = null;
         try {
             retObjectToSByte = classType.Invoke("ToSByte", value);
-            JCObject objToSByte = (JCObject)retObjectToSByte;
-            return new SByte(objToSByte);
+            return new SByte(retObjectToSByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -6693,10 +6686,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToSByte = null;
         try {
             retObjectToSByte = classType.Invoke("ToSByte", value);
-            JCObject objToSByte = (JCObject)retObjectToSByte;
-            return new SByte(objToSByte);
+            return new SByte(retObjectToSByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -6716,10 +6708,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToSByte = null;
         try {
             retObjectToSByte = classType.Invoke("ToSByte", value == null ? null : value.getJCOInstance());
-            JCObject objToSByte = (JCObject)retObjectToSByte;
-            return new SByte(objToSByte);
+            return new SByte(retObjectToSByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -6728,7 +6719,7 @@ public class Convert extends NetObject  {
     /**
      * Invokes the .NET member ToSByte.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
@@ -6744,16 +6735,15 @@ public class Convert extends NetObject  {
      * @throws system.OverflowException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToSByte" target="_top">.NET documentation</a>
      */
-    public static SByte ToSByte(Single value) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.ArrayTypeMismatchException, system.NotSupportedException, system.ObjectDisposedException, system.RankException, system.IndexOutOfRangeException, system.OverflowException {
+    public static SByte ToSByte(float value) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.ArrayTypeMismatchException, system.NotSupportedException, system.ObjectDisposedException, system.RankException, system.IndexOutOfRangeException, system.OverflowException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToSByte = null;
         try {
-            retObjectToSByte = classType.Invoke("ToSByte", value == null ? null : value.getJCOInstance());
-            JCObject objToSByte = (JCObject)retObjectToSByte;
-            return new SByte(objToSByte);
+            retObjectToSByte = classType.Invoke("ToSByte", value);
+            return new SByte(retObjectToSByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -6773,10 +6763,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToSByte = null;
         try {
             retObjectToSByte = classType.Invoke("ToSByte", value == null ? null : value.getJCOInstance());
-            JCObject objToSByte = (JCObject)retObjectToSByte;
-            return new SByte(objToSByte);
+            return new SByte(retObjectToSByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -6807,10 +6796,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToSByte = null;
         try {
             retObjectToSByte = classType.Invoke("ToSByte", value == null ? null : value.getJCOInstance());
-            JCObject objToSByte = (JCObject)retObjectToSByte;
-            return new SByte(objToSByte);
+            return new SByte(retObjectToSByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -6831,10 +6819,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToSByte = null;
         try {
             retObjectToSByte = classType.Invoke("ToSByte", value == null ? null : value.getJCOInstance(), provider == null ? null : provider.getJCOInstance());
-            JCObject objToSByte = (JCObject)retObjectToSByte;
-            return new SByte(objToSByte);
+            return new SByte(retObjectToSByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -6854,10 +6841,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToSByte = null;
         try {
             retObjectToSByte = classType.Invoke("ToSByte", value == null ? null : value.getJCOInstance());
-            JCObject objToSByte = (JCObject)retObjectToSByte;
-            return new SByte(objToSByte);
+            return new SByte(retObjectToSByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -6890,10 +6876,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToSByte = null;
         try {
             retObjectToSByte = classType.Invoke("ToSByte", value, fromBase);
-            JCObject objToSByte = (JCObject)retObjectToSByte;
-            return new SByte(objToSByte);
+            return new SByte(retObjectToSByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -6923,10 +6908,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToSByte = null;
         try {
             retObjectToSByte = classType.Invoke("ToSByte", value, provider == null ? null : provider.getJCOInstance());
-            JCObject objToSByte = (JCObject)retObjectToSByte;
-            return new SByte(objToSByte);
+            return new SByte(retObjectToSByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -6955,10 +6939,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToSByte = null;
         try {
             retObjectToSByte = classType.Invoke("ToSByte", value);
-            JCObject objToSByte = (JCObject)retObjectToSByte;
-            return new SByte(objToSByte);
+            return new SByte(retObjectToSByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -6988,10 +6971,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToSByte = null;
         try {
             retObjectToSByte = classType.Invoke("ToSByte", value == null ? null : value.getJCOInstance());
-            JCObject objToSByte = (JCObject)retObjectToSByte;
-            return new SByte(objToSByte);
+            return new SByte(retObjectToSByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7021,10 +7003,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToSByte = null;
         try {
             retObjectToSByte = classType.Invoke("ToSByte", value == null ? null : value.getJCOInstance());
-            JCObject objToSByte = (JCObject)retObjectToSByte;
-            return new SByte(objToSByte);
+            return new SByte(retObjectToSByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7054,10 +7035,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToSByte = null;
         try {
             retObjectToSByte = classType.Invoke("ToSByte", value == null ? null : value.getJCOInstance());
-            JCObject objToSByte = (JCObject)retObjectToSByte;
-            return new SByte(objToSByte);
+            return new SByte(retObjectToSByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToSByte != null ? retObjectToSByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7071,16 +7051,41 @@ public class Convert extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToSingle" target="_top">.NET documentation</a>
      */
-    public static Single ToSingle(boolean value) throws Throwable {
+    public static float ToSingle(boolean value) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToSingle = null;
         try {
             retObjectToSingle = classType.Invoke("ToSingle", value);
-            JCObject objToSingle = (JCObject)retObjectToSingle;
-            return new Single(objToSingle);
+            return (float)retObjectToSingle;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSingle != null ? retObjectToSingle.getClass() : "null"), cce);
+            boolean reportToSingleError = true;
+            java.lang.String retObjectToSingle_ToString = retObjectToSingle == null ? "null" : retObjectToSingle.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectToSingle != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectToSingleClass = retObjectToSingle.getClass();
+                    // java.lang.reflect.Method retObjectToSingleMethod = retObjectToSingleClass.getMethod("floatValue");
+                    // return (float)retObjectToSingleMethod.invoke(retObjectToSingle);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectToSingleNumber = java.text.NumberFormat.getInstance().parse(retObjectToSingle_ToString);
+                    return retObjectToSingleNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportToSingleError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectToSingle != null ? retObjectToSingle.getClass() : "null", retObjectToSingle_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportToSingleError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7094,16 +7099,41 @@ public class Convert extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToSingle" target="_top">.NET documentation</a>
      */
-    public static Single ToSingle(byte value) throws Throwable {
+    public static float ToSingle(byte value) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToSingle = null;
         try {
             retObjectToSingle = classType.Invoke("ToSingle", value);
-            JCObject objToSingle = (JCObject)retObjectToSingle;
-            return new Single(objToSingle);
+            return (float)retObjectToSingle;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSingle != null ? retObjectToSingle.getClass() : "null"), cce);
+            boolean reportToSingleError = true;
+            java.lang.String retObjectToSingle_ToString = retObjectToSingle == null ? "null" : retObjectToSingle.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectToSingle != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectToSingleClass = retObjectToSingle.getClass();
+                    // java.lang.reflect.Method retObjectToSingleMethod = retObjectToSingleClass.getMethod("floatValue");
+                    // return (float)retObjectToSingleMethod.invoke(retObjectToSingle);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectToSingleNumber = java.text.NumberFormat.getInstance().parse(retObjectToSingle_ToString);
+                    return retObjectToSingleNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportToSingleError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectToSingle != null ? retObjectToSingle.getClass() : "null", retObjectToSingle_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportToSingleError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7117,16 +7147,41 @@ public class Convert extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToSingle" target="_top">.NET documentation</a>
      */
-    public static Single ToSingle(char value) throws Throwable {
+    public static float ToSingle(char value) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToSingle = null;
         try {
             retObjectToSingle = classType.Invoke("ToSingle", value);
-            JCObject objToSingle = (JCObject)retObjectToSingle;
-            return new Single(objToSingle);
+            return (float)retObjectToSingle;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSingle != null ? retObjectToSingle.getClass() : "null"), cce);
+            boolean reportToSingleError = true;
+            java.lang.String retObjectToSingle_ToString = retObjectToSingle == null ? "null" : retObjectToSingle.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectToSingle != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectToSingleClass = retObjectToSingle.getClass();
+                    // java.lang.reflect.Method retObjectToSingleMethod = retObjectToSingleClass.getMethod("floatValue");
+                    // return (float)retObjectToSingleMethod.invoke(retObjectToSingle);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectToSingleNumber = java.text.NumberFormat.getInstance().parse(retObjectToSingle_ToString);
+                    return retObjectToSingleNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportToSingleError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectToSingle != null ? retObjectToSingle.getClass() : "null", retObjectToSingle_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportToSingleError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7140,16 +7195,41 @@ public class Convert extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToSingle" target="_top">.NET documentation</a>
      */
-    public static Single ToSingle(double value) throws Throwable {
+    public static float ToSingle(double value) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToSingle = null;
         try {
             retObjectToSingle = classType.Invoke("ToSingle", value);
-            JCObject objToSingle = (JCObject)retObjectToSingle;
-            return new Single(objToSingle);
+            return (float)retObjectToSingle;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSingle != null ? retObjectToSingle.getClass() : "null"), cce);
+            boolean reportToSingleError = true;
+            java.lang.String retObjectToSingle_ToString = retObjectToSingle == null ? "null" : retObjectToSingle.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectToSingle != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectToSingleClass = retObjectToSingle.getClass();
+                    // java.lang.reflect.Method retObjectToSingleMethod = retObjectToSingleClass.getMethod("floatValue");
+                    // return (float)retObjectToSingleMethod.invoke(retObjectToSingle);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectToSingleNumber = java.text.NumberFormat.getInstance().parse(retObjectToSingle_ToString);
+                    return retObjectToSingleNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportToSingleError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectToSingle != null ? retObjectToSingle.getClass() : "null", retObjectToSingle_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportToSingleError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7163,16 +7243,41 @@ public class Convert extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToSingle" target="_top">.NET documentation</a>
      */
-    public static Single ToSingle(short value) throws Throwable {
+    public static float ToSingle(short value) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToSingle = null;
         try {
             retObjectToSingle = classType.Invoke("ToSingle", value);
-            JCObject objToSingle = (JCObject)retObjectToSingle;
-            return new Single(objToSingle);
+            return (float)retObjectToSingle;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSingle != null ? retObjectToSingle.getClass() : "null"), cce);
+            boolean reportToSingleError = true;
+            java.lang.String retObjectToSingle_ToString = retObjectToSingle == null ? "null" : retObjectToSingle.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectToSingle != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectToSingleClass = retObjectToSingle.getClass();
+                    // java.lang.reflect.Method retObjectToSingleMethod = retObjectToSingleClass.getMethod("floatValue");
+                    // return (float)retObjectToSingleMethod.invoke(retObjectToSingle);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectToSingleNumber = java.text.NumberFormat.getInstance().parse(retObjectToSingle_ToString);
+                    return retObjectToSingleNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportToSingleError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectToSingle != null ? retObjectToSingle.getClass() : "null", retObjectToSingle_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportToSingleError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7186,16 +7291,41 @@ public class Convert extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToSingle" target="_top">.NET documentation</a>
      */
-    public static Single ToSingle(int value) throws Throwable {
+    public static float ToSingle(int value) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToSingle = null;
         try {
             retObjectToSingle = classType.Invoke("ToSingle", value);
-            JCObject objToSingle = (JCObject)retObjectToSingle;
-            return new Single(objToSingle);
+            return (float)retObjectToSingle;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSingle != null ? retObjectToSingle.getClass() : "null"), cce);
+            boolean reportToSingleError = true;
+            java.lang.String retObjectToSingle_ToString = retObjectToSingle == null ? "null" : retObjectToSingle.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectToSingle != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectToSingleClass = retObjectToSingle.getClass();
+                    // java.lang.reflect.Method retObjectToSingleMethod = retObjectToSingleClass.getMethod("floatValue");
+                    // return (float)retObjectToSingleMethod.invoke(retObjectToSingle);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectToSingleNumber = java.text.NumberFormat.getInstance().parse(retObjectToSingle_ToString);
+                    return retObjectToSingleNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportToSingleError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectToSingle != null ? retObjectToSingle.getClass() : "null", retObjectToSingle_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportToSingleError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7209,16 +7339,41 @@ public class Convert extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToSingle" target="_top">.NET documentation</a>
      */
-    public static Single ToSingle(long value) throws Throwable {
+    public static float ToSingle(long value) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToSingle = null;
         try {
             retObjectToSingle = classType.Invoke("ToSingle", value);
-            JCObject objToSingle = (JCObject)retObjectToSingle;
-            return new Single(objToSingle);
+            return (float)retObjectToSingle;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSingle != null ? retObjectToSingle.getClass() : "null"), cce);
+            boolean reportToSingleError = true;
+            java.lang.String retObjectToSingle_ToString = retObjectToSingle == null ? "null" : retObjectToSingle.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectToSingle != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectToSingleClass = retObjectToSingle.getClass();
+                    // java.lang.reflect.Method retObjectToSingleMethod = retObjectToSingleClass.getMethod("floatValue");
+                    // return (float)retObjectToSingleMethod.invoke(retObjectToSingle);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectToSingleNumber = java.text.NumberFormat.getInstance().parse(retObjectToSingle_ToString);
+                    return retObjectToSingleNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportToSingleError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectToSingle != null ? retObjectToSingle.getClass() : "null", retObjectToSingle_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportToSingleError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7232,16 +7387,41 @@ public class Convert extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToSingle" target="_top">.NET documentation</a>
      */
-    public static Single ToSingle(SByte value) throws Throwable {
+    public static float ToSingle(SByte value) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToSingle = null;
         try {
             retObjectToSingle = classType.Invoke("ToSingle", value == null ? null : value.getJCOInstance());
-            JCObject objToSingle = (JCObject)retObjectToSingle;
-            return new Single(objToSingle);
+            return (float)retObjectToSingle;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSingle != null ? retObjectToSingle.getClass() : "null"), cce);
+            boolean reportToSingleError = true;
+            java.lang.String retObjectToSingle_ToString = retObjectToSingle == null ? "null" : retObjectToSingle.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectToSingle != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectToSingleClass = retObjectToSingle.getClass();
+                    // java.lang.reflect.Method retObjectToSingleMethod = retObjectToSingleClass.getMethod("floatValue");
+                    // return (float)retObjectToSingleMethod.invoke(retObjectToSingle);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectToSingleNumber = java.text.NumberFormat.getInstance().parse(retObjectToSingle_ToString);
+                    return retObjectToSingleNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportToSingleError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectToSingle != null ? retObjectToSingle.getClass() : "null", retObjectToSingle_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportToSingleError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7250,21 +7430,46 @@ public class Convert extends NetObject  {
     /**
      * Invokes the .NET member ToSingle.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToSingle" target="_top">.NET documentation</a>
      */
-    public static Single ToSingle(Single value) throws Throwable {
+    public static float ToSingle(float value) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToSingle = null;
         try {
-            retObjectToSingle = classType.Invoke("ToSingle", value == null ? null : value.getJCOInstance());
-            JCObject objToSingle = (JCObject)retObjectToSingle;
-            return new Single(objToSingle);
+            retObjectToSingle = classType.Invoke("ToSingle", value);
+            return (float)retObjectToSingle;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSingle != null ? retObjectToSingle.getClass() : "null"), cce);
+            boolean reportToSingleError = true;
+            java.lang.String retObjectToSingle_ToString = retObjectToSingle == null ? "null" : retObjectToSingle.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectToSingle != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectToSingleClass = retObjectToSingle.getClass();
+                    // java.lang.reflect.Method retObjectToSingleMethod = retObjectToSingleClass.getMethod("floatValue");
+                    // return (float)retObjectToSingleMethod.invoke(retObjectToSingle);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectToSingleNumber = java.text.NumberFormat.getInstance().parse(retObjectToSingle_ToString);
+                    return retObjectToSingleNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportToSingleError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectToSingle != null ? retObjectToSingle.getClass() : "null", retObjectToSingle_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportToSingleError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7278,16 +7483,41 @@ public class Convert extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToSingle" target="_top">.NET documentation</a>
      */
-    public static Single ToSingle(DateTime value) throws Throwable {
+    public static float ToSingle(DateTime value) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToSingle = null;
         try {
             retObjectToSingle = classType.Invoke("ToSingle", value == null ? null : value.getJCOInstance());
-            JCObject objToSingle = (JCObject)retObjectToSingle;
-            return new Single(objToSingle);
+            return (float)retObjectToSingle;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSingle != null ? retObjectToSingle.getClass() : "null"), cce);
+            boolean reportToSingleError = true;
+            java.lang.String retObjectToSingle_ToString = retObjectToSingle == null ? "null" : retObjectToSingle.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectToSingle != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectToSingleClass = retObjectToSingle.getClass();
+                    // java.lang.reflect.Method retObjectToSingleMethod = retObjectToSingleClass.getMethod("floatValue");
+                    // return (float)retObjectToSingleMethod.invoke(retObjectToSingle);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectToSingleNumber = java.text.NumberFormat.getInstance().parse(retObjectToSingle_ToString);
+                    return retObjectToSingleNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportToSingleError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectToSingle != null ? retObjectToSingle.getClass() : "null", retObjectToSingle_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportToSingleError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7305,16 +7535,41 @@ public class Convert extends NetObject  {
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToSingle" target="_top">.NET documentation</a>
      */
-    public static Single ToSingle(Decimal value) throws Throwable, system.NotSupportedException, system.ArgumentException, system.PlatformNotSupportedException, system.IndexOutOfRangeException {
+    public static float ToSingle(Decimal value) throws Throwable, system.NotSupportedException, system.ArgumentException, system.PlatformNotSupportedException, system.IndexOutOfRangeException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToSingle = null;
         try {
             retObjectToSingle = classType.Invoke("ToSingle", value == null ? null : value.getJCOInstance());
-            JCObject objToSingle = (JCObject)retObjectToSingle;
-            return new Single(objToSingle);
+            return (float)retObjectToSingle;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSingle != null ? retObjectToSingle.getClass() : "null"), cce);
+            boolean reportToSingleError = true;
+            java.lang.String retObjectToSingle_ToString = retObjectToSingle == null ? "null" : retObjectToSingle.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectToSingle != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectToSingleClass = retObjectToSingle.getClass();
+                    // java.lang.reflect.Method retObjectToSingleMethod = retObjectToSingleClass.getMethod("floatValue");
+                    // return (float)retObjectToSingleMethod.invoke(retObjectToSingle);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectToSingleNumber = java.text.NumberFormat.getInstance().parse(retObjectToSingle_ToString);
+                    return retObjectToSingleNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportToSingleError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectToSingle != null ? retObjectToSingle.getClass() : "null", retObjectToSingle_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportToSingleError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7329,16 +7584,41 @@ public class Convert extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToSingle" target="_top">.NET documentation</a>
      */
-    public static Single ToSingle(NetObject value, IFormatProvider provider) throws Throwable {
+    public static float ToSingle(NetObject value, IFormatProvider provider) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToSingle = null;
         try {
             retObjectToSingle = classType.Invoke("ToSingle", value == null ? null : value.getJCOInstance(), provider == null ? null : provider.getJCOInstance());
-            JCObject objToSingle = (JCObject)retObjectToSingle;
-            return new Single(objToSingle);
+            return (float)retObjectToSingle;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSingle != null ? retObjectToSingle.getClass() : "null"), cce);
+            boolean reportToSingleError = true;
+            java.lang.String retObjectToSingle_ToString = retObjectToSingle == null ? "null" : retObjectToSingle.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectToSingle != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectToSingleClass = retObjectToSingle.getClass();
+                    // java.lang.reflect.Method retObjectToSingleMethod = retObjectToSingleClass.getMethod("floatValue");
+                    // return (float)retObjectToSingleMethod.invoke(retObjectToSingle);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectToSingleNumber = java.text.NumberFormat.getInstance().parse(retObjectToSingle_ToString);
+                    return retObjectToSingleNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportToSingleError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectToSingle != null ? retObjectToSingle.getClass() : "null", retObjectToSingle_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportToSingleError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7352,16 +7632,41 @@ public class Convert extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToSingle" target="_top">.NET documentation</a>
      */
-    public static Single ToSingle(NetObject value) throws Throwable {
+    public static float ToSingle(NetObject value) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToSingle = null;
         try {
             retObjectToSingle = classType.Invoke("ToSingle", value == null ? null : value.getJCOInstance());
-            JCObject objToSingle = (JCObject)retObjectToSingle;
-            return new Single(objToSingle);
+            return (float)retObjectToSingle;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSingle != null ? retObjectToSingle.getClass() : "null"), cce);
+            boolean reportToSingleError = true;
+            java.lang.String retObjectToSingle_ToString = retObjectToSingle == null ? "null" : retObjectToSingle.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectToSingle != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectToSingleClass = retObjectToSingle.getClass();
+                    // java.lang.reflect.Method retObjectToSingleMethod = retObjectToSingleClass.getMethod("floatValue");
+                    // return (float)retObjectToSingleMethod.invoke(retObjectToSingle);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectToSingleNumber = java.text.NumberFormat.getInstance().parse(retObjectToSingle_ToString);
+                    return retObjectToSingleNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportToSingleError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectToSingle != null ? retObjectToSingle.getClass() : "null", retObjectToSingle_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportToSingleError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7386,16 +7691,41 @@ public class Convert extends NetObject  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToSingle" target="_top">.NET documentation</a>
      */
-    public static Single ToSingle(java.lang.String value, IFormatProvider provider) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.globalization.CultureNotFoundException, system.OverflowException, system.FormatException {
+    public static float ToSingle(java.lang.String value, IFormatProvider provider) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.globalization.CultureNotFoundException, system.OverflowException, system.FormatException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToSingle = null;
         try {
             retObjectToSingle = classType.Invoke("ToSingle", value, provider == null ? null : provider.getJCOInstance());
-            JCObject objToSingle = (JCObject)retObjectToSingle;
-            return new Single(objToSingle);
+            return (float)retObjectToSingle;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSingle != null ? retObjectToSingle.getClass() : "null"), cce);
+            boolean reportToSingleError = true;
+            java.lang.String retObjectToSingle_ToString = retObjectToSingle == null ? "null" : retObjectToSingle.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectToSingle != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectToSingleClass = retObjectToSingle.getClass();
+                    // java.lang.reflect.Method retObjectToSingleMethod = retObjectToSingleClass.getMethod("floatValue");
+                    // return (float)retObjectToSingleMethod.invoke(retObjectToSingle);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectToSingleNumber = java.text.NumberFormat.getInstance().parse(retObjectToSingle_ToString);
+                    return retObjectToSingleNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportToSingleError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectToSingle != null ? retObjectToSingle.getClass() : "null", retObjectToSingle_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportToSingleError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7419,16 +7749,41 @@ public class Convert extends NetObject  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToSingle" target="_top">.NET documentation</a>
      */
-    public static Single ToSingle(java.lang.String value) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.globalization.CultureNotFoundException, system.OverflowException, system.FormatException {
+    public static float ToSingle(java.lang.String value) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.globalization.CultureNotFoundException, system.OverflowException, system.FormatException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToSingle = null;
         try {
             retObjectToSingle = classType.Invoke("ToSingle", value);
-            JCObject objToSingle = (JCObject)retObjectToSingle;
-            return new Single(objToSingle);
+            return (float)retObjectToSingle;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSingle != null ? retObjectToSingle.getClass() : "null"), cce);
+            boolean reportToSingleError = true;
+            java.lang.String retObjectToSingle_ToString = retObjectToSingle == null ? "null" : retObjectToSingle.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectToSingle != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectToSingleClass = retObjectToSingle.getClass();
+                    // java.lang.reflect.Method retObjectToSingleMethod = retObjectToSingleClass.getMethod("floatValue");
+                    // return (float)retObjectToSingleMethod.invoke(retObjectToSingle);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectToSingleNumber = java.text.NumberFormat.getInstance().parse(retObjectToSingle_ToString);
+                    return retObjectToSingleNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportToSingleError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectToSingle != null ? retObjectToSingle.getClass() : "null", retObjectToSingle_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportToSingleError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7442,16 +7797,41 @@ public class Convert extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToSingle" target="_top">.NET documentation</a>
      */
-    public static Single ToSingle(UInt16 value) throws Throwable {
+    public static float ToSingle(UInt16 value) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToSingle = null;
         try {
             retObjectToSingle = classType.Invoke("ToSingle", value == null ? null : value.getJCOInstance());
-            JCObject objToSingle = (JCObject)retObjectToSingle;
-            return new Single(objToSingle);
+            return (float)retObjectToSingle;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSingle != null ? retObjectToSingle.getClass() : "null"), cce);
+            boolean reportToSingleError = true;
+            java.lang.String retObjectToSingle_ToString = retObjectToSingle == null ? "null" : retObjectToSingle.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectToSingle != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectToSingleClass = retObjectToSingle.getClass();
+                    // java.lang.reflect.Method retObjectToSingleMethod = retObjectToSingleClass.getMethod("floatValue");
+                    // return (float)retObjectToSingleMethod.invoke(retObjectToSingle);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectToSingleNumber = java.text.NumberFormat.getInstance().parse(retObjectToSingle_ToString);
+                    return retObjectToSingleNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportToSingleError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectToSingle != null ? retObjectToSingle.getClass() : "null", retObjectToSingle_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportToSingleError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7465,16 +7845,41 @@ public class Convert extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToSingle" target="_top">.NET documentation</a>
      */
-    public static Single ToSingle(UInt32 value) throws Throwable {
+    public static float ToSingle(UInt32 value) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToSingle = null;
         try {
             retObjectToSingle = classType.Invoke("ToSingle", value == null ? null : value.getJCOInstance());
-            JCObject objToSingle = (JCObject)retObjectToSingle;
-            return new Single(objToSingle);
+            return (float)retObjectToSingle;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSingle != null ? retObjectToSingle.getClass() : "null"), cce);
+            boolean reportToSingleError = true;
+            java.lang.String retObjectToSingle_ToString = retObjectToSingle == null ? "null" : retObjectToSingle.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectToSingle != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectToSingleClass = retObjectToSingle.getClass();
+                    // java.lang.reflect.Method retObjectToSingleMethod = retObjectToSingleClass.getMethod("floatValue");
+                    // return (float)retObjectToSingleMethod.invoke(retObjectToSingle);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectToSingleNumber = java.text.NumberFormat.getInstance().parse(retObjectToSingle_ToString);
+                    return retObjectToSingleNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportToSingleError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectToSingle != null ? retObjectToSingle.getClass() : "null", retObjectToSingle_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportToSingleError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7488,16 +7893,41 @@ public class Convert extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToSingle" target="_top">.NET documentation</a>
      */
-    public static Single ToSingle(UInt64 value) throws Throwable {
+    public static float ToSingle(UInt64 value) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToSingle = null;
         try {
             retObjectToSingle = classType.Invoke("ToSingle", value == null ? null : value.getJCOInstance());
-            JCObject objToSingle = (JCObject)retObjectToSingle;
-            return new Single(objToSingle);
+            return (float)retObjectToSingle;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSingle != null ? retObjectToSingle.getClass() : "null"), cce);
+            boolean reportToSingleError = true;
+            java.lang.String retObjectToSingle_ToString = retObjectToSingle == null ? "null" : retObjectToSingle.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectToSingle != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectToSingleClass = retObjectToSingle.getClass();
+                    // java.lang.reflect.Method retObjectToSingleMethod = retObjectToSingleClass.getMethod("floatValue");
+                    // return (float)retObjectToSingleMethod.invoke(retObjectToSingle);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectToSingleNumber = java.text.NumberFormat.getInstance().parse(retObjectToSingle_ToString);
+                    return retObjectToSingleNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportToSingleError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectToSingle != null ? retObjectToSingle.getClass() : "null", retObjectToSingle_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportToSingleError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7517,10 +7947,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classType.Invoke("ToDateTime", value);
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7540,10 +7969,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classType.Invoke("ToDateTime", value);
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7563,10 +7991,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classType.Invoke("ToDateTime", value);
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7586,10 +8013,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classType.Invoke("ToDateTime", value);
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7609,10 +8035,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classType.Invoke("ToDateTime", value);
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7632,10 +8057,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classType.Invoke("ToDateTime", value);
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7655,10 +8079,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classType.Invoke("ToDateTime", value);
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7678,10 +8101,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classType.Invoke("ToDateTime", value == null ? null : value.getJCOInstance());
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7690,21 +8112,20 @@ public class Convert extends NetObject  {
     /**
      * Invokes the .NET member ToDateTime.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToDateTime" target="_top">.NET documentation</a>
      */
-    public static DateTime ToDateTime(Single value) throws Throwable {
+    public static DateTime ToDateTime(float value) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToDateTime = null;
         try {
-            retObjectToDateTime = classType.Invoke("ToDateTime", value == null ? null : value.getJCOInstance());
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            retObjectToDateTime = classType.Invoke("ToDateTime", value);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7724,10 +8145,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classType.Invoke("ToDateTime", value == null ? null : value.getJCOInstance());
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7747,10 +8167,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classType.Invoke("ToDateTime", value == null ? null : value.getJCOInstance());
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7771,10 +8190,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classType.Invoke("ToDateTime", value == null ? null : value.getJCOInstance(), provider == null ? null : provider.getJCOInstance());
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7794,10 +8212,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classType.Invoke("ToDateTime", value == null ? null : value.getJCOInstance());
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7832,10 +8249,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classType.Invoke("ToDateTime", value, provider == null ? null : provider.getJCOInstance());
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7870,10 +8286,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classType.Invoke("ToDateTime", value);
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7893,10 +8308,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classType.Invoke("ToDateTime", value == null ? null : value.getJCOInstance());
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7916,10 +8330,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classType.Invoke("ToDateTime", value == null ? null : value.getJCOInstance());
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7939,10 +8352,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classType.Invoke("ToDateTime", value == null ? null : value.getJCOInstance());
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7962,10 +8374,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDecimal = null;
         try {
             retObjectToDecimal = classType.Invoke("ToDecimal", value);
-            JCObject objToDecimal = (JCObject)retObjectToDecimal;
-            return new Decimal(objToDecimal);
+            return new Decimal(retObjectToDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -7985,10 +8396,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDecimal = null;
         try {
             retObjectToDecimal = classType.Invoke("ToDecimal", value);
-            JCObject objToDecimal = (JCObject)retObjectToDecimal;
-            return new Decimal(objToDecimal);
+            return new Decimal(retObjectToDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -8008,10 +8418,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDecimal = null;
         try {
             retObjectToDecimal = classType.Invoke("ToDecimal", value);
-            JCObject objToDecimal = (JCObject)retObjectToDecimal;
-            return new Decimal(objToDecimal);
+            return new Decimal(retObjectToDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -8036,10 +8445,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDecimal = null;
         try {
             retObjectToDecimal = classType.Invoke("ToDecimal", value);
-            JCObject objToDecimal = (JCObject)retObjectToDecimal;
-            return new Decimal(objToDecimal);
+            return new Decimal(retObjectToDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -8059,10 +8467,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDecimal = null;
         try {
             retObjectToDecimal = classType.Invoke("ToDecimal", value);
-            JCObject objToDecimal = (JCObject)retObjectToDecimal;
-            return new Decimal(objToDecimal);
+            return new Decimal(retObjectToDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -8082,10 +8489,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDecimal = null;
         try {
             retObjectToDecimal = classType.Invoke("ToDecimal", value);
-            JCObject objToDecimal = (JCObject)retObjectToDecimal;
-            return new Decimal(objToDecimal);
+            return new Decimal(retObjectToDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -8105,10 +8511,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDecimal = null;
         try {
             retObjectToDecimal = classType.Invoke("ToDecimal", value);
-            JCObject objToDecimal = (JCObject)retObjectToDecimal;
-            return new Decimal(objToDecimal);
+            return new Decimal(retObjectToDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -8128,10 +8533,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDecimal = null;
         try {
             retObjectToDecimal = classType.Invoke("ToDecimal", value == null ? null : value.getJCOInstance());
-            JCObject objToDecimal = (JCObject)retObjectToDecimal;
-            return new Decimal(objToDecimal);
+            return new Decimal(retObjectToDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -8140,7 +8544,7 @@ public class Convert extends NetObject  {
     /**
      * Invokes the .NET member ToDecimal.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.NotSupportedException if the .NET member raises it
@@ -8150,16 +8554,15 @@ public class Convert extends NetObject  {
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToDecimal" target="_top">.NET documentation</a>
      */
-    public static Decimal ToDecimal(Single value) throws Throwable, system.NotSupportedException, system.ArgumentException, system.PlatformNotSupportedException, system.OverflowException, system.IndexOutOfRangeException {
+    public static Decimal ToDecimal(float value) throws Throwable, system.NotSupportedException, system.ArgumentException, system.PlatformNotSupportedException, system.OverflowException, system.IndexOutOfRangeException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToDecimal = null;
         try {
-            retObjectToDecimal = classType.Invoke("ToDecimal", value == null ? null : value.getJCOInstance());
-            JCObject objToDecimal = (JCObject)retObjectToDecimal;
-            return new Decimal(objToDecimal);
+            retObjectToDecimal = classType.Invoke("ToDecimal", value);
+            return new Decimal(retObjectToDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -8179,10 +8582,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDecimal = null;
         try {
             retObjectToDecimal = classType.Invoke("ToDecimal", value == null ? null : value.getJCOInstance());
-            JCObject objToDecimal = (JCObject)retObjectToDecimal;
-            return new Decimal(objToDecimal);
+            return new Decimal(retObjectToDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -8202,10 +8604,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDecimal = null;
         try {
             retObjectToDecimal = classType.Invoke("ToDecimal", value == null ? null : value.getJCOInstance());
-            JCObject objToDecimal = (JCObject)retObjectToDecimal;
-            return new Decimal(objToDecimal);
+            return new Decimal(retObjectToDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -8226,10 +8627,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDecimal = null;
         try {
             retObjectToDecimal = classType.Invoke("ToDecimal", value == null ? null : value.getJCOInstance(), provider == null ? null : provider.getJCOInstance());
-            JCObject objToDecimal = (JCObject)retObjectToDecimal;
-            return new Decimal(objToDecimal);
+            return new Decimal(retObjectToDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -8249,10 +8649,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDecimal = null;
         try {
             retObjectToDecimal = classType.Invoke("ToDecimal", value == null ? null : value.getJCOInstance());
-            JCObject objToDecimal = (JCObject)retObjectToDecimal;
-            return new Decimal(objToDecimal);
+            return new Decimal(retObjectToDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -8282,10 +8681,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDecimal = null;
         try {
             retObjectToDecimal = classType.Invoke("ToDecimal", value, provider == null ? null : provider.getJCOInstance());
-            JCObject objToDecimal = (JCObject)retObjectToDecimal;
-            return new Decimal(objToDecimal);
+            return new Decimal(retObjectToDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -8314,10 +8712,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDecimal = null;
         try {
             retObjectToDecimal = classType.Invoke("ToDecimal", value);
-            JCObject objToDecimal = (JCObject)retObjectToDecimal;
-            return new Decimal(objToDecimal);
+            return new Decimal(retObjectToDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -8337,10 +8734,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDecimal = null;
         try {
             retObjectToDecimal = classType.Invoke("ToDecimal", value == null ? null : value.getJCOInstance());
-            JCObject objToDecimal = (JCObject)retObjectToDecimal;
-            return new Decimal(objToDecimal);
+            return new Decimal(retObjectToDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -8360,10 +8756,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDecimal = null;
         try {
             retObjectToDecimal = classType.Invoke("ToDecimal", value == null ? null : value.getJCOInstance());
-            JCObject objToDecimal = (JCObject)retObjectToDecimal;
-            return new Decimal(objToDecimal);
+            return new Decimal(retObjectToDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -8383,10 +8778,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToDecimal = null;
         try {
             retObjectToDecimal = classType.Invoke("ToDecimal", value == null ? null : value.getJCOInstance());
-            JCObject objToDecimal = (JCObject)retObjectToDecimal;
-            return new Decimal(objToDecimal);
+            return new Decimal(retObjectToDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -8418,10 +8812,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectChangeType = null;
         try {
             retObjectChangeType = classType.Invoke("ChangeType", value == null ? null : value.getJCOInstance(), conversionType == null ? null : conversionType.getJCOInstance(), provider == null ? null : provider.getJCOInstance());
-            JCObject objChangeType = (JCObject)retObjectChangeType;
-            return new NetObject(objChangeType);
+            return new NetObject(retObjectChangeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChangeType != null ? retObjectChangeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChangeType != null ? retObjectChangeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -8450,10 +8843,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectChangeType = null;
         try {
             retObjectChangeType = classType.Invoke("ChangeType", value == null ? null : value.getJCOInstance(), conversionType == null ? null : conversionType.getJCOInstance());
-            JCObject objChangeType = (JCObject)retObjectChangeType;
-            return new NetObject(objChangeType);
+            return new NetObject(retObjectChangeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChangeType != null ? retObjectChangeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChangeType != null ? retObjectChangeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -8487,10 +8879,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectChangeType = null;
         try {
             retObjectChangeType = classType.Invoke("ChangeType", value == null ? null : value.getJCOInstance(), typeCode == null ? null : typeCode.getJCOInstance(), provider == null ? null : provider.getJCOInstance());
-            JCObject objChangeType = (JCObject)retObjectChangeType;
-            return new NetObject(objChangeType);
+            return new NetObject(retObjectChangeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChangeType != null ? retObjectChangeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChangeType != null ? retObjectChangeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -8519,10 +8910,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectChangeType = null;
         try {
             retObjectChangeType = classType.Invoke("ChangeType", value == null ? null : value.getJCOInstance(), typeCode == null ? null : typeCode.getJCOInstance());
-            JCObject objChangeType = (JCObject)retObjectChangeType;
-            return new NetObject(objChangeType);
+            return new NetObject(retObjectChangeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChangeType != null ? retObjectChangeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChangeType != null ? retObjectChangeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -9659,7 +10049,7 @@ public class Convert extends NetObject  {
     /**
      * Invokes the .NET member ToString.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @param provider the argument of type {@code IFormatProvider}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -9674,12 +10064,12 @@ public class Convert extends NetObject  {
      * @throws system.ArgumentOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToString" target="_top">.NET documentation</a>
      */
-    public static java.lang.String ToString(Single value, IFormatProvider provider) throws Throwable, system.PlatformNotSupportedException, system.NullReferenceException, system.NotSupportedException, system.IndexOutOfRangeException, system.ArgumentNullException, system.FormatException, system.ArgumentException, system.ArrayTypeMismatchException, system.ArgumentOutOfRangeException {
+    public static java.lang.String ToString(float value, IFormatProvider provider) throws Throwable, system.PlatformNotSupportedException, system.NullReferenceException, system.NotSupportedException, system.IndexOutOfRangeException, system.ArgumentNullException, system.FormatException, system.ArgumentException, system.ArrayTypeMismatchException, system.ArgumentOutOfRangeException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToString = null;
         try {
-            retObjectToString = classType.Invoke("ToString", value == null ? null : value.getJCOInstance(), provider == null ? null : provider.getJCOInstance());
+            retObjectToString = classType.Invoke("ToString", value, provider == null ? null : provider.getJCOInstance());
             return (java.lang.String)retObjectToString;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into java.lang.String", retObjectToString != null ? retObjectToString.getClass() : "null"), cce);
@@ -9691,7 +10081,7 @@ public class Convert extends NetObject  {
     /**
      * Invokes the .NET member ToString.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.globalization.CultureNotFoundException if the .NET member raises it
@@ -9707,12 +10097,12 @@ public class Convert extends NetObject  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToString" target="_top">.NET documentation</a>
      */
-    public static java.lang.String ToString(Single value) throws Throwable, system.globalization.CultureNotFoundException, system.PlatformNotSupportedException, system.NullReferenceException, system.NotSupportedException, system.ArgumentException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.RankException, system.ArrayTypeMismatchException, system.TypeInitializationException, system.FormatException {
+    public static java.lang.String ToString(float value) throws Throwable, system.globalization.CultureNotFoundException, system.PlatformNotSupportedException, system.NullReferenceException, system.NotSupportedException, system.ArgumentException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.RankException, system.ArrayTypeMismatchException, system.TypeInitializationException, system.FormatException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToString = null;
         try {
-            retObjectToString = classType.Invoke("ToString", value == null ? null : value.getJCOInstance());
+            retObjectToString = classType.Invoke("ToString", value);
             return (java.lang.String)retObjectToString;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into java.lang.String", retObjectToString != null ? retObjectToString.getClass() : "null"), cce);
@@ -10118,10 +10508,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectGetTypeCode = null;
         try {
             retObjectGetTypeCode = classType.Invoke("GetTypeCode", value == null ? null : value.getJCOInstance());
-            JCObject objGetTypeCode = (JCObject)retObjectGetTypeCode;
-            return new TypeCode(objGetTypeCode);
+            return new TypeCode(retObjectGetTypeCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTypeCode != null ? retObjectGetTypeCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTypeCode != null ? retObjectGetTypeCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10141,10 +10530,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt16 = null;
         try {
             retObjectToUInt16 = classType.Invoke("ToUInt16", value);
-            JCObject objToUInt16 = (JCObject)retObjectToUInt16;
-            return new UInt16(objToUInt16);
+            return new UInt16(retObjectToUInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10164,10 +10552,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt16 = null;
         try {
             retObjectToUInt16 = classType.Invoke("ToUInt16", value);
-            JCObject objToUInt16 = (JCObject)retObjectToUInt16;
-            return new UInt16(objToUInt16);
+            return new UInt16(retObjectToUInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10187,10 +10574,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt16 = null;
         try {
             retObjectToUInt16 = classType.Invoke("ToUInt16", value);
-            JCObject objToUInt16 = (JCObject)retObjectToUInt16;
-            return new UInt16(objToUInt16);
+            return new UInt16(retObjectToUInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10220,10 +10606,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt16 = null;
         try {
             retObjectToUInt16 = classType.Invoke("ToUInt16", value);
-            JCObject objToUInt16 = (JCObject)retObjectToUInt16;
-            return new UInt16(objToUInt16);
+            return new UInt16(retObjectToUInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10253,10 +10638,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt16 = null;
         try {
             retObjectToUInt16 = classType.Invoke("ToUInt16", value);
-            JCObject objToUInt16 = (JCObject)retObjectToUInt16;
-            return new UInt16(objToUInt16);
+            return new UInt16(retObjectToUInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10287,10 +10671,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt16 = null;
         try {
             retObjectToUInt16 = classType.Invoke("ToUInt16", value);
-            JCObject objToUInt16 = (JCObject)retObjectToUInt16;
-            return new UInt16(objToUInt16);
+            return new UInt16(retObjectToUInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10321,10 +10704,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt16 = null;
         try {
             retObjectToUInt16 = classType.Invoke("ToUInt16", value);
-            JCObject objToUInt16 = (JCObject)retObjectToUInt16;
-            return new UInt16(objToUInt16);
+            return new UInt16(retObjectToUInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10354,10 +10736,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt16 = null;
         try {
             retObjectToUInt16 = classType.Invoke("ToUInt16", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt16 = (JCObject)retObjectToUInt16;
-            return new UInt16(objToUInt16);
+            return new UInt16(retObjectToUInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10366,7 +10747,7 @@ public class Convert extends NetObject  {
     /**
      * Invokes the .NET member ToUInt16.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
@@ -10382,16 +10763,15 @@ public class Convert extends NetObject  {
      * @throws system.OverflowException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToUInt16" target="_top">.NET documentation</a>
      */
-    public static UInt16 ToUInt16(Single value) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.ArrayTypeMismatchException, system.NotSupportedException, system.ObjectDisposedException, system.RankException, system.IndexOutOfRangeException, system.OverflowException {
+    public static UInt16 ToUInt16(float value) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.ArrayTypeMismatchException, system.NotSupportedException, system.ObjectDisposedException, system.RankException, system.IndexOutOfRangeException, system.OverflowException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToUInt16 = null;
         try {
-            retObjectToUInt16 = classType.Invoke("ToUInt16", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt16 = (JCObject)retObjectToUInt16;
-            return new UInt16(objToUInt16);
+            retObjectToUInt16 = classType.Invoke("ToUInt16", value);
+            return new UInt16(retObjectToUInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10411,10 +10791,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt16 = null;
         try {
             retObjectToUInt16 = classType.Invoke("ToUInt16", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt16 = (JCObject)retObjectToUInt16;
-            return new UInt16(objToUInt16);
+            return new UInt16(retObjectToUInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10445,10 +10824,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt16 = null;
         try {
             retObjectToUInt16 = classType.Invoke("ToUInt16", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt16 = (JCObject)retObjectToUInt16;
-            return new UInt16(objToUInt16);
+            return new UInt16(retObjectToUInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10469,10 +10847,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt16 = null;
         try {
             retObjectToUInt16 = classType.Invoke("ToUInt16", value == null ? null : value.getJCOInstance(), provider == null ? null : provider.getJCOInstance());
-            JCObject objToUInt16 = (JCObject)retObjectToUInt16;
-            return new UInt16(objToUInt16);
+            return new UInt16(retObjectToUInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10492,10 +10869,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt16 = null;
         try {
             retObjectToUInt16 = classType.Invoke("ToUInt16", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt16 = (JCObject)retObjectToUInt16;
-            return new UInt16(objToUInt16);
+            return new UInt16(retObjectToUInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10528,10 +10904,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt16 = null;
         try {
             retObjectToUInt16 = classType.Invoke("ToUInt16", value, fromBase);
-            JCObject objToUInt16 = (JCObject)retObjectToUInt16;
-            return new UInt16(objToUInt16);
+            return new UInt16(retObjectToUInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10561,10 +10936,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt16 = null;
         try {
             retObjectToUInt16 = classType.Invoke("ToUInt16", value, provider == null ? null : provider.getJCOInstance());
-            JCObject objToUInt16 = (JCObject)retObjectToUInt16;
-            return new UInt16(objToUInt16);
+            return new UInt16(retObjectToUInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10593,10 +10967,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt16 = null;
         try {
             retObjectToUInt16 = classType.Invoke("ToUInt16", value);
-            JCObject objToUInt16 = (JCObject)retObjectToUInt16;
-            return new UInt16(objToUInt16);
+            return new UInt16(retObjectToUInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10616,10 +10989,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt16 = null;
         try {
             retObjectToUInt16 = classType.Invoke("ToUInt16", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt16 = (JCObject)retObjectToUInt16;
-            return new UInt16(objToUInt16);
+            return new UInt16(retObjectToUInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10649,10 +11021,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt16 = null;
         try {
             retObjectToUInt16 = classType.Invoke("ToUInt16", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt16 = (JCObject)retObjectToUInt16;
-            return new UInt16(objToUInt16);
+            return new UInt16(retObjectToUInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10682,10 +11053,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt16 = null;
         try {
             retObjectToUInt16 = classType.Invoke("ToUInt16", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt16 = (JCObject)retObjectToUInt16;
-            return new UInt16(objToUInt16);
+            return new UInt16(retObjectToUInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt16 != null ? retObjectToUInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10705,10 +11075,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt32 = null;
         try {
             retObjectToUInt32 = classType.Invoke("ToUInt32", value);
-            JCObject objToUInt32 = (JCObject)retObjectToUInt32;
-            return new UInt32(objToUInt32);
+            return new UInt32(retObjectToUInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10728,10 +11097,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt32 = null;
         try {
             retObjectToUInt32 = classType.Invoke("ToUInt32", value);
-            JCObject objToUInt32 = (JCObject)retObjectToUInt32;
-            return new UInt32(objToUInt32);
+            return new UInt32(retObjectToUInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10751,10 +11119,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt32 = null;
         try {
             retObjectToUInt32 = classType.Invoke("ToUInt32", value);
-            JCObject objToUInt32 = (JCObject)retObjectToUInt32;
-            return new UInt32(objToUInt32);
+            return new UInt32(retObjectToUInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10786,10 +11153,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt32 = null;
         try {
             retObjectToUInt32 = classType.Invoke("ToUInt32", value);
-            JCObject objToUInt32 = (JCObject)retObjectToUInt32;
-            return new UInt32(objToUInt32);
+            return new UInt32(retObjectToUInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10819,10 +11185,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt32 = null;
         try {
             retObjectToUInt32 = classType.Invoke("ToUInt32", value);
-            JCObject objToUInt32 = (JCObject)retObjectToUInt32;
-            return new UInt32(objToUInt32);
+            return new UInt32(retObjectToUInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10852,10 +11217,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt32 = null;
         try {
             retObjectToUInt32 = classType.Invoke("ToUInt32", value);
-            JCObject objToUInt32 = (JCObject)retObjectToUInt32;
-            return new UInt32(objToUInt32);
+            return new UInt32(retObjectToUInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10886,10 +11250,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt32 = null;
         try {
             retObjectToUInt32 = classType.Invoke("ToUInt32", value);
-            JCObject objToUInt32 = (JCObject)retObjectToUInt32;
-            return new UInt32(objToUInt32);
+            return new UInt32(retObjectToUInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10919,10 +11282,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt32 = null;
         try {
             retObjectToUInt32 = classType.Invoke("ToUInt32", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt32 = (JCObject)retObjectToUInt32;
-            return new UInt32(objToUInt32);
+            return new UInt32(retObjectToUInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10931,7 +11293,7 @@ public class Convert extends NetObject  {
     /**
      * Invokes the .NET member ToUInt32.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
@@ -10946,16 +11308,15 @@ public class Convert extends NetObject  {
      * @throws system.OverflowException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToUInt32" target="_top">.NET documentation</a>
      */
-    public static UInt32 ToUInt32(Single value) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.NotSupportedException, system.ArrayTypeMismatchException, system.globalization.CultureNotFoundException, system.ObjectDisposedException, system.OverflowException {
+    public static UInt32 ToUInt32(float value) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.NotSupportedException, system.ArrayTypeMismatchException, system.globalization.CultureNotFoundException, system.ObjectDisposedException, system.OverflowException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToUInt32 = null;
         try {
-            retObjectToUInt32 = classType.Invoke("ToUInt32", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt32 = (JCObject)retObjectToUInt32;
-            return new UInt32(objToUInt32);
+            retObjectToUInt32 = classType.Invoke("ToUInt32", value);
+            return new UInt32(retObjectToUInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -10975,10 +11336,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt32 = null;
         try {
             retObjectToUInt32 = classType.Invoke("ToUInt32", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt32 = (JCObject)retObjectToUInt32;
-            return new UInt32(objToUInt32);
+            return new UInt32(retObjectToUInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11009,10 +11369,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt32 = null;
         try {
             retObjectToUInt32 = classType.Invoke("ToUInt32", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt32 = (JCObject)retObjectToUInt32;
-            return new UInt32(objToUInt32);
+            return new UInt32(retObjectToUInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11033,10 +11392,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt32 = null;
         try {
             retObjectToUInt32 = classType.Invoke("ToUInt32", value == null ? null : value.getJCOInstance(), provider == null ? null : provider.getJCOInstance());
-            JCObject objToUInt32 = (JCObject)retObjectToUInt32;
-            return new UInt32(objToUInt32);
+            return new UInt32(retObjectToUInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11056,10 +11414,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt32 = null;
         try {
             retObjectToUInt32 = classType.Invoke("ToUInt32", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt32 = (JCObject)retObjectToUInt32;
-            return new UInt32(objToUInt32);
+            return new UInt32(retObjectToUInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11092,10 +11449,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt32 = null;
         try {
             retObjectToUInt32 = classType.Invoke("ToUInt32", value, fromBase);
-            JCObject objToUInt32 = (JCObject)retObjectToUInt32;
-            return new UInt32(objToUInt32);
+            return new UInt32(retObjectToUInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11125,10 +11481,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt32 = null;
         try {
             retObjectToUInt32 = classType.Invoke("ToUInt32", value, provider == null ? null : provider.getJCOInstance());
-            JCObject objToUInt32 = (JCObject)retObjectToUInt32;
-            return new UInt32(objToUInt32);
+            return new UInt32(retObjectToUInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11157,10 +11512,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt32 = null;
         try {
             retObjectToUInt32 = classType.Invoke("ToUInt32", value);
-            JCObject objToUInt32 = (JCObject)retObjectToUInt32;
-            return new UInt32(objToUInt32);
+            return new UInt32(retObjectToUInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11180,10 +11534,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt32 = null;
         try {
             retObjectToUInt32 = classType.Invoke("ToUInt32", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt32 = (JCObject)retObjectToUInt32;
-            return new UInt32(objToUInt32);
+            return new UInt32(retObjectToUInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11203,10 +11556,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt32 = null;
         try {
             retObjectToUInt32 = classType.Invoke("ToUInt32", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt32 = (JCObject)retObjectToUInt32;
-            return new UInt32(objToUInt32);
+            return new UInt32(retObjectToUInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11236,10 +11588,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt32 = null;
         try {
             retObjectToUInt32 = classType.Invoke("ToUInt32", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt32 = (JCObject)retObjectToUInt32;
-            return new UInt32(objToUInt32);
+            return new UInt32(retObjectToUInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt32 != null ? retObjectToUInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11259,10 +11610,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt64 = null;
         try {
             retObjectToUInt64 = classType.Invoke("ToUInt64", value);
-            JCObject objToUInt64 = (JCObject)retObjectToUInt64;
-            return new UInt64(objToUInt64);
+            return new UInt64(retObjectToUInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11282,10 +11632,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt64 = null;
         try {
             retObjectToUInt64 = classType.Invoke("ToUInt64", value);
-            JCObject objToUInt64 = (JCObject)retObjectToUInt64;
-            return new UInt64(objToUInt64);
+            return new UInt64(retObjectToUInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11305,10 +11654,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt64 = null;
         try {
             retObjectToUInt64 = classType.Invoke("ToUInt64", value);
-            JCObject objToUInt64 = (JCObject)retObjectToUInt64;
-            return new UInt64(objToUInt64);
+            return new UInt64(retObjectToUInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11330,10 +11678,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt64 = null;
         try {
             retObjectToUInt64 = classType.Invoke("ToUInt64", value);
-            JCObject objToUInt64 = (JCObject)retObjectToUInt64;
-            return new UInt64(objToUInt64);
+            return new UInt64(retObjectToUInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11363,10 +11710,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt64 = null;
         try {
             retObjectToUInt64 = classType.Invoke("ToUInt64", value);
-            JCObject objToUInt64 = (JCObject)retObjectToUInt64;
-            return new UInt64(objToUInt64);
+            return new UInt64(retObjectToUInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11396,10 +11742,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt64 = null;
         try {
             retObjectToUInt64 = classType.Invoke("ToUInt64", value);
-            JCObject objToUInt64 = (JCObject)retObjectToUInt64;
-            return new UInt64(objToUInt64);
+            return new UInt64(retObjectToUInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11429,10 +11774,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt64 = null;
         try {
             retObjectToUInt64 = classType.Invoke("ToUInt64", value);
-            JCObject objToUInt64 = (JCObject)retObjectToUInt64;
-            return new UInt64(objToUInt64);
+            return new UInt64(retObjectToUInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11462,10 +11806,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt64 = null;
         try {
             retObjectToUInt64 = classType.Invoke("ToUInt64", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt64 = (JCObject)retObjectToUInt64;
-            return new UInt64(objToUInt64);
+            return new UInt64(retObjectToUInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11474,23 +11817,22 @@ public class Convert extends NetObject  {
     /**
      * Invokes the .NET member ToUInt64.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.NotSupportedException if the .NET member raises it
      * @throws system.PlatformNotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Convert.ToUInt64" target="_top">.NET documentation</a>
      */
-    public static UInt64 ToUInt64(Single value) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
+    public static UInt64 ToUInt64(float value) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToUInt64 = null;
         try {
-            retObjectToUInt64 = classType.Invoke("ToUInt64", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt64 = (JCObject)retObjectToUInt64;
-            return new UInt64(objToUInt64);
+            retObjectToUInt64 = classType.Invoke("ToUInt64", value);
+            return new UInt64(retObjectToUInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11510,10 +11852,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt64 = null;
         try {
             retObjectToUInt64 = classType.Invoke("ToUInt64", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt64 = (JCObject)retObjectToUInt64;
-            return new UInt64(objToUInt64);
+            return new UInt64(retObjectToUInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11544,10 +11885,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt64 = null;
         try {
             retObjectToUInt64 = classType.Invoke("ToUInt64", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt64 = (JCObject)retObjectToUInt64;
-            return new UInt64(objToUInt64);
+            return new UInt64(retObjectToUInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11568,10 +11908,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt64 = null;
         try {
             retObjectToUInt64 = classType.Invoke("ToUInt64", value == null ? null : value.getJCOInstance(), provider == null ? null : provider.getJCOInstance());
-            JCObject objToUInt64 = (JCObject)retObjectToUInt64;
-            return new UInt64(objToUInt64);
+            return new UInt64(retObjectToUInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11591,10 +11930,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt64 = null;
         try {
             retObjectToUInt64 = classType.Invoke("ToUInt64", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt64 = (JCObject)retObjectToUInt64;
-            return new UInt64(objToUInt64);
+            return new UInt64(retObjectToUInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11627,10 +11965,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt64 = null;
         try {
             retObjectToUInt64 = classType.Invoke("ToUInt64", value, fromBase);
-            JCObject objToUInt64 = (JCObject)retObjectToUInt64;
-            return new UInt64(objToUInt64);
+            return new UInt64(retObjectToUInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11660,10 +11997,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt64 = null;
         try {
             retObjectToUInt64 = classType.Invoke("ToUInt64", value, provider == null ? null : provider.getJCOInstance());
-            JCObject objToUInt64 = (JCObject)retObjectToUInt64;
-            return new UInt64(objToUInt64);
+            return new UInt64(retObjectToUInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11692,10 +12028,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt64 = null;
         try {
             retObjectToUInt64 = classType.Invoke("ToUInt64", value);
-            JCObject objToUInt64 = (JCObject)retObjectToUInt64;
-            return new UInt64(objToUInt64);
+            return new UInt64(retObjectToUInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11715,10 +12050,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt64 = null;
         try {
             retObjectToUInt64 = classType.Invoke("ToUInt64", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt64 = (JCObject)retObjectToUInt64;
-            return new UInt64(objToUInt64);
+            return new UInt64(retObjectToUInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11738,10 +12072,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt64 = null;
         try {
             retObjectToUInt64 = classType.Invoke("ToUInt64", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt64 = (JCObject)retObjectToUInt64;
-            return new UInt64(objToUInt64);
+            return new UInt64(retObjectToUInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -11761,10 +12094,9 @@ public class Convert extends NetObject  {
         java.lang.Object retObjectToUInt64 = null;
         try {
             retObjectToUInt64 = classType.Invoke("ToUInt64", value == null ? null : value.getJCOInstance());
-            JCObject objToUInt64 = (JCObject)retObjectToUInt64;
-            return new UInt64(objToUInt64);
+            return new UInt64(retObjectToUInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt64 != null ? retObjectToUInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

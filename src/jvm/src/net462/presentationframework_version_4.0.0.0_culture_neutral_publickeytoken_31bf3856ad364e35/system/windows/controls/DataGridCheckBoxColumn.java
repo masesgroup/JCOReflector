@@ -258,10 +258,9 @@ public class DataGridCheckBoxColumn extends system.windows.controls.DataGridBoun
         java.lang.Object retObjectDefaultEditingElementStyle = null;
         try {
             retObjectDefaultEditingElementStyle = classType.Get("DefaultEditingElementStyle");
-            JCObject val = (JCObject)retObjectDefaultEditingElementStyle;
-            return new Style(val);
+            return new Style(retObjectDefaultEditingElementStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultEditingElementStyle != null ? retObjectDefaultEditingElementStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultEditingElementStyle != null ? retObjectDefaultEditingElementStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -292,10 +291,9 @@ public class DataGridCheckBoxColumn extends system.windows.controls.DataGridBoun
         java.lang.Object retObjectDefaultElementStyle = null;
         try {
             retObjectDefaultElementStyle = classType.Get("DefaultElementStyle");
-            JCObject val = (JCObject)retObjectDefaultElementStyle;
-            return new Style(val);
+            return new Style(retObjectDefaultElementStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultElementStyle != null ? retObjectDefaultElementStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultElementStyle != null ? retObjectDefaultElementStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

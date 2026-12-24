@@ -263,10 +263,9 @@ public class ColorContext extends NetObject  {
         java.lang.Object retObjectOpenProfileStream = null;
         try {
             retObjectOpenProfileStream = classInstance.Invoke("OpenProfileStream");
-            JCObject objOpenProfileStream = (JCObject)retObjectOpenProfileStream;
-            return new Stream(objOpenProfileStream);
+            return new Stream(retObjectOpenProfileStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenProfileStream != null ? retObjectOpenProfileStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenProfileStream != null ? retObjectOpenProfileStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -305,10 +304,9 @@ public class ColorContext extends NetObject  {
         java.lang.Object retObjectProfileUri = null;
         try {
             retObjectProfileUri = classInstance.Get("ProfileUri");
-            JCObject val = (JCObject)retObjectProfileUri;
-            return new Uri(val);
+            return new Uri(retObjectProfileUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProfileUri != null ? retObjectProfileUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProfileUri != null ? retObjectProfileUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

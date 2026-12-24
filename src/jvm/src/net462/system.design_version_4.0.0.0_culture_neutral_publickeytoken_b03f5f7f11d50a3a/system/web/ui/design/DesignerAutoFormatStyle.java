@@ -188,10 +188,9 @@ public class DesignerAutoFormatStyle extends system.web.ui.webcontrols.Style  {
         java.lang.Object retObjectVerticalAlign = null;
         try {
             retObjectVerticalAlign = classInstance.Get("VerticalAlign");
-            JCObject val = (JCObject)retObjectVerticalAlign;
-            return new VerticalAlign(val);
+            return new VerticalAlign(retObjectVerticalAlign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerticalAlign != null ? retObjectVerticalAlign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerticalAlign != null ? retObjectVerticalAlign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

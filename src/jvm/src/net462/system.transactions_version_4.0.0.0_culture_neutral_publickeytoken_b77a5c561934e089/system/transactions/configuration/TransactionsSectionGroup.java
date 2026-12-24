@@ -198,10 +198,9 @@ public class TransactionsSectionGroup extends system.configuration.Configuration
         java.lang.Object retObjectGetSectionGroup = null;
         try {
             retObjectGetSectionGroup = classType.Invoke("GetSectionGroup", config == null ? null : config.getJCOInstance());
-            JCObject objGetSectionGroup = (JCObject)retObjectGetSectionGroup;
-            return new TransactionsSectionGroup(objGetSectionGroup);
+            return new TransactionsSectionGroup(retObjectGetSectionGroup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSectionGroup != null ? retObjectGetSectionGroup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSectionGroup != null ? retObjectGetSectionGroup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -237,10 +236,9 @@ public class TransactionsSectionGroup extends system.configuration.Configuration
         java.lang.Object retObjectDefaultSettings = null;
         try {
             retObjectDefaultSettings = classInstance.Get("DefaultSettings");
-            JCObject val = (JCObject)retObjectDefaultSettings;
-            return new DefaultSettingsSection(val);
+            return new DefaultSettingsSection(retObjectDefaultSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultSettings != null ? retObjectDefaultSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultSettings != null ? retObjectDefaultSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -272,10 +270,9 @@ public class TransactionsSectionGroup extends system.configuration.Configuration
         java.lang.Object retObjectMachineSettings = null;
         try {
             retObjectMachineSettings = classInstance.Get("MachineSettings");
-            JCObject val = (JCObject)retObjectMachineSettings;
-            return new MachineSettingsSection(val);
+            return new MachineSettingsSection(retObjectMachineSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMachineSettings != null ? retObjectMachineSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMachineSettings != null ? retObjectMachineSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

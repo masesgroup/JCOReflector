@@ -364,10 +364,9 @@ public class AttributedModelServices extends NetObject  {
         java.lang.Object retObjectAddExportedValue = null;
         try {
             retObjectAddExportedValue = classType.Invoke("AddExportedValue", batch == null ? null : batch.getJCOInstance(), contractName, exportedValue == null ? null : ((IJCOBridgeReflected)exportedValue).getJCOInstance());
-            JCObject objAddExportedValue = (JCObject)retObjectAddExportedValue;
-            return new ComposablePart(objAddExportedValue);
+            return new ComposablePart(retObjectAddExportedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddExportedValue != null ? retObjectAddExportedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddExportedValue != null ? retObjectAddExportedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -395,10 +394,9 @@ public class AttributedModelServices extends NetObject  {
         java.lang.Object retObjectAddExportedValue = null;
         try {
             retObjectAddExportedValue = classType.Invoke("AddExportedValue", batch == null ? null : batch.getJCOInstance(), exportedValue == null ? null : ((IJCOBridgeReflected)exportedValue).getJCOInstance());
-            JCObject objAddExportedValue = (JCObject)retObjectAddExportedValue;
-            return new ComposablePart(objAddExportedValue);
+            return new ComposablePart(retObjectAddExportedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddExportedValue != null ? retObjectAddExportedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddExportedValue != null ? retObjectAddExportedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -424,10 +422,9 @@ public class AttributedModelServices extends NetObject  {
         java.lang.Object retObjectAddPart = null;
         try {
             retObjectAddPart = classType.Invoke("AddPart", batch == null ? null : batch.getJCOInstance(), attributedPart == null ? null : attributedPart.getJCOInstance());
-            JCObject objAddPart = (JCObject)retObjectAddPart;
-            return new ComposablePart(objAddPart);
+            return new ComposablePart(retObjectAddPart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddPart != null ? retObjectAddPart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddPart != null ? retObjectAddPart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -452,10 +449,9 @@ public class AttributedModelServices extends NetObject  {
         java.lang.Object retObjectCreatePart = null;
         try {
             retObjectCreatePart = classType.Invoke("CreatePart", partDefinition == null ? null : partDefinition.getJCOInstance(), attributedPart == null ? null : attributedPart.getJCOInstance());
-            JCObject objCreatePart = (JCObject)retObjectCreatePart;
-            return new ComposablePart(objCreatePart);
+            return new ComposablePart(retObjectCreatePart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePart != null ? retObjectCreatePart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePart != null ? retObjectCreatePart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -480,10 +476,9 @@ public class AttributedModelServices extends NetObject  {
         java.lang.Object retObjectCreatePart = null;
         try {
             retObjectCreatePart = classType.Invoke("CreatePart", attributedPart == null ? null : attributedPart.getJCOInstance());
-            JCObject objCreatePart = (JCObject)retObjectCreatePart;
-            return new ComposablePart(objCreatePart);
+            return new ComposablePart(retObjectCreatePart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePart != null ? retObjectCreatePart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePart != null ? retObjectCreatePart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -510,10 +505,9 @@ public class AttributedModelServices extends NetObject  {
         java.lang.Object retObjectCreatePart = null;
         try {
             retObjectCreatePart = classType.Invoke("CreatePart", attributedPart == null ? null : attributedPart.getJCOInstance(), reflectionContext == null ? null : reflectionContext.getJCOInstance());
-            JCObject objCreatePart = (JCObject)retObjectCreatePart;
-            return new ComposablePart(objCreatePart);
+            return new ComposablePart(retObjectCreatePart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePart != null ? retObjectCreatePart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePart != null ? retObjectCreatePart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -538,10 +532,9 @@ public class AttributedModelServices extends NetObject  {
         java.lang.Object retObjectSatisfyImportsOnce = null;
         try {
             retObjectSatisfyImportsOnce = classType.Invoke("SatisfyImportsOnce", compositionService == null ? null : compositionService.getJCOInstance(), attributedPart == null ? null : attributedPart.getJCOInstance());
-            JCObject objSatisfyImportsOnce = (JCObject)retObjectSatisfyImportsOnce;
-            return new ComposablePart(objSatisfyImportsOnce);
+            return new ComposablePart(retObjectSatisfyImportsOnce);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSatisfyImportsOnce != null ? retObjectSatisfyImportsOnce.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSatisfyImportsOnce != null ? retObjectSatisfyImportsOnce.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -568,10 +561,9 @@ public class AttributedModelServices extends NetObject  {
         java.lang.Object retObjectSatisfyImportsOnce = null;
         try {
             retObjectSatisfyImportsOnce = classType.Invoke("SatisfyImportsOnce", compositionService == null ? null : compositionService.getJCOInstance(), attributedPart == null ? null : attributedPart.getJCOInstance(), reflectionContext == null ? null : reflectionContext.getJCOInstance());
-            JCObject objSatisfyImportsOnce = (JCObject)retObjectSatisfyImportsOnce;
-            return new ComposablePart(objSatisfyImportsOnce);
+            return new ComposablePart(retObjectSatisfyImportsOnce);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSatisfyImportsOnce != null ? retObjectSatisfyImportsOnce.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSatisfyImportsOnce != null ? retObjectSatisfyImportsOnce.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -597,10 +589,9 @@ public class AttributedModelServices extends NetObject  {
         java.lang.Object retObjectCreatePartDefinition = null;
         try {
             retObjectCreatePartDefinition = classType.Invoke("CreatePartDefinition", type == null ? null : type.getJCOInstance(), origin == null ? null : origin.getJCOInstance());
-            JCObject objCreatePartDefinition = (JCObject)retObjectCreatePartDefinition;
-            return new ComposablePartDefinition(objCreatePartDefinition);
+            return new ComposablePartDefinition(retObjectCreatePartDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePartDefinition != null ? retObjectCreatePartDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePartDefinition != null ? retObjectCreatePartDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -629,10 +620,9 @@ public class AttributedModelServices extends NetObject  {
         java.lang.Object retObjectCreatePartDefinition = null;
         try {
             retObjectCreatePartDefinition = classType.Invoke("CreatePartDefinition", type == null ? null : type.getJCOInstance(), origin == null ? null : origin.getJCOInstance(), ensureIsDiscoverable);
-            JCObject objCreatePartDefinition = (JCObject)retObjectCreatePartDefinition;
-            return new ComposablePartDefinition(objCreatePartDefinition);
+            return new ComposablePartDefinition(retObjectCreatePartDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePartDefinition != null ? retObjectCreatePartDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePartDefinition != null ? retObjectCreatePartDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

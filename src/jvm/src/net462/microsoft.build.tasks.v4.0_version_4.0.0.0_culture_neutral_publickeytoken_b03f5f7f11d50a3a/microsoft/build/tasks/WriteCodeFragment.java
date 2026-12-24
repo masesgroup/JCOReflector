@@ -235,10 +235,9 @@ public class WriteCodeFragment extends microsoft.build.tasks.TaskExtension  {
         java.lang.Object retObjectOutputDirectory = null;
         try {
             retObjectOutputDirectory = classInstance.Get("OutputDirectory");
-            JCObject val = (JCObject)retObjectOutputDirectory;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectOutputDirectory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutputDirectory != null ? retObjectOutputDirectory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutputDirectory != null ? retObjectOutputDirectory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +273,9 @@ public class WriteCodeFragment extends microsoft.build.tasks.TaskExtension  {
         java.lang.Object retObjectOutputFile = null;
         try {
             retObjectOutputFile = classInstance.Get("OutputFile");
-            JCObject val = (JCObject)retObjectOutputFile;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectOutputFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutputFile != null ? retObjectOutputFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutputFile != null ? retObjectOutputFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

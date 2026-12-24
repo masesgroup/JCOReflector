@@ -179,10 +179,9 @@ public class BehaviorService extends NetObject implements AutoCloseable {
         java.lang.Object retObjectAdornerWindowPointToScreen = null;
         try {
             retObjectAdornerWindowPointToScreen = classInstance.Invoke("AdornerWindowPointToScreen", p == null ? null : p.getJCOInstance());
-            JCObject objAdornerWindowPointToScreen = (JCObject)retObjectAdornerWindowPointToScreen;
-            return new Point(objAdornerWindowPointToScreen);
+            return new Point(retObjectAdornerWindowPointToScreen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdornerWindowPointToScreen != null ? retObjectAdornerWindowPointToScreen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdornerWindowPointToScreen != null ? retObjectAdornerWindowPointToScreen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -201,10 +200,9 @@ public class BehaviorService extends NetObject implements AutoCloseable {
         java.lang.Object retObjectAdornerWindowToScreen = null;
         try {
             retObjectAdornerWindowToScreen = classInstance.Invoke("AdornerWindowToScreen");
-            JCObject objAdornerWindowToScreen = (JCObject)retObjectAdornerWindowToScreen;
-            return new Point(objAdornerWindowToScreen);
+            return new Point(retObjectAdornerWindowToScreen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdornerWindowToScreen != null ? retObjectAdornerWindowToScreen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdornerWindowToScreen != null ? retObjectAdornerWindowToScreen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -237,10 +235,9 @@ public class BehaviorService extends NetObject implements AutoCloseable {
         java.lang.Object retObjectControlToAdornerWindow = null;
         try {
             retObjectControlToAdornerWindow = classInstance.Invoke("ControlToAdornerWindow", c == null ? null : c.getJCOInstance());
-            JCObject objControlToAdornerWindow = (JCObject)retObjectControlToAdornerWindow;
-            return new Point(objControlToAdornerWindow);
+            return new Point(retObjectControlToAdornerWindow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectControlToAdornerWindow != null ? retObjectControlToAdornerWindow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectControlToAdornerWindow != null ? retObjectControlToAdornerWindow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -260,10 +257,9 @@ public class BehaviorService extends NetObject implements AutoCloseable {
         java.lang.Object retObjectScreenToAdornerWindow = null;
         try {
             retObjectScreenToAdornerWindow = classInstance.Invoke("ScreenToAdornerWindow", p == null ? null : p.getJCOInstance());
-            JCObject objScreenToAdornerWindow = (JCObject)retObjectScreenToAdornerWindow;
-            return new Point(objScreenToAdornerWindow);
+            return new Point(retObjectScreenToAdornerWindow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScreenToAdornerWindow != null ? retObjectScreenToAdornerWindow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScreenToAdornerWindow != null ? retObjectScreenToAdornerWindow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -294,10 +290,9 @@ public class BehaviorService extends NetObject implements AutoCloseable {
         java.lang.Object retObjectControlRectInAdornerWindow = null;
         try {
             retObjectControlRectInAdornerWindow = classInstance.Invoke("ControlRectInAdornerWindow", c == null ? null : c.getJCOInstance());
-            JCObject objControlRectInAdornerWindow = (JCObject)retObjectControlRectInAdornerWindow;
-            return new Rectangle(objControlRectInAdornerWindow);
+            return new Rectangle(retObjectControlRectInAdornerWindow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectControlRectInAdornerWindow != null ? retObjectControlRectInAdornerWindow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectControlRectInAdornerWindow != null ? retObjectControlRectInAdornerWindow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +318,9 @@ public class BehaviorService extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetNextBehavior = null;
         try {
             retObjectGetNextBehavior = classInstance.Invoke("GetNextBehavior", behavior == null ? null : behavior.getJCOInstance());
-            JCObject objGetNextBehavior = (JCObject)retObjectGetNextBehavior;
-            return new Behavior(objGetNextBehavior);
+            return new Behavior(retObjectGetNextBehavior);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNextBehavior != null ? retObjectGetNextBehavior.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNextBehavior != null ? retObjectGetNextBehavior.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -358,10 +352,9 @@ public class BehaviorService extends NetObject implements AutoCloseable {
         java.lang.Object retObjectPopBehavior = null;
         try {
             retObjectPopBehavior = classInstance.Invoke("PopBehavior", behavior == null ? null : behavior.getJCOInstance());
-            JCObject objPopBehavior = (JCObject)retObjectPopBehavior;
-            return new Behavior(objPopBehavior);
+            return new Behavior(retObjectPopBehavior);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPopBehavior != null ? retObjectPopBehavior.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPopBehavior != null ? retObjectPopBehavior.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -588,10 +581,9 @@ public class BehaviorService extends NetObject implements AutoCloseable {
         java.lang.Object retObjectAdornerWindowGraphics = null;
         try {
             retObjectAdornerWindowGraphics = classInstance.Get("AdornerWindowGraphics");
-            JCObject val = (JCObject)retObjectAdornerWindowGraphics;
-            return new Graphics(val);
+            return new Graphics(retObjectAdornerWindowGraphics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdornerWindowGraphics != null ? retObjectAdornerWindowGraphics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdornerWindowGraphics != null ? retObjectAdornerWindowGraphics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -614,10 +606,9 @@ public class BehaviorService extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCurrentBehavior = null;
         try {
             retObjectCurrentBehavior = classInstance.Get("CurrentBehavior");
-            JCObject val = (JCObject)retObjectCurrentBehavior;
-            return new Behavior(val);
+            return new Behavior(retObjectCurrentBehavior);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentBehavior != null ? retObjectCurrentBehavior.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentBehavior != null ? retObjectCurrentBehavior.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -636,10 +627,9 @@ public class BehaviorService extends NetObject implements AutoCloseable {
         java.lang.Object retObjectAdorners = null;
         try {
             retObjectAdorners = classInstance.Get("Adorners");
-            JCObject val = (JCObject)retObjectAdorners;
-            return new BehaviorServiceAdornerCollection(val);
+            return new BehaviorServiceAdornerCollection(retObjectAdorners);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdorners != null ? retObjectAdorners.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdorners != null ? retObjectAdorners.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

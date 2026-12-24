@@ -1936,10 +1936,9 @@ public class EventLog extends system.componentmodel.Component  {
         java.lang.Object retObjectSynchronizingObject = null;
         try {
             retObjectSynchronizingObject = classInstance.Get("SynchronizingObject");
-            JCObject val = (JCObject)retObjectSynchronizingObject;
-            return new ISynchronizeInvokeImplementation(val);
+            return new ISynchronizeInvokeImplementation(retObjectSynchronizingObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSynchronizingObject != null ? retObjectSynchronizingObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSynchronizingObject != null ? retObjectSynchronizingObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1975,10 +1974,9 @@ public class EventLog extends system.componentmodel.Component  {
         java.lang.Object retObjectEntries = null;
         try {
             retObjectEntries = classInstance.Get("Entries");
-            JCObject val = (JCObject)retObjectEntries;
-            return new EventLogEntryCollection(val);
+            return new EventLogEntryCollection(retObjectEntries);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEntries != null ? retObjectEntries.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEntries != null ? retObjectEntries.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2006,10 +2004,9 @@ public class EventLog extends system.componentmodel.Component  {
         java.lang.Object retObjectOverflowAction = null;
         try {
             retObjectOverflowAction = classInstance.Get("OverflowAction");
-            JCObject val = (JCObject)retObjectOverflowAction;
-            return new OverflowAction(val);
+            return new OverflowAction(retObjectOverflowAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOverflowAction != null ? retObjectOverflowAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOverflowAction != null ? retObjectOverflowAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

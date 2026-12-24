@@ -241,10 +241,9 @@ public class ServiceElement extends system.configuration.ConfigurationElement  {
         java.lang.Object retObjectHost = null;
         try {
             retObjectHost = classInstance.Get("Host");
-            JCObject val = (JCObject)retObjectHost;
-            return new HostElement(val);
+            return new HostElement(retObjectHost);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHost != null ? retObjectHost.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHost != null ? retObjectHost.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +279,9 @@ public class ServiceElement extends system.configuration.ConfigurationElement  {
         java.lang.Object retObjectEndpoints = null;
         try {
             retObjectEndpoints = classInstance.Get("Endpoints");
-            JCObject val = (JCObject)retObjectEndpoints;
-            return new ServiceEndpointElementCollection(val);
+            return new ServiceEndpointElementCollection(retObjectEndpoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndpoints != null ? retObjectEndpoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndpoints != null ? retObjectEndpoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

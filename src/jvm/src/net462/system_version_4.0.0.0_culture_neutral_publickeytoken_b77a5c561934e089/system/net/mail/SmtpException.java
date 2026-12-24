@@ -267,10 +267,9 @@ public class SmtpException extends NetException {
         java.lang.Object retObjectStatusCode = null;
         try {
             retObjectStatusCode = classInstance.Get("StatusCode");
-            JCObject val = (JCObject)retObjectStatusCode;
-            return new SmtpStatusCode(val);
+            return new SmtpStatusCode(retObjectStatusCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStatusCode != null ? retObjectStatusCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStatusCode != null ? retObjectStatusCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

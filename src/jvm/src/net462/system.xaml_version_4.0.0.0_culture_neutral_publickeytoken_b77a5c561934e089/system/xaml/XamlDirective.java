@@ -234,10 +234,9 @@ public class XamlDirective extends system.xaml.XamlMember  {
         java.lang.Object retObjectGetXamlNamespaces = null;
         try {
             retObjectGetXamlNamespaces = classInstance.Invoke("GetXamlNamespaces");
-            JCObject objGetXamlNamespaces = (JCObject)retObjectGetXamlNamespaces;
-            return new IList_1Implementation(objGetXamlNamespaces);
+            return new IList_1Implementation(retObjectGetXamlNamespaces);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetXamlNamespaces != null ? retObjectGetXamlNamespaces.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetXamlNamespaces != null ? retObjectGetXamlNamespaces.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -260,10 +259,9 @@ public class XamlDirective extends system.xaml.XamlMember  {
         java.lang.Object retObjectAllowedLocation = null;
         try {
             retObjectAllowedLocation = classInstance.Get("AllowedLocation");
-            JCObject val = (JCObject)retObjectAllowedLocation;
-            return new AllowedMemberLocations(val);
+            return new AllowedMemberLocations(retObjectAllowedLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllowedLocation != null ? retObjectAllowedLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllowedLocation != null ? retObjectAllowedLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

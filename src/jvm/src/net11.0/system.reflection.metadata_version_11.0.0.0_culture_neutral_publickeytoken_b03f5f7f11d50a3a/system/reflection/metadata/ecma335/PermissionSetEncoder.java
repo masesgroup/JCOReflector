@@ -201,10 +201,9 @@ public class PermissionSetEncoder extends system.ValueType  {
         java.lang.Object retObjectAddPermission = null;
         try {
             retObjectAddPermission = classInstance.Invoke("AddPermission", typeName, encodedArguments == null ? null : encodedArguments.getJCOInstance());
-            JCObject objAddPermission = (JCObject)retObjectAddPermission;
-            return new PermissionSetEncoder(objAddPermission);
+            return new PermissionSetEncoder(retObjectAddPermission);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddPermission != null ? retObjectAddPermission.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddPermission != null ? retObjectAddPermission.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -234,10 +233,9 @@ public class PermissionSetEncoder extends system.ValueType  {
         java.lang.Object retObjectAddPermission = null;
         try {
             retObjectAddPermission = classInstance.Invoke("AddPermission", typeName, encodedArguments == null ? null : encodedArguments.getJCOInstance());
-            JCObject objAddPermission = (JCObject)retObjectAddPermission;
-            return new PermissionSetEncoder(objAddPermission);
+            return new PermissionSetEncoder(retObjectAddPermission);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddPermission != null ? retObjectAddPermission.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddPermission != null ? retObjectAddPermission.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -260,10 +258,9 @@ public class PermissionSetEncoder extends system.ValueType  {
         java.lang.Object retObjectBuilder = null;
         try {
             retObjectBuilder = classInstance.Get("Builder");
-            JCObject val = (JCObject)retObjectBuilder;
-            return new BlobBuilder(val);
+            return new BlobBuilder(retObjectBuilder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuilder != null ? retObjectBuilder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuilder != null ? retObjectBuilder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -310,10 +310,9 @@ public class DecimalAggregator extends system.ValueType  {
         java.lang.Object retObjectAverageResult = null;
         try {
             retObjectAverageResult = classInstance.Get("AverageResult");
-            JCObject val = (JCObject)retObjectAverageResult;
-            return new Decimal(val);
+            return new Decimal(retObjectAverageResult);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAverageResult != null ? retObjectAverageResult.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAverageResult != null ? retObjectAverageResult.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -332,10 +331,9 @@ public class DecimalAggregator extends system.ValueType  {
         java.lang.Object retObjectMaximumResult = null;
         try {
             retObjectMaximumResult = classInstance.Get("MaximumResult");
-            JCObject val = (JCObject)retObjectMaximumResult;
-            return new Decimal(val);
+            return new Decimal(retObjectMaximumResult);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaximumResult != null ? retObjectMaximumResult.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaximumResult != null ? retObjectMaximumResult.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -354,10 +352,9 @@ public class DecimalAggregator extends system.ValueType  {
         java.lang.Object retObjectMinimumResult = null;
         try {
             retObjectMinimumResult = classInstance.Get("MinimumResult");
-            JCObject val = (JCObject)retObjectMinimumResult;
-            return new Decimal(val);
+            return new Decimal(retObjectMinimumResult);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinimumResult != null ? retObjectMinimumResult.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinimumResult != null ? retObjectMinimumResult.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -376,10 +373,9 @@ public class DecimalAggregator extends system.ValueType  {
         java.lang.Object retObjectSumResult = null;
         try {
             retObjectSumResult = classInstance.Get("SumResult");
-            JCObject val = (JCObject)retObjectSumResult;
-            return new Decimal(val);
+            return new Decimal(retObjectSumResult);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSumResult != null ? retObjectSumResult.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSumResult != null ? retObjectSumResult.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

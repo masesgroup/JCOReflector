@@ -636,10 +636,9 @@ public class HttpSessionStateBase extends NetObjectEnumerable  {
         java.lang.Object retObjectSyncRoot = null;
         try {
             retObjectSyncRoot = classInstance.Get("SyncRoot");
-            JCObject val = (JCObject)retObjectSyncRoot;
-            return new NetObject(val);
+            return new NetObject(retObjectSyncRoot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -681,10 +680,9 @@ public class HttpSessionStateBase extends NetObjectEnumerable  {
         java.lang.Object retObjectCookieMode = null;
         try {
             retObjectCookieMode = classInstance.Get("CookieMode");
-            JCObject val = (JCObject)retObjectCookieMode;
-            return new HttpCookieMode(val);
+            return new HttpCookieMode(retObjectCookieMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCookieMode != null ? retObjectCookieMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCookieMode != null ? retObjectCookieMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -704,10 +702,9 @@ public class HttpSessionStateBase extends NetObjectEnumerable  {
         java.lang.Object retObjectContents = null;
         try {
             retObjectContents = classInstance.Get("Contents");
-            JCObject val = (JCObject)retObjectContents;
-            return new HttpSessionStateBase(val);
+            return new HttpSessionStateBase(retObjectContents);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContents != null ? retObjectContents.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContents != null ? retObjectContents.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -727,10 +724,9 @@ public class HttpSessionStateBase extends NetObjectEnumerable  {
         java.lang.Object retObjectStaticObjects = null;
         try {
             retObjectStaticObjects = classInstance.Get("StaticObjects");
-            JCObject val = (JCObject)retObjectStaticObjects;
-            return new HttpStaticObjectsCollectionBase(val);
+            return new HttpStaticObjectsCollectionBase(retObjectStaticObjects);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStaticObjects != null ? retObjectStaticObjects.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStaticObjects != null ? retObjectStaticObjects.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -750,10 +746,9 @@ public class HttpSessionStateBase extends NetObjectEnumerable  {
         java.lang.Object retObjectMode = null;
         try {
             retObjectMode = classInstance.Get("Mode");
-            JCObject val = (JCObject)retObjectMode;
-            return new SessionStateMode(val);
+            return new SessionStateMode(retObjectMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

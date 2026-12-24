@@ -309,10 +309,9 @@ public class WsdlImporter extends system.servicemodel.description.MetadataImport
         java.lang.Object retObjectImportAllBindings = null;
         try {
             retObjectImportAllBindings = classInstance.Invoke("ImportAllBindings");
-            JCObject objImportAllBindings = (JCObject)retObjectImportAllBindings;
-            return new Collection_1(objImportAllBindings);
+            return new Collection_1(retObjectImportAllBindings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportAllBindings != null ? retObjectImportAllBindings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportAllBindings != null ? retObjectImportAllBindings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -347,10 +346,9 @@ public class WsdlImporter extends system.servicemodel.description.MetadataImport
         java.lang.Object retObjectImportAllContracts = null;
         try {
             retObjectImportAllContracts = classInstance.Invoke("ImportAllContracts");
-            JCObject objImportAllContracts = (JCObject)retObjectImportAllContracts;
-            return new Collection_1(objImportAllContracts);
+            return new Collection_1(retObjectImportAllContracts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportAllContracts != null ? retObjectImportAllContracts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportAllContracts != null ? retObjectImportAllContracts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -386,10 +384,9 @@ public class WsdlImporter extends system.servicemodel.description.MetadataImport
         java.lang.Object retObjectImportBinding = null;
         try {
             retObjectImportBinding = classInstance.Invoke("ImportBinding", wsdlBinding == null ? null : wsdlBinding.getJCOInstance());
-            JCObject objImportBinding = (JCObject)retObjectImportBinding;
-            return new system.servicemodel.channels.Binding(objImportBinding);
+            return new system.servicemodel.channels.Binding(retObjectImportBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportBinding != null ? retObjectImportBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportBinding != null ? retObjectImportBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -425,10 +422,9 @@ public class WsdlImporter extends system.servicemodel.description.MetadataImport
         java.lang.Object retObjectImportContract = null;
         try {
             retObjectImportContract = classInstance.Invoke("ImportContract", wsdlPortType == null ? null : wsdlPortType.getJCOInstance());
-            JCObject objImportContract = (JCObject)retObjectImportContract;
-            return new ContractDescription(objImportContract);
+            return new ContractDescription(retObjectImportContract);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportContract != null ? retObjectImportContract.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportContract != null ? retObjectImportContract.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -464,10 +460,9 @@ public class WsdlImporter extends system.servicemodel.description.MetadataImport
         java.lang.Object retObjectImportEndpoint = null;
         try {
             retObjectImportEndpoint = classInstance.Invoke("ImportEndpoint", wsdlPort == null ? null : wsdlPort.getJCOInstance());
-            JCObject objImportEndpoint = (JCObject)retObjectImportEndpoint;
-            return new ServiceEndpoint(objImportEndpoint);
+            return new ServiceEndpoint(retObjectImportEndpoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportEndpoint != null ? retObjectImportEndpoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportEndpoint != null ? retObjectImportEndpoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -502,10 +497,9 @@ public class WsdlImporter extends system.servicemodel.description.MetadataImport
         java.lang.Object retObjectImportAllEndpoints = null;
         try {
             retObjectImportAllEndpoints = classInstance.Invoke("ImportAllEndpoints");
-            JCObject objImportAllEndpoints = (JCObject)retObjectImportAllEndpoints;
-            return new ServiceEndpointCollection(objImportAllEndpoints);
+            return new ServiceEndpointCollection(retObjectImportAllEndpoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportAllEndpoints != null ? retObjectImportAllEndpoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportAllEndpoints != null ? retObjectImportAllEndpoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -541,10 +535,9 @@ public class WsdlImporter extends system.servicemodel.description.MetadataImport
         java.lang.Object retObjectImportEndpoints = null;
         try {
             retObjectImportEndpoints = classInstance.Invoke("ImportEndpoints", wsdlBinding == null ? null : wsdlBinding.getJCOInstance());
-            JCObject objImportEndpoints = (JCObject)retObjectImportEndpoints;
-            return new ServiceEndpointCollection(objImportEndpoints);
+            return new ServiceEndpointCollection(retObjectImportEndpoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportEndpoints != null ? retObjectImportEndpoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportEndpoints != null ? retObjectImportEndpoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -580,10 +573,9 @@ public class WsdlImporter extends system.servicemodel.description.MetadataImport
         java.lang.Object retObjectImportEndpoints = null;
         try {
             retObjectImportEndpoints = classInstance.Invoke("ImportEndpoints", wsdlPortType == null ? null : wsdlPortType.getJCOInstance());
-            JCObject objImportEndpoints = (JCObject)retObjectImportEndpoints;
-            return new ServiceEndpointCollection(objImportEndpoints);
+            return new ServiceEndpointCollection(retObjectImportEndpoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportEndpoints != null ? retObjectImportEndpoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportEndpoints != null ? retObjectImportEndpoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -619,10 +611,9 @@ public class WsdlImporter extends system.servicemodel.description.MetadataImport
         java.lang.Object retObjectImportEndpoints = null;
         try {
             retObjectImportEndpoints = classInstance.Invoke("ImportEndpoints", wsdlService == null ? null : wsdlService.getJCOInstance());
-            JCObject objImportEndpoints = (JCObject)retObjectImportEndpoints;
-            return new ServiceEndpointCollection(objImportEndpoints);
+            return new ServiceEndpointCollection(retObjectImportEndpoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportEndpoints != null ? retObjectImportEndpoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportEndpoints != null ? retObjectImportEndpoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -645,10 +636,9 @@ public class WsdlImporter extends system.servicemodel.description.MetadataImport
         java.lang.Object retObjectWsdlImportExtensions = null;
         try {
             retObjectWsdlImportExtensions = classInstance.Get("WsdlImportExtensions");
-            JCObject val = (JCObject)retObjectWsdlImportExtensions;
-            return new KeyedByTypeCollection_1(val);
+            return new KeyedByTypeCollection_1(retObjectWsdlImportExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWsdlImportExtensions != null ? retObjectWsdlImportExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWsdlImportExtensions != null ? retObjectWsdlImportExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -667,10 +657,9 @@ public class WsdlImporter extends system.servicemodel.description.MetadataImport
         java.lang.Object retObjectWsdlDocuments = null;
         try {
             retObjectWsdlDocuments = classInstance.Get("WsdlDocuments");
-            JCObject val = (JCObject)retObjectWsdlDocuments;
-            return new ServiceDescriptionCollection(val);
+            return new ServiceDescriptionCollection(retObjectWsdlDocuments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWsdlDocuments != null ? retObjectWsdlDocuments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWsdlDocuments != null ? retObjectWsdlDocuments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -689,10 +678,9 @@ public class WsdlImporter extends system.servicemodel.description.MetadataImport
         java.lang.Object retObjectXmlSchemas = null;
         try {
             retObjectXmlSchemas = classInstance.Get("XmlSchemas");
-            JCObject val = (JCObject)retObjectXmlSchemas;
-            return new XmlSchemaSet(val);
+            return new XmlSchemaSet(retObjectXmlSchemas);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlSchemas != null ? retObjectXmlSchemas.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlSchemas != null ? retObjectXmlSchemas.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

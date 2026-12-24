@@ -204,10 +204,9 @@ public class Polygon extends system.windows.shapes.Shape  {
         java.lang.Object retObjectFillRule = null;
         try {
             retObjectFillRule = classInstance.Get("FillRule");
-            JCObject val = (JCObject)retObjectFillRule;
-            return new FillRule(val);
+            return new FillRule(retObjectFillRule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFillRule != null ? retObjectFillRule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFillRule != null ? retObjectFillRule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -259,10 +258,9 @@ public class Polygon extends system.windows.shapes.Shape  {
         java.lang.Object retObjectPoints = null;
         try {
             retObjectPoints = classInstance.Get("Points");
-            JCObject val = (JCObject)retObjectPoints;
-            return new PointCollection(val);
+            return new PointCollection(retObjectPoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPoints != null ? retObjectPoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPoints != null ? retObjectPoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -221,10 +221,9 @@ public class TemplateColumn extends system.web.ui.webcontrols.DataGridColumn  {
         java.lang.Object retObjectEditItemTemplate = null;
         try {
             retObjectEditItemTemplate = classInstance.Get("EditItemTemplate");
-            JCObject val = (JCObject)retObjectEditItemTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectEditItemTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEditItemTemplate != null ? retObjectEditItemTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEditItemTemplate != null ? retObjectEditItemTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -260,10 +259,9 @@ public class TemplateColumn extends system.web.ui.webcontrols.DataGridColumn  {
         java.lang.Object retObjectFooterTemplate = null;
         try {
             retObjectFooterTemplate = classInstance.Get("FooterTemplate");
-            JCObject val = (JCObject)retObjectFooterTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectFooterTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFooterTemplate != null ? retObjectFooterTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFooterTemplate != null ? retObjectFooterTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -299,10 +297,9 @@ public class TemplateColumn extends system.web.ui.webcontrols.DataGridColumn  {
         java.lang.Object retObjectHeaderTemplate = null;
         try {
             retObjectHeaderTemplate = classInstance.Get("HeaderTemplate");
-            JCObject val = (JCObject)retObjectHeaderTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectHeaderTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderTemplate != null ? retObjectHeaderTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderTemplate != null ? retObjectHeaderTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -338,10 +335,9 @@ public class TemplateColumn extends system.web.ui.webcontrols.DataGridColumn  {
         java.lang.Object retObjectItemTemplate = null;
         try {
             retObjectItemTemplate = classInstance.Get("ItemTemplate");
-            JCObject val = (JCObject)retObjectItemTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectItemTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemTemplate != null ? retObjectItemTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemTemplate != null ? retObjectItemTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

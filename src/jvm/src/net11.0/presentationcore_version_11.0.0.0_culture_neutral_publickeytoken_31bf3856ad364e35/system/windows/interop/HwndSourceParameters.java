@@ -1021,10 +1021,9 @@ public class HwndSourceParameters extends system.ValueType  {
         java.lang.Object retObjectRestoreFocusMode = null;
         try {
             retObjectRestoreFocusMode = classInstance.Get("RestoreFocusMode");
-            JCObject val = (JCObject)retObjectRestoreFocusMode;
-            return new RestoreFocusMode(val);
+            return new RestoreFocusMode(retObjectRestoreFocusMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRestoreFocusMode != null ? retObjectRestoreFocusMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRestoreFocusMode != null ? retObjectRestoreFocusMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

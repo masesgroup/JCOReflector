@@ -287,10 +287,9 @@ public class TraceEventCache extends NetObject  {
         java.lang.Object retObjectLogicalOperationStack = null;
         try {
             retObjectLogicalOperationStack = classInstance.Get("LogicalOperationStack");
-            JCObject val = (JCObject)retObjectLogicalOperationStack;
-            return new Stack(val);
+            return new Stack(retObjectLogicalOperationStack);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLogicalOperationStack != null ? retObjectLogicalOperationStack.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLogicalOperationStack != null ? retObjectLogicalOperationStack.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -314,10 +313,9 @@ public class TraceEventCache extends NetObject  {
         java.lang.Object retObjectDateTime = null;
         try {
             retObjectDateTime = classInstance.Get("DateTime");
-            JCObject val = (JCObject)retObjectDateTime;
-            return new DateTime(val);
+            return new DateTime(retObjectDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDateTime != null ? retObjectDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDateTime != null ? retObjectDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

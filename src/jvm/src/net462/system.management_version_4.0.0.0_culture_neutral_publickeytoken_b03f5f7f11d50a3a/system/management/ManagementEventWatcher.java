@@ -406,10 +406,9 @@ public class ManagementEventWatcher extends system.componentmodel.Component  {
         java.lang.Object retObjectWaitForNextEvent = null;
         try {
             retObjectWaitForNextEvent = classInstance.Invoke("WaitForNextEvent");
-            JCObject objWaitForNextEvent = (JCObject)retObjectWaitForNextEvent;
-            return new ManagementBaseObject(objWaitForNextEvent);
+            return new ManagementBaseObject(retObjectWaitForNextEvent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitForNextEvent != null ? retObjectWaitForNextEvent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitForNextEvent != null ? retObjectWaitForNextEvent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -495,10 +494,9 @@ public class ManagementEventWatcher extends system.componentmodel.Component  {
         java.lang.Object retObjectQuery = null;
         try {
             retObjectQuery = classInstance.Get("Query");
-            JCObject val = (JCObject)retObjectQuery;
-            return new EventQuery(val);
+            return new EventQuery(retObjectQuery);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQuery != null ? retObjectQuery.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQuery != null ? retObjectQuery.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -540,10 +538,9 @@ public class ManagementEventWatcher extends system.componentmodel.Component  {
         java.lang.Object retObjectOptions = null;
         try {
             retObjectOptions = classInstance.Get("Options");
-            JCObject val = (JCObject)retObjectOptions;
-            return new EventWatcherOptions(val);
+            return new EventWatcherOptions(retObjectOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -585,10 +582,9 @@ public class ManagementEventWatcher extends system.componentmodel.Component  {
         java.lang.Object retObjectScope = null;
         try {
             retObjectScope = classInstance.Get("Scope");
-            JCObject val = (JCObject)retObjectScope;
-            return new ManagementScope(val);
+            return new ManagementScope(retObjectScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScope != null ? retObjectScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScope != null ? retObjectScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

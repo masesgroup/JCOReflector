@@ -333,10 +333,9 @@ public class Floater extends system.windows.documents.AnchoredBlock  {
         java.lang.Object retObjectHorizontalAlignment = null;
         try {
             retObjectHorizontalAlignment = classInstance.Get("HorizontalAlignment");
-            JCObject val = (JCObject)retObjectHorizontalAlignment;
-            return new HorizontalAlignment(val);
+            return new HorizontalAlignment(retObjectHorizontalAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHorizontalAlignment != null ? retObjectHorizontalAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHorizontalAlignment != null ? retObjectHorizontalAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

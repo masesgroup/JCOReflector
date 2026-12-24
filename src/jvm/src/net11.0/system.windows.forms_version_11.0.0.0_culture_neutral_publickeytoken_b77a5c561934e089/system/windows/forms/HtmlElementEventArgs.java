@@ -363,10 +363,9 @@ public class HtmlElementEventArgs extends system.EventArgs  {
         java.lang.Object retObjectClientMousePosition = null;
         try {
             retObjectClientMousePosition = classInstance.Get("ClientMousePosition");
-            JCObject val = (JCObject)retObjectClientMousePosition;
-            return new Point(val);
+            return new Point(retObjectClientMousePosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientMousePosition != null ? retObjectClientMousePosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientMousePosition != null ? retObjectClientMousePosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -385,10 +384,9 @@ public class HtmlElementEventArgs extends system.EventArgs  {
         java.lang.Object retObjectMousePosition = null;
         try {
             retObjectMousePosition = classInstance.Get("MousePosition");
-            JCObject val = (JCObject)retObjectMousePosition;
-            return new Point(val);
+            return new Point(retObjectMousePosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMousePosition != null ? retObjectMousePosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMousePosition != null ? retObjectMousePosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -407,10 +405,9 @@ public class HtmlElementEventArgs extends system.EventArgs  {
         java.lang.Object retObjectOffsetMousePosition = null;
         try {
             retObjectOffsetMousePosition = classInstance.Get("OffsetMousePosition");
-            JCObject val = (JCObject)retObjectOffsetMousePosition;
-            return new Point(val);
+            return new Point(retObjectOffsetMousePosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOffsetMousePosition != null ? retObjectOffsetMousePosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOffsetMousePosition != null ? retObjectOffsetMousePosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -460,10 +457,9 @@ public class HtmlElementEventArgs extends system.EventArgs  {
         java.lang.Object retObjectFromElement = null;
         try {
             retObjectFromElement = classInstance.Get("FromElement");
-            JCObject val = (JCObject)retObjectFromElement;
-            return new HtmlElement(val);
+            return new HtmlElement(retObjectFromElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromElement != null ? retObjectFromElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromElement != null ? retObjectFromElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -492,10 +488,9 @@ public class HtmlElementEventArgs extends system.EventArgs  {
         java.lang.Object retObjectToElement = null;
         try {
             retObjectToElement = classInstance.Get("ToElement");
-            JCObject val = (JCObject)retObjectToElement;
-            return new HtmlElement(val);
+            return new HtmlElement(retObjectToElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToElement != null ? retObjectToElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToElement != null ? retObjectToElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -514,10 +509,9 @@ public class HtmlElementEventArgs extends system.EventArgs  {
         java.lang.Object retObjectMouseButtonsPressed = null;
         try {
             retObjectMouseButtonsPressed = classInstance.Get("MouseButtonsPressed");
-            JCObject val = (JCObject)retObjectMouseButtonsPressed;
-            return new MouseButtons(val);
+            return new MouseButtons(retObjectMouseButtonsPressed);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMouseButtonsPressed != null ? retObjectMouseButtonsPressed.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMouseButtonsPressed != null ? retObjectMouseButtonsPressed.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

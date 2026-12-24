@@ -157,10 +157,9 @@ public class IDocumentPersistenceServiceImplementation extends NetObject impleme
         java.lang.Object retObjectLoad = null;
         try {
             retObjectLoad = classInstance.Invoke("Load", fileName);
-            JCObject objLoad = (JCObject)retObjectLoad;
-            return new NetObject(objLoad);
+            return new NetObject(retObjectLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -265,10 +265,9 @@ public class WorkflowCreationContext extends NetObject  {
         java.lang.Object retObjectWorkflowArguments = null;
         try {
             retObjectWorkflowArguments = classInstance.Get("WorkflowArguments");
-            JCObject val = (JCObject)retObjectWorkflowArguments;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectWorkflowArguments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkflowArguments != null ? retObjectWorkflowArguments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkflowArguments != null ? retObjectWorkflowArguments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

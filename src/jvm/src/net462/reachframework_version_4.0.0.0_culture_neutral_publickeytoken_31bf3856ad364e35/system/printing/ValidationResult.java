@@ -176,10 +176,9 @@ public class ValidationResult extends system.ValueType  {
         java.lang.Object retObjectConflictStatus = null;
         try {
             retObjectConflictStatus = classInstance.Get("ConflictStatus");
-            JCObject val = (JCObject)retObjectConflictStatus;
-            return new ConflictStatus(val);
+            return new ConflictStatus(retObjectConflictStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConflictStatus != null ? retObjectConflictStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConflictStatus != null ? retObjectConflictStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -209,10 +208,9 @@ public class ValidationResult extends system.ValueType  {
         java.lang.Object retObjectValidatedPrintTicket = null;
         try {
             retObjectValidatedPrintTicket = classInstance.Get("ValidatedPrintTicket");
-            JCObject val = (JCObject)retObjectValidatedPrintTicket;
-            return new PrintTicket(val);
+            return new PrintTicket(retObjectValidatedPrintTicket);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidatedPrintTicket != null ? retObjectValidatedPrintTicket.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidatedPrintTicket != null ? retObjectValidatedPrintTicket.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -170,10 +170,9 @@ public class ViewService extends NetObject  {
         java.lang.Object retObjectGetModel = null;
         try {
             retObjectGetModel = classInstance.Invoke("GetModel", view == null ? null : view.getJCOInstance());
-            JCObject objGetModel = (JCObject)retObjectGetModel;
-            return new ModelItem(objGetModel);
+            return new ModelItem(retObjectGetModel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetModel != null ? retObjectGetModel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetModel != null ? retObjectGetModel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -193,10 +192,9 @@ public class ViewService extends NetObject  {
         java.lang.Object retObjectGetView = null;
         try {
             retObjectGetView = classInstance.Invoke("GetView", model == null ? null : model.getJCOInstance());
-            JCObject objGetView = (JCObject)retObjectGetView;
-            return new DependencyObject(objGetView);
+            return new DependencyObject(retObjectGetView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetView != null ? retObjectGetView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetView != null ? retObjectGetView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -224,10 +224,9 @@ public class Hash extends system.security.policy.EvidenceBase  {
         java.lang.Object retObjectCreateMD5 = null;
         try {
             retObjectCreateMD5 = classType.Invoke("CreateMD5", (java.lang.Object)md5);
-            JCObject objCreateMD5 = (JCObject)retObjectCreateMD5;
-            return new Hash(objCreateMD5);
+            return new Hash(retObjectCreateMD5);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMD5 != null ? retObjectCreateMD5.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMD5 != null ? retObjectCreateMD5.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -247,10 +246,9 @@ public class Hash extends system.security.policy.EvidenceBase  {
         java.lang.Object retObjectCreateMD5 = null;
         try {
             retObjectCreateMD5 = classType.Invoke("CreateMD5", (java.lang.Object)dupParam0.getJCRefOut());
-            JCObject objCreateMD5 = (JCObject)retObjectCreateMD5;
-            return new Hash(objCreateMD5);
+            return new Hash(retObjectCreateMD5);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMD5 != null ? retObjectCreateMD5.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMD5 != null ? retObjectCreateMD5.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -270,10 +268,9 @@ public class Hash extends system.security.policy.EvidenceBase  {
         java.lang.Object retObjectCreateSHA1 = null;
         try {
             retObjectCreateSHA1 = classType.Invoke("CreateSHA1", (java.lang.Object)sha1);
-            JCObject objCreateSHA1 = (JCObject)retObjectCreateSHA1;
-            return new Hash(objCreateSHA1);
+            return new Hash(retObjectCreateSHA1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSHA1 != null ? retObjectCreateSHA1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSHA1 != null ? retObjectCreateSHA1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -293,10 +290,9 @@ public class Hash extends system.security.policy.EvidenceBase  {
         java.lang.Object retObjectCreateSHA1 = null;
         try {
             retObjectCreateSHA1 = classType.Invoke("CreateSHA1", (java.lang.Object)dupParam0.getJCRefOut());
-            JCObject objCreateSHA1 = (JCObject)retObjectCreateSHA1;
-            return new Hash(objCreateSHA1);
+            return new Hash(retObjectCreateSHA1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSHA1 != null ? retObjectCreateSHA1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSHA1 != null ? retObjectCreateSHA1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -316,10 +312,9 @@ public class Hash extends system.security.policy.EvidenceBase  {
         java.lang.Object retObjectCreateSHA256 = null;
         try {
             retObjectCreateSHA256 = classType.Invoke("CreateSHA256", (java.lang.Object)sha256);
-            JCObject objCreateSHA256 = (JCObject)retObjectCreateSHA256;
-            return new Hash(objCreateSHA256);
+            return new Hash(retObjectCreateSHA256);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSHA256 != null ? retObjectCreateSHA256.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSHA256 != null ? retObjectCreateSHA256.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -339,10 +334,9 @@ public class Hash extends system.security.policy.EvidenceBase  {
         java.lang.Object retObjectCreateSHA256 = null;
         try {
             retObjectCreateSHA256 = classType.Invoke("CreateSHA256", (java.lang.Object)dupParam0.getJCRefOut());
-            JCObject objCreateSHA256 = (JCObject)retObjectCreateSHA256;
-            return new Hash(objCreateSHA256);
+            return new Hash(retObjectCreateSHA256);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSHA256 != null ? retObjectCreateSHA256.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSHA256 != null ? retObjectCreateSHA256.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

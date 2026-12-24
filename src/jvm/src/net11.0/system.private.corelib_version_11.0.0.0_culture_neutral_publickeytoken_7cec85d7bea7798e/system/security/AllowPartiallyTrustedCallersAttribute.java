@@ -187,10 +187,9 @@ public class AllowPartiallyTrustedCallersAttribute extends system.Attribute  {
         java.lang.Object retObjectPartialTrustVisibilityLevel = null;
         try {
             retObjectPartialTrustVisibilityLevel = classInstance.Get("PartialTrustVisibilityLevel");
-            JCObject val = (JCObject)retObjectPartialTrustVisibilityLevel;
-            return new PartialTrustVisibilityLevel(val);
+            return new PartialTrustVisibilityLevel(retObjectPartialTrustVisibilityLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPartialTrustVisibilityLevel != null ? retObjectPartialTrustVisibilityLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPartialTrustVisibilityLevel != null ? retObjectPartialTrustVisibilityLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

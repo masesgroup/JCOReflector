@@ -473,10 +473,9 @@ public class SoapServices extends NetObject  {
         java.lang.Object retObjectGetInteropTypeFromXmlElement = null;
         try {
             retObjectGetInteropTypeFromXmlElement = classType.Invoke("GetInteropTypeFromXmlElement", xmlElement, xmlNamespace);
-            JCObject objGetInteropTypeFromXmlElement = (JCObject)retObjectGetInteropTypeFromXmlElement;
-            return new NetType(objGetInteropTypeFromXmlElement);
+            return new NetType(retObjectGetInteropTypeFromXmlElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInteropTypeFromXmlElement != null ? retObjectGetInteropTypeFromXmlElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInteropTypeFromXmlElement != null ? retObjectGetInteropTypeFromXmlElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -501,10 +500,9 @@ public class SoapServices extends NetObject  {
         java.lang.Object retObjectGetInteropTypeFromXmlType = null;
         try {
             retObjectGetInteropTypeFromXmlType = classType.Invoke("GetInteropTypeFromXmlType", xmlType, xmlTypeNamespace);
-            JCObject objGetInteropTypeFromXmlType = (JCObject)retObjectGetInteropTypeFromXmlType;
-            return new NetType(objGetInteropTypeFromXmlType);
+            return new NetType(retObjectGetInteropTypeFromXmlType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInteropTypeFromXmlType != null ? retObjectGetInteropTypeFromXmlType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInteropTypeFromXmlType != null ? retObjectGetInteropTypeFromXmlType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

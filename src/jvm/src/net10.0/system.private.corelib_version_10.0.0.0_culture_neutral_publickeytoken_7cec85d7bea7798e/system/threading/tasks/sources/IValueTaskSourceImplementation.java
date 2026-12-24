@@ -161,10 +161,9 @@ public class IValueTaskSourceImplementation extends NetObject implements IValueT
         java.lang.Object retObjectGetStatus = null;
         try {
             retObjectGetStatus = classInstance.Invoke("GetStatus", token);
-            JCObject objGetStatus = (JCObject)retObjectGetStatus;
-            return new ValueTaskSourceStatus(objGetStatus);
+            return new ValueTaskSourceStatus(retObjectGetStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStatus != null ? retObjectGetStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStatus != null ? retObjectGetStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

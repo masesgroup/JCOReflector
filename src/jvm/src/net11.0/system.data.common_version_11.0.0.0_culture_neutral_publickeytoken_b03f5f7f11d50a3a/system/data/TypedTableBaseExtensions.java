@@ -185,10 +185,9 @@ public class TypedTableBaseExtensions extends NetObject  {
         java.lang.Object retObjectSelect = null;
         try {
             retObjectSelect = classType.Invoke("Select", source == null ? null : source.getJCOInstance(), selector);
-            JCObject objSelect = (JCObject)retObjectSelect;
-            return new EnumerableRowCollection_1(objSelect);
+            return new EnumerableRowCollection_1(retObjectSelect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class TypedTableBaseExtensions extends NetObject  {
         java.lang.Object retObjectAsEnumerable = null;
         try {
             retObjectAsEnumerable = classType.Invoke("AsEnumerable", source == null ? null : source.getJCOInstance());
-            JCObject objAsEnumerable = (JCObject)retObjectAsEnumerable;
-            return new EnumerableRowCollection_1(objAsEnumerable);
+            return new EnumerableRowCollection_1(retObjectAsEnumerable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsEnumerable != null ? retObjectAsEnumerable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsEnumerable != null ? retObjectAsEnumerable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -249,10 +247,9 @@ public class TypedTableBaseExtensions extends NetObject  {
         java.lang.Object retObjectWhere = null;
         try {
             retObjectWhere = classType.Invoke("Where", source == null ? null : source.getJCOInstance(), predicate);
-            JCObject objWhere = (JCObject)retObjectWhere;
-            return new EnumerableRowCollection_1(objWhere);
+            return new EnumerableRowCollection_1(retObjectWhere);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWhere != null ? retObjectWhere.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWhere != null ? retObjectWhere.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -283,10 +280,9 @@ public class TypedTableBaseExtensions extends NetObject  {
         java.lang.Object retObjectOrderBy = null;
         try {
             retObjectOrderBy = classType.Invoke("OrderBy", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
-            JCObject objOrderBy = (JCObject)retObjectOrderBy;
-            return new OrderedEnumerableRowCollection_1(objOrderBy);
+            return new OrderedEnumerableRowCollection_1(retObjectOrderBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrderBy != null ? retObjectOrderBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderBy != null ? retObjectOrderBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -316,10 +312,9 @@ public class TypedTableBaseExtensions extends NetObject  {
         java.lang.Object retObjectOrderBy = null;
         try {
             retObjectOrderBy = classType.Invoke("OrderBy", source == null ? null : source.getJCOInstance(), keySelector);
-            JCObject objOrderBy = (JCObject)retObjectOrderBy;
-            return new OrderedEnumerableRowCollection_1(objOrderBy);
+            return new OrderedEnumerableRowCollection_1(retObjectOrderBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrderBy != null ? retObjectOrderBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderBy != null ? retObjectOrderBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -350,10 +345,9 @@ public class TypedTableBaseExtensions extends NetObject  {
         java.lang.Object retObjectOrderByDescending = null;
         try {
             retObjectOrderByDescending = classType.Invoke("OrderByDescending", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
-            JCObject objOrderByDescending = (JCObject)retObjectOrderByDescending;
-            return new OrderedEnumerableRowCollection_1(objOrderByDescending);
+            return new OrderedEnumerableRowCollection_1(retObjectOrderByDescending);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrderByDescending != null ? retObjectOrderByDescending.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderByDescending != null ? retObjectOrderByDescending.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -383,10 +377,9 @@ public class TypedTableBaseExtensions extends NetObject  {
         java.lang.Object retObjectOrderByDescending = null;
         try {
             retObjectOrderByDescending = classType.Invoke("OrderByDescending", source == null ? null : source.getJCOInstance(), keySelector);
-            JCObject objOrderByDescending = (JCObject)retObjectOrderByDescending;
-            return new OrderedEnumerableRowCollection_1(objOrderByDescending);
+            return new OrderedEnumerableRowCollection_1(retObjectOrderByDescending);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrderByDescending != null ? retObjectOrderByDescending.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderByDescending != null ? retObjectOrderByDescending.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

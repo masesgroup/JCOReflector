@@ -537,10 +537,9 @@ public class HttpCachePolicyBase extends NetObject  {
         java.lang.Object retObjectVaryByContentEncodings = null;
         try {
             retObjectVaryByContentEncodings = classInstance.Get("VaryByContentEncodings");
-            JCObject val = (JCObject)retObjectVaryByContentEncodings;
-            return new HttpCacheVaryByContentEncodings(val);
+            return new HttpCacheVaryByContentEncodings(retObjectVaryByContentEncodings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVaryByContentEncodings != null ? retObjectVaryByContentEncodings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVaryByContentEncodings != null ? retObjectVaryByContentEncodings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -560,10 +559,9 @@ public class HttpCachePolicyBase extends NetObject  {
         java.lang.Object retObjectVaryByHeaders = null;
         try {
             retObjectVaryByHeaders = classInstance.Get("VaryByHeaders");
-            JCObject val = (JCObject)retObjectVaryByHeaders;
-            return new HttpCacheVaryByHeaders(val);
+            return new HttpCacheVaryByHeaders(retObjectVaryByHeaders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVaryByHeaders != null ? retObjectVaryByHeaders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVaryByHeaders != null ? retObjectVaryByHeaders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -583,10 +581,9 @@ public class HttpCachePolicyBase extends NetObject  {
         java.lang.Object retObjectVaryByParams = null;
         try {
             retObjectVaryByParams = classInstance.Get("VaryByParams");
-            JCObject val = (JCObject)retObjectVaryByParams;
-            return new HttpCacheVaryByParams(val);
+            return new HttpCacheVaryByParams(retObjectVaryByParams);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVaryByParams != null ? retObjectVaryByParams.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVaryByParams != null ? retObjectVaryByParams.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

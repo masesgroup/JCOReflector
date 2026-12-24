@@ -198,10 +198,9 @@ public class EdmFunction extends system.data.metadata.edm.EdmType  {
         java.lang.Object retObjectReturnParameter = null;
         try {
             retObjectReturnParameter = classInstance.Get("ReturnParameter");
-            JCObject val = (JCObject)retObjectReturnParameter;
-            return new FunctionParameter(val);
+            return new FunctionParameter(retObjectReturnParameter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReturnParameter != null ? retObjectReturnParameter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReturnParameter != null ? retObjectReturnParameter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -220,10 +219,9 @@ public class EdmFunction extends system.data.metadata.edm.EdmType  {
         java.lang.Object retObjectParameters = null;
         try {
             retObjectParameters = classInstance.Get("Parameters");
-            JCObject val = (JCObject)retObjectParameters;
-            return new ReadOnlyMetadataCollection_1(val);
+            return new ReadOnlyMetadataCollection_1(retObjectParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParameters != null ? retObjectParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParameters != null ? retObjectParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -242,10 +240,9 @@ public class EdmFunction extends system.data.metadata.edm.EdmType  {
         java.lang.Object retObjectReturnParameters = null;
         try {
             retObjectReturnParameters = classInstance.Get("ReturnParameters");
-            JCObject val = (JCObject)retObjectReturnParameters;
-            return new ReadOnlyMetadataCollection_1(val);
+            return new ReadOnlyMetadataCollection_1(retObjectReturnParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReturnParameters != null ? retObjectReturnParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReturnParameters != null ? retObjectReturnParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -276,10 +276,9 @@ public class IKeyboardInputSinkImplementation extends NetObject implements IKeyb
         java.lang.Object retObjectRegisterKeyboardInputSink = null;
         try {
             retObjectRegisterKeyboardInputSink = classInstance.Invoke("RegisterKeyboardInputSink", sink == null ? null : sink.getJCOInstance());
-            JCObject objRegisterKeyboardInputSink = (JCObject)retObjectRegisterKeyboardInputSink;
-            return new IKeyboardInputSiteImplementation(objRegisterKeyboardInputSink);
+            return new IKeyboardInputSiteImplementation(retObjectRegisterKeyboardInputSink);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegisterKeyboardInputSink != null ? retObjectRegisterKeyboardInputSink.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegisterKeyboardInputSink != null ? retObjectRegisterKeyboardInputSink.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -302,10 +301,9 @@ public class IKeyboardInputSinkImplementation extends NetObject implements IKeyb
         java.lang.Object retObjectKeyboardInputSite = null;
         try {
             retObjectKeyboardInputSite = classInstance.Get("KeyboardInputSite");
-            JCObject val = (JCObject)retObjectKeyboardInputSite;
-            return new IKeyboardInputSiteImplementation(val);
+            return new IKeyboardInputSiteImplementation(retObjectKeyboardInputSite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyboardInputSite != null ? retObjectKeyboardInputSite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyboardInputSite != null ? retObjectKeyboardInputSite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

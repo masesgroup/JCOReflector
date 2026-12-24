@@ -322,10 +322,9 @@ public class WorkflowInstanceUpdatedRecord extends system.activities.tracking.Wo
         java.lang.Object retObjectOriginalDefinitionIdentity = null;
         try {
             retObjectOriginalDefinitionIdentity = classInstance.Get("OriginalDefinitionIdentity");
-            JCObject val = (JCObject)retObjectOriginalDefinitionIdentity;
-            return new WorkflowIdentity(val);
+            return new WorkflowIdentity(retObjectOriginalDefinitionIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOriginalDefinitionIdentity != null ? retObjectOriginalDefinitionIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOriginalDefinitionIdentity != null ? retObjectOriginalDefinitionIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -361,10 +360,9 @@ public class WorkflowInstanceUpdatedRecord extends system.activities.tracking.Wo
         java.lang.Object retObjectBlockingActivities = null;
         try {
             retObjectBlockingActivities = classInstance.Get("BlockingActivities");
-            JCObject val = (JCObject)retObjectBlockingActivities;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectBlockingActivities);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBlockingActivities != null ? retObjectBlockingActivities.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBlockingActivities != null ? retObjectBlockingActivities.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

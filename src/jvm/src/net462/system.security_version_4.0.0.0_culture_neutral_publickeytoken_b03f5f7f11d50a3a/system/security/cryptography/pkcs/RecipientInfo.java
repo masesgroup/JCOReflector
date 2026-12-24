@@ -251,10 +251,9 @@ public class RecipientInfo extends NetObject  {
         java.lang.Object retObjectKeyEncryptionAlgorithm = null;
         try {
             retObjectKeyEncryptionAlgorithm = classInstance.Get("KeyEncryptionAlgorithm");
-            JCObject val = (JCObject)retObjectKeyEncryptionAlgorithm;
-            return new AlgorithmIdentifier(val);
+            return new AlgorithmIdentifier(retObjectKeyEncryptionAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyEncryptionAlgorithm != null ? retObjectKeyEncryptionAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyEncryptionAlgorithm != null ? retObjectKeyEncryptionAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -273,10 +272,9 @@ public class RecipientInfo extends NetObject  {
         java.lang.Object retObjectType = null;
         try {
             retObjectType = classInstance.Get("Type");
-            JCObject val = (JCObject)retObjectType;
-            return new RecipientInfoType(val);
+            return new RecipientInfoType(retObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectType != null ? retObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectType != null ? retObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -295,10 +293,9 @@ public class RecipientInfo extends NetObject  {
         java.lang.Object retObjectRecipientIdentifier = null;
         try {
             retObjectRecipientIdentifier = classInstance.Get("RecipientIdentifier");
-            JCObject val = (JCObject)retObjectRecipientIdentifier;
-            return new SubjectIdentifier(val);
+            return new SubjectIdentifier(retObjectRecipientIdentifier);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRecipientIdentifier != null ? retObjectRecipientIdentifier.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRecipientIdentifier != null ? retObjectRecipientIdentifier.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

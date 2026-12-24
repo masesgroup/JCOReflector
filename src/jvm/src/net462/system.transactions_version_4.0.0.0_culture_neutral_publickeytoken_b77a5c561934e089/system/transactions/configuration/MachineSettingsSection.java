@@ -208,10 +208,9 @@ public class MachineSettingsSection extends system.configuration.ConfigurationSe
         java.lang.Object retObjectMaxTimeout = null;
         try {
             retObjectMaxTimeout = classInstance.Get("MaxTimeout");
-            JCObject val = (JCObject)retObjectMaxTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectMaxTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxTimeout != null ? retObjectMaxTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxTimeout != null ? retObjectMaxTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

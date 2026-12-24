@@ -339,10 +339,9 @@ public class ExtendedProtectionPolicy extends NetObject  {
         java.lang.Object retObjectCustomChannelBinding = null;
         try {
             retObjectCustomChannelBinding = classInstance.Get("CustomChannelBinding");
-            JCObject val = (JCObject)retObjectCustomChannelBinding;
-            return new ChannelBinding(val);
+            return new ChannelBinding(retObjectCustomChannelBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCustomChannelBinding != null ? retObjectCustomChannelBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCustomChannelBinding != null ? retObjectCustomChannelBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -361,10 +360,9 @@ public class ExtendedProtectionPolicy extends NetObject  {
         java.lang.Object retObjectPolicyEnforcement = null;
         try {
             retObjectPolicyEnforcement = classInstance.Get("PolicyEnforcement");
-            JCObject val = (JCObject)retObjectPolicyEnforcement;
-            return new PolicyEnforcement(val);
+            return new PolicyEnforcement(retObjectPolicyEnforcement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPolicyEnforcement != null ? retObjectPolicyEnforcement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPolicyEnforcement != null ? retObjectPolicyEnforcement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -383,10 +381,9 @@ public class ExtendedProtectionPolicy extends NetObject  {
         java.lang.Object retObjectProtectionScenario = null;
         try {
             retObjectProtectionScenario = classInstance.Get("ProtectionScenario");
-            JCObject val = (JCObject)retObjectProtectionScenario;
-            return new ProtectionScenario(val);
+            return new ProtectionScenario(retObjectProtectionScenario);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProtectionScenario != null ? retObjectProtectionScenario.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProtectionScenario != null ? retObjectProtectionScenario.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -405,10 +402,9 @@ public class ExtendedProtectionPolicy extends NetObject  {
         java.lang.Object retObjectCustomServiceNames = null;
         try {
             retObjectCustomServiceNames = classInstance.Get("CustomServiceNames");
-            JCObject val = (JCObject)retObjectCustomServiceNames;
-            return new ServiceNameCollection(val);
+            return new ServiceNameCollection(retObjectCustomServiceNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCustomServiceNames != null ? retObjectCustomServiceNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCustomServiceNames != null ? retObjectCustomServiceNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

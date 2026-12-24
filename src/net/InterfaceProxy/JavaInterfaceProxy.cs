@@ -33,6 +33,13 @@ namespace MASES.JCOReflector.Proxy
     /// <summary>The single entry point of the Java side: the method signature selects what to run.</summary>
     public delegate object JavaInterfaceHandler(string signature, object[] args);
 
+    /// <summary>Thrown to the .NET caller when the Java implementation of a member fails.</summary>
+    public class JavaImplementationException : Exception
+    {
+        /// <summary>Initializes the exception with the description received from Java.</summary>
+        public JavaImplementationException(string message) : base(message) { }
+    }
+
     /// <summary>Implements any public interface forwarding its members to a <see cref="JavaInterfaceHandler"/>.</summary>
     public class JCOReflectorProxy
     {
@@ -57,6 +64,19 @@ namespace MASES.JCOReflector.Proxy
             var value = _returnValue;
             _returnValue = null;
             return value;
+        }
+
+        // The failure of the Java method which is running on this thread
+        [ThreadStatic] static string _failure;
+
+        /// <summary>Used by Java to report an exception, which the bridge does not carry back from a delegate.</summary>
+        public static void SetException(string description) => _failure = description;
+
+        internal static string TakeException()
+        {
+            var failure = _failure;
+            _failure = null;
+            return failure;
         }
 
         /// <summary>Creates the proxy of an interface. Not generic, so that it can be invoked from Java.</summary>
@@ -117,7 +137,10 @@ namespace MASES.JCOReflector.Proxy
         protected override object Invoke(MethodInfo targetMethod, object[] args)
         {
             JCOReflectorProxy.TakeReturnValue(); // discard what a failed call may have left
+            JCOReflectorProxy.TakeException();
             var result = _handler(SignatureOf(targetMethod), args ?? Array.Empty<object>());
+            var failure = JCOReflectorProxy.TakeException();
+            if (failure != null) throw new JavaImplementationException(failure);
             var returned = JCOReflectorProxy.TakeReturnValue();
             if (returned != null) return returned;
             var returnType = targetMethod.ReturnType;

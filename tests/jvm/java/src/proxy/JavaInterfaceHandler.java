@@ -108,8 +108,19 @@ public abstract class JavaInterfaceHandler extends JCDelegate implements IJCEven
             }
             return result;
         } catch (Throwable e) {
-            // experiment: does the bridge carry a Java exception back to .NET?
-            throw new RuntimeException(e.toString(), e);
+            // an exception thrown here does not reach .NET: report it, the proxy throws there
+            report(e);
+            return null;
+        }
+    }
+
+    private static void report(Throwable failure) {
+        java.io.StringWriter description = new java.io.StringWriter();
+        failure.printStackTrace(new java.io.PrintWriter(description));
+        try {
+            proxyType.Invoke("SetException", description.toString());
+        } catch (Throwable e) {
+            JCOReflector.writeLog("Cannot report %s: %s", failure.toString(), e.toString());
         }
     }
 

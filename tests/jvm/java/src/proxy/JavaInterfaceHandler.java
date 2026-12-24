@@ -98,7 +98,15 @@ public abstract class JavaInterfaceHandler extends JCDelegate implements IJCEven
 
     public final java.lang.Object DelegateInvoked(java.lang.Object... argsFromJCOBridge) {
         try {
-            return invoke((java.lang.String) argsFromJCOBridge[0], toArray(argsFromJCOBridge[1]));
+            java.lang.Object result = invoke((java.lang.String) argsFromJCOBridge[0], toArray(argsFromJCOBridge[1]));
+            if (result instanceof IJCOBridgeReflected)
+                result = ((IJCOBridgeReflected) result).getJCOInstance();
+            if (result instanceof JCObject) {
+                // a .NET object: handed over as an argument, not as the result
+                proxyType.Invoke("SetReturnValue", result);
+                return null;
+            }
+            return result;
         } catch (Throwable e) {
             // experiment: does the bridge carry a Java exception back to .NET?
             throw new RuntimeException(e.toString(), e);

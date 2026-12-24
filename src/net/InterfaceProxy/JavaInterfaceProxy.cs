@@ -43,6 +43,22 @@ namespace MASES.JCOReflector.Proxy
         static readonly ConcurrentDictionary<Type, MethodInfo> _proxyTypeMapper = new();
         static readonly ConcurrentDictionary<long, object> _proxies = new();
 
+        // The .NET object returned by the Java method which is running on this thread
+        [ThreadStatic] static object _returnValue;
+
+        /// <summary>
+        /// Used by Java to return a .NET object: as an argument of an invocation the bridge unwraps it,
+        /// as the result of a delegate it arrives as a Java object.
+        /// </summary>
+        public static void SetReturnValue(object value) => _returnValue = value;
+
+        internal static object TakeReturnValue()
+        {
+            var value = _returnValue;
+            _returnValue = null;
+            return value;
+        }
+
         /// <summary>Creates the proxy of an interface. Not generic, so that it can be invoked from Java.</summary>
         public static object CreateInterfaceProxy(long index, string interfaceTypeName, JavaInterfaceHandler handler)
         {
@@ -100,7 +116,10 @@ namespace MASES.JCOReflector.Proxy
 
         protected override object Invoke(MethodInfo targetMethod, object[] args)
         {
+            JCOReflectorProxy.TakeReturnValue(); // discard what a failed call may have left
             var result = _handler(SignatureOf(targetMethod), args ?? Array.Empty<object>());
+            var returned = JCOReflectorProxy.TakeReturnValue();
+            if (returned != null) return returned;
             var returnType = targetMethod.ReturnType;
             if (returnType == typeof(void)) return null;
             if (result == null)

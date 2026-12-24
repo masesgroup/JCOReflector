@@ -72,7 +72,7 @@ public abstract class JavaInterfaceHandler extends JCDelegate implements IJCEven
     }
 
     @Override
-    public void close() {
+    public void close() throws Throwable {
         release();
     }
 

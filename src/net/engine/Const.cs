@@ -366,6 +366,7 @@ namespace MASES.JCOReflector.Engine
                 ReflectorClassObjectMethodGenericTemplate,
                 ReflectorClassObjectArrayMethodTemplate,
                 ReflectorClassObjectArrayGenericMethodTemplate,
+                ReflectorClassGenericFactoryMethodTemplate,
 
                 ReflectorClassVoidMethodDeprecatedTemplate,
                 ReflectorClassNativeMethodDeprecatedTemplate,
@@ -468,6 +469,7 @@ namespace MASES.JCOReflector.Engine
             public const string ReflectorClassNativeMethodWithCastToNumberTemplate = "JCObjectReflectorClassNativeMethodWithCastToNumber.template";
             public const string ReflectorClassNativeArrayMethodTemplate = "JCObjectReflectorClassNativeMethodArray.template";
             public const string ReflectorClassObjectMethodTemplate = "JCObjectReflectorClassObjectMethod.template";
+            public const string ReflectorClassGenericFactoryMethodTemplate = "JCObjectReflectorClassGenericFactoryMethod.template";
             public const string ReflectorClassObjectMethodGenericTemplate = "JCObjectReflectorClassObjectMethodGeneric.template";
             public const string ReflectorClassObjectArrayMethodTemplate = "JCObjectReflectorClassObjectMethodArray.template";
             public const string ReflectorClassObjectArrayGenericMethodTemplate = "JCObjectReflectorClassObjectMethodArrayGeneric.template";
@@ -596,6 +598,7 @@ namespace MASES.JCOReflector.Engine
             public const string METHOD_PARAMETERS = "METHOD_PARAMETERS";
             public const string METHOD_JAVADOC_PARAMS = "METHOD_JAVADOC_PARAMS";
             public const string METHOD_INVOKE_PARAMETERS = "METHOD_INVOKE_PARAMETERS";
+            public const string METHOD_TYPE_ARGUMENTS = "METHOD_TYPE_ARGUMENTS";
 
             public const string DUPLICATED_PARAMETER_PROTO = "dupParam{0}";
             public const string NEW_MODIFIER_PROTO = "{0}New{1}";

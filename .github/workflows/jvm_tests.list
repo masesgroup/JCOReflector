@@ -23,6 +23,7 @@ proxy.InterfaceListenerOthers -preparedefaultrtandrun
 [java] proxy.InterfaceProxyPrototype -preparedefaultrtandrun
 
 # --- generics ----------------------------------------------------------------
+generics.GenericIteratorContract -preparedefaultrtandrun
 generics.GenericStaticFactoryGenerated -preparedefaultrtandrun
 generics.GenericAlternateEqualityComparerIsReflected -preparedefaultrtandrun
 generics.GenericCastToGenericTypes -preparedefaultrtandrun

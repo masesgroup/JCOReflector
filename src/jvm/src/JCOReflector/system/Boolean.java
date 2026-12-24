@@ -37,15 +37,15 @@ public class Boolean extends NetObject  {
     /**
      * Fully assembly qualified name: mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
      */
-    public static final String assemblyFullName = "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089";
+    public static final java.lang.String assemblyFullName = "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089";
     /**
      * Assembly name: mscorlib
      */
-    public static final String assemblyShortName = "mscorlib";
+    public static final java.lang.String assemblyShortName = "mscorlib";
     /**
      * Qualified class name: System.Boolean
      */
-    public static final String className = "System.Boolean";
+    public static final java.lang.String className = "System.Boolean";
     static JCOBridge bridge = JCOBridgeInstance.getInstance(assemblyFullName);
     /**
      * The type managed from JCOBridge. See {@link JCType}
@@ -56,7 +56,7 @@ public class Boolean extends NetObject  {
 
     static JCType createType() {
         try {
-            String classToCreate = className + ", "
+            java.lang.String classToCreate = className + ", "
                     + (JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
             if (JCOReflector.getDebug())
                 JCOReflector.writeLog("Creating %s", classToCreate);
@@ -71,7 +71,7 @@ public class Boolean extends NetObject  {
         }
     }
 
-    void addReference(String ref) throws Throwable {
+    void addReference(java.lang.String ref) throws Throwable {
         try {
             bridge.AddReference(ref);
         } catch (JCNativeException jcne) {
@@ -83,24 +83,38 @@ public class Boolean extends NetObject  {
         super(instance);
         if (instance instanceof JCObject) {
             classInstance = (JCObject) instance;
-        } else
-            throw new Exception("Cannot manage object, it is not a JCObject");
+        } else if (!(instance instanceof java.lang.Boolean))
+            throw new Exception("Cannot manage object, it is not a JCObject or a java.lang.Boolean");
     }
 
-    public String getJCOAssemblyName() {
+    /**
+     * Wraps a Java value: the bridge converts it to {@code System} type when it is passed to .NET.
+     */
+    public static Boolean valueOf(boolean value) throws Throwable {
+        return new Boolean(java.lang.Boolean.valueOf(value));
+    }
+
+    public boolean getValue() {
+        java.lang.Object value = getJCOInstance();
+        if (value instanceof java.lang.Boolean)
+            return (java.lang.Boolean) value;
+        throw new UnsupportedOperationException("The instance does not hold a Java value.");
+    }
+
+    public java.lang.String getJCOAssemblyName() {
         return assemblyFullName;
     }
 
-    public String getJCOClassName() {
+    public java.lang.String getJCOClassName() {
         return className;
     }
 
-    public String getJCOObjectName() {
+    public java.lang.String getJCOObjectName() {
         return className + ", " + (JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
     }
 
     public java.lang.Object getJCOInstance() {
-        return classInstance;
+        return super.getJCOInstance();
     }
 
     public void setJCOInstance(JCObject instance) {
@@ -118,8 +132,11 @@ public class Boolean extends NetObject  {
      * @throws java.lang.Throwable in case of error during cast operation
      */
     public static Boolean cast(IJCOBridgeReflected from) throws Throwable {
-        NetType.AssertCast(classType, from);
-        return new Boolean(from.getJCOInstance());
+        java.lang.Object value = from.getJCOInstance();
+        // a Java value, for example held by a NetObject, has no .NET object to check
+        if (!(value instanceof java.lang.Boolean))
+            NetType.AssertCast(classType, from);
+        return new Boolean(value);
     }
 
     // Constructors section
@@ -127,8 +144,9 @@ public class Boolean extends NetObject  {
     // Methods section
     
     public boolean Equals(boolean obj) throws Throwable {
-        if (classInstance == null)
-            throw new UnsupportedOperationException("classInstance is null.");
+        if (classInstance == null) {
+            return getValue() == obj;
+        }
         try {
             return (boolean)classInstance.Invoke("Equals", obj);
         } catch (JCNativeException jcne) {
@@ -167,8 +185,9 @@ public class Boolean extends NetObject  {
     }
 
     public int CompareTo(boolean value) throws Throwable {
-        if (classInstance == null)
-            throw new UnsupportedOperationException("classInstance is null.");
+        if (classInstance == null) {
+            return java.lang.Boolean.compare(getValue(), value);
+        }
         try {
             return (int)classInstance.Invoke("CompareTo", value);
         } catch (JCNativeException jcne) {

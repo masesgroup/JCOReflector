@@ -250,10 +250,9 @@ public class WSHttpBindingBase extends system.servicemodel.channels.Binding  {
         java.lang.Object retObjectCreateBindingElements = null;
         try {
             retObjectCreateBindingElements = classInstance.Invoke("CreateBindingElements");
-            JCObject objCreateBindingElements = (JCObject)retObjectCreateBindingElements;
-            return new BindingElementCollection(objCreateBindingElements);
+            return new BindingElementCollection(retObjectCreateBindingElements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBindingElements != null ? retObjectCreateBindingElements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBindingElements != null ? retObjectCreateBindingElements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -549,10 +548,9 @@ public class WSHttpBindingBase extends system.servicemodel.channels.Binding  {
         java.lang.Object retObjectEnvelopeVersion = null;
         try {
             retObjectEnvelopeVersion = classInstance.Get("EnvelopeVersion");
-            JCObject val = (JCObject)retObjectEnvelopeVersion;
-            return new EnvelopeVersion(val);
+            return new EnvelopeVersion(retObjectEnvelopeVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnvelopeVersion != null ? retObjectEnvelopeVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnvelopeVersion != null ? retObjectEnvelopeVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -571,10 +569,9 @@ public class WSHttpBindingBase extends system.servicemodel.channels.Binding  {
         java.lang.Object retObjectHostNameComparisonMode = null;
         try {
             retObjectHostNameComparisonMode = classInstance.Get("HostNameComparisonMode");
-            JCObject val = (JCObject)retObjectHostNameComparisonMode;
-            return new HostNameComparisonMode(val);
+            return new HostNameComparisonMode(retObjectHostNameComparisonMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHostNameComparisonMode != null ? retObjectHostNameComparisonMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHostNameComparisonMode != null ? retObjectHostNameComparisonMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -623,10 +620,9 @@ public class WSHttpBindingBase extends system.servicemodel.channels.Binding  {
         java.lang.Object retObjectReliableSession = null;
         try {
             retObjectReliableSession = classInstance.Get("ReliableSession");
-            JCObject val = (JCObject)retObjectReliableSession;
-            return new OptionalReliableSession(val);
+            return new OptionalReliableSession(retObjectReliableSession);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReliableSession != null ? retObjectReliableSession.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReliableSession != null ? retObjectReliableSession.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -673,10 +669,9 @@ public class WSHttpBindingBase extends system.servicemodel.channels.Binding  {
         java.lang.Object retObjectMessageEncoding = null;
         try {
             retObjectMessageEncoding = classInstance.Get("MessageEncoding");
-            JCObject val = (JCObject)retObjectMessageEncoding;
-            return new WSMessageEncoding(val);
+            return new WSMessageEncoding(retObjectMessageEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessageEncoding != null ? retObjectMessageEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessageEncoding != null ? retObjectMessageEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -712,10 +707,9 @@ public class WSHttpBindingBase extends system.servicemodel.channels.Binding  {
         java.lang.Object retObjectTextEncoding = null;
         try {
             retObjectTextEncoding = classInstance.Get("TextEncoding");
-            JCObject val = (JCObject)retObjectTextEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectTextEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextEncoding != null ? retObjectTextEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextEncoding != null ? retObjectTextEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -764,10 +758,9 @@ public class WSHttpBindingBase extends system.servicemodel.channels.Binding  {
         java.lang.Object retObjectProxyAddress = null;
         try {
             retObjectProxyAddress = classInstance.Get("ProxyAddress");
-            JCObject val = (JCObject)retObjectProxyAddress;
-            return new Uri(val);
+            return new Uri(retObjectProxyAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProxyAddress != null ? retObjectProxyAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProxyAddress != null ? retObjectProxyAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -803,10 +796,9 @@ public class WSHttpBindingBase extends system.servicemodel.channels.Binding  {
         java.lang.Object retObjectReaderQuotas = null;
         try {
             retObjectReaderQuotas = classInstance.Get("ReaderQuotas");
-            JCObject val = (JCObject)retObjectReaderQuotas;
-            return new XmlDictionaryReaderQuotas(val);
+            return new XmlDictionaryReaderQuotas(retObjectReaderQuotas);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReaderQuotas != null ? retObjectReaderQuotas.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReaderQuotas != null ? retObjectReaderQuotas.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

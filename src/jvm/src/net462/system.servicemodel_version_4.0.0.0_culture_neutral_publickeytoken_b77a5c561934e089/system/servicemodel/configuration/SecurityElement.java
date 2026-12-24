@@ -252,10 +252,9 @@ public class SecurityElement extends system.servicemodel.configuration.SecurityE
         java.lang.Object retObjectSecureConversationBootstrap = null;
         try {
             retObjectSecureConversationBootstrap = classInstance.Get("SecureConversationBootstrap");
-            JCObject val = (JCObject)retObjectSecureConversationBootstrap;
-            return new SecurityElementBase(val);
+            return new SecurityElementBase(retObjectSecureConversationBootstrap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecureConversationBootstrap != null ? retObjectSecureConversationBootstrap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecureConversationBootstrap != null ? retObjectSecureConversationBootstrap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

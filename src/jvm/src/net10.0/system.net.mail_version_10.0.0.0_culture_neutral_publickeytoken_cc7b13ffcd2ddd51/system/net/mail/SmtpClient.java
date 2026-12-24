@@ -272,10 +272,9 @@ public class SmtpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSendMailAsync = null;
         try {
             retObjectSendMailAsync = classInstance.Invoke("SendMailAsync", message == null ? null : message.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objSendMailAsync = (JCObject)retObjectSendMailAsync;
-            return new Task(objSendMailAsync);
+            return new Task(retObjectSendMailAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendMailAsync != null ? retObjectSendMailAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendMailAsync != null ? retObjectSendMailAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -306,10 +305,9 @@ public class SmtpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSendMailAsync = null;
         try {
             retObjectSendMailAsync = classInstance.Invoke("SendMailAsync", message == null ? null : message.getJCOInstance());
-            JCObject objSendMailAsync = (JCObject)retObjectSendMailAsync;
-            return new Task(objSendMailAsync);
+            return new Task(retObjectSendMailAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendMailAsync != null ? retObjectSendMailAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendMailAsync != null ? retObjectSendMailAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -348,10 +346,9 @@ public class SmtpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSendMailAsync = null;
         try {
             retObjectSendMailAsync = classInstance.Invoke("SendMailAsync", from, recipients, subject, body, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objSendMailAsync = (JCObject)retObjectSendMailAsync;
-            return new Task(objSendMailAsync);
+            return new Task(retObjectSendMailAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendMailAsync != null ? retObjectSendMailAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendMailAsync != null ? retObjectSendMailAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +386,9 @@ public class SmtpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSendMailAsync = null;
         try {
             retObjectSendMailAsync = classInstance.Invoke("SendMailAsync", from, recipients, subject, body);
-            JCObject objSendMailAsync = (JCObject)retObjectSendMailAsync;
-            return new Task(objSendMailAsync);
+            return new Task(retObjectSendMailAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendMailAsync != null ? retObjectSendMailAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendMailAsync != null ? retObjectSendMailAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -836,10 +832,9 @@ public class SmtpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCredentials = null;
         try {
             retObjectCredentials = classInstance.Get("Credentials");
-            JCObject val = (JCObject)retObjectCredentials;
-            return new ICredentialsByHostImplementation(val);
+            return new ICredentialsByHostImplementation(retObjectCredentials);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCredentials != null ? retObjectCredentials.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCredentials != null ? retObjectCredentials.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -883,10 +878,9 @@ public class SmtpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectDeliveryFormat = null;
         try {
             retObjectDeliveryFormat = classInstance.Get("DeliveryFormat");
-            JCObject val = (JCObject)retObjectDeliveryFormat;
-            return new SmtpDeliveryFormat(val);
+            return new SmtpDeliveryFormat(retObjectDeliveryFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeliveryFormat != null ? retObjectDeliveryFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeliveryFormat != null ? retObjectDeliveryFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -922,10 +916,9 @@ public class SmtpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectDeliveryMethod = null;
         try {
             retObjectDeliveryMethod = classInstance.Get("DeliveryMethod");
-            JCObject val = (JCObject)retObjectDeliveryMethod;
-            return new SmtpDeliveryMethod(val);
+            return new SmtpDeliveryMethod(retObjectDeliveryMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeliveryMethod != null ? retObjectDeliveryMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeliveryMethod != null ? retObjectDeliveryMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -980,10 +973,9 @@ public class SmtpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectServicePoint = null;
         try {
             retObjectServicePoint = classInstance.Get("ServicePoint");
-            JCObject val = (JCObject)retObjectServicePoint;
-            return new ServicePoint(val);
+            return new ServicePoint(retObjectServicePoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServicePoint != null ? retObjectServicePoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServicePoint != null ? retObjectServicePoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1002,10 +994,9 @@ public class SmtpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectClientCertificates = null;
         try {
             retObjectClientCertificates = classInstance.Get("ClientCertificates");
-            JCObject val = (JCObject)retObjectClientCertificates;
-            return new X509CertificateCollection(val);
+            return new X509CertificateCollection(retObjectClientCertificates);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientCertificates != null ? retObjectClientCertificates.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientCertificates != null ? retObjectClientCertificates.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

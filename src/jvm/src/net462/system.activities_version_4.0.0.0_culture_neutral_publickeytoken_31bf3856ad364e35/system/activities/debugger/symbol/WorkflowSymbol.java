@@ -269,10 +269,9 @@ public class WorkflowSymbol extends NetObject  {
         java.lang.Object retObjectDecode = null;
         try {
             retObjectDecode = classType.Invoke("Decode", symbolString);
-            JCObject objDecode = (JCObject)retObjectDecode;
-            return new WorkflowSymbol(objDecode);
+            return new WorkflowSymbol(retObjectDecode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecode != null ? retObjectDecode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecode != null ? retObjectDecode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +322,9 @@ public class WorkflowSymbol extends NetObject  {
         java.lang.Object retObjectSymbols = null;
         try {
             retObjectSymbols = classInstance.Get("Symbols");
-            JCObject val = (JCObject)retObjectSymbols;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectSymbols);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSymbols != null ? retObjectSymbols.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSymbols != null ? retObjectSymbols.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

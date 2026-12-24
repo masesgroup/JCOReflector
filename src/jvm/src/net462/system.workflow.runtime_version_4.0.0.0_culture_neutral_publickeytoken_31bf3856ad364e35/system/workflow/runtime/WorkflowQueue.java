@@ -184,10 +184,9 @@ public class WorkflowQueue extends NetObject  {
         java.lang.Object retObjectDequeue = null;
         try {
             retObjectDequeue = classInstance.Invoke("Dequeue");
-            JCObject objDequeue = (JCObject)retObjectDequeue;
-            return new NetObject(objDequeue);
+            return new NetObject(retObjectDequeue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDequeue != null ? retObjectDequeue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDequeue != null ? retObjectDequeue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -214,10 +213,9 @@ public class WorkflowQueue extends NetObject  {
         java.lang.Object retObjectPeek = null;
         try {
             retObjectPeek = classInstance.Invoke("Peek");
-            JCObject objPeek = (JCObject)retObjectPeek;
-            return new NetObject(objPeek);
+            return new NetObject(retObjectPeek);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPeek != null ? retObjectPeek.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPeek != null ? retObjectPeek.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -559,10 +557,9 @@ public class WorkflowQueue extends NetObject  {
         java.lang.Object retObjectQueueName = null;
         try {
             retObjectQueueName = classInstance.Get("QueueName");
-            JCObject val = (JCObject)retObjectQueueName;
-            return new IComparableImplementation(val);
+            return new IComparableImplementation(retObjectQueueName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQueueName != null ? retObjectQueueName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQueueName != null ? retObjectQueueName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -581,10 +578,9 @@ public class WorkflowQueue extends NetObject  {
         java.lang.Object retObjectQueuingService = null;
         try {
             retObjectQueuingService = classInstance.Get("QueuingService");
-            JCObject val = (JCObject)retObjectQueuingService;
-            return new WorkflowQueuingService(val);
+            return new WorkflowQueuingService(retObjectQueuingService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQueuingService != null ? retObjectQueuingService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQueuingService != null ? retObjectQueuingService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -364,10 +364,9 @@ public class DataMember extends NetObject  {
         java.lang.Object retObjectMemberTypeContract = null;
         try {
             retObjectMemberTypeContract = classInstance.Get("MemberTypeContract");
-            JCObject val = (JCObject)retObjectMemberTypeContract;
-            return new DataContract(val);
+            return new DataContract(retObjectMemberTypeContract);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMemberTypeContract != null ? retObjectMemberTypeContract.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMemberTypeContract != null ? retObjectMemberTypeContract.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

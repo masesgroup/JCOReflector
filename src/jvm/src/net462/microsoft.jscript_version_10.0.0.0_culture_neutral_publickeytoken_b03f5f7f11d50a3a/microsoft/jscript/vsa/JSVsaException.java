@@ -300,10 +300,9 @@ public class JSVsaException extends system.runtime.interopservices.ExternalExcep
         java.lang.Object retObjectErrorCode = null;
         try {
             retObjectErrorCode = classInstance.Get("ErrorCode");
-            JCObject val = (JCObject)retObjectErrorCode;
-            return new JSVsaError(val);
+            return new JSVsaError(retObjectErrorCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectErrorCode != null ? retObjectErrorCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectErrorCode != null ? retObjectErrorCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

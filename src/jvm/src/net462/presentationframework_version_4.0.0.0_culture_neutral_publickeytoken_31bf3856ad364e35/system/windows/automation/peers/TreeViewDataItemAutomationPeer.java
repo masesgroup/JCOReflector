@@ -207,10 +207,9 @@ public class TreeViewDataItemAutomationPeer extends system.windows.automation.pe
         java.lang.Object retObjectGetPattern = null;
         try {
             retObjectGetPattern = classInstance.Invoke("GetPattern", patternInterface == null ? null : patternInterface.getJCOInstance());
-            JCObject objGetPattern = (JCObject)retObjectGetPattern;
-            return new NetObject(objGetPattern);
+            return new NetObject(retObjectGetPattern);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPattern != null ? retObjectGetPattern.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPattern != null ? retObjectGetPattern.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -305,10 +304,9 @@ public class TreeViewDataItemAutomationPeer extends system.windows.automation.pe
         java.lang.Object retObjectParentDataItemAutomationPeer = null;
         try {
             retObjectParentDataItemAutomationPeer = classInstance.Get("ParentDataItemAutomationPeer");
-            JCObject val = (JCObject)retObjectParentDataItemAutomationPeer;
-            return new TreeViewDataItemAutomationPeer(val);
+            return new TreeViewDataItemAutomationPeer(retObjectParentDataItemAutomationPeer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParentDataItemAutomationPeer != null ? retObjectParentDataItemAutomationPeer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParentDataItemAutomationPeer != null ? retObjectParentDataItemAutomationPeer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

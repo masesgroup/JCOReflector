@@ -236,10 +236,9 @@ public class IfElseActivity extends system.workflow.componentmodel.CompositeActi
         java.lang.Object retObjectAddBranch = null;
         try {
             retObjectAddBranch = classInstance.Invoke("AddBranch", activities == null ? null : activities.getJCOInstance());
-            JCObject objAddBranch = (JCObject)retObjectAddBranch;
-            return new IfElseBranchActivity(objAddBranch);
+            return new IfElseBranchActivity(retObjectAddBranch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddBranch != null ? retObjectAddBranch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddBranch != null ? retObjectAddBranch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -271,10 +270,9 @@ public class IfElseActivity extends system.workflow.componentmodel.CompositeActi
         java.lang.Object retObjectAddBranch = null;
         try {
             retObjectAddBranch = classInstance.Invoke("AddBranch", activities == null ? null : activities.getJCOInstance(), branchCondition == null ? null : branchCondition.getJCOInstance());
-            JCObject objAddBranch = (JCObject)retObjectAddBranch;
-            return new IfElseBranchActivity(objAddBranch);
+            return new IfElseBranchActivity(retObjectAddBranch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddBranch != null ? retObjectAddBranch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddBranch != null ? retObjectAddBranch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

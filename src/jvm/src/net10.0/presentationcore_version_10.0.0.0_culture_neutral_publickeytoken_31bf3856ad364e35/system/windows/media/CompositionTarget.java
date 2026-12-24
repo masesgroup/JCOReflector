@@ -208,10 +208,9 @@ public class CompositionTarget extends system.windows.threading.DispatcherObject
         java.lang.Object retObjectTransformFromDevice = null;
         try {
             retObjectTransformFromDevice = classInstance.Get("TransformFromDevice");
-            JCObject val = (JCObject)retObjectTransformFromDevice;
-            return new Matrix(val);
+            return new Matrix(retObjectTransformFromDevice);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransformFromDevice != null ? retObjectTransformFromDevice.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransformFromDevice != null ? retObjectTransformFromDevice.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +229,9 @@ public class CompositionTarget extends system.windows.threading.DispatcherObject
         java.lang.Object retObjectTransformToDevice = null;
         try {
             retObjectTransformToDevice = classInstance.Get("TransformToDevice");
-            JCObject val = (JCObject)retObjectTransformToDevice;
-            return new Matrix(val);
+            return new Matrix(retObjectTransformToDevice);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransformToDevice != null ? retObjectTransformToDevice.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransformToDevice != null ? retObjectTransformToDevice.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -256,10 +254,9 @@ public class CompositionTarget extends system.windows.threading.DispatcherObject
         java.lang.Object retObjectRootVisual = null;
         try {
             retObjectRootVisual = classInstance.Get("RootVisual");
-            JCObject val = (JCObject)retObjectRootVisual;
-            return new Visual(val);
+            return new Visual(retObjectRootVisual);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRootVisual != null ? retObjectRootVisual.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRootVisual != null ? retObjectRootVisual.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

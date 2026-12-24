@@ -162,10 +162,9 @@ public class IVsaScriptCodeItemImplementation extends NetObject implements IVsaS
         java.lang.Object retObjectExecute = null;
         try {
             retObjectExecute = classInstance.Invoke("Execute");
-            JCObject objExecute = (JCObject)retObjectExecute;
-            return new NetObject(objExecute);
+            return new NetObject(retObjectExecute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExecute != null ? retObjectExecute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExecute != null ? retObjectExecute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -185,10 +184,9 @@ public class IVsaScriptCodeItemImplementation extends NetObject implements IVsaS
         java.lang.Object retObjectGetOption = null;
         try {
             retObjectGetOption = classInstance.Invoke("GetOption", name);
-            JCObject objGetOption = (JCObject)retObjectGetOption;
-            return new NetObject(objGetOption);
+            return new NetObject(retObjectGetOption);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOption != null ? retObjectGetOption.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOption != null ? retObjectGetOption.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -430,10 +428,9 @@ public class IVsaScriptCodeItemImplementation extends NetObject implements IVsaS
         java.lang.Object retObjectItemType = null;
         try {
             retObjectItemType = classInstance.Get("ItemType");
-            JCObject val = (JCObject)retObjectItemType;
-            return new JSVsaItemType(val);
+            return new JSVsaItemType(retObjectItemType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemType != null ? retObjectItemType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemType != null ? retObjectItemType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -452,10 +449,9 @@ public class IVsaScriptCodeItemImplementation extends NetObject implements IVsaS
         java.lang.Object retObjectCodeDOM = null;
         try {
             retObjectCodeDOM = classInstance.Get("CodeDOM");
-            JCObject val = (JCObject)retObjectCodeDOM;
-            return new CodeObject(val);
+            return new CodeObject(retObjectCodeDOM);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCodeDOM != null ? retObjectCodeDOM.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCodeDOM != null ? retObjectCodeDOM.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

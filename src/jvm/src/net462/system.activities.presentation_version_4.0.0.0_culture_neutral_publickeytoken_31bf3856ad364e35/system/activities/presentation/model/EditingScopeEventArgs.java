@@ -187,10 +187,9 @@ public class EditingScopeEventArgs extends system.EventArgs  {
         java.lang.Object retObjectEditingScope = null;
         try {
             retObjectEditingScope = classInstance.Get("EditingScope");
-            JCObject val = (JCObject)retObjectEditingScope;
-            return new EditingScope(val);
+            return new EditingScope(retObjectEditingScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEditingScope != null ? retObjectEditingScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEditingScope != null ? retObjectEditingScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

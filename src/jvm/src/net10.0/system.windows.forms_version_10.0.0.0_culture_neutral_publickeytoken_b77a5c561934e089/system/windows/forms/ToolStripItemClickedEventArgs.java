@@ -192,10 +192,9 @@ public class ToolStripItemClickedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectClickedItem = null;
         try {
             retObjectClickedItem = classInstance.Get("ClickedItem");
-            JCObject val = (JCObject)retObjectClickedItem;
-            return new ToolStripItem(val);
+            return new ToolStripItem(retObjectClickedItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClickedItem != null ? retObjectClickedItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClickedItem != null ? retObjectClickedItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

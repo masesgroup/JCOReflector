@@ -414,10 +414,9 @@ public class ClientRuntime extends system.servicemodel.dispatcher.ClientRuntimeC
         java.lang.Object retObjectClientOperations = null;
         try {
             retObjectClientOperations = classInstance.Get("ClientOperations");
-            JCObject val = (JCObject)retObjectClientOperations;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectClientOperations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientOperations != null ? retObjectClientOperations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientOperations != null ? retObjectClientOperations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -436,10 +435,9 @@ public class ClientRuntime extends system.servicemodel.dispatcher.ClientRuntimeC
         java.lang.Object retObjectClientMessageInspectors = null;
         try {
             retObjectClientMessageInspectors = classInstance.Get("ClientMessageInspectors");
-            JCObject val = (JCObject)retObjectClientMessageInspectors;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectClientMessageInspectors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientMessageInspectors != null ? retObjectClientMessageInspectors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientMessageInspectors != null ? retObjectClientMessageInspectors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -458,10 +456,9 @@ public class ClientRuntime extends system.servicemodel.dispatcher.ClientRuntimeC
         java.lang.Object retObjectChannelInitializers = null;
         try {
             retObjectChannelInitializers = classInstance.Get("ChannelInitializers");
-            JCObject val = (JCObject)retObjectChannelInitializers;
-            return new SynchronizedCollection_1(val);
+            return new SynchronizedCollection_1(retObjectChannelInitializers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChannelInitializers != null ? retObjectChannelInitializers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChannelInitializers != null ? retObjectChannelInitializers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -480,10 +477,9 @@ public class ClientRuntime extends system.servicemodel.dispatcher.ClientRuntimeC
         java.lang.Object retObjectMessageInspectors = null;
         try {
             retObjectMessageInspectors = classInstance.Get("MessageInspectors");
-            JCObject val = (JCObject)retObjectMessageInspectors;
-            return new SynchronizedCollection_1(val);
+            return new SynchronizedCollection_1(retObjectMessageInspectors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessageInspectors != null ? retObjectMessageInspectors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessageInspectors != null ? retObjectMessageInspectors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -502,10 +498,9 @@ public class ClientRuntime extends system.servicemodel.dispatcher.ClientRuntimeC
         java.lang.Object retObjectInteractiveChannelInitializers = null;
         try {
             retObjectInteractiveChannelInitializers = classInstance.Get("InteractiveChannelInitializers");
-            JCObject val = (JCObject)retObjectInteractiveChannelInitializers;
-            return new SynchronizedCollection_1(val);
+            return new SynchronizedCollection_1(retObjectInteractiveChannelInitializers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInteractiveChannelInitializers != null ? retObjectInteractiveChannelInitializers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInteractiveChannelInitializers != null ? retObjectInteractiveChannelInitializers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -524,10 +519,9 @@ public class ClientRuntime extends system.servicemodel.dispatcher.ClientRuntimeC
         java.lang.Object retObjectOperations = null;
         try {
             retObjectOperations = classInstance.Get("Operations");
-            JCObject val = (JCObject)retObjectOperations;
-            return new SynchronizedKeyedCollection_2(val);
+            return new SynchronizedKeyedCollection_2(retObjectOperations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOperations != null ? retObjectOperations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOperations != null ? retObjectOperations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -546,10 +540,9 @@ public class ClientRuntime extends system.servicemodel.dispatcher.ClientRuntimeC
         java.lang.Object retObjectUnhandledClientOperation = null;
         try {
             retObjectUnhandledClientOperation = classInstance.Get("UnhandledClientOperation");
-            JCObject val = (JCObject)retObjectUnhandledClientOperation;
-            return new ClientOperation(val);
+            return new ClientOperation(retObjectUnhandledClientOperation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnhandledClientOperation != null ? retObjectUnhandledClientOperation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnhandledClientOperation != null ? retObjectUnhandledClientOperation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -579,10 +572,9 @@ public class ClientRuntime extends system.servicemodel.dispatcher.ClientRuntimeC
         java.lang.Object retObjectCallbackDispatchRuntime = null;
         try {
             retObjectCallbackDispatchRuntime = classInstance.Get("CallbackDispatchRuntime");
-            JCObject val = (JCObject)retObjectCallbackDispatchRuntime;
-            return new DispatchRuntime(val);
+            return new DispatchRuntime(retObjectCallbackDispatchRuntime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCallbackDispatchRuntime != null ? retObjectCallbackDispatchRuntime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCallbackDispatchRuntime != null ? retObjectCallbackDispatchRuntime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -601,10 +593,9 @@ public class ClientRuntime extends system.servicemodel.dispatcher.ClientRuntimeC
         java.lang.Object retObjectOperationSelector = null;
         try {
             retObjectOperationSelector = classInstance.Get("OperationSelector");
-            JCObject val = (JCObject)retObjectOperationSelector;
-            return new IClientOperationSelectorImplementation(val);
+            return new IClientOperationSelectorImplementation(retObjectOperationSelector);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOperationSelector != null ? retObjectOperationSelector.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOperationSelector != null ? retObjectOperationSelector.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -693,10 +684,9 @@ public class ClientRuntime extends system.servicemodel.dispatcher.ClientRuntimeC
         java.lang.Object retObjectCallbackClientType = null;
         try {
             retObjectCallbackClientType = classInstance.Get("CallbackClientType");
-            JCObject val = (JCObject)retObjectCallbackClientType;
-            return new NetType(val);
+            return new NetType(retObjectCallbackClientType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCallbackClientType != null ? retObjectCallbackClientType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCallbackClientType != null ? retObjectCallbackClientType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -743,10 +733,9 @@ public class ClientRuntime extends system.servicemodel.dispatcher.ClientRuntimeC
         java.lang.Object retObjectContractClientType = null;
         try {
             retObjectContractClientType = classInstance.Get("ContractClientType");
-            JCObject val = (JCObject)retObjectContractClientType;
-            return new NetType(val);
+            return new NetType(retObjectContractClientType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContractClientType != null ? retObjectContractClientType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContractClientType != null ? retObjectContractClientType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -793,10 +782,9 @@ public class ClientRuntime extends system.servicemodel.dispatcher.ClientRuntimeC
         java.lang.Object retObjectVia = null;
         try {
             retObjectVia = classInstance.Get("Via");
-            JCObject val = (JCObject)retObjectVia;
-            return new Uri(val);
+            return new Uri(retObjectVia);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVia != null ? retObjectVia.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVia != null ? retObjectVia.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

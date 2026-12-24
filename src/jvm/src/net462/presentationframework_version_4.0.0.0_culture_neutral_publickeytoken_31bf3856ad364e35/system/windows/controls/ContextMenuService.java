@@ -384,10 +384,9 @@ public class ContextMenuService extends NetObject  {
         java.lang.Object retObjectGetContextMenu = null;
         try {
             retObjectGetContextMenu = classType.Invoke("GetContextMenu", element == null ? null : element.getJCOInstance());
-            JCObject objGetContextMenu = (JCObject)retObjectGetContextMenu;
-            return new ContextMenu(objGetContextMenu);
+            return new ContextMenu(retObjectGetContextMenu);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetContextMenu != null ? retObjectGetContextMenu.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetContextMenu != null ? retObjectGetContextMenu.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -415,10 +414,9 @@ public class ContextMenuService extends NetObject  {
         java.lang.Object retObjectGetPlacement = null;
         try {
             retObjectGetPlacement = classType.Invoke("GetPlacement", element == null ? null : element.getJCOInstance());
-            JCObject objGetPlacement = (JCObject)retObjectGetPlacement;
-            return new PlacementMode(objGetPlacement);
+            return new PlacementMode(retObjectGetPlacement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPlacement != null ? retObjectGetPlacement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPlacement != null ? retObjectGetPlacement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -446,10 +444,9 @@ public class ContextMenuService extends NetObject  {
         java.lang.Object retObjectGetPlacementRectangle = null;
         try {
             retObjectGetPlacementRectangle = classType.Invoke("GetPlacementRectangle", element == null ? null : element.getJCOInstance());
-            JCObject objGetPlacementRectangle = (JCObject)retObjectGetPlacementRectangle;
-            return new Rect(objGetPlacementRectangle);
+            return new Rect(retObjectGetPlacementRectangle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPlacementRectangle != null ? retObjectGetPlacementRectangle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPlacementRectangle != null ? retObjectGetPlacementRectangle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -477,10 +474,9 @@ public class ContextMenuService extends NetObject  {
         java.lang.Object retObjectGetPlacementTarget = null;
         try {
             retObjectGetPlacementTarget = classType.Invoke("GetPlacementTarget", element == null ? null : element.getJCOInstance());
-            JCObject objGetPlacementTarget = (JCObject)retObjectGetPlacementTarget;
-            return new UIElement(objGetPlacementTarget);
+            return new UIElement(retObjectGetPlacementTarget);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPlacementTarget != null ? retObjectGetPlacementTarget.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPlacementTarget != null ? retObjectGetPlacementTarget.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

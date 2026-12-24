@@ -359,10 +359,9 @@ public class VirtualizingPanel extends system.windows.controls.Panel  {
         java.lang.Object retObjectGetScrollUnit = null;
         try {
             retObjectGetScrollUnit = classType.Invoke("GetScrollUnit", element == null ? null : element.getJCOInstance());
-            JCObject objGetScrollUnit = (JCObject)retObjectGetScrollUnit;
-            return new ScrollUnit(objGetScrollUnit);
+            return new ScrollUnit(retObjectGetScrollUnit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetScrollUnit != null ? retObjectGetScrollUnit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetScrollUnit != null ? retObjectGetScrollUnit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -393,10 +392,9 @@ public class VirtualizingPanel extends system.windows.controls.Panel  {
         java.lang.Object retObjectGetCacheLength = null;
         try {
             retObjectGetCacheLength = classType.Invoke("GetCacheLength", element == null ? null : element.getJCOInstance());
-            JCObject objGetCacheLength = (JCObject)retObjectGetCacheLength;
-            return new VirtualizationCacheLength(objGetCacheLength);
+            return new VirtualizationCacheLength(retObjectGetCacheLength);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCacheLength != null ? retObjectGetCacheLength.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCacheLength != null ? retObjectGetCacheLength.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -427,10 +425,9 @@ public class VirtualizingPanel extends system.windows.controls.Panel  {
         java.lang.Object retObjectGetCacheLengthUnit = null;
         try {
             retObjectGetCacheLengthUnit = classType.Invoke("GetCacheLengthUnit", element == null ? null : element.getJCOInstance());
-            JCObject objGetCacheLengthUnit = (JCObject)retObjectGetCacheLengthUnit;
-            return new VirtualizationCacheLengthUnit(objGetCacheLengthUnit);
+            return new VirtualizationCacheLengthUnit(retObjectGetCacheLengthUnit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCacheLengthUnit != null ? retObjectGetCacheLengthUnit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCacheLengthUnit != null ? retObjectGetCacheLengthUnit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -461,10 +458,9 @@ public class VirtualizingPanel extends system.windows.controls.Panel  {
         java.lang.Object retObjectGetVirtualizationMode = null;
         try {
             retObjectGetVirtualizationMode = classType.Invoke("GetVirtualizationMode", element == null ? null : element.getJCOInstance());
-            JCObject objGetVirtualizationMode = (JCObject)retObjectGetVirtualizationMode;
-            return new VirtualizationMode(objGetVirtualizationMode);
+            return new VirtualizationMode(retObjectGetVirtualizationMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetVirtualizationMode != null ? retObjectGetVirtualizationMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetVirtualizationMode != null ? retObjectGetVirtualizationMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -725,10 +721,9 @@ public class VirtualizingPanel extends system.windows.controls.Panel  {
         java.lang.Object retObjectItemContainerGenerator = null;
         try {
             retObjectItemContainerGenerator = classInstance.Get("ItemContainerGenerator");
-            JCObject val = (JCObject)retObjectItemContainerGenerator;
-            return new IItemContainerGeneratorImplementation(val);
+            return new IItemContainerGeneratorImplementation(retObjectItemContainerGenerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemContainerGenerator != null ? retObjectItemContainerGenerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemContainerGenerator != null ? retObjectItemContainerGenerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

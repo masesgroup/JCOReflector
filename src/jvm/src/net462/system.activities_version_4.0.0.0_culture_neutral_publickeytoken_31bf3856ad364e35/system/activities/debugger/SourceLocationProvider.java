@@ -187,10 +187,9 @@ public class SourceLocationProvider extends NetObject  {
         java.lang.Object retObjectGetSourceLocations = null;
         try {
             retObjectGetSourceLocations = classType.Invoke("GetSourceLocations", rootActivity == null ? null : rootActivity.getJCOInstance(), symbol == null ? null : symbol.getJCOInstance());
-            JCObject objGetSourceLocations = (JCObject)retObjectGetSourceLocations;
-            return new Dictionary_2(objGetSourceLocations);
+            return new Dictionary_2(retObjectGetSourceLocations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSourceLocations != null ? retObjectGetSourceLocations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSourceLocations != null ? retObjectGetSourceLocations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -222,10 +221,9 @@ public class SourceLocationProvider extends NetObject  {
         java.lang.Object retObjectGetSymbols = null;
         try {
             retObjectGetSymbols = classType.Invoke("GetSymbols", rootActivity == null ? null : rootActivity.getJCOInstance(), sourceLocations == null ? null : sourceLocations.getJCOInstance());
-            JCObject objGetSymbols = (JCObject)retObjectGetSymbols;
-            return new ICollection_1Implementation(objGetSymbols);
+            return new ICollection_1Implementation(retObjectGetSymbols);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSymbols != null ? retObjectGetSymbols.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSymbols != null ? retObjectGetSymbols.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

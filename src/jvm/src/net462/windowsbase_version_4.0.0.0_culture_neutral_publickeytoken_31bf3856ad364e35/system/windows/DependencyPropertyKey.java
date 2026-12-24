@@ -205,10 +205,9 @@ public class DependencyPropertyKey extends NetObject  {
         java.lang.Object retObjectDependencyProperty = null;
         try {
             retObjectDependencyProperty = classInstance.Get("DependencyProperty");
-            JCObject val = (JCObject)retObjectDependencyProperty;
-            return new DependencyProperty(val);
+            return new DependencyProperty(retObjectDependencyProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDependencyProperty != null ? retObjectDependencyProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDependencyProperty != null ? retObjectDependencyProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -175,10 +175,9 @@ public class EventRecordWrittenEventArgs extends system.EventArgs  {
         java.lang.Object retObjectEventRecord = null;
         try {
             retObjectEventRecord = classInstance.Get("EventRecord");
-            JCObject val = (JCObject)retObjectEventRecord;
-            return new EventRecord(val);
+            return new EventRecord(retObjectEventRecord);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEventRecord != null ? retObjectEventRecord.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEventRecord != null ? retObjectEventRecord.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -197,10 +196,9 @@ public class EventRecordWrittenEventArgs extends system.EventArgs  {
         java.lang.Object retObjectEventException = null;
         try {
             retObjectEventException = classInstance.Get("EventException");
-            JCObject val = (JCObject)retObjectEventException;
-            return new NetException(val);
+            return new NetException(retObjectEventException);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEventException != null ? retObjectEventException.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEventException != null ? retObjectEventException.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

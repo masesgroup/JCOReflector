@@ -247,10 +247,9 @@ public class JsonStringEnumConverter_1<TEnum extends IJCOBridgeReflected> extend
         java.lang.Object retObjectCreateConverter = null;
         try {
             retObjectCreateConverter = classInstance.Invoke("CreateConverter", typeToConvert == null ? null : typeToConvert.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objCreateConverter = (JCObject)retObjectCreateConverter;
-            return new JsonConverter(objCreateConverter);
+            return new JsonConverter(retObjectCreateConverter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateConverter != null ? retObjectCreateConverter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateConverter != null ? retObjectCreateConverter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -275,10 +275,9 @@ public class RoutedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectOriginalSource = null;
         try {
             retObjectOriginalSource = classInstance.Get("OriginalSource");
-            JCObject val = (JCObject)retObjectOriginalSource;
-            return new NetObject(val);
+            return new NetObject(retObjectOriginalSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOriginalSource != null ? retObjectOriginalSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOriginalSource != null ? retObjectOriginalSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -297,10 +296,9 @@ public class RoutedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectSource = null;
         try {
             retObjectSource = classInstance.Get("Source");
-            JCObject val = (JCObject)retObjectSource;
-            return new NetObject(val);
+            return new NetObject(retObjectSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSource != null ? retObjectSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSource != null ? retObjectSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -340,10 +338,9 @@ public class RoutedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectRoutedEvent = null;
         try {
             retObjectRoutedEvent = classInstance.Get("RoutedEvent");
-            JCObject val = (JCObject)retObjectRoutedEvent;
-            return new RoutedEvent(val);
+            return new RoutedEvent(retObjectRoutedEvent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRoutedEvent != null ? retObjectRoutedEvent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRoutedEvent != null ? retObjectRoutedEvent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

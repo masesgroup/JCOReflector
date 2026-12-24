@@ -303,10 +303,9 @@ public class FontWeight extends system.ValueType  {
         java.lang.Object retObjectFromOpenTypeWeight = null;
         try {
             retObjectFromOpenTypeWeight = classType.Invoke("FromOpenTypeWeight", weightValue);
-            JCObject objFromOpenTypeWeight = (JCObject)retObjectFromOpenTypeWeight;
-            return new FontWeight(objFromOpenTypeWeight);
+            return new FontWeight(retObjectFromOpenTypeWeight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromOpenTypeWeight != null ? retObjectFromOpenTypeWeight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromOpenTypeWeight != null ? retObjectFromOpenTypeWeight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

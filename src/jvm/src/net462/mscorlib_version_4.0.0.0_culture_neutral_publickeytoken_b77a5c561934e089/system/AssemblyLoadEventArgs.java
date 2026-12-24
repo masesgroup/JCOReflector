@@ -192,10 +192,9 @@ public class AssemblyLoadEventArgs extends system.EventArgs  {
         java.lang.Object retObjectLoadedAssembly = null;
         try {
             retObjectLoadedAssembly = classInstance.Get("LoadedAssembly");
-            JCObject val = (JCObject)retObjectLoadedAssembly;
-            return new Assembly(val);
+            return new Assembly(retObjectLoadedAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadedAssembly != null ? retObjectLoadedAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadedAssembly != null ? retObjectLoadedAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

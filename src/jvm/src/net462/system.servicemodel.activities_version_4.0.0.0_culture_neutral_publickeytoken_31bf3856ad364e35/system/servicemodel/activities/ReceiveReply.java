@@ -196,10 +196,9 @@ public class ReceiveReply extends system.activities.Activity  {
         java.lang.Object retObjectCorrelationInitializers = null;
         try {
             retObjectCorrelationInitializers = classInstance.Get("CorrelationInitializers");
-            JCObject val = (JCObject)retObjectCorrelationInitializers;
-            return new Collection_1(val);
+            return new Collection_1(retObjectCorrelationInitializers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCorrelationInitializers != null ? retObjectCorrelationInitializers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCorrelationInitializers != null ? retObjectCorrelationInitializers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -218,10 +217,9 @@ public class ReceiveReply extends system.activities.Activity  {
         java.lang.Object retObjectContent = null;
         try {
             retObjectContent = classInstance.Get("Content");
-            JCObject val = (JCObject)retObjectContent;
-            return new ReceiveContent(val);
+            return new ReceiveContent(retObjectContent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContent != null ? retObjectContent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContent != null ? retObjectContent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -257,10 +255,9 @@ public class ReceiveReply extends system.activities.Activity  {
         java.lang.Object retObjectRequest = null;
         try {
             retObjectRequest = classInstance.Get("Request");
-            JCObject val = (JCObject)retObjectRequest;
-            return new Send(val);
+            return new Send(retObjectRequest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRequest != null ? retObjectRequest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRequest != null ? retObjectRequest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

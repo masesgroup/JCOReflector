@@ -201,10 +201,9 @@ public class BasePartialCachingControl extends system.web.ui.Control  {
         java.lang.Object retObjectDependency = null;
         try {
             retObjectDependency = classInstance.Get("Dependency");
-            JCObject val = (JCObject)retObjectDependency;
-            return new CacheDependency(val);
+            return new CacheDependency(retObjectDependency);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDependency != null ? retObjectDependency.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDependency != null ? retObjectDependency.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -240,10 +239,9 @@ public class BasePartialCachingControl extends system.web.ui.Control  {
         java.lang.Object retObjectCachePolicy = null;
         try {
             retObjectCachePolicy = classInstance.Get("CachePolicy");
-            JCObject val = (JCObject)retObjectCachePolicy;
-            return new ControlCachePolicy(val);
+            return new ControlCachePolicy(retObjectCachePolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCachePolicy != null ? retObjectCachePolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCachePolicy != null ? retObjectCachePolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

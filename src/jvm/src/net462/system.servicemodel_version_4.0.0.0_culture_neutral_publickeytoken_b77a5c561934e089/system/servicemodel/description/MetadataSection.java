@@ -219,10 +219,9 @@ public class MetadataSection extends NetObject  {
         java.lang.Object retObjectCreateFromPolicy = null;
         try {
             retObjectCreateFromPolicy = classType.Invoke("CreateFromPolicy", policy == null ? null : policy.getJCOInstance(), identifier);
-            JCObject objCreateFromPolicy = (JCObject)retObjectCreateFromPolicy;
-            return new MetadataSection(objCreateFromPolicy);
+            return new MetadataSection(retObjectCreateFromPolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromPolicy != null ? retObjectCreateFromPolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromPolicy != null ? retObjectCreateFromPolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +252,9 @@ public class MetadataSection extends NetObject  {
         java.lang.Object retObjectCreateFromSchema = null;
         try {
             retObjectCreateFromSchema = classType.Invoke("CreateFromSchema", schema == null ? null : schema.getJCOInstance());
-            JCObject objCreateFromSchema = (JCObject)retObjectCreateFromSchema;
-            return new MetadataSection(objCreateFromSchema);
+            return new MetadataSection(retObjectCreateFromSchema);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromSchema != null ? retObjectCreateFromSchema.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromSchema != null ? retObjectCreateFromSchema.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -287,10 +285,9 @@ public class MetadataSection extends NetObject  {
         java.lang.Object retObjectCreateFromServiceDescription = null;
         try {
             retObjectCreateFromServiceDescription = classType.Invoke("CreateFromServiceDescription", serviceDescription == null ? null : serviceDescription.getJCOInstance());
-            JCObject objCreateFromServiceDescription = (JCObject)retObjectCreateFromServiceDescription;
-            return new MetadataSection(objCreateFromServiceDescription);
+            return new MetadataSection(retObjectCreateFromServiceDescription);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromServiceDescription != null ? retObjectCreateFromServiceDescription.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromServiceDescription != null ? retObjectCreateFromServiceDescription.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -313,10 +310,9 @@ public class MetadataSection extends NetObject  {
         java.lang.Object retObjectAttributes = null;
         try {
             retObjectAttributes = classInstance.Get("Attributes");
-            JCObject val = (JCObject)retObjectAttributes;
-            return new Collection_1(val);
+            return new Collection_1(retObjectAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -335,10 +331,9 @@ public class MetadataSection extends NetObject  {
         java.lang.Object retObjectMetadata = null;
         try {
             retObjectMetadata = classInstance.Get("Metadata");
-            JCObject val = (JCObject)retObjectMetadata;
-            return new NetObject(val);
+            return new NetObject(retObjectMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMetadata != null ? retObjectMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMetadata != null ? retObjectMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

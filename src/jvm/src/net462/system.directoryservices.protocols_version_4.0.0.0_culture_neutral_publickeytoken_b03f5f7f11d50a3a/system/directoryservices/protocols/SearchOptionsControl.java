@@ -267,10 +267,9 @@ public class SearchOptionsControl extends system.directoryservices.protocols.Dir
         java.lang.Object retObjectSearchOption = null;
         try {
             retObjectSearchOption = classInstance.Get("SearchOption");
-            JCObject val = (JCObject)retObjectSearchOption;
-            return new SearchOption(val);
+            return new SearchOption(retObjectSearchOption);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSearchOption != null ? retObjectSearchOption.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSearchOption != null ? retObjectSearchOption.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

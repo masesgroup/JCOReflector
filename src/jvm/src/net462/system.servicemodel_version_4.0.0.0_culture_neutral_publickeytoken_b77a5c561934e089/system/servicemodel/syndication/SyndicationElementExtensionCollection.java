@@ -190,10 +190,9 @@ public class SyndicationElementExtensionCollection extends system.collections.ob
         java.lang.Object retObjectReadElementExtensions = null;
         try {
             retObjectReadElementExtensions = classInstance.Invoke("ReadElementExtensions", extensionName, extensionNamespace);
-            JCObject objReadElementExtensions = (JCObject)retObjectReadElementExtensions;
-            return new Collection_1(objReadElementExtensions);
+            return new Collection_1(retObjectReadElementExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementExtensions != null ? retObjectReadElementExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementExtensions != null ? retObjectReadElementExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +229,9 @@ public class SyndicationElementExtensionCollection extends system.collections.ob
         java.lang.Object retObjectReadElementExtensions = null;
         try {
             retObjectReadElementExtensions = classInstance.Invoke("ReadElementExtensions", extensionName, extensionNamespace, serializer == null ? null : serializer.getJCOInstance());
-            JCObject objReadElementExtensions = (JCObject)retObjectReadElementExtensions;
-            return new Collection_1(objReadElementExtensions);
+            return new Collection_1(retObjectReadElementExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementExtensions != null ? retObjectReadElementExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementExtensions != null ? retObjectReadElementExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -270,10 +268,9 @@ public class SyndicationElementExtensionCollection extends system.collections.ob
         java.lang.Object retObjectReadElementExtensions = null;
         try {
             retObjectReadElementExtensions = classInstance.Invoke("ReadElementExtensions", extensionName, extensionNamespace, serializer == null ? null : serializer.getJCOInstance());
-            JCObject objReadElementExtensions = (JCObject)retObjectReadElementExtensions;
-            return new Collection_1(objReadElementExtensions);
+            return new Collection_1(retObjectReadElementExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadElementExtensions != null ? retObjectReadElementExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadElementExtensions != null ? retObjectReadElementExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -306,10 +303,9 @@ public class SyndicationElementExtensionCollection extends system.collections.ob
         java.lang.Object retObjectGetReaderAtElementExtensions = null;
         try {
             retObjectGetReaderAtElementExtensions = classInstance.Invoke("GetReaderAtElementExtensions");
-            JCObject objGetReaderAtElementExtensions = (JCObject)retObjectGetReaderAtElementExtensions;
-            return new XmlReader(objGetReaderAtElementExtensions);
+            return new XmlReader(retObjectGetReaderAtElementExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetReaderAtElementExtensions != null ? retObjectGetReaderAtElementExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetReaderAtElementExtensions != null ? retObjectGetReaderAtElementExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

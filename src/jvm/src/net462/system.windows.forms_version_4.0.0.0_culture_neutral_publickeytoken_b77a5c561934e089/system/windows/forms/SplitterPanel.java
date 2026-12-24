@@ -587,10 +587,9 @@ public class SplitterPanel extends system.windows.forms.Panel  {
         java.lang.Object retObjectLocation = null;
         try {
             retObjectLocation = classInstance.Get("Location");
-            JCObject val = (JCObject)retObjectLocation;
-            return new Point(val);
+            return new Point(retObjectLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocation != null ? retObjectLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocation != null ? retObjectLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -637,10 +636,9 @@ public class SplitterPanel extends system.windows.forms.Panel  {
         java.lang.Object retObjectMaximumSize = null;
         try {
             retObjectMaximumSize = classInstance.Get("MaximumSize");
-            JCObject val = (JCObject)retObjectMaximumSize;
-            return new Size(val);
+            return new Size(retObjectMaximumSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaximumSize != null ? retObjectMaximumSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaximumSize != null ? retObjectMaximumSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -676,10 +674,9 @@ public class SplitterPanel extends system.windows.forms.Panel  {
         java.lang.Object retObjectMinimumSize = null;
         try {
             retObjectMinimumSize = classInstance.Get("MinimumSize");
-            JCObject val = (JCObject)retObjectMinimumSize;
-            return new Size(val);
+            return new Size(retObjectMinimumSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinimumSize != null ? retObjectMinimumSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinimumSize != null ? retObjectMinimumSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -718,10 +715,9 @@ public class SplitterPanel extends system.windows.forms.Panel  {
         java.lang.Object retObjectSize = null;
         try {
             retObjectSize = classInstance.Get("Size");
-            JCObject val = (JCObject)retObjectSize;
-            return new Size(val);
+            return new Size(retObjectSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -806,10 +802,9 @@ public class SplitterPanel extends system.windows.forms.Panel  {
         java.lang.Object retObjectAnchor = null;
         try {
             retObjectAnchor = classInstance.Get("Anchor");
-            JCObject val = (JCObject)retObjectAnchor;
-            return new AnchorStyles(val);
+            return new AnchorStyles(retObjectAnchor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnchor != null ? retObjectAnchor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnchor != null ? retObjectAnchor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -856,10 +851,9 @@ public class SplitterPanel extends system.windows.forms.Panel  {
         java.lang.Object retObjectBorderStyle = null;
         try {
             retObjectBorderStyle = classInstance.Get("BorderStyle");
-            JCObject val = (JCObject)retObjectBorderStyle;
-            return new BorderStyle(val);
+            return new BorderStyle(retObjectBorderStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBorderStyle != null ? retObjectBorderStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBorderStyle != null ? retObjectBorderStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -914,10 +908,9 @@ public class SplitterPanel extends system.windows.forms.Panel  {
         java.lang.Object retObjectParent = null;
         try {
             retObjectParent = classInstance.Get("Parent");
-            JCObject val = (JCObject)retObjectParent;
-            return new Control(val);
+            return new Control(retObjectParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -964,10 +957,9 @@ public class SplitterPanel extends system.windows.forms.Panel  {
         java.lang.Object retObjectDock = null;
         try {
             retObjectDock = classInstance.Get("Dock");
-            JCObject val = (JCObject)retObjectDock;
-            return new DockStyle(val);
+            return new DockStyle(retObjectDock);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDock != null ? retObjectDock.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDock != null ? retObjectDock.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

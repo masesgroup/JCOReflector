@@ -320,10 +320,9 @@ public class ImportDefinition extends NetObject  {
         java.lang.Object retObjectMetadata = null;
         try {
             retObjectMetadata = classInstance.Get("Metadata");
-            JCObject val = (JCObject)retObjectMetadata;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMetadata != null ? retObjectMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMetadata != null ? retObjectMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -342,10 +341,9 @@ public class ImportDefinition extends NetObject  {
         java.lang.Object retObjectCardinality = null;
         try {
             retObjectCardinality = classInstance.Get("Cardinality");
-            JCObject val = (JCObject)retObjectCardinality;
-            return new ImportCardinality(val);
+            return new ImportCardinality(retObjectCardinality);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCardinality != null ? retObjectCardinality.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCardinality != null ? retObjectCardinality.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -369,10 +367,9 @@ public class ImportDefinition extends NetObject  {
         java.lang.Object retObjectConstraint = null;
         try {
             retObjectConstraint = classInstance.Get("Constraint");
-            JCObject val = (JCObject)retObjectConstraint;
-            return new Expression_1(val);
+            return new Expression_1(retObjectConstraint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConstraint != null ? retObjectConstraint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConstraint != null ? retObjectConstraint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

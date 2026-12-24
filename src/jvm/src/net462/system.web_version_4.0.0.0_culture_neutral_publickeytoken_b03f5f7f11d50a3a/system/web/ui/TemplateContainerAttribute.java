@@ -210,10 +210,9 @@ public class TemplateContainerAttribute extends system.Attribute  {
         java.lang.Object retObjectBindingDirection = null;
         try {
             retObjectBindingDirection = classInstance.Get("BindingDirection");
-            JCObject val = (JCObject)retObjectBindingDirection;
-            return new BindingDirection(val);
+            return new BindingDirection(retObjectBindingDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBindingDirection != null ? retObjectBindingDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBindingDirection != null ? retObjectBindingDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -232,10 +231,9 @@ public class TemplateContainerAttribute extends system.Attribute  {
         java.lang.Object retObjectContainerType = null;
         try {
             retObjectContainerType = classInstance.Get("ContainerType");
-            JCObject val = (JCObject)retObjectContainerType;
-            return new NetType(val);
+            return new NetType(retObjectContainerType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContainerType != null ? retObjectContainerType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContainerType != null ? retObjectContainerType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

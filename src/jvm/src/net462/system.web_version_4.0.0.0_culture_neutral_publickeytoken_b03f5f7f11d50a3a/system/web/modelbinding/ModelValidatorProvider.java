@@ -174,10 +174,9 @@ public class ModelValidatorProvider extends NetObject  {
         java.lang.Object retObjectGetValidators = null;
         try {
             retObjectGetValidators = classInstance.Invoke("GetValidators", metadata == null ? null : metadata.getJCOInstance(), context == null ? null : context.getJCOInstance());
-            JCObject objGetValidators = (JCObject)retObjectGetValidators;
-            return new IEnumerable_1Implementation(objGetValidators);
+            return new IEnumerable_1Implementation(retObjectGetValidators);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValidators != null ? retObjectGetValidators.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValidators != null ? retObjectGetValidators.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

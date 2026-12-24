@@ -191,10 +191,9 @@ public class ChannelDispatcherBase extends system.servicemodel.channels.Communic
         java.lang.Object retObjectListener = null;
         try {
             retObjectListener = classInstance.Get("Listener");
-            JCObject val = (JCObject)retObjectListener;
-            return new IChannelListenerImplementation(val);
+            return new IChannelListenerImplementation(retObjectListener);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectListener != null ? retObjectListener.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectListener != null ? retObjectListener.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -213,10 +212,9 @@ public class ChannelDispatcherBase extends system.servicemodel.channels.Communic
         java.lang.Object retObjectHost = null;
         try {
             retObjectHost = classInstance.Get("Host");
-            JCObject val = (JCObject)retObjectHost;
-            return new ServiceHostBase(val);
+            return new ServiceHostBase(retObjectHost);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHost != null ? retObjectHost.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHost != null ? retObjectHost.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

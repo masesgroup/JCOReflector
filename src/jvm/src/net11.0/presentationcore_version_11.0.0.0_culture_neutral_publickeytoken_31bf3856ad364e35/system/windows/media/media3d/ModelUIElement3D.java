@@ -205,10 +205,9 @@ public class ModelUIElement3D extends system.windows.UIElement3D  {
         java.lang.Object retObjectModel = null;
         try {
             retObjectModel = classInstance.Get("Model");
-            JCObject val = (JCObject)retObjectModel;
-            return new Model3D(val);
+            return new Model3D(retObjectModel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModel != null ? retObjectModel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModel != null ? retObjectModel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -242,10 +242,9 @@ public class XmlSchemaValidator extends NetObject  {
         java.lang.Object retObjectValidateAttribute = null;
         try {
             retObjectValidateAttribute = classInstance.Invoke("ValidateAttribute", localName, namespaceUri, attributeValue, schemaInfo == null ? null : schemaInfo.getJCOInstance());
-            JCObject objValidateAttribute = (JCObject)retObjectValidateAttribute;
-            return new NetObject(objValidateAttribute);
+            return new NetObject(retObjectValidateAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidateAttribute != null ? retObjectValidateAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidateAttribute != null ? retObjectValidateAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -283,10 +282,9 @@ public class XmlSchemaValidator extends NetObject  {
         java.lang.Object retObjectValidateAttribute = null;
         try {
             retObjectValidateAttribute = classInstance.Invoke("ValidateAttribute", localName, namespaceUri, attributeValue, schemaInfo == null ? null : schemaInfo.getJCOInstance());
-            JCObject objValidateAttribute = (JCObject)retObjectValidateAttribute;
-            return new NetObject(objValidateAttribute);
+            return new NetObject(retObjectValidateAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidateAttribute != null ? retObjectValidateAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidateAttribute != null ? retObjectValidateAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +317,9 @@ public class XmlSchemaValidator extends NetObject  {
         java.lang.Object retObjectValidateEndElement = null;
         try {
             retObjectValidateEndElement = classInstance.Invoke("ValidateEndElement", schemaInfo == null ? null : schemaInfo.getJCOInstance(), typedValue == null ? null : typedValue.getJCOInstance());
-            JCObject objValidateEndElement = (JCObject)retObjectValidateEndElement;
-            return new NetObject(objValidateEndElement);
+            return new NetObject(retObjectValidateEndElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidateEndElement != null ? retObjectValidateEndElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidateEndElement != null ? retObjectValidateEndElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -354,10 +351,9 @@ public class XmlSchemaValidator extends NetObject  {
         java.lang.Object retObjectValidateEndElement = null;
         try {
             retObjectValidateEndElement = classInstance.Invoke("ValidateEndElement", schemaInfo == null ? null : schemaInfo.getJCOInstance());
-            JCObject objValidateEndElement = (JCObject)retObjectValidateEndElement;
-            return new NetObject(objValidateEndElement);
+            return new NetObject(retObjectValidateEndElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidateEndElement != null ? retObjectValidateEndElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidateEndElement != null ? retObjectValidateEndElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -844,10 +840,9 @@ public class XmlSchemaValidator extends NetObject  {
         java.lang.Object retObjectValidationEventSender = null;
         try {
             retObjectValidationEventSender = classInstance.Get("ValidationEventSender");
-            JCObject val = (JCObject)retObjectValidationEventSender;
-            return new NetObject(val);
+            return new NetObject(retObjectValidationEventSender);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidationEventSender != null ? retObjectValidationEventSender.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidationEventSender != null ? retObjectValidationEventSender.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -883,10 +878,9 @@ public class XmlSchemaValidator extends NetObject  {
         java.lang.Object retObjectSourceUri = null;
         try {
             retObjectSourceUri = classInstance.Get("SourceUri");
-            JCObject val = (JCObject)retObjectSourceUri;
-            return new Uri(val);
+            return new Uri(retObjectSourceUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSourceUri != null ? retObjectSourceUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSourceUri != null ? retObjectSourceUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -923,10 +917,9 @@ public class XmlSchemaValidator extends NetObject  {
         java.lang.Object retObjectLineInfoProvider = null;
         try {
             retObjectLineInfoProvider = classInstance.Get("LineInfoProvider");
-            JCObject val = (JCObject)retObjectLineInfoProvider;
-            return new IXmlLineInfoImplementation(val);
+            return new IXmlLineInfoImplementation(retObjectLineInfoProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLineInfoProvider != null ? retObjectLineInfoProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLineInfoProvider != null ? retObjectLineInfoProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -239,10 +239,9 @@ public class JsonPolymorphismOptions extends NetObject  {
         java.lang.Object retObjectDerivedTypes = null;
         try {
             retObjectDerivedTypes = classInstance.Get("DerivedTypes");
-            JCObject val = (JCObject)retObjectDerivedTypes;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectDerivedTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDerivedTypes != null ? retObjectDerivedTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDerivedTypes != null ? retObjectDerivedTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -304,10 +303,9 @@ public class JsonPolymorphismOptions extends NetObject  {
         java.lang.Object retObjectUnknownDerivedTypeHandling = null;
         try {
             retObjectUnknownDerivedTypeHandling = classInstance.Get("UnknownDerivedTypeHandling");
-            JCObject val = (JCObject)retObjectUnknownDerivedTypeHandling;
-            return new JsonUnknownDerivedTypeHandling(val);
+            return new JsonUnknownDerivedTypeHandling(retObjectUnknownDerivedTypeHandling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnknownDerivedTypeHandling != null ? retObjectUnknownDerivedTypeHandling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnknownDerivedTypeHandling != null ? retObjectUnknownDerivedTypeHandling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

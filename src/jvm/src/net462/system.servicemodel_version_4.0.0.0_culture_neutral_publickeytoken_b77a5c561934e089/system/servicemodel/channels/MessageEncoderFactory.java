@@ -169,10 +169,9 @@ public class MessageEncoderFactory extends NetObject  {
         java.lang.Object retObjectCreateSessionEncoder = null;
         try {
             retObjectCreateSessionEncoder = classInstance.Invoke("CreateSessionEncoder");
-            JCObject objCreateSessionEncoder = (JCObject)retObjectCreateSessionEncoder;
-            return new MessageEncoder(objCreateSessionEncoder);
+            return new MessageEncoder(retObjectCreateSessionEncoder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSessionEncoder != null ? retObjectCreateSessionEncoder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSessionEncoder != null ? retObjectCreateSessionEncoder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -195,10 +194,9 @@ public class MessageEncoderFactory extends NetObject  {
         java.lang.Object retObjectEncoder = null;
         try {
             retObjectEncoder = classInstance.Get("Encoder");
-            JCObject val = (JCObject)retObjectEncoder;
-            return new MessageEncoder(val);
+            return new MessageEncoder(retObjectEncoder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncoder != null ? retObjectEncoder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncoder != null ? retObjectEncoder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +215,9 @@ public class MessageEncoderFactory extends NetObject  {
         java.lang.Object retObjectMessageVersion = null;
         try {
             retObjectMessageVersion = classInstance.Get("MessageVersion");
-            JCObject val = (JCObject)retObjectMessageVersion;
-            return new MessageVersion(val);
+            return new MessageVersion(retObjectMessageVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessageVersion != null ? retObjectMessageVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessageVersion != null ? retObjectMessageVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

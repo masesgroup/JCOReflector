@@ -241,10 +241,9 @@ public class ApplyApplicationDefaultsEventArgs extends system.EventArgs  {
         java.lang.Object retObjectFont = null;
         try {
             retObjectFont = classInstance.Get("Font");
-            JCObject val = (JCObject)retObjectFont;
-            return new Font(val);
+            return new Font(retObjectFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFont != null ? retObjectFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFont != null ? retObjectFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +279,9 @@ public class ApplyApplicationDefaultsEventArgs extends system.EventArgs  {
         java.lang.Object retObjectHighDpiMode = null;
         try {
             retObjectHighDpiMode = classInstance.Get("HighDpiMode");
-            JCObject val = (JCObject)retObjectHighDpiMode;
-            return new HighDpiMode(val);
+            return new HighDpiMode(retObjectHighDpiMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHighDpiMode != null ? retObjectHighDpiMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHighDpiMode != null ? retObjectHighDpiMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +317,9 @@ public class ApplyApplicationDefaultsEventArgs extends system.EventArgs  {
         java.lang.Object retObjectColorMode = null;
         try {
             retObjectColorMode = classInstance.Get("ColorMode");
-            JCObject val = (JCObject)retObjectColorMode;
-            return new SystemColorMode(val);
+            return new SystemColorMode(retObjectColorMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColorMode != null ? retObjectColorMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColorMode != null ? retObjectColorMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

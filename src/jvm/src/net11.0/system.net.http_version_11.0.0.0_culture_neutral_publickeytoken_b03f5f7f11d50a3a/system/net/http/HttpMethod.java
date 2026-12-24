@@ -230,10 +230,9 @@ public class HttpMethod extends NetObject  {
         java.lang.Object retObjectConnect = null;
         try {
             retObjectConnect = classType.Get("Connect");
-            JCObject val = (JCObject)retObjectConnect;
-            return new HttpMethod(val);
+            return new HttpMethod(retObjectConnect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnect != null ? retObjectConnect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnect != null ? retObjectConnect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -252,10 +251,9 @@ public class HttpMethod extends NetObject  {
         java.lang.Object retObjectDelete = null;
         try {
             retObjectDelete = classType.Get("Delete");
-            JCObject val = (JCObject)retObjectDelete;
-            return new HttpMethod(val);
+            return new HttpMethod(retObjectDelete);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDelete != null ? retObjectDelete.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDelete != null ? retObjectDelete.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +272,9 @@ public class HttpMethod extends NetObject  {
         java.lang.Object retObjectGet = null;
         try {
             retObjectGet = classType.Get("Get");
-            JCObject val = (JCObject)retObjectGet;
-            return new HttpMethod(val);
+            return new HttpMethod(retObjectGet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -296,10 +293,9 @@ public class HttpMethod extends NetObject  {
         java.lang.Object retObjectHead = null;
         try {
             retObjectHead = classType.Get("Head");
-            JCObject val = (JCObject)retObjectHead;
-            return new HttpMethod(val);
+            return new HttpMethod(retObjectHead);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHead != null ? retObjectHead.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHead != null ? retObjectHead.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -318,10 +314,9 @@ public class HttpMethod extends NetObject  {
         java.lang.Object retObjectOptions = null;
         try {
             retObjectOptions = classType.Get("Options");
-            JCObject val = (JCObject)retObjectOptions;
-            return new HttpMethod(val);
+            return new HttpMethod(retObjectOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -340,10 +335,9 @@ public class HttpMethod extends NetObject  {
         java.lang.Object retObjectPatch = null;
         try {
             retObjectPatch = classType.Get("Patch");
-            JCObject val = (JCObject)retObjectPatch;
-            return new HttpMethod(val);
+            return new HttpMethod(retObjectPatch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPatch != null ? retObjectPatch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPatch != null ? retObjectPatch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -362,10 +356,9 @@ public class HttpMethod extends NetObject  {
         java.lang.Object retObjectPost = null;
         try {
             retObjectPost = classType.Get("Post");
-            JCObject val = (JCObject)retObjectPost;
-            return new HttpMethod(val);
+            return new HttpMethod(retObjectPost);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPost != null ? retObjectPost.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPost != null ? retObjectPost.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -384,10 +377,9 @@ public class HttpMethod extends NetObject  {
         java.lang.Object retObjectPut = null;
         try {
             retObjectPut = classType.Get("Put");
-            JCObject val = (JCObject)retObjectPut;
-            return new HttpMethod(val);
+            return new HttpMethod(retObjectPut);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPut != null ? retObjectPut.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPut != null ? retObjectPut.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -406,10 +398,9 @@ public class HttpMethod extends NetObject  {
         java.lang.Object retObjectQuery = null;
         try {
             retObjectQuery = classType.Get("Query");
-            JCObject val = (JCObject)retObjectQuery;
-            return new HttpMethod(val);
+            return new HttpMethod(retObjectQuery);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQuery != null ? retObjectQuery.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQuery != null ? retObjectQuery.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -428,10 +419,9 @@ public class HttpMethod extends NetObject  {
         java.lang.Object retObjectTrace = null;
         try {
             retObjectTrace = classType.Get("Trace");
-            JCObject val = (JCObject)retObjectTrace;
-            return new HttpMethod(val);
+            return new HttpMethod(retObjectTrace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrace != null ? retObjectTrace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrace != null ? retObjectTrace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

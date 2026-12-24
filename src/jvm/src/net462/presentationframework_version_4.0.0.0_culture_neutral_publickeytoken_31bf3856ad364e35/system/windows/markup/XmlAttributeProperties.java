@@ -270,10 +270,9 @@ public class XmlAttributeProperties extends NetObject  {
         java.lang.Object retObjectGetXmlnsDictionary = null;
         try {
             retObjectGetXmlnsDictionary = classType.Invoke("GetXmlnsDictionary", dependencyObject == null ? null : dependencyObject.getJCOInstance());
-            JCObject objGetXmlnsDictionary = (JCObject)retObjectGetXmlnsDictionary;
-            return new XmlnsDictionary(objGetXmlnsDictionary);
+            return new XmlnsDictionary(retObjectGetXmlnsDictionary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetXmlnsDictionary != null ? retObjectGetXmlnsDictionary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetXmlnsDictionary != null ? retObjectGetXmlnsDictionary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

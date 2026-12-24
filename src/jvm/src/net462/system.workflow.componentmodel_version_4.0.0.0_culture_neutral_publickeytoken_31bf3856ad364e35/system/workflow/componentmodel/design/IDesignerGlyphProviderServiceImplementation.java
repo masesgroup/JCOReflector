@@ -197,10 +197,9 @@ public class IDesignerGlyphProviderServiceImplementation extends NetObject imple
         java.lang.Object retObjectGlyphProviders = null;
         try {
             retObjectGlyphProviders = classInstance.Get("GlyphProviders");
-            JCObject val = (JCObject)retObjectGlyphProviders;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectGlyphProviders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGlyphProviders != null ? retObjectGlyphProviders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGlyphProviders != null ? retObjectGlyphProviders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

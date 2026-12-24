@@ -199,10 +199,9 @@ public class ParametersEncoder extends system.ValueType  {
         java.lang.Object retObjectStartVarArgs = null;
         try {
             retObjectStartVarArgs = classInstance.Invoke("StartVarArgs");
-            JCObject objStartVarArgs = (JCObject)retObjectStartVarArgs;
-            return new ParametersEncoder(objStartVarArgs);
+            return new ParametersEncoder(retObjectStartVarArgs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartVarArgs != null ? retObjectStartVarArgs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartVarArgs != null ? retObjectStartVarArgs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -221,10 +220,9 @@ public class ParametersEncoder extends system.ValueType  {
         java.lang.Object retObjectAddParameter = null;
         try {
             retObjectAddParameter = classInstance.Invoke("AddParameter");
-            JCObject objAddParameter = (JCObject)retObjectAddParameter;
-            return new ParameterTypeEncoder(objAddParameter);
+            return new ParameterTypeEncoder(retObjectAddParameter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddParameter != null ? retObjectAddParameter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddParameter != null ? retObjectAddParameter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -268,10 +266,9 @@ public class ParametersEncoder extends system.ValueType  {
         java.lang.Object retObjectBuilder = null;
         try {
             retObjectBuilder = classInstance.Get("Builder");
-            JCObject val = (JCObject)retObjectBuilder;
-            return new BlobBuilder(val);
+            return new BlobBuilder(retObjectBuilder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuilder != null ? retObjectBuilder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuilder != null ? retObjectBuilder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

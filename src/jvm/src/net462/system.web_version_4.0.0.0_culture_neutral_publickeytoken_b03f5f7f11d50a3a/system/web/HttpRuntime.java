@@ -187,10 +187,9 @@ public class HttpRuntime extends NetObject  {
         java.lang.Object retObjectGetNamedPermissionSet = null;
         try {
             retObjectGetNamedPermissionSet = classType.Invoke("GetNamedPermissionSet");
-            JCObject objGetNamedPermissionSet = (JCObject)retObjectGetNamedPermissionSet;
-            return new NamedPermissionSet(objGetNamedPermissionSet);
+            return new NamedPermissionSet(retObjectGetNamedPermissionSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNamedPermissionSet != null ? retObjectGetNamedPermissionSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNamedPermissionSet != null ? retObjectGetNamedPermissionSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -359,10 +358,9 @@ public class HttpRuntime extends NetObject  {
         java.lang.Object retObjectWebObjectActivator = null;
         try {
             retObjectWebObjectActivator = classType.Get("WebObjectActivator");
-            JCObject val = (JCObject)retObjectWebObjectActivator;
-            return new IServiceProviderImplementation(val);
+            return new IServiceProviderImplementation(retObjectWebObjectActivator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWebObjectActivator != null ? retObjectWebObjectActivator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWebObjectActivator != null ? retObjectWebObjectActivator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -699,10 +697,9 @@ public class HttpRuntime extends NetObject  {
         java.lang.Object retObjectIISVersion = null;
         try {
             retObjectIISVersion = classType.Get("IISVersion");
-            JCObject val = (JCObject)retObjectIISVersion;
-            return new Version(val);
+            return new Version(retObjectIISVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIISVersion != null ? retObjectIISVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIISVersion != null ? retObjectIISVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -721,10 +718,9 @@ public class HttpRuntime extends NetObject  {
         java.lang.Object retObjectTargetFramework = null;
         try {
             retObjectTargetFramework = classType.Get("TargetFramework");
-            JCObject val = (JCObject)retObjectTargetFramework;
-            return new Version(val);
+            return new Version(retObjectTargetFramework);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTargetFramework != null ? retObjectTargetFramework.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTargetFramework != null ? retObjectTargetFramework.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -756,10 +752,9 @@ public class HttpRuntime extends NetObject  {
         java.lang.Object retObjectCache = null;
         try {
             retObjectCache = classType.Get("Cache");
-            JCObject val = (JCObject)retObjectCache;
-            return new Cache(val);
+            return new Cache(retObjectCache);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCache != null ? retObjectCache.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCache != null ? retObjectCache.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

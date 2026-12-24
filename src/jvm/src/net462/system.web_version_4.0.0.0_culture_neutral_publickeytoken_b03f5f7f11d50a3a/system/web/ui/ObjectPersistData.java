@@ -203,10 +203,9 @@ public class ObjectPersistData extends NetObject  {
         java.lang.Object retObjectGetPropertyAllFilters = null;
         try {
             retObjectGetPropertyAllFilters = classInstance.Invoke("GetPropertyAllFilters", name);
-            JCObject objGetPropertyAllFilters = (JCObject)retObjectGetPropertyAllFilters;
-            return new ICollectionImplementation(objGetPropertyAllFilters);
+            return new ICollectionImplementation(retObjectGetPropertyAllFilters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPropertyAllFilters != null ? retObjectGetPropertyAllFilters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPropertyAllFilters != null ? retObjectGetPropertyAllFilters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -226,10 +225,9 @@ public class ObjectPersistData extends NetObject  {
         java.lang.Object retObjectGetFilteredProperties = null;
         try {
             retObjectGetFilteredProperties = classInstance.Invoke("GetFilteredProperties", filter);
-            JCObject objGetFilteredProperties = (JCObject)retObjectGetFilteredProperties;
-            return new IDictionaryImplementation(objGetFilteredProperties);
+            return new IDictionaryImplementation(retObjectGetFilteredProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFilteredProperties != null ? retObjectGetFilteredProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFilteredProperties != null ? retObjectGetFilteredProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -250,10 +248,9 @@ public class ObjectPersistData extends NetObject  {
         java.lang.Object retObjectGetFilteredProperty = null;
         try {
             retObjectGetFilteredProperty = classInstance.Invoke("GetFilteredProperty", filter, name);
-            JCObject objGetFilteredProperty = (JCObject)retObjectGetFilteredProperty;
-            return new PropertyEntry(objGetFilteredProperty);
+            return new PropertyEntry(retObjectGetFilteredProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFilteredProperty != null ? retObjectGetFilteredProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFilteredProperty != null ? retObjectGetFilteredProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -335,10 +332,9 @@ public class ObjectPersistData extends NetObject  {
         java.lang.Object retObjectAllPropertyEntries = null;
         try {
             retObjectAllPropertyEntries = classInstance.Get("AllPropertyEntries");
-            JCObject val = (JCObject)retObjectAllPropertyEntries;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectAllPropertyEntries);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllPropertyEntries != null ? retObjectAllPropertyEntries.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllPropertyEntries != null ? retObjectAllPropertyEntries.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -357,10 +353,9 @@ public class ObjectPersistData extends NetObject  {
         java.lang.Object retObjectCollectionItems = null;
         try {
             retObjectCollectionItems = classInstance.Get("CollectionItems");
-            JCObject val = (JCObject)retObjectCollectionItems;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectCollectionItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCollectionItems != null ? retObjectCollectionItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCollectionItems != null ? retObjectCollectionItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -379,10 +374,9 @@ public class ObjectPersistData extends NetObject  {
         java.lang.Object retObjectEventEntries = null;
         try {
             retObjectEventEntries = classInstance.Get("EventEntries");
-            JCObject val = (JCObject)retObjectEventEntries;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectEventEntries);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEventEntries != null ? retObjectEventEntries.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEventEntries != null ? retObjectEventEntries.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -401,10 +395,9 @@ public class ObjectPersistData extends NetObject  {
         java.lang.Object retObjectBuiltObjects = null;
         try {
             retObjectBuiltObjects = classInstance.Get("BuiltObjects");
-            JCObject val = (JCObject)retObjectBuiltObjects;
-            return new IDictionaryImplementation(val);
+            return new IDictionaryImplementation(retObjectBuiltObjects);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuiltObjects != null ? retObjectBuiltObjects.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuiltObjects != null ? retObjectBuiltObjects.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -444,10 +437,9 @@ public class ObjectPersistData extends NetObject  {
         java.lang.Object retObjectObjectType = null;
         try {
             retObjectObjectType = classInstance.Get("ObjectType");
-            JCObject val = (JCObject)retObjectObjectType;
-            return new NetType(val);
+            return new NetType(retObjectObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectObjectType != null ? retObjectObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectObjectType != null ? retObjectObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

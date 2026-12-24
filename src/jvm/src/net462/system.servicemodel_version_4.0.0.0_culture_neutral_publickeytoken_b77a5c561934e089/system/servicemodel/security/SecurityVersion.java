@@ -172,10 +172,9 @@ public class SecurityVersion extends NetObject  {
         java.lang.Object retObjectWSSecurity10 = null;
         try {
             retObjectWSSecurity10 = classType.Get("WSSecurity10");
-            JCObject val = (JCObject)retObjectWSSecurity10;
-            return new SecurityVersion(val);
+            return new SecurityVersion(retObjectWSSecurity10);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWSSecurity10 != null ? retObjectWSSecurity10.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWSSecurity10 != null ? retObjectWSSecurity10.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -194,10 +193,9 @@ public class SecurityVersion extends NetObject  {
         java.lang.Object retObjectWSSecurity11 = null;
         try {
             retObjectWSSecurity11 = classType.Get("WSSecurity11");
-            JCObject val = (JCObject)retObjectWSSecurity11;
-            return new SecurityVersion(val);
+            return new SecurityVersion(retObjectWSSecurity11);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWSSecurity11 != null ? retObjectWSSecurity11.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWSSecurity11 != null ? retObjectWSSecurity11.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -420,10 +420,9 @@ public class VerificationAttribute extends system.Attribute  {
         java.lang.Object retObjectVerificationConditionalOperator = null;
         try {
             retObjectVerificationConditionalOperator = classInstance.Get("VerificationConditionalOperator");
-            JCObject val = (JCObject)retObjectVerificationConditionalOperator;
-            return new VerificationConditionalOperator(val);
+            return new VerificationConditionalOperator(retObjectVerificationConditionalOperator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerificationConditionalOperator != null ? retObjectVerificationConditionalOperator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerificationConditionalOperator != null ? retObjectVerificationConditionalOperator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -442,10 +441,9 @@ public class VerificationAttribute extends system.Attribute  {
         java.lang.Object retObjectVerificationReportLevel = null;
         try {
             retObjectVerificationReportLevel = classInstance.Get("VerificationReportLevel");
-            JCObject val = (JCObject)retObjectVerificationReportLevel;
-            return new VerificationReportLevel(val);
+            return new VerificationReportLevel(retObjectVerificationReportLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerificationReportLevel != null ? retObjectVerificationReportLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerificationReportLevel != null ? retObjectVerificationReportLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -464,10 +462,9 @@ public class VerificationAttribute extends system.Attribute  {
         java.lang.Object retObjectVerificationRule = null;
         try {
             retObjectVerificationRule = classInstance.Get("VerificationRule");
-            JCObject val = (JCObject)retObjectVerificationRule;
-            return new VerificationRule(val);
+            return new VerificationRule(retObjectVerificationRule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerificationRule != null ? retObjectVerificationRule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerificationRule != null ? retObjectVerificationRule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

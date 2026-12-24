@@ -193,10 +193,9 @@ public class CalendarModeChangedEventArgs extends system.windows.RoutedEventArgs
         java.lang.Object retObjectNewMode = null;
         try {
             retObjectNewMode = classInstance.Get("NewMode");
-            JCObject val = (JCObject)retObjectNewMode;
-            return new CalendarMode(val);
+            return new CalendarMode(retObjectNewMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewMode != null ? retObjectNewMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewMode != null ? retObjectNewMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -232,10 +231,9 @@ public class CalendarModeChangedEventArgs extends system.windows.RoutedEventArgs
         java.lang.Object retObjectOldMode = null;
         try {
             retObjectOldMode = classInstance.Get("OldMode");
-            JCObject val = (JCObject)retObjectOldMode;
-            return new CalendarMode(val);
+            return new CalendarMode(retObjectOldMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOldMode != null ? retObjectOldMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOldMode != null ? retObjectOldMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

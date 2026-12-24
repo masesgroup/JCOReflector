@@ -354,10 +354,9 @@ public class DatePicker extends system.windows.controls.Control  {
         java.lang.Object retObjectDisplayDate = null;
         try {
             retObjectDisplayDate = classInstance.Get("DisplayDate");
-            JCObject val = (JCObject)retObjectDisplayDate;
-            return new DateTime(val);
+            return new DateTime(retObjectDisplayDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisplayDate != null ? retObjectDisplayDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisplayDate != null ? retObjectDisplayDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -410,10 +409,9 @@ public class DatePicker extends system.windows.controls.Control  {
         java.lang.Object retObjectFirstDayOfWeek = null;
         try {
             retObjectFirstDayOfWeek = classInstance.Get("FirstDayOfWeek");
-            JCObject val = (JCObject)retObjectFirstDayOfWeek;
-            return new DayOfWeek(val);
+            return new DayOfWeek(retObjectFirstDayOfWeek);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFirstDayOfWeek != null ? retObjectFirstDayOfWeek.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFirstDayOfWeek != null ? retObjectFirstDayOfWeek.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -466,10 +464,9 @@ public class DatePicker extends system.windows.controls.Control  {
         java.lang.Object retObjectDisplayDateEnd = null;
         try {
             retObjectDisplayDateEnd = classInstance.Get("DisplayDateEnd");
-            JCObject val = (JCObject)retObjectDisplayDateEnd;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectDisplayDateEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisplayDateEnd != null ? retObjectDisplayDateEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisplayDateEnd != null ? retObjectDisplayDateEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -522,10 +519,9 @@ public class DatePicker extends system.windows.controls.Control  {
         java.lang.Object retObjectDisplayDateStart = null;
         try {
             retObjectDisplayDateStart = classInstance.Get("DisplayDateStart");
-            JCObject val = (JCObject)retObjectDisplayDateStart;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectDisplayDateStart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisplayDateStart != null ? retObjectDisplayDateStart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisplayDateStart != null ? retObjectDisplayDateStart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -578,10 +574,9 @@ public class DatePicker extends system.windows.controls.Control  {
         java.lang.Object retObjectSelectedDate = null;
         try {
             retObjectSelectedDate = classInstance.Get("SelectedDate");
-            JCObject val = (JCObject)retObjectSelectedDate;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectSelectedDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedDate != null ? retObjectSelectedDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedDate != null ? retObjectSelectedDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -681,10 +676,9 @@ public class DatePicker extends system.windows.controls.Control  {
         java.lang.Object retObjectBlackoutDates = null;
         try {
             retObjectBlackoutDates = classInstance.Get("BlackoutDates");
-            JCObject val = (JCObject)retObjectBlackoutDates;
-            return new CalendarBlackoutDatesCollection(val);
+            return new CalendarBlackoutDatesCollection(retObjectBlackoutDates);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBlackoutDates != null ? retObjectBlackoutDates.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBlackoutDates != null ? retObjectBlackoutDates.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -711,10 +705,9 @@ public class DatePicker extends system.windows.controls.Control  {
         java.lang.Object retObjectSelectedDateFormat = null;
         try {
             retObjectSelectedDateFormat = classInstance.Get("SelectedDateFormat");
-            JCObject val = (JCObject)retObjectSelectedDateFormat;
-            return new DatePickerFormat(val);
+            return new DatePickerFormat(retObjectSelectedDateFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedDateFormat != null ? retObjectSelectedDateFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedDateFormat != null ? retObjectSelectedDateFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -767,10 +760,9 @@ public class DatePicker extends system.windows.controls.Control  {
         java.lang.Object retObjectCalendarStyle = null;
         try {
             retObjectCalendarStyle = classInstance.Get("CalendarStyle");
-            JCObject val = (JCObject)retObjectCalendarStyle;
-            return new Style(val);
+            return new Style(retObjectCalendarStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCalendarStyle != null ? retObjectCalendarStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCalendarStyle != null ? retObjectCalendarStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

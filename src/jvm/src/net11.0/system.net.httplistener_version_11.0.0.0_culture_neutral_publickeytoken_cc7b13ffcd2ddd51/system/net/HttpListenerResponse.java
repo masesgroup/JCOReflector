@@ -750,10 +750,9 @@ public class HttpListenerResponse extends NetObject implements AutoCloseable {
         java.lang.Object retObjectOutputStream = null;
         try {
             retObjectOutputStream = classInstance.Get("OutputStream");
-            JCObject val = (JCObject)retObjectOutputStream;
-            return new Stream(val);
+            return new Stream(retObjectOutputStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutputStream != null ? retObjectOutputStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutputStream != null ? retObjectOutputStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -772,10 +771,9 @@ public class HttpListenerResponse extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCookies = null;
         try {
             retObjectCookies = classInstance.Get("Cookies");
-            JCObject val = (JCObject)retObjectCookies;
-            return new CookieCollection(val);
+            return new CookieCollection(retObjectCookies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCookies != null ? retObjectCookies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCookies != null ? retObjectCookies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -811,10 +809,9 @@ public class HttpListenerResponse extends NetObject implements AutoCloseable {
         java.lang.Object retObjectHeaders = null;
         try {
             retObjectHeaders = classInstance.Get("Headers");
-            JCObject val = (JCObject)retObjectHeaders;
-            return new WebHeaderCollection(val);
+            return new WebHeaderCollection(retObjectHeaders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaders != null ? retObjectHeaders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaders != null ? retObjectHeaders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1027,10 +1024,9 @@ public class HttpListenerResponse extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContentEncoding = null;
         try {
             retObjectContentEncoding = classInstance.Get("ContentEncoding");
-            JCObject val = (JCObject)retObjectContentEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectContentEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentEncoding != null ? retObjectContentEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentEncoding != null ? retObjectContentEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1074,10 +1070,9 @@ public class HttpListenerResponse extends NetObject implements AutoCloseable {
         java.lang.Object retObjectProtocolVersion = null;
         try {
             retObjectProtocolVersion = classInstance.Get("ProtocolVersion");
-            JCObject val = (JCObject)retObjectProtocolVersion;
-            return new Version(val);
+            return new Version(retObjectProtocolVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProtocolVersion != null ? retObjectProtocolVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProtocolVersion != null ? retObjectProtocolVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

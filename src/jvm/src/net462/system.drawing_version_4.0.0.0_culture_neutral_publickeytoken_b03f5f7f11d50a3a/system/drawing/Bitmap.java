@@ -49,7 +49,6 @@ import system.drawing.RectangleF;
 import system.drawing.Color;
 import system.drawing.imaging.BitmapData;
 import system.drawing.imaging.ImageLockMode;
-import system.Single;
 
 
 /**
@@ -561,10 +560,9 @@ public class Bitmap extends system.drawing.Image  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone", rect == null ? null : rect.getJCOInstance(), format == null ? null : format.getJCOInstance());
-            JCObject objClone = (JCObject)retObjectClone;
-            return new Bitmap(objClone);
+            return new Bitmap(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -597,10 +595,9 @@ public class Bitmap extends system.drawing.Image  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone", rect == null ? null : rect.getJCOInstance(), format == null ? null : format.getJCOInstance());
-            JCObject objClone = (JCObject)retObjectClone;
-            return new Bitmap(objClone);
+            return new Bitmap(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -630,10 +627,9 @@ public class Bitmap extends system.drawing.Image  {
         java.lang.Object retObjectGetPixel = null;
         try {
             retObjectGetPixel = classInstance.Invoke("GetPixel", x, y);
-            JCObject objGetPixel = (JCObject)retObjectGetPixel;
-            return new Color(objGetPixel);
+            return new Color(retObjectGetPixel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPixel != null ? retObjectGetPixel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPixel != null ? retObjectGetPixel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -664,10 +660,9 @@ public class Bitmap extends system.drawing.Image  {
         java.lang.Object retObjectLockBits = null;
         try {
             retObjectLockBits = classInstance.Invoke("LockBits", rect == null ? null : rect.getJCOInstance(), flags == null ? null : flags.getJCOInstance(), format == null ? null : format.getJCOInstance());
-            JCObject objLockBits = (JCObject)retObjectLockBits;
-            return new BitmapData(objLockBits);
+            return new BitmapData(retObjectLockBits);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLockBits != null ? retObjectLockBits.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLockBits != null ? retObjectLockBits.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -701,10 +696,9 @@ public class Bitmap extends system.drawing.Image  {
         java.lang.Object retObjectLockBits = null;
         try {
             retObjectLockBits = classInstance.Invoke("LockBits", rect == null ? null : rect.getJCOInstance(), flags == null ? null : flags.getJCOInstance(), format == null ? null : format.getJCOInstance(), bitmapData == null ? null : bitmapData.getJCOInstance());
-            JCObject objLockBits = (JCObject)retObjectLockBits;
-            return new BitmapData(objLockBits);
+            return new BitmapData(retObjectLockBits);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLockBits != null ? retObjectLockBits.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLockBits != null ? retObjectLockBits.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -800,8 +794,8 @@ public class Bitmap extends system.drawing.Image  {
     /**
      * Invokes the .NET member SetResolution.
      *
-     * @param xDpi the argument of type {@code Single}
-     * @param yDpi the argument of type {@code Single}
+     * @param xDpi the argument of type {@code float}
+     * @param yDpi the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -816,11 +810,11 @@ public class Bitmap extends system.drawing.Image  {
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Bitmap.SetResolution" target="_top">.NET documentation</a>
      */
-    public void SetResolution(Single xDpi, Single yDpi) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void SetResolution(float xDpi, float yDpi) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("SetResolution", xDpi == null ? null : xDpi.getJCOInstance(), yDpi == null ? null : yDpi.getJCOInstance());
+            classInstance.Invoke("SetResolution", xDpi, yDpi);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

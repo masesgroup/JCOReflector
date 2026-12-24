@@ -185,10 +185,9 @@ public class IExtendedUIServiceImplementation extends NetObject implements IExte
         java.lang.Object retObjectGetXsdProjectItemsInfo = null;
         try {
             retObjectGetXsdProjectItemsInfo = classInstance.Invoke("GetXsdProjectItemsInfo");
-            JCObject objGetXsdProjectItemsInfo = (JCObject)retObjectGetXsdProjectItemsInfo;
-            return new Dictionary_2(objGetXsdProjectItemsInfo);
+            return new Dictionary_2(retObjectGetXsdProjectItemsInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetXsdProjectItemsInfo != null ? retObjectGetXsdProjectItemsInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetXsdProjectItemsInfo != null ? retObjectGetXsdProjectItemsInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -207,10 +206,9 @@ public class IExtendedUIServiceImplementation extends NetObject implements IExte
         java.lang.Object retObjectGetSelectedPropertyContext = null;
         try {
             retObjectGetSelectedPropertyContext = classInstance.Invoke("GetSelectedPropertyContext");
-            JCObject objGetSelectedPropertyContext = (JCObject)retObjectGetSelectedPropertyContext;
-            return new ITypeDescriptorContextImplementation(objGetSelectedPropertyContext);
+            return new ITypeDescriptorContextImplementation(retObjectGetSelectedPropertyContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSelectedPropertyContext != null ? retObjectGetSelectedPropertyContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSelectedPropertyContext != null ? retObjectGetSelectedPropertyContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +228,9 @@ public class IExtendedUIServiceImplementation extends NetObject implements IExte
         java.lang.Object retObjectGetProxyClassForUrl = null;
         try {
             retObjectGetProxyClassForUrl = classInstance.Invoke("GetProxyClassForUrl", url == null ? null : url.getJCOInstance());
-            JCObject objGetProxyClassForUrl = (JCObject)retObjectGetProxyClassForUrl;
-            return new NetType(objGetProxyClassForUrl);
+            return new NetType(retObjectGetProxyClassForUrl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProxyClassForUrl != null ? retObjectGetProxyClassForUrl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProxyClassForUrl != null ? retObjectGetProxyClassForUrl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +250,9 @@ public class IExtendedUIServiceImplementation extends NetObject implements IExte
         java.lang.Object retObjectGetUrlForProxyClass = null;
         try {
             retObjectGetUrlForProxyClass = classInstance.Invoke("GetUrlForProxyClass", proxyClass == null ? null : proxyClass.getJCOInstance());
-            JCObject objGetUrlForProxyClass = (JCObject)retObjectGetUrlForProxyClass;
-            return new Uri(objGetUrlForProxyClass);
+            return new Uri(retObjectGetUrlForProxyClass);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUrlForProxyClass != null ? retObjectGetUrlForProxyClass.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUrlForProxyClass != null ? retObjectGetUrlForProxyClass.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -277,10 +273,9 @@ public class IExtendedUIServiceImplementation extends NetObject implements IExte
         java.lang.Object retObjectAddWebReference = null;
         try {
             retObjectAddWebReference = classInstance.Invoke("AddWebReference", url.getJCRefOut(), proxyClass.getJCRefOut());
-            JCObject objAddWebReference = (JCObject)retObjectAddWebReference;
-            return new DialogResult(objAddWebReference);
+            return new DialogResult(retObjectAddWebReference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddWebReference != null ? retObjectAddWebReference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddWebReference != null ? retObjectAddWebReference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -191,10 +191,9 @@ public class ObjectDataSourceDisposingEventArgs extends system.componentmodel.Ca
         java.lang.Object retObjectObjectInstance = null;
         try {
             retObjectObjectInstance = classInstance.Get("ObjectInstance");
-            JCObject val = (JCObject)retObjectObjectInstance;
-            return new NetObject(val);
+            return new NetObject(retObjectObjectInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectObjectInstance != null ? retObjectObjectInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectObjectInstance != null ? retObjectObjectInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

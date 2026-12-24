@@ -781,10 +781,9 @@ public class BitOperations extends NetObject  {
         java.lang.Object retObjectCrc32C = null;
         try {
             retObjectCrc32C = classType.Invoke("Crc32C", crc == null ? null : crc.getJCOInstance(), data);
-            JCObject objCrc32C = (JCObject)retObjectCrc32C;
-            return new UInt32(objCrc32C);
+            return new UInt32(retObjectCrc32C);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCrc32C != null ? retObjectCrc32C.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCrc32C != null ? retObjectCrc32C.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -806,10 +805,9 @@ public class BitOperations extends NetObject  {
         java.lang.Object retObjectCrc32C = null;
         try {
             retObjectCrc32C = classType.Invoke("Crc32C", crc == null ? null : crc.getJCOInstance(), data == null ? null : data.getJCOInstance());
-            JCObject objCrc32C = (JCObject)retObjectCrc32C;
-            return new UInt32(objCrc32C);
+            return new UInt32(retObjectCrc32C);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCrc32C != null ? retObjectCrc32C.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCrc32C != null ? retObjectCrc32C.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -831,10 +829,9 @@ public class BitOperations extends NetObject  {
         java.lang.Object retObjectCrc32C = null;
         try {
             retObjectCrc32C = classType.Invoke("Crc32C", crc == null ? null : crc.getJCOInstance(), data == null ? null : data.getJCOInstance());
-            JCObject objCrc32C = (JCObject)retObjectCrc32C;
-            return new UInt32(objCrc32C);
+            return new UInt32(retObjectCrc32C);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCrc32C != null ? retObjectCrc32C.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCrc32C != null ? retObjectCrc32C.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -856,10 +853,9 @@ public class BitOperations extends NetObject  {
         java.lang.Object retObjectCrc32C = null;
         try {
             retObjectCrc32C = classType.Invoke("Crc32C", crc == null ? null : crc.getJCOInstance(), data == null ? null : data.getJCOInstance());
-            JCObject objCrc32C = (JCObject)retObjectCrc32C;
-            return new UInt32(objCrc32C);
+            return new UInt32(retObjectCrc32C);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCrc32C != null ? retObjectCrc32C.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCrc32C != null ? retObjectCrc32C.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -880,10 +876,9 @@ public class BitOperations extends NetObject  {
         java.lang.Object retObjectRotateLeft = null;
         try {
             retObjectRotateLeft = classType.Invoke("RotateLeft", value == null ? null : value.getJCOInstance(), offset);
-            JCObject objRotateLeft = (JCObject)retObjectRotateLeft;
-            return new UInt32(objRotateLeft);
+            return new UInt32(retObjectRotateLeft);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRotateLeft != null ? retObjectRotateLeft.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRotateLeft != null ? retObjectRotateLeft.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -904,10 +899,9 @@ public class BitOperations extends NetObject  {
         java.lang.Object retObjectRotateRight = null;
         try {
             retObjectRotateRight = classType.Invoke("RotateRight", value == null ? null : value.getJCOInstance(), offset);
-            JCObject objRotateRight = (JCObject)retObjectRotateRight;
-            return new UInt32(objRotateRight);
+            return new UInt32(retObjectRotateRight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRotateRight != null ? retObjectRotateRight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRotateRight != null ? retObjectRotateRight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -930,10 +924,9 @@ public class BitOperations extends NetObject  {
         java.lang.Object retObjectRoundUpToPowerOf2 = null;
         try {
             retObjectRoundUpToPowerOf2 = classType.Invoke("RoundUpToPowerOf2", value == null ? null : value.getJCOInstance());
-            JCObject objRoundUpToPowerOf2 = (JCObject)retObjectRoundUpToPowerOf2;
-            return new UInt32(objRoundUpToPowerOf2);
+            return new UInt32(retObjectRoundUpToPowerOf2);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRoundUpToPowerOf2 != null ? retObjectRoundUpToPowerOf2.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRoundUpToPowerOf2 != null ? retObjectRoundUpToPowerOf2.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -954,10 +947,9 @@ public class BitOperations extends NetObject  {
         java.lang.Object retObjectRotateLeft = null;
         try {
             retObjectRotateLeft = classType.Invoke("RotateLeft", value == null ? null : value.getJCOInstance(), offset);
-            JCObject objRotateLeft = (JCObject)retObjectRotateLeft;
-            return new UInt64(objRotateLeft);
+            return new UInt64(retObjectRotateLeft);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRotateLeft != null ? retObjectRotateLeft.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRotateLeft != null ? retObjectRotateLeft.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -978,10 +970,9 @@ public class BitOperations extends NetObject  {
         java.lang.Object retObjectRotateRight = null;
         try {
             retObjectRotateRight = classType.Invoke("RotateRight", value == null ? null : value.getJCOInstance(), offset);
-            JCObject objRotateRight = (JCObject)retObjectRotateRight;
-            return new UInt64(objRotateRight);
+            return new UInt64(retObjectRotateRight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRotateRight != null ? retObjectRotateRight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRotateRight != null ? retObjectRotateRight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1005,10 +996,9 @@ public class BitOperations extends NetObject  {
         java.lang.Object retObjectRoundUpToPowerOf2 = null;
         try {
             retObjectRoundUpToPowerOf2 = classType.Invoke("RoundUpToPowerOf2", value == null ? null : value.getJCOInstance());
-            JCObject objRoundUpToPowerOf2 = (JCObject)retObjectRoundUpToPowerOf2;
-            return new UInt64(objRoundUpToPowerOf2);
+            return new UInt64(retObjectRoundUpToPowerOf2);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRoundUpToPowerOf2 != null ? retObjectRoundUpToPowerOf2.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRoundUpToPowerOf2 != null ? retObjectRoundUpToPowerOf2.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

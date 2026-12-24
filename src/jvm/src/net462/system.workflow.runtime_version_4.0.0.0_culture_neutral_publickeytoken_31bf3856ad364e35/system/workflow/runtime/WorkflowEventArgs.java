@@ -175,10 +175,9 @@ public class WorkflowEventArgs extends system.EventArgs  {
         java.lang.Object retObjectWorkflowInstance = null;
         try {
             retObjectWorkflowInstance = classInstance.Get("WorkflowInstance");
-            JCObject val = (JCObject)retObjectWorkflowInstance;
-            return new WorkflowInstance(val);
+            return new WorkflowInstance(retObjectWorkflowInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkflowInstance != null ? retObjectWorkflowInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkflowInstance != null ? retObjectWorkflowInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

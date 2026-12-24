@@ -205,10 +205,9 @@ public class InstallEventArgs extends system.EventArgs  {
         java.lang.Object retObjectSavedState = null;
         try {
             retObjectSavedState = classInstance.Get("SavedState");
-            JCObject val = (JCObject)retObjectSavedState;
-            return new IDictionaryImplementation(val);
+            return new IDictionaryImplementation(retObjectSavedState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSavedState != null ? retObjectSavedState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSavedState != null ? retObjectSavedState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

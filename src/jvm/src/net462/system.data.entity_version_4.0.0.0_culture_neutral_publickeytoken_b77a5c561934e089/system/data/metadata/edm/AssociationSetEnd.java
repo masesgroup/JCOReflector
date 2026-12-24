@@ -178,10 +178,9 @@ public class AssociationSetEnd extends system.data.metadata.edm.MetadataItem  {
         java.lang.Object retObjectCorrespondingAssociationEndMember = null;
         try {
             retObjectCorrespondingAssociationEndMember = classInstance.Get("CorrespondingAssociationEndMember");
-            JCObject val = (JCObject)retObjectCorrespondingAssociationEndMember;
-            return new AssociationEndMember(val);
+            return new AssociationEndMember(retObjectCorrespondingAssociationEndMember);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCorrespondingAssociationEndMember != null ? retObjectCorrespondingAssociationEndMember.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCorrespondingAssociationEndMember != null ? retObjectCorrespondingAssociationEndMember.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -200,10 +199,9 @@ public class AssociationSetEnd extends system.data.metadata.edm.MetadataItem  {
         java.lang.Object retObjectParentAssociationSet = null;
         try {
             retObjectParentAssociationSet = classInstance.Get("ParentAssociationSet");
-            JCObject val = (JCObject)retObjectParentAssociationSet;
-            return new AssociationSet(val);
+            return new AssociationSet(retObjectParentAssociationSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParentAssociationSet != null ? retObjectParentAssociationSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParentAssociationSet != null ? retObjectParentAssociationSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -222,10 +220,9 @@ public class AssociationSetEnd extends system.data.metadata.edm.MetadataItem  {
         java.lang.Object retObjectEntitySet = null;
         try {
             retObjectEntitySet = classInstance.Get("EntitySet");
-            JCObject val = (JCObject)retObjectEntitySet;
-            return new EntitySet(val);
+            return new EntitySet(retObjectEntitySet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEntitySet != null ? retObjectEntitySet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEntitySet != null ? retObjectEntitySet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

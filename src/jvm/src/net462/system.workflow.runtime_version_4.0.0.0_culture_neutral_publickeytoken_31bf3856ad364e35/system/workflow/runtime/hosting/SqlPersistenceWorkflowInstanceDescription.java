@@ -197,10 +197,9 @@ public class SqlPersistenceWorkflowInstanceDescription extends NetObject  {
         java.lang.Object retObjectNextTimerExpiration = null;
         try {
             retObjectNextTimerExpiration = classInstance.Get("NextTimerExpiration");
-            JCObject val = (JCObject)retObjectNextTimerExpiration;
-            return new SqlDateTime(val);
+            return new SqlDateTime(retObjectNextTimerExpiration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextTimerExpiration != null ? retObjectNextTimerExpiration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNextTimerExpiration != null ? retObjectNextTimerExpiration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +218,9 @@ public class SqlPersistenceWorkflowInstanceDescription extends NetObject  {
         java.lang.Object retObjectWorkflowInstanceId = null;
         try {
             retObjectWorkflowInstanceId = classInstance.Get("WorkflowInstanceId");
-            JCObject val = (JCObject)retObjectWorkflowInstanceId;
-            return new Guid(val);
+            return new Guid(retObjectWorkflowInstanceId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkflowInstanceId != null ? retObjectWorkflowInstanceId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkflowInstanceId != null ? retObjectWorkflowInstanceId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -262,10 +260,9 @@ public class SqlPersistenceWorkflowInstanceDescription extends NetObject  {
         java.lang.Object retObjectStatus = null;
         try {
             retObjectStatus = classInstance.Get("Status");
-            JCObject val = (JCObject)retObjectStatus;
-            return new WorkflowStatus(val);
+            return new WorkflowStatus(retObjectStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStatus != null ? retObjectStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStatus != null ? retObjectStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

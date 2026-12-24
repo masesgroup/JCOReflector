@@ -258,10 +258,9 @@ public class ToolStripProfessionalRenderer extends system.windows.forms.ToolStri
         java.lang.Object retObjectColorTable = null;
         try {
             retObjectColorTable = classInstance.Get("ColorTable");
-            JCObject val = (JCObject)retObjectColorTable;
-            return new ProfessionalColorTable(val);
+            return new ProfessionalColorTable(retObjectColorTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColorTable != null ? retObjectColorTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColorTable != null ? retObjectColorTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

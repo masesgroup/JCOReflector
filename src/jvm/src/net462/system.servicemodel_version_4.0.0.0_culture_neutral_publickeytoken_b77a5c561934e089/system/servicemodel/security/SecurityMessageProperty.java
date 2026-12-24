@@ -213,10 +213,9 @@ public class SecurityMessageProperty extends NetObject implements AutoCloseable 
         java.lang.Object retObjectCreateCopy = null;
         try {
             retObjectCreateCopy = classInstance.Invoke("CreateCopy");
-            JCObject objCreateCopy = (JCObject)retObjectCreateCopy;
-            return new IMessagePropertyImplementation(objCreateCopy);
+            return new IMessagePropertyImplementation(retObjectCreateCopy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCopy != null ? retObjectCreateCopy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCopy != null ? retObjectCreateCopy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -247,10 +246,9 @@ public class SecurityMessageProperty extends NetObject implements AutoCloseable 
         java.lang.Object retObjectGetOrCreate = null;
         try {
             retObjectGetOrCreate = classType.Invoke("GetOrCreate", message == null ? null : message.getJCOInstance());
-            JCObject objGetOrCreate = (JCObject)retObjectGetOrCreate;
-            return new SecurityMessageProperty(objGetOrCreate);
+            return new SecurityMessageProperty(retObjectGetOrCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOrCreate != null ? retObjectGetOrCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOrCreate != null ? retObjectGetOrCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -351,10 +349,9 @@ public class SecurityMessageProperty extends NetObject implements AutoCloseable 
         java.lang.Object retObjectIncomingSupportingTokens = null;
         try {
             retObjectIncomingSupportingTokens = classInstance.Get("IncomingSupportingTokens");
-            JCObject val = (JCObject)retObjectIncomingSupportingTokens;
-            return new Collection_1(val);
+            return new Collection_1(retObjectIncomingSupportingTokens);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIncomingSupportingTokens != null ? retObjectIncomingSupportingTokens.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIncomingSupportingTokens != null ? retObjectIncomingSupportingTokens.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -373,10 +370,9 @@ public class SecurityMessageProperty extends NetObject implements AutoCloseable 
         java.lang.Object retObjectOutgoingSupportingTokens = null;
         try {
             retObjectOutgoingSupportingTokens = classInstance.Get("OutgoingSupportingTokens");
-            JCObject val = (JCObject)retObjectOutgoingSupportingTokens;
-            return new Collection_1(val);
+            return new Collection_1(retObjectOutgoingSupportingTokens);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutgoingSupportingTokens != null ? retObjectOutgoingSupportingTokens.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutgoingSupportingTokens != null ? retObjectOutgoingSupportingTokens.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -395,10 +391,9 @@ public class SecurityMessageProperty extends NetObject implements AutoCloseable 
         java.lang.Object retObjectExternalAuthorizationPolicies = null;
         try {
             retObjectExternalAuthorizationPolicies = classInstance.Get("ExternalAuthorizationPolicies");
-            JCObject val = (JCObject)retObjectExternalAuthorizationPolicies;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectExternalAuthorizationPolicies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExternalAuthorizationPolicies != null ? retObjectExternalAuthorizationPolicies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExternalAuthorizationPolicies != null ? retObjectExternalAuthorizationPolicies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -448,10 +443,9 @@ public class SecurityMessageProperty extends NetObject implements AutoCloseable 
         java.lang.Object retObjectInitiatorToken = null;
         try {
             retObjectInitiatorToken = classInstance.Get("InitiatorToken");
-            JCObject val = (JCObject)retObjectInitiatorToken;
-            return new SecurityTokenSpecification(val);
+            return new SecurityTokenSpecification(retObjectInitiatorToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInitiatorToken != null ? retObjectInitiatorToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInitiatorToken != null ? retObjectInitiatorToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -515,10 +509,9 @@ public class SecurityMessageProperty extends NetObject implements AutoCloseable 
         java.lang.Object retObjectProtectionToken = null;
         try {
             retObjectProtectionToken = classInstance.Get("ProtectionToken");
-            JCObject val = (JCObject)retObjectProtectionToken;
-            return new SecurityTokenSpecification(val);
+            return new SecurityTokenSpecification(retObjectProtectionToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProtectionToken != null ? retObjectProtectionToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProtectionToken != null ? retObjectProtectionToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -582,10 +575,9 @@ public class SecurityMessageProperty extends NetObject implements AutoCloseable 
         java.lang.Object retObjectRecipientToken = null;
         try {
             retObjectRecipientToken = classInstance.Get("RecipientToken");
-            JCObject val = (JCObject)retObjectRecipientToken;
-            return new SecurityTokenSpecification(val);
+            return new SecurityTokenSpecification(retObjectRecipientToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRecipientToken != null ? retObjectRecipientToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRecipientToken != null ? retObjectRecipientToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -649,10 +641,9 @@ public class SecurityMessageProperty extends NetObject implements AutoCloseable 
         java.lang.Object retObjectTransportToken = null;
         try {
             retObjectTransportToken = classInstance.Get("TransportToken");
-            JCObject val = (JCObject)retObjectTransportToken;
-            return new SecurityTokenSpecification(val);
+            return new SecurityTokenSpecification(retObjectTransportToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransportToken != null ? retObjectTransportToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransportToken != null ? retObjectTransportToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -716,10 +707,9 @@ public class SecurityMessageProperty extends NetObject implements AutoCloseable 
         java.lang.Object retObjectServiceSecurityContext = null;
         try {
             retObjectServiceSecurityContext = classInstance.Get("ServiceSecurityContext");
-            JCObject val = (JCObject)retObjectServiceSecurityContext;
-            return new ServiceSecurityContext(val);
+            return new ServiceSecurityContext(retObjectServiceSecurityContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServiceSecurityContext != null ? retObjectServiceSecurityContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServiceSecurityContext != null ? retObjectServiceSecurityContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

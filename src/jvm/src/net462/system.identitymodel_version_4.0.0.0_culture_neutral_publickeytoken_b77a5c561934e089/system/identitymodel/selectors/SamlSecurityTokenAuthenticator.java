@@ -249,10 +249,9 @@ public class SamlSecurityTokenAuthenticator extends system.identitymodel.selecto
         java.lang.Object retObjectResolveClaimSet = null;
         try {
             retObjectResolveClaimSet = classInstance.Invoke("ResolveClaimSet", keyIdentifier == null ? null : keyIdentifier.getJCOInstance());
-            JCObject objResolveClaimSet = (JCObject)retObjectResolveClaimSet;
-            return new ClaimSet(objResolveClaimSet);
+            return new ClaimSet(retObjectResolveClaimSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveClaimSet != null ? retObjectResolveClaimSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveClaimSet != null ? retObjectResolveClaimSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -284,10 +283,9 @@ public class SamlSecurityTokenAuthenticator extends system.identitymodel.selecto
         java.lang.Object retObjectResolveClaimSet = null;
         try {
             retObjectResolveClaimSet = classInstance.Invoke("ResolveClaimSet", token == null ? null : token.getJCOInstance());
-            JCObject objResolveClaimSet = (JCObject)retObjectResolveClaimSet;
-            return new ClaimSet(objResolveClaimSet);
+            return new ClaimSet(retObjectResolveClaimSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveClaimSet != null ? retObjectResolveClaimSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveClaimSet != null ? retObjectResolveClaimSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -318,10 +316,9 @@ public class SamlSecurityTokenAuthenticator extends system.identitymodel.selecto
         java.lang.Object retObjectResolveIdentity = null;
         try {
             retObjectResolveIdentity = classInstance.Invoke("ResolveIdentity", keyIdentifier == null ? null : keyIdentifier.getJCOInstance());
-            JCObject objResolveIdentity = (JCObject)retObjectResolveIdentity;
-            return new IIdentityImplementation(objResolveIdentity);
+            return new IIdentityImplementation(retObjectResolveIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveIdentity != null ? retObjectResolveIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveIdentity != null ? retObjectResolveIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -352,10 +349,9 @@ public class SamlSecurityTokenAuthenticator extends system.identitymodel.selecto
         java.lang.Object retObjectResolveIdentity = null;
         try {
             retObjectResolveIdentity = classInstance.Invoke("ResolveIdentity", token == null ? null : token.getJCOInstance());
-            JCObject objResolveIdentity = (JCObject)retObjectResolveIdentity;
-            return new IIdentityImplementation(objResolveIdentity);
+            return new IIdentityImplementation(retObjectResolveIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveIdentity != null ? retObjectResolveIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveIdentity != null ? retObjectResolveIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -378,10 +374,9 @@ public class SamlSecurityTokenAuthenticator extends system.identitymodel.selecto
         java.lang.Object retObjectAllowedAudienceUris = null;
         try {
             retObjectAllowedAudienceUris = classInstance.Get("AllowedAudienceUris");
-            JCObject val = (JCObject)retObjectAllowedAudienceUris;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectAllowedAudienceUris);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllowedAudienceUris != null ? retObjectAllowedAudienceUris.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllowedAudienceUris != null ? retObjectAllowedAudienceUris.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -400,10 +395,9 @@ public class SamlSecurityTokenAuthenticator extends system.identitymodel.selecto
         java.lang.Object retObjectAudienceUriMode = null;
         try {
             retObjectAudienceUriMode = classInstance.Get("AudienceUriMode");
-            JCObject val = (JCObject)retObjectAudienceUriMode;
-            return new AudienceUriMode(val);
+            return new AudienceUriMode(retObjectAudienceUriMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAudienceUriMode != null ? retObjectAudienceUriMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAudienceUriMode != null ? retObjectAudienceUriMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

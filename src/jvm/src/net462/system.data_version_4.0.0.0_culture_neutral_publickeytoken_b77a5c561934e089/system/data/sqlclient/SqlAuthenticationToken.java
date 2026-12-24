@@ -203,10 +203,9 @@ public class SqlAuthenticationToken extends NetObject  {
         java.lang.Object retObjectExpiresOn = null;
         try {
             retObjectExpiresOn = classInstance.Get("ExpiresOn");
-            JCObject val = (JCObject)retObjectExpiresOn;
-            return new DateTimeOffset(val);
+            return new DateTimeOffset(retObjectExpiresOn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpiresOn != null ? retObjectExpiresOn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpiresOn != null ? retObjectExpiresOn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

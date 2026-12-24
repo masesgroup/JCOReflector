@@ -717,10 +717,9 @@ public class HtmlTable extends system.web.ui.htmlcontrols.HtmlContainerControl  
         java.lang.Object retObjectRows = null;
         try {
             retObjectRows = classInstance.Get("Rows");
-            JCObject val = (JCObject)retObjectRows;
-            return new HtmlTableRowCollection(val);
+            return new HtmlTableRowCollection(retObjectRows);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRows != null ? retObjectRows.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRows != null ? retObjectRows.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

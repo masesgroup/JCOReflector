@@ -324,10 +324,9 @@ public class ObjectCache extends NetObjectEnumerable  {
         java.lang.Object retObjectGetValues = null;
         try {
             retObjectGetValues = classInstance.Invoke("GetValues", keys == null ? null : keys.getJCOInstance(), regionName);
-            JCObject objGetValues = (JCObject)retObjectGetValues;
-            return new IDictionary_2Implementation(objGetValues);
+            return new IDictionary_2Implementation(retObjectGetValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValues != null ? retObjectGetValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValues != null ? retObjectGetValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -348,10 +347,9 @@ public class ObjectCache extends NetObjectEnumerable  {
         java.lang.Object retObjectGetValues = null;
         try {
             retObjectGetValues = classInstance.Invoke("GetValues", regionName, keys);
-            JCObject objGetValues = (JCObject)retObjectGetValues;
-            return new IDictionary_2Implementation(objGetValues);
+            return new IDictionary_2Implementation(retObjectGetValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValues != null ? retObjectGetValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValues != null ? retObjectGetValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -372,10 +370,9 @@ public class ObjectCache extends NetObjectEnumerable  {
         java.lang.Object retObjectGetValues = null;
         try {
             retObjectGetValues = classInstance.Invoke("GetValues", dupParam0, dupParam1.getJCRefOut());
-            JCObject objGetValues = (JCObject)retObjectGetValues;
-            return new IDictionary_2Implementation(objGetValues);
+            return new IDictionary_2Implementation(retObjectGetValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValues != null ? retObjectGetValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValues != null ? retObjectGetValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -398,10 +395,9 @@ public class ObjectCache extends NetObjectEnumerable  {
         java.lang.Object retObjectAddOrGetExisting = null;
         try {
             retObjectAddOrGetExisting = classInstance.Invoke("AddOrGetExisting", key, value == null ? null : value.getJCOInstance(), absoluteExpiration == null ? null : absoluteExpiration.getJCOInstance(), regionName);
-            JCObject objAddOrGetExisting = (JCObject)retObjectAddOrGetExisting;
-            return new NetObject(objAddOrGetExisting);
+            return new NetObject(retObjectAddOrGetExisting);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddOrGetExisting != null ? retObjectAddOrGetExisting.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddOrGetExisting != null ? retObjectAddOrGetExisting.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -424,10 +420,9 @@ public class ObjectCache extends NetObjectEnumerable  {
         java.lang.Object retObjectAddOrGetExisting = null;
         try {
             retObjectAddOrGetExisting = classInstance.Invoke("AddOrGetExisting", key, value == null ? null : value.getJCOInstance(), policy == null ? null : policy.getJCOInstance(), regionName);
-            JCObject objAddOrGetExisting = (JCObject)retObjectAddOrGetExisting;
-            return new NetObject(objAddOrGetExisting);
+            return new NetObject(retObjectAddOrGetExisting);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddOrGetExisting != null ? retObjectAddOrGetExisting.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddOrGetExisting != null ? retObjectAddOrGetExisting.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -448,10 +443,9 @@ public class ObjectCache extends NetObjectEnumerable  {
         java.lang.Object retObjectGet = null;
         try {
             retObjectGet = classInstance.Invoke("Get", key, regionName);
-            JCObject objGet = (JCObject)retObjectGet;
-            return new NetObject(objGet);
+            return new NetObject(retObjectGet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -472,10 +466,9 @@ public class ObjectCache extends NetObjectEnumerable  {
         java.lang.Object retObjectRemove = null;
         try {
             retObjectRemove = classInstance.Invoke("Remove", key, regionName);
-            JCObject objRemove = (JCObject)retObjectRemove;
-            return new NetObject(objRemove);
+            return new NetObject(retObjectRemove);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemove != null ? retObjectRemove.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemove != null ? retObjectRemove.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -496,10 +489,9 @@ public class ObjectCache extends NetObjectEnumerable  {
         java.lang.Object retObjectCreateCacheEntryChangeMonitor = null;
         try {
             retObjectCreateCacheEntryChangeMonitor = classInstance.Invoke("CreateCacheEntryChangeMonitor", keys == null ? null : keys.getJCOInstance(), regionName);
-            JCObject objCreateCacheEntryChangeMonitor = (JCObject)retObjectCreateCacheEntryChangeMonitor;
-            return new CacheEntryChangeMonitor(objCreateCacheEntryChangeMonitor);
+            return new CacheEntryChangeMonitor(retObjectCreateCacheEntryChangeMonitor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCacheEntryChangeMonitor != null ? retObjectCreateCacheEntryChangeMonitor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCacheEntryChangeMonitor != null ? retObjectCreateCacheEntryChangeMonitor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -520,10 +512,9 @@ public class ObjectCache extends NetObjectEnumerable  {
         java.lang.Object retObjectAddOrGetExisting = null;
         try {
             retObjectAddOrGetExisting = classInstance.Invoke("AddOrGetExisting", value == null ? null : value.getJCOInstance(), policy == null ? null : policy.getJCOInstance());
-            JCObject objAddOrGetExisting = (JCObject)retObjectAddOrGetExisting;
-            return new CacheItem(objAddOrGetExisting);
+            return new CacheItem(retObjectAddOrGetExisting);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddOrGetExisting != null ? retObjectAddOrGetExisting.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddOrGetExisting != null ? retObjectAddOrGetExisting.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -544,10 +535,9 @@ public class ObjectCache extends NetObjectEnumerable  {
         java.lang.Object retObjectGetCacheItem = null;
         try {
             retObjectGetCacheItem = classInstance.Invoke("GetCacheItem", key, regionName);
-            JCObject objGetCacheItem = (JCObject)retObjectGetCacheItem;
-            return new CacheItem(objGetCacheItem);
+            return new CacheItem(retObjectGetCacheItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCacheItem != null ? retObjectGetCacheItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCacheItem != null ? retObjectGetCacheItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -628,10 +618,9 @@ public class ObjectCache extends NetObjectEnumerable  {
         java.lang.Object retObjectHost = null;
         try {
             retObjectHost = classType.Get("Host");
-            JCObject val = (JCObject)retObjectHost;
-            return new IServiceProviderImplementation(val);
+            return new IServiceProviderImplementation(retObjectHost);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHost != null ? retObjectHost.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHost != null ? retObjectHost.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -681,10 +670,9 @@ public class ObjectCache extends NetObjectEnumerable  {
         java.lang.Object retObjectDefaultCacheCapabilities = null;
         try {
             retObjectDefaultCacheCapabilities = classInstance.Get("DefaultCacheCapabilities");
-            JCObject val = (JCObject)retObjectDefaultCacheCapabilities;
-            return new DefaultCacheCapabilities(val);
+            return new DefaultCacheCapabilities(retObjectDefaultCacheCapabilities);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultCacheCapabilities != null ? retObjectDefaultCacheCapabilities.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultCacheCapabilities != null ? retObjectDefaultCacheCapabilities.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

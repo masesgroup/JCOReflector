@@ -383,10 +383,9 @@ public class SecurityTokenSerializer extends NetObject  {
         java.lang.Object retObjectReadKeyIdentifier = null;
         try {
             retObjectReadKeyIdentifier = classInstance.Invoke("ReadKeyIdentifier", reader == null ? null : reader.getJCOInstance());
-            JCObject objReadKeyIdentifier = (JCObject)retObjectReadKeyIdentifier;
-            return new SecurityKeyIdentifier(objReadKeyIdentifier);
+            return new SecurityKeyIdentifier(retObjectReadKeyIdentifier);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadKeyIdentifier != null ? retObjectReadKeyIdentifier.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadKeyIdentifier != null ? retObjectReadKeyIdentifier.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -417,10 +416,9 @@ public class SecurityTokenSerializer extends NetObject  {
         java.lang.Object retObjectReadKeyIdentifierClause = null;
         try {
             retObjectReadKeyIdentifierClause = classInstance.Invoke("ReadKeyIdentifierClause", reader == null ? null : reader.getJCOInstance());
-            JCObject objReadKeyIdentifierClause = (JCObject)retObjectReadKeyIdentifierClause;
-            return new SecurityKeyIdentifierClause(objReadKeyIdentifierClause);
+            return new SecurityKeyIdentifierClause(retObjectReadKeyIdentifierClause);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadKeyIdentifierClause != null ? retObjectReadKeyIdentifierClause.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadKeyIdentifierClause != null ? retObjectReadKeyIdentifierClause.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -452,10 +450,9 @@ public class SecurityTokenSerializer extends NetObject  {
         java.lang.Object retObjectReadToken = null;
         try {
             retObjectReadToken = classInstance.Invoke("ReadToken", reader == null ? null : reader.getJCOInstance(), tokenResolver == null ? null : tokenResolver.getJCOInstance());
-            JCObject objReadToken = (JCObject)retObjectReadToken;
-            return new SecurityToken(objReadToken);
+            return new SecurityToken(retObjectReadToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadToken != null ? retObjectReadToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadToken != null ? retObjectReadToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

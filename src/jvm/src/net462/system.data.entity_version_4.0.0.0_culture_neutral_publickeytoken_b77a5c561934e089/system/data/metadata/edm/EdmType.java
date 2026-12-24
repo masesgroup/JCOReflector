@@ -175,10 +175,9 @@ public class EdmType extends system.data.metadata.edm.GlobalItem  {
         java.lang.Object retObjectGetCollectionType = null;
         try {
             retObjectGetCollectionType = classInstance.Invoke("GetCollectionType");
-            JCObject objGetCollectionType = (JCObject)retObjectGetCollectionType;
-            return new CollectionType(objGetCollectionType);
+            return new CollectionType(retObjectGetCollectionType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCollectionType != null ? retObjectGetCollectionType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCollectionType != null ? retObjectGetCollectionType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +244,9 @@ public class EdmType extends system.data.metadata.edm.GlobalItem  {
         java.lang.Object retObjectBaseType = null;
         try {
             retObjectBaseType = classInstance.Get("BaseType");
-            JCObject val = (JCObject)retObjectBaseType;
-            return new EdmType(val);
+            return new EdmType(retObjectBaseType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaseType != null ? retObjectBaseType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaseType != null ? retObjectBaseType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

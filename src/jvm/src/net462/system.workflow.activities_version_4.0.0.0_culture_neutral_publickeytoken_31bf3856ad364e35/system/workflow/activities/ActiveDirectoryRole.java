@@ -217,10 +217,9 @@ public class ActiveDirectoryRole extends system.workflow.activities.WorkflowRole
         java.lang.Object retObjectGetEntries = null;
         try {
             retObjectGetEntries = classInstance.Invoke("GetEntries");
-            JCObject objGetEntries = (JCObject)retObjectGetEntries;
-            return new ICollection_1Implementation(objGetEntries);
+            return new ICollection_1Implementation(retObjectGetEntries);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEntries != null ? retObjectGetEntries.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEntries != null ? retObjectGetEntries.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +257,9 @@ public class ActiveDirectoryRole extends system.workflow.activities.WorkflowRole
         java.lang.Object retObjectGetSecurityIdentifiers = null;
         try {
             retObjectGetSecurityIdentifiers = classInstance.Invoke("GetSecurityIdentifiers");
-            JCObject objGetSecurityIdentifiers = (JCObject)retObjectGetSecurityIdentifiers;
-            return new IList_1Implementation(objGetSecurityIdentifiers);
+            return new IList_1Implementation(retObjectGetSecurityIdentifiers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSecurityIdentifiers != null ? retObjectGetSecurityIdentifiers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSecurityIdentifiers != null ? retObjectGetSecurityIdentifiers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -297,10 +295,9 @@ public class ActiveDirectoryRole extends system.workflow.activities.WorkflowRole
         java.lang.Object retObjectGetIdentities = null;
         try {
             retObjectGetIdentities = classInstance.Invoke("GetIdentities");
-            JCObject objGetIdentities = (JCObject)retObjectGetIdentities;
-            return new IList_1Implementation(objGetIdentities);
+            return new IList_1Implementation(retObjectGetIdentities);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIdentities != null ? retObjectGetIdentities.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIdentities != null ? retObjectGetIdentities.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -333,10 +330,9 @@ public class ActiveDirectoryRole extends system.workflow.activities.WorkflowRole
         java.lang.Object retObjectGetAllReports = null;
         try {
             retObjectGetAllReports = classInstance.Invoke("GetAllReports");
-            JCObject objGetAllReports = (JCObject)retObjectGetAllReports;
-            return new ActiveDirectoryRole(objGetAllReports);
+            return new ActiveDirectoryRole(retObjectGetAllReports);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAllReports != null ? retObjectGetAllReports.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAllReports != null ? retObjectGetAllReports.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -369,10 +365,9 @@ public class ActiveDirectoryRole extends system.workflow.activities.WorkflowRole
         java.lang.Object retObjectGetDirectReports = null;
         try {
             retObjectGetDirectReports = classInstance.Invoke("GetDirectReports");
-            JCObject objGetDirectReports = (JCObject)retObjectGetDirectReports;
-            return new ActiveDirectoryRole(objGetDirectReports);
+            return new ActiveDirectoryRole(retObjectGetDirectReports);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDirectReports != null ? retObjectGetDirectReports.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDirectReports != null ? retObjectGetDirectReports.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -405,10 +400,9 @@ public class ActiveDirectoryRole extends system.workflow.activities.WorkflowRole
         java.lang.Object retObjectGetManager = null;
         try {
             retObjectGetManager = classInstance.Invoke("GetManager");
-            JCObject objGetManager = (JCObject)retObjectGetManager;
-            return new ActiveDirectoryRole(objGetManager);
+            return new ActiveDirectoryRole(retObjectGetManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetManager != null ? retObjectGetManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetManager != null ? retObjectGetManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -441,10 +435,9 @@ public class ActiveDirectoryRole extends system.workflow.activities.WorkflowRole
         java.lang.Object retObjectGetManagerialChain = null;
         try {
             retObjectGetManagerialChain = classInstance.Invoke("GetManagerialChain");
-            JCObject objGetManagerialChain = (JCObject)retObjectGetManagerialChain;
-            return new ActiveDirectoryRole(objGetManagerialChain);
+            return new ActiveDirectoryRole(retObjectGetManagerialChain);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetManagerialChain != null ? retObjectGetManagerialChain.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetManagerialChain != null ? retObjectGetManagerialChain.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -476,10 +469,9 @@ public class ActiveDirectoryRole extends system.workflow.activities.WorkflowRole
         java.lang.Object retObjectGetPeers = null;
         try {
             retObjectGetPeers = classInstance.Invoke("GetPeers");
-            JCObject objGetPeers = (JCObject)retObjectGetPeers;
-            return new ActiveDirectoryRole(objGetPeers);
+            return new ActiveDirectoryRole(retObjectGetPeers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPeers != null ? retObjectGetPeers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPeers != null ? retObjectGetPeers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -541,10 +533,9 @@ public class ActiveDirectoryRole extends system.workflow.activities.WorkflowRole
         java.lang.Object retObjectRootEntry = null;
         try {
             retObjectRootEntry = classInstance.Get("RootEntry");
-            JCObject val = (JCObject)retObjectRootEntry;
-            return new DirectoryEntry(val);
+            return new DirectoryEntry(retObjectRootEntry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRootEntry != null ? retObjectRootEntry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRootEntry != null ? retObjectRootEntry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

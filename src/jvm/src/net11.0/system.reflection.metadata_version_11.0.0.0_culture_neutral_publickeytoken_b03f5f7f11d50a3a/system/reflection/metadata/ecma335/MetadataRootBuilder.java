@@ -260,10 +260,9 @@ public class MetadataRootBuilder extends NetObject  {
         java.lang.Object retObjectSizes = null;
         try {
             retObjectSizes = classInstance.Get("Sizes");
-            JCObject val = (JCObject)retObjectSizes;
-            return new MetadataSizes(val);
+            return new MetadataSizes(retObjectSizes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizes != null ? retObjectSizes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSizes != null ? retObjectSizes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

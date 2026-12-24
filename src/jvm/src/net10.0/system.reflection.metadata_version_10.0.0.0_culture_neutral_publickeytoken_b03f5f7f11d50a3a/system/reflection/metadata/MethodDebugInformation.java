@@ -177,10 +177,9 @@ public class MethodDebugInformation extends system.ValueType  {
         java.lang.Object retObjectGetStateMachineKickoffMethod = null;
         try {
             retObjectGetStateMachineKickoffMethod = classInstance.Invoke("GetStateMachineKickoffMethod");
-            JCObject objGetStateMachineKickoffMethod = (JCObject)retObjectGetStateMachineKickoffMethod;
-            return new MethodDefinitionHandle(objGetStateMachineKickoffMethod);
+            return new MethodDefinitionHandle(retObjectGetStateMachineKickoffMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStateMachineKickoffMethod != null ? retObjectGetStateMachineKickoffMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStateMachineKickoffMethod != null ? retObjectGetStateMachineKickoffMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -211,10 +210,9 @@ public class MethodDebugInformation extends system.ValueType  {
         java.lang.Object retObjectGetSequencePoints = null;
         try {
             retObjectGetSequencePoints = classInstance.Invoke("GetSequencePoints");
-            JCObject objGetSequencePoints = (JCObject)retObjectGetSequencePoints;
-            return new SequencePointCollection(objGetSequencePoints);
+            return new SequencePointCollection(retObjectGetSequencePoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSequencePoints != null ? retObjectGetSequencePoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSequencePoints != null ? retObjectGetSequencePoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -240,10 +238,9 @@ public class MethodDebugInformation extends system.ValueType  {
         java.lang.Object retObjectSequencePointsBlob = null;
         try {
             retObjectSequencePointsBlob = classInstance.Get("SequencePointsBlob");
-            JCObject val = (JCObject)retObjectSequencePointsBlob;
-            return new BlobHandle(val);
+            return new BlobHandle(retObjectSequencePointsBlob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSequencePointsBlob != null ? retObjectSequencePointsBlob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSequencePointsBlob != null ? retObjectSequencePointsBlob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -265,10 +262,9 @@ public class MethodDebugInformation extends system.ValueType  {
         java.lang.Object retObjectDocument = null;
         try {
             retObjectDocument = classInstance.Get("Document");
-            JCObject val = (JCObject)retObjectDocument;
-            return new DocumentHandle(val);
+            return new DocumentHandle(retObjectDocument);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocument != null ? retObjectDocument.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocument != null ? retObjectDocument.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -296,10 +292,9 @@ public class MethodDebugInformation extends system.ValueType  {
         java.lang.Object retObjectLocalSignature = null;
         try {
             retObjectLocalSignature = classInstance.Get("LocalSignature");
-            JCObject val = (JCObject)retObjectLocalSignature;
-            return new StandaloneSignatureHandle(val);
+            return new StandaloneSignatureHandle(retObjectLocalSignature);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalSignature != null ? retObjectLocalSignature.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalSignature != null ? retObjectLocalSignature.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

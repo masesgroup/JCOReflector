@@ -195,10 +195,9 @@ public class LateBinding extends NetObject  {
         java.lang.Object retObjectLateGet = null;
         try {
             retObjectLateGet = classType.Invoke("LateGet", o == null ? null : o.getJCOInstance(), objType == null ? null : objType.getJCOInstance(), name, toObjectFromArray(args), paramnames, CopyBack);
-            JCObject objLateGet = (JCObject)retObjectLateGet;
-            return new NetObject(objLateGet);
+            return new NetObject(retObjectLateGet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLateGet != null ? retObjectLateGet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLateGet != null ? retObjectLateGet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +242,9 @@ public class LateBinding extends NetObject  {
         java.lang.Object retObjectLateGet = null;
         try {
             retObjectLateGet = classType.Invoke("LateGet", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1 == null ? null : dupParam1.getJCOInstance(), dupParam2, toObjectFromArray(dupParam3), dupParam4.getJCRefOut(), dupParam5.getJCRefOut());
-            JCObject objLateGet = (JCObject)retObjectLateGet;
-            return new NetObject(objLateGet);
+            return new NetObject(retObjectLateGet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLateGet != null ? retObjectLateGet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLateGet != null ? retObjectLateGet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -288,10 +286,9 @@ public class LateBinding extends NetObject  {
         java.lang.Object retObjectLateIndexGet = null;
         try {
             retObjectLateIndexGet = classType.Invoke("LateIndexGet", o == null ? null : o.getJCOInstance(), toObjectFromArray(args), paramnames);
-            JCObject objLateIndexGet = (JCObject)retObjectLateIndexGet;
-            return new NetObject(objLateIndexGet);
+            return new NetObject(retObjectLateIndexGet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLateIndexGet != null ? retObjectLateIndexGet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLateIndexGet != null ? retObjectLateIndexGet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -333,10 +330,9 @@ public class LateBinding extends NetObject  {
         java.lang.Object retObjectLateIndexGet = null;
         try {
             retObjectLateIndexGet = classType.Invoke("LateIndexGet", dupParam0 == null ? null : dupParam0.getJCOInstance(), toObjectFromArray(dupParam1), dupParam2.getJCRefOut());
-            JCObject objLateIndexGet = (JCObject)retObjectLateIndexGet;
-            return new NetObject(objLateIndexGet);
+            return new NetObject(retObjectLateIndexGet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLateIndexGet != null ? retObjectLateIndexGet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLateIndexGet != null ? retObjectLateIndexGet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

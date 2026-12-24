@@ -163,10 +163,9 @@ public class IXpsFixedDocumentSequenceReaderImplementation extends NetObject imp
         java.lang.Object retObjectGetFixedDocument = null;
         try {
             retObjectGetFixedDocument = classInstance.Invoke("GetFixedDocument", documentSource == null ? null : documentSource.getJCOInstance());
-            JCObject objGetFixedDocument = (JCObject)retObjectGetFixedDocument;
-            return new IXpsFixedDocumentReaderImplementation(objGetFixedDocument);
+            return new IXpsFixedDocumentReaderImplementation(retObjectGetFixedDocument);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFixedDocument != null ? retObjectGetFixedDocument.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFixedDocument != null ? retObjectGetFixedDocument.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -189,10 +188,9 @@ public class IXpsFixedDocumentSequenceReaderImplementation extends NetObject imp
         java.lang.Object retObjectFixedDocuments = null;
         try {
             retObjectFixedDocuments = classInstance.Get("FixedDocuments");
-            JCObject val = (JCObject)retObjectFixedDocuments;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectFixedDocuments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFixedDocuments != null ? retObjectFixedDocuments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFixedDocuments != null ? retObjectFixedDocuments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -211,10 +209,9 @@ public class IXpsFixedDocumentSequenceReaderImplementation extends NetObject imp
         java.lang.Object retObjectPrintTicket = null;
         try {
             retObjectPrintTicket = classInstance.Get("PrintTicket");
-            JCObject val = (JCObject)retObjectPrintTicket;
-            return new PrintTicket(val);
+            return new PrintTicket(retObjectPrintTicket);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrintTicket != null ? retObjectPrintTicket.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrintTicket != null ? retObjectPrintTicket.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -233,10 +230,9 @@ public class IXpsFixedDocumentSequenceReaderImplementation extends NetObject imp
         java.lang.Object retObjectUri = null;
         try {
             retObjectUri = classInstance.Get("Uri");
-            JCObject val = (JCObject)retObjectUri;
-            return new Uri(val);
+            return new Uri(retObjectUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUri != null ? retObjectUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUri != null ? retObjectUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -255,10 +251,9 @@ public class IXpsFixedDocumentSequenceReaderImplementation extends NetObject imp
         java.lang.Object retObjectThumbnail = null;
         try {
             retObjectThumbnail = classInstance.Get("Thumbnail");
-            JCObject val = (JCObject)retObjectThumbnail;
-            return new XpsThumbnail(val);
+            return new XpsThumbnail(retObjectThumbnail);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectThumbnail != null ? retObjectThumbnail.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThumbnail != null ? retObjectThumbnail.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

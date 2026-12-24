@@ -277,10 +277,9 @@ public class PrinterUnitConvert extends NetObject  {
         java.lang.Object retObjectConvert = null;
         try {
             retObjectConvert = classType.Invoke("Convert", value == null ? null : value.getJCOInstance(), fromUnit == null ? null : fromUnit.getJCOInstance(), toUnit == null ? null : toUnit.getJCOInstance());
-            JCObject objConvert = (JCObject)retObjectConvert;
-            return new Point(objConvert);
+            return new Point(retObjectConvert);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvert != null ? retObjectConvert.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvert != null ? retObjectConvert.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -310,10 +309,9 @@ public class PrinterUnitConvert extends NetObject  {
         java.lang.Object retObjectConvert = null;
         try {
             retObjectConvert = classType.Invoke("Convert", value == null ? null : value.getJCOInstance(), fromUnit == null ? null : fromUnit.getJCOInstance(), toUnit == null ? null : toUnit.getJCOInstance());
-            JCObject objConvert = (JCObject)retObjectConvert;
-            return new Margins(objConvert);
+            return new Margins(retObjectConvert);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvert != null ? retObjectConvert.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvert != null ? retObjectConvert.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -335,10 +333,9 @@ public class PrinterUnitConvert extends NetObject  {
         java.lang.Object retObjectConvert = null;
         try {
             retObjectConvert = classType.Invoke("Convert", value == null ? null : value.getJCOInstance(), fromUnit == null ? null : fromUnit.getJCOInstance(), toUnit == null ? null : toUnit.getJCOInstance());
-            JCObject objConvert = (JCObject)retObjectConvert;
-            return new Rectangle(objConvert);
+            return new Rectangle(retObjectConvert);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvert != null ? retObjectConvert.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvert != null ? retObjectConvert.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -360,10 +357,9 @@ public class PrinterUnitConvert extends NetObject  {
         java.lang.Object retObjectConvert = null;
         try {
             retObjectConvert = classType.Invoke("Convert", value == null ? null : value.getJCOInstance(), fromUnit == null ? null : fromUnit.getJCOInstance(), toUnit == null ? null : toUnit.getJCOInstance());
-            JCObject objConvert = (JCObject)retObjectConvert;
-            return new Size(objConvert);
+            return new Size(retObjectConvert);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvert != null ? retObjectConvert.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvert != null ? retObjectConvert.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

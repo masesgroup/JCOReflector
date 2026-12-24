@@ -193,10 +193,9 @@ public class DataSourceDescriptor extends NetObject  {
         java.lang.Object retObjectImage = null;
         try {
             retObjectImage = classInstance.Get("Image");
-            JCObject val = (JCObject)retObjectImage;
-            return new Bitmap(val);
+            return new Bitmap(retObjectImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImage != null ? retObjectImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImage != null ? retObjectImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

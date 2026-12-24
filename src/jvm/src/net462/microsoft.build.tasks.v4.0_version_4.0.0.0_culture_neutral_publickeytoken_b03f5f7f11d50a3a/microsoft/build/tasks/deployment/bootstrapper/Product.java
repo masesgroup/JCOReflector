@@ -188,10 +188,9 @@ public class Product extends NetObject  {
         java.lang.Object retObjectProductBuilder = null;
         try {
             retObjectProductBuilder = classInstance.Get("ProductBuilder");
-            JCObject val = (JCObject)retObjectProductBuilder;
-            return new ProductBuilder(val);
+            return new ProductBuilder(retObjectProductBuilder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProductBuilder != null ? retObjectProductBuilder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProductBuilder != null ? retObjectProductBuilder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -210,10 +209,9 @@ public class Product extends NetObject  {
         java.lang.Object retObjectIncludes = null;
         try {
             retObjectIncludes = classInstance.Get("Includes");
-            JCObject val = (JCObject)retObjectIncludes;
-            return new ProductCollection(val);
+            return new ProductCollection(retObjectIncludes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIncludes != null ? retObjectIncludes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIncludes != null ? retObjectIncludes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

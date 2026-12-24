@@ -208,10 +208,9 @@ public class HttpMessageHandlerFactoryElement extends system.configuration.Confi
         java.lang.Object retObjectHandlers = null;
         try {
             retObjectHandlers = classInstance.Get("Handlers");
-            JCObject val = (JCObject)retObjectHandlers;
-            return new DelegatingHandlerElementCollection(val);
+            return new DelegatingHandlerElementCollection(retObjectHandlers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHandlers != null ? retObjectHandlers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHandlers != null ? retObjectHandlers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

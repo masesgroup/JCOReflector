@@ -207,10 +207,9 @@ public class ProviderConnectionPoint extends system.web.ui.webcontrols.webparts.
         java.lang.Object retObjectGetObject = null;
         try {
             retObjectGetObject = classInstance.Invoke("GetObject", control == null ? null : control.getJCOInstance());
-            JCObject objGetObject = (JCObject)retObjectGetObject;
-            return new NetObject(objGetObject);
+            return new NetObject(retObjectGetObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetObject != null ? retObjectGetObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetObject != null ? retObjectGetObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +229,9 @@ public class ProviderConnectionPoint extends system.web.ui.webcontrols.webparts.
         java.lang.Object retObjectGetSecondaryInterfaces = null;
         try {
             retObjectGetSecondaryInterfaces = classInstance.Invoke("GetSecondaryInterfaces", control == null ? null : control.getJCOInstance());
-            JCObject objGetSecondaryInterfaces = (JCObject)retObjectGetSecondaryInterfaces;
-            return new ConnectionInterfaceCollection(objGetSecondaryInterfaces);
+            return new ConnectionInterfaceCollection(retObjectGetSecondaryInterfaces);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSecondaryInterfaces != null ? retObjectGetSecondaryInterfaces.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSecondaryInterfaces != null ? retObjectGetSecondaryInterfaces.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

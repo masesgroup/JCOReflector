@@ -303,10 +303,9 @@ public class InstanceKeyNotReadyException extends system.runtime.durableinstanci
         java.lang.Object retObjectInstanceKey = null;
         try {
             retObjectInstanceKey = classInstance.Get("InstanceKey");
-            JCObject val = (JCObject)retObjectInstanceKey;
-            return new InstanceKey(val);
+            return new InstanceKey(retObjectInstanceKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstanceKey != null ? retObjectInstanceKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstanceKey != null ? retObjectInstanceKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

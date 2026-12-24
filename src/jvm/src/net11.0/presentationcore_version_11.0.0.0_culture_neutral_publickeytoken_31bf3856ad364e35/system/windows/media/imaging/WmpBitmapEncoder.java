@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.windows.media.imaging.BitmapEncoder;
-import system.Single;
 import system.windows.media.imaging.Rotation;
 
 
@@ -1080,16 +1079,41 @@ public class WmpBitmapEncoder extends system.windows.media.imaging.BitmapEncoder
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Media.Imaging.WmpBitmapEncoder.ImageQualityLevel" target="_top">.NET documentation</a>
      */
-    public Single getImageQualityLevel() throws Throwable {
+    public float getImageQualityLevel() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectImageQualityLevel = null;
         try {
             retObjectImageQualityLevel = classInstance.Get("ImageQualityLevel");
-            JCObject val = (JCObject)retObjectImageQualityLevel;
-            return new Single(val);
+            return (float)retObjectImageQualityLevel;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageQualityLevel != null ? retObjectImageQualityLevel.getClass() : "null"), cce);
+            boolean reportImageQualityLevelError = true;
+            java.lang.String retObjectImageQualityLevel_ToString = retObjectImageQualityLevel == null ? "null" : retObjectImageQualityLevel.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectImageQualityLevel != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectImageQualityLevelClass = retObjectImageQualityLevel.getClass();
+                    // java.lang.reflect.Method retObjectImageQualityLevelMethod = retObjectImageQualityLevelClass.getMethod("floatValue");
+                    // return (float)retObjectImageQualityLevelMethod.invoke(retObjectImageQualityLevel);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectImageQualityLevelNumber = java.text.NumberFormat.getInstance().parse(retObjectImageQualityLevel_ToString);
+                    return retObjectImageQualityLevelNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportImageQualityLevelError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectImageQualityLevel != null ? retObjectImageQualityLevel.getClass() : "null", retObjectImageQualityLevel_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportImageQualityLevelError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1113,11 +1137,11 @@ public class WmpBitmapEncoder extends system.windows.media.imaging.BitmapEncoder
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Media.Imaging.WmpBitmapEncoder.ImageQualityLevel" target="_top">.NET documentation</a>
      */
-    public void setImageQualityLevel(Single ImageQualityLevel) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArrayTypeMismatchException, system.NotSupportedException, system.ObjectDisposedException, system.RankException, system.IndexOutOfRangeException, system.FormatException {
+    public void setImageQualityLevel(float ImageQualityLevel) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArrayTypeMismatchException, system.NotSupportedException, system.ObjectDisposedException, system.RankException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Set("ImageQualityLevel", ImageQualityLevel == null ? null : ImageQualityLevel.getJCOInstance());
+            classInstance.Set("ImageQualityLevel", ImageQualityLevel);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1136,10 +1160,9 @@ public class WmpBitmapEncoder extends system.windows.media.imaging.BitmapEncoder
         java.lang.Object retObjectRotation = null;
         try {
             retObjectRotation = classInstance.Get("Rotation");
-            JCObject val = (JCObject)retObjectRotation;
-            return new Rotation(val);
+            return new Rotation(retObjectRotation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRotation != null ? retObjectRotation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRotation != null ? retObjectRotation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

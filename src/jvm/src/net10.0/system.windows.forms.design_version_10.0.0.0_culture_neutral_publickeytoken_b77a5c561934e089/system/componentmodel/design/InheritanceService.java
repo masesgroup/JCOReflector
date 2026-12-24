@@ -199,10 +199,9 @@ public class InheritanceService extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetInheritanceAttribute = null;
         try {
             retObjectGetInheritanceAttribute = classInstance.Invoke("GetInheritanceAttribute", component == null ? null : component.getJCOInstance());
-            JCObject objGetInheritanceAttribute = (JCObject)retObjectGetInheritanceAttribute;
-            return new InheritanceAttribute(objGetInheritanceAttribute);
+            return new InheritanceAttribute(retObjectGetInheritanceAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInheritanceAttribute != null ? retObjectGetInheritanceAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInheritanceAttribute != null ? retObjectGetInheritanceAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

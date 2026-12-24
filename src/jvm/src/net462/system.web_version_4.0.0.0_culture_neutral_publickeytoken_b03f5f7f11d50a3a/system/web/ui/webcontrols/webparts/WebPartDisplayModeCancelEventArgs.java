@@ -192,10 +192,9 @@ public class WebPartDisplayModeCancelEventArgs extends system.componentmodel.Can
         java.lang.Object retObjectNewDisplayMode = null;
         try {
             retObjectNewDisplayMode = classInstance.Get("NewDisplayMode");
-            JCObject val = (JCObject)retObjectNewDisplayMode;
-            return new WebPartDisplayMode(val);
+            return new WebPartDisplayMode(retObjectNewDisplayMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewDisplayMode != null ? retObjectNewDisplayMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewDisplayMode != null ? retObjectNewDisplayMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

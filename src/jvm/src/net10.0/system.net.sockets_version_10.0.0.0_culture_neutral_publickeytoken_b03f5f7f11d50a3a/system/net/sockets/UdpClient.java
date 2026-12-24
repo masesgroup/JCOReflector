@@ -896,10 +896,9 @@ public class UdpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectBeginReceive = null;
         try {
             retObjectBeginReceive = classInstance.Invoke("BeginReceive", requestCallback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginReceive = (JCObject)retObjectBeginReceive;
-            return new IAsyncResultImplementation(objBeginReceive);
+            return new IAsyncResultImplementation(retObjectBeginReceive);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginReceive != null ? retObjectBeginReceive.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginReceive != null ? retObjectBeginReceive.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -935,10 +934,9 @@ public class UdpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectBeginSend = null;
         try {
             retObjectBeginSend = classInstance.Invoke("BeginSend", datagram, bytes, requestCallback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginSend = (JCObject)retObjectBeginSend;
-            return new IAsyncResultImplementation(objBeginSend);
+            return new IAsyncResultImplementation(retObjectBeginSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginSend != null ? retObjectBeginSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginSend != null ? retObjectBeginSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -974,10 +972,9 @@ public class UdpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectBeginSend = null;
         try {
             retObjectBeginSend = classInstance.Invoke("BeginSend", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3 == null ? null : dupParam3.getJCOInstance());
-            JCObject objBeginSend = (JCObject)retObjectBeginSend;
-            return new IAsyncResultImplementation(objBeginSend);
+            return new IAsyncResultImplementation(retObjectBeginSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginSend != null ? retObjectBeginSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginSend != null ? retObjectBeginSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1014,10 +1011,9 @@ public class UdpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectBeginSend = null;
         try {
             retObjectBeginSend = classInstance.Invoke("BeginSend", datagram, bytes, endPoint == null ? null : endPoint.getJCOInstance(), requestCallback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginSend = (JCObject)retObjectBeginSend;
-            return new IAsyncResultImplementation(objBeginSend);
+            return new IAsyncResultImplementation(retObjectBeginSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginSend != null ? retObjectBeginSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginSend != null ? retObjectBeginSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1054,10 +1050,9 @@ public class UdpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectBeginSend = null;
         try {
             retObjectBeginSend = classInstance.Invoke("BeginSend", dupParam0.getJCRefOut(), dupParam1, dupParam2 == null ? null : dupParam2.getJCOInstance(), dupParam3, dupParam4 == null ? null : dupParam4.getJCOInstance());
-            JCObject objBeginSend = (JCObject)retObjectBeginSend;
-            return new IAsyncResultImplementation(objBeginSend);
+            return new IAsyncResultImplementation(retObjectBeginSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginSend != null ? retObjectBeginSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginSend != null ? retObjectBeginSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1096,10 +1091,9 @@ public class UdpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectBeginSend = null;
         try {
             retObjectBeginSend = classInstance.Invoke("BeginSend", datagram, bytes, hostname, port, requestCallback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginSend = (JCObject)retObjectBeginSend;
-            return new IAsyncResultImplementation(objBeginSend);
+            return new IAsyncResultImplementation(retObjectBeginSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginSend != null ? retObjectBeginSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginSend != null ? retObjectBeginSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1138,10 +1132,9 @@ public class UdpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectBeginSend = null;
         try {
             retObjectBeginSend = classInstance.Invoke("BeginSend", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3, dupParam4, dupParam5 == null ? null : dupParam5.getJCOInstance());
-            JCObject objBeginSend = (JCObject)retObjectBeginSend;
-            return new IAsyncResultImplementation(objBeginSend);
+            return new IAsyncResultImplementation(retObjectBeginSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginSend != null ? retObjectBeginSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginSend != null ? retObjectBeginSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1175,10 +1168,9 @@ public class UdpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSendAsync = null;
         try {
             retObjectSendAsync = classInstance.Invoke("SendAsync", datagram, bytes, endPoint == null ? null : endPoint.getJCOInstance());
-            JCObject objSendAsync = (JCObject)retObjectSendAsync;
-            return new Task_1(objSendAsync);
+            return new Task_1(retObjectSendAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1212,10 +1204,9 @@ public class UdpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSendAsync = null;
         try {
             retObjectSendAsync = classInstance.Invoke("SendAsync", dupParam0.getJCRefOut(), dupParam1, dupParam2 == null ? null : dupParam2.getJCOInstance());
-            JCObject objSendAsync = (JCObject)retObjectSendAsync;
-            return new Task_1(objSendAsync);
+            return new Task_1(retObjectSendAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1252,10 +1243,9 @@ public class UdpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSendAsync = null;
         try {
             retObjectSendAsync = classInstance.Invoke("SendAsync", datagram, bytes, hostname, port);
-            JCObject objSendAsync = (JCObject)retObjectSendAsync;
-            return new Task_1(objSendAsync);
+            return new Task_1(retObjectSendAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1292,10 +1282,9 @@ public class UdpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSendAsync = null;
         try {
             retObjectSendAsync = classInstance.Invoke("SendAsync", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3);
-            JCObject objSendAsync = (JCObject)retObjectSendAsync;
-            return new Task_1(objSendAsync);
+            return new Task_1(retObjectSendAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1328,10 +1317,9 @@ public class UdpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSendAsync = null;
         try {
             retObjectSendAsync = classInstance.Invoke("SendAsync", datagram, bytes);
-            JCObject objSendAsync = (JCObject)retObjectSendAsync;
-            return new Task_1(objSendAsync);
+            return new Task_1(retObjectSendAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1364,10 +1352,9 @@ public class UdpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSendAsync = null;
         try {
             retObjectSendAsync = classInstance.Invoke("SendAsync", dupParam0.getJCRefOut(), dupParam1);
-            JCObject objSendAsync = (JCObject)retObjectSendAsync;
-            return new Task_1(objSendAsync);
+            return new Task_1(retObjectSendAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1398,10 +1385,9 @@ public class UdpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReceiveAsync = null;
         try {
             retObjectReceiveAsync = classInstance.Invoke("ReceiveAsync");
-            JCObject objReceiveAsync = (JCObject)retObjectReceiveAsync;
-            return new Task_1(objReceiveAsync);
+            return new Task_1(retObjectReceiveAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReceiveAsync != null ? retObjectReceiveAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReceiveAsync != null ? retObjectReceiveAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1436,10 +1422,9 @@ public class UdpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSendAsync = null;
         try {
             retObjectSendAsync = classInstance.Invoke("SendAsync", datagram == null ? null : datagram.getJCOInstance(), endPoint == null ? null : endPoint.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objSendAsync = (JCObject)retObjectSendAsync;
-            return new ValueTask_1(objSendAsync);
+            return new ValueTask_1(retObjectSendAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1476,10 +1461,9 @@ public class UdpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSendAsync = null;
         try {
             retObjectSendAsync = classInstance.Invoke("SendAsync", datagram == null ? null : datagram.getJCOInstance(), hostname, port, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objSendAsync = (JCObject)retObjectSendAsync;
-            return new ValueTask_1(objSendAsync);
+            return new ValueTask_1(retObjectSendAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1511,10 +1495,9 @@ public class UdpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSendAsync = null;
         try {
             retObjectSendAsync = classInstance.Invoke("SendAsync", datagram == null ? null : datagram.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objSendAsync = (JCObject)retObjectSendAsync;
-            return new ValueTask_1(objSendAsync);
+            return new ValueTask_1(retObjectSendAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1548,10 +1531,9 @@ public class UdpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReceiveAsync = null;
         try {
             retObjectReceiveAsync = classInstance.Invoke("ReceiveAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReceiveAsync = (JCObject)retObjectReceiveAsync;
-            return new ValueTask_1(objReceiveAsync);
+            return new ValueTask_1(retObjectReceiveAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReceiveAsync != null ? retObjectReceiveAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReceiveAsync != null ? retObjectReceiveAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2347,10 +2329,9 @@ public class UdpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectClient = null;
         try {
             retObjectClient = classInstance.Get("Client");
-            JCObject val = (JCObject)retObjectClient;
-            return new Socket(val);
+            return new Socket(retObjectClient);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClient != null ? retObjectClient.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClient != null ? retObjectClient.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

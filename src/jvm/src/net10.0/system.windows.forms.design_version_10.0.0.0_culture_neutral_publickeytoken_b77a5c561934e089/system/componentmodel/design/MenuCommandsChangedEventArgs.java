@@ -194,10 +194,9 @@ public class MenuCommandsChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectCommand = null;
         try {
             retObjectCommand = classInstance.Get("Command");
-            JCObject val = (JCObject)retObjectCommand;
-            return new MenuCommand(val);
+            return new MenuCommand(retObjectCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommand != null ? retObjectCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommand != null ? retObjectCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class MenuCommandsChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectChangeType = null;
         try {
             retObjectChangeType = classInstance.Get("ChangeType");
-            JCObject val = (JCObject)retObjectChangeType;
-            return new MenuCommandsChangedType(val);
+            return new MenuCommandsChangedType(retObjectChangeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChangeType != null ? retObjectChangeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChangeType != null ? retObjectChangeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -618,10 +618,9 @@ public class NamedPipeServerStream extends system.io.pipes.PipeStream  {
         java.lang.Object retObjectBeginWaitForConnection = null;
         try {
             retObjectBeginWaitForConnection = classInstance.Invoke("BeginWaitForConnection", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginWaitForConnection = (JCObject)retObjectBeginWaitForConnection;
-            return new IAsyncResultImplementation(objBeginWaitForConnection);
+            return new IAsyncResultImplementation(retObjectBeginWaitForConnection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginWaitForConnection != null ? retObjectBeginWaitForConnection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginWaitForConnection != null ? retObjectBeginWaitForConnection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -700,10 +699,9 @@ public class NamedPipeServerStream extends system.io.pipes.PipeStream  {
         java.lang.Object retObjectWaitForConnectionAsync = null;
         try {
             retObjectWaitForConnectionAsync = classInstance.Invoke("WaitForConnectionAsync");
-            JCObject objWaitForConnectionAsync = (JCObject)retObjectWaitForConnectionAsync;
-            return new Task(objWaitForConnectionAsync);
+            return new Task(retObjectWaitForConnectionAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitForConnectionAsync != null ? retObjectWaitForConnectionAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitForConnectionAsync != null ? retObjectWaitForConnectionAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -745,10 +743,9 @@ public class NamedPipeServerStream extends system.io.pipes.PipeStream  {
         java.lang.Object retObjectWaitForConnectionAsync = null;
         try {
             retObjectWaitForConnectionAsync = classInstance.Invoke("WaitForConnectionAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objWaitForConnectionAsync = (JCObject)retObjectWaitForConnectionAsync;
-            return new Task(objWaitForConnectionAsync);
+            return new Task(retObjectWaitForConnectionAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitForConnectionAsync != null ? retObjectWaitForConnectionAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitForConnectionAsync != null ? retObjectWaitForConnectionAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

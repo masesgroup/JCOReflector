@@ -227,10 +227,9 @@ public class XamlSetTypeConverterEventArgs extends system.windows.markup.XamlSet
         java.lang.Object retObjectServiceProvider = null;
         try {
             retObjectServiceProvider = classInstance.Get("ServiceProvider");
-            JCObject val = (JCObject)retObjectServiceProvider;
-            return new ITypeDescriptorContextImplementation(val);
+            return new ITypeDescriptorContextImplementation(retObjectServiceProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServiceProvider != null ? retObjectServiceProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServiceProvider != null ? retObjectServiceProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +265,9 @@ public class XamlSetTypeConverterEventArgs extends system.windows.markup.XamlSet
         java.lang.Object retObjectTypeConverter = null;
         try {
             retObjectTypeConverter = classInstance.Get("TypeConverter");
-            JCObject val = (JCObject)retObjectTypeConverter;
-            return new TypeConverter(val);
+            return new TypeConverter(retObjectTypeConverter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeConverter != null ? retObjectTypeConverter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeConverter != null ? retObjectTypeConverter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -305,10 +303,9 @@ public class XamlSetTypeConverterEventArgs extends system.windows.markup.XamlSet
         java.lang.Object retObjectCultureInfo = null;
         try {
             retObjectCultureInfo = classInstance.Get("CultureInfo");
-            JCObject val = (JCObject)retObjectCultureInfo;
-            return new CultureInfo(val);
+            return new CultureInfo(retObjectCultureInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCultureInfo != null ? retObjectCultureInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCultureInfo != null ? retObjectCultureInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

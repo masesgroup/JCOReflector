@@ -219,10 +219,9 @@ public class HierarchicalVirtualizationConstraints extends system.ValueType  {
         java.lang.Object retObjectCacheLength = null;
         try {
             retObjectCacheLength = classInstance.Get("CacheLength");
-            JCObject val = (JCObject)retObjectCacheLength;
-            return new VirtualizationCacheLength(val);
+            return new VirtualizationCacheLength(retObjectCacheLength);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCacheLength != null ? retObjectCacheLength.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCacheLength != null ? retObjectCacheLength.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -241,10 +240,9 @@ public class HierarchicalVirtualizationConstraints extends system.ValueType  {
         java.lang.Object retObjectCacheLengthUnit = null;
         try {
             retObjectCacheLengthUnit = classInstance.Get("CacheLengthUnit");
-            JCObject val = (JCObject)retObjectCacheLengthUnit;
-            return new VirtualizationCacheLengthUnit(val);
+            return new VirtualizationCacheLengthUnit(retObjectCacheLengthUnit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCacheLengthUnit != null ? retObjectCacheLengthUnit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCacheLengthUnit != null ? retObjectCacheLengthUnit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -263,10 +261,9 @@ public class HierarchicalVirtualizationConstraints extends system.ValueType  {
         java.lang.Object retObjectViewport = null;
         try {
             retObjectViewport = classInstance.Get("Viewport");
-            JCObject val = (JCObject)retObjectViewport;
-            return new Rect(val);
+            return new Rect(retObjectViewport);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectViewport != null ? retObjectViewport.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectViewport != null ? retObjectViewport.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

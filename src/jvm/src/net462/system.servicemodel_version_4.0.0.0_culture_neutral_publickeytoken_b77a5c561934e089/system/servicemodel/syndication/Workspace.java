@@ -243,10 +243,9 @@ public class Workspace extends NetObject  {
         java.lang.Object retObjectAttributeExtensions = null;
         try {
             retObjectAttributeExtensions = classInstance.Get("AttributeExtensions");
-            JCObject val = (JCObject)retObjectAttributeExtensions;
-            return new Dictionary_2(val);
+            return new Dictionary_2(retObjectAttributeExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributeExtensions != null ? retObjectAttributeExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributeExtensions != null ? retObjectAttributeExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -265,10 +264,9 @@ public class Workspace extends NetObject  {
         java.lang.Object retObjectCollections = null;
         try {
             retObjectCollections = classInstance.Get("Collections");
-            JCObject val = (JCObject)retObjectCollections;
-            return new Collection_1(val);
+            return new Collection_1(retObjectCollections);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCollections != null ? retObjectCollections.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCollections != null ? retObjectCollections.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -295,10 +293,9 @@ public class Workspace extends NetObject  {
         java.lang.Object retObjectElementExtensions = null;
         try {
             retObjectElementExtensions = classInstance.Get("ElementExtensions");
-            JCObject val = (JCObject)retObjectElementExtensions;
-            return new SyndicationElementExtensionCollection(val);
+            return new SyndicationElementExtensionCollection(retObjectElementExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectElementExtensions != null ? retObjectElementExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectElementExtensions != null ? retObjectElementExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -317,10 +314,9 @@ public class Workspace extends NetObject  {
         java.lang.Object retObjectTitle = null;
         try {
             retObjectTitle = classInstance.Get("Title");
-            JCObject val = (JCObject)retObjectTitle;
-            return new TextSyndicationContent(val);
+            return new TextSyndicationContent(retObjectTitle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTitle != null ? retObjectTitle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTitle != null ? retObjectTitle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -356,10 +352,9 @@ public class Workspace extends NetObject  {
         java.lang.Object retObjectBaseUri = null;
         try {
             retObjectBaseUri = classInstance.Get("BaseUri");
-            JCObject val = (JCObject)retObjectBaseUri;
-            return new Uri(val);
+            return new Uri(retObjectBaseUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaseUri != null ? retObjectBaseUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaseUri != null ? retObjectBaseUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

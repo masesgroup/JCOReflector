@@ -226,10 +226,9 @@ public class Pen extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new Pen(objClone);
+            return new Pen(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +257,9 @@ public class Pen extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectCloneCurrentValue = null;
         try {
             retObjectCloneCurrentValue = classInstance.Invoke("CloneCurrentValue");
-            JCObject objCloneCurrentValue = (JCObject)retObjectCloneCurrentValue;
-            return new Pen(objCloneCurrentValue);
+            return new Pen(retObjectCloneCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -452,10 +450,9 @@ public class Pen extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectBrush = null;
         try {
             retObjectBrush = classInstance.Get("Brush");
-            JCObject val = (JCObject)retObjectBrush;
-            return new Brush(val);
+            return new Brush(retObjectBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBrush != null ? retObjectBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBrush != null ? retObjectBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -507,10 +504,9 @@ public class Pen extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectDashStyle = null;
         try {
             retObjectDashStyle = classInstance.Get("DashStyle");
-            JCObject val = (JCObject)retObjectDashStyle;
-            return new DashStyle(val);
+            return new DashStyle(retObjectDashStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDashStyle != null ? retObjectDashStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDashStyle != null ? retObjectDashStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -562,10 +558,9 @@ public class Pen extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectDashCap = null;
         try {
             retObjectDashCap = classInstance.Get("DashCap");
-            JCObject val = (JCObject)retObjectDashCap;
-            return new PenLineCap(val);
+            return new PenLineCap(retObjectDashCap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDashCap != null ? retObjectDashCap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDashCap != null ? retObjectDashCap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -617,10 +612,9 @@ public class Pen extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectEndLineCap = null;
         try {
             retObjectEndLineCap = classInstance.Get("EndLineCap");
-            JCObject val = (JCObject)retObjectEndLineCap;
-            return new PenLineCap(val);
+            return new PenLineCap(retObjectEndLineCap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndLineCap != null ? retObjectEndLineCap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndLineCap != null ? retObjectEndLineCap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -672,10 +666,9 @@ public class Pen extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectStartLineCap = null;
         try {
             retObjectStartLineCap = classInstance.Get("StartLineCap");
-            JCObject val = (JCObject)retObjectStartLineCap;
-            return new PenLineCap(val);
+            return new PenLineCap(retObjectStartLineCap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartLineCap != null ? retObjectStartLineCap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartLineCap != null ? retObjectStartLineCap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -727,10 +720,9 @@ public class Pen extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectLineJoin = null;
         try {
             retObjectLineJoin = classInstance.Get("LineJoin");
-            JCObject val = (JCObject)retObjectLineJoin;
-            return new PenLineJoin(val);
+            return new PenLineJoin(retObjectLineJoin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLineJoin != null ? retObjectLineJoin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLineJoin != null ? retObjectLineJoin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

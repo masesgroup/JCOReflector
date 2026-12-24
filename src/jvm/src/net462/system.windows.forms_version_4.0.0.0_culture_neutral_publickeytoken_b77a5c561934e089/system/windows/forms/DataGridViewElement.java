@@ -187,10 +187,9 @@ public class DataGridViewElement extends NetObject  {
         java.lang.Object retObjectDataGridView = null;
         try {
             retObjectDataGridView = classInstance.Get("DataGridView");
-            JCObject val = (JCObject)retObjectDataGridView;
-            return new DataGridView(val);
+            return new DataGridView(retObjectDataGridView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataGridView != null ? retObjectDataGridView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataGridView != null ? retObjectDataGridView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -209,10 +208,9 @@ public class DataGridViewElement extends NetObject  {
         java.lang.Object retObjectState = null;
         try {
             retObjectState = classInstance.Get("State");
-            JCObject val = (JCObject)retObjectState;
-            return new DataGridViewElementStates(val);
+            return new DataGridViewElementStates(retObjectState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectState != null ? retObjectState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectState != null ? retObjectState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

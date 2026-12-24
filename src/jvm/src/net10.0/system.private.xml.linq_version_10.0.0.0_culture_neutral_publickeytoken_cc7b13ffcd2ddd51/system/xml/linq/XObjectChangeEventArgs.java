@@ -192,10 +192,9 @@ public class XObjectChangeEventArgs extends system.EventArgs  {
         java.lang.Object retObjectObjectChange = null;
         try {
             retObjectObjectChange = classInstance.Get("ObjectChange");
-            JCObject val = (JCObject)retObjectObjectChange;
-            return new XObjectChange(val);
+            return new XObjectChange(retObjectObjectChange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectObjectChange != null ? retObjectObjectChange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectObjectChange != null ? retObjectObjectChange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

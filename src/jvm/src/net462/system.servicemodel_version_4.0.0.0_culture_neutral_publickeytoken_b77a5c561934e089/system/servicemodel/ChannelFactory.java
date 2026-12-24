@@ -201,10 +201,9 @@ public class ChannelFactory extends system.servicemodel.channels.CommunicationOb
         java.lang.Object retObjectCredentials = null;
         try {
             retObjectCredentials = classInstance.Get("Credentials");
-            JCObject val = (JCObject)retObjectCredentials;
-            return new ClientCredentials(val);
+            return new ClientCredentials(retObjectCredentials);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCredentials != null ? retObjectCredentials.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCredentials != null ? retObjectCredentials.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -223,10 +222,9 @@ public class ChannelFactory extends system.servicemodel.channels.CommunicationOb
         java.lang.Object retObjectEndpoint = null;
         try {
             retObjectEndpoint = classInstance.Get("Endpoint");
-            JCObject val = (JCObject)retObjectEndpoint;
-            return new ServiceEndpoint(val);
+            return new ServiceEndpoint(retObjectEndpoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndpoint != null ? retObjectEndpoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndpoint != null ? retObjectEndpoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

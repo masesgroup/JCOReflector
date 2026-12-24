@@ -270,10 +270,9 @@ public class ItemsChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectAction = null;
         try {
             retObjectAction = classInstance.Get("Action");
-            JCObject val = (JCObject)retObjectAction;
-            return new NotifyCollectionChangedAction(val);
+            return new NotifyCollectionChangedAction(retObjectAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -292,10 +291,9 @@ public class ItemsChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectOldPosition = null;
         try {
             retObjectOldPosition = classInstance.Get("OldPosition");
-            JCObject val = (JCObject)retObjectOldPosition;
-            return new GeneratorPosition(val);
+            return new GeneratorPosition(retObjectOldPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOldPosition != null ? retObjectOldPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOldPosition != null ? retObjectOldPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -314,10 +312,9 @@ public class ItemsChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectPosition = null;
         try {
             retObjectPosition = classInstance.Get("Position");
-            JCObject val = (JCObject)retObjectPosition;
-            return new GeneratorPosition(val);
+            return new GeneratorPosition(retObjectPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPosition != null ? retObjectPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPosition != null ? retObjectPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

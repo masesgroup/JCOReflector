@@ -219,10 +219,9 @@ public class ToolStripPanel extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectPointToRow = null;
         try {
             retObjectPointToRow = classInstance.Invoke("PointToRow", clientLocation == null ? null : clientLocation.getJCOInstance());
-            JCObject objPointToRow = (JCObject)retObjectPointToRow;
-            return new ToolStripPanelRow(objPointToRow);
+            return new ToolStripPanelRow(retObjectPointToRow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPointToRow != null ? retObjectPointToRow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPointToRow != null ? retObjectPointToRow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -562,10 +561,9 @@ public class ToolStripPanel extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectAutoScrollMargin = null;
         try {
             retObjectAutoScrollMargin = classInstance.Get("AutoScrollMargin");
-            JCObject val = (JCObject)retObjectAutoScrollMargin;
-            return new Size(val);
+            return new Size(retObjectAutoScrollMargin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoScrollMargin != null ? retObjectAutoScrollMargin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoScrollMargin != null ? retObjectAutoScrollMargin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -610,10 +608,9 @@ public class ToolStripPanel extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectAutoScrollMinSize = null;
         try {
             retObjectAutoScrollMinSize = classInstance.Get("AutoScrollMinSize");
-            JCObject val = (JCObject)retObjectAutoScrollMinSize;
-            return new Size(val);
+            return new Size(retObjectAutoScrollMinSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoScrollMinSize != null ? retObjectAutoScrollMinSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoScrollMinSize != null ? retObjectAutoScrollMinSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -656,10 +653,9 @@ public class ToolStripPanel extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectOrientation = null;
         try {
             retObjectOrientation = classInstance.Get("Orientation");
-            JCObject val = (JCObject)retObjectOrientation;
-            return new Orientation(val);
+            return new Orientation(retObjectOrientation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrientation != null ? retObjectOrientation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrientation != null ? retObjectOrientation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -704,10 +700,9 @@ public class ToolStripPanel extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectRowMargin = null;
         try {
             retObjectRowMargin = classInstance.Get("RowMargin");
-            JCObject val = (JCObject)retObjectRowMargin;
-            return new Padding(val);
+            return new Padding(retObjectRowMargin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRowMargin != null ? retObjectRowMargin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRowMargin != null ? retObjectRowMargin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -798,10 +793,9 @@ public class ToolStripPanel extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectRenderer = null;
         try {
             retObjectRenderer = classInstance.Get("Renderer");
-            JCObject val = (JCObject)retObjectRenderer;
-            return new ToolStripRenderer(val);
+            return new ToolStripRenderer(retObjectRenderer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRenderer != null ? retObjectRenderer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRenderer != null ? retObjectRenderer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -853,10 +847,9 @@ public class ToolStripPanel extends system.windows.forms.ContainerControl  {
         java.lang.Object retObjectRenderMode = null;
         try {
             retObjectRenderMode = classInstance.Get("RenderMode");
-            JCObject val = (JCObject)retObjectRenderMode;
-            return new ToolStripRenderMode(val);
+            return new ToolStripRenderMode(retObjectRenderMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRenderMode != null ? retObjectRenderMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRenderMode != null ? retObjectRenderMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

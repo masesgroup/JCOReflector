@@ -442,10 +442,9 @@ public class BitmapData extends NetObject  {
         java.lang.Object retObjectPixelFormat = null;
         try {
             retObjectPixelFormat = classInstance.Get("PixelFormat");
-            JCObject val = (JCObject)retObjectPixelFormat;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectPixelFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPixelFormat != null ? retObjectPixelFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPixelFormat != null ? retObjectPixelFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

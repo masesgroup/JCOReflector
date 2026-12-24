@@ -211,10 +211,9 @@ public class TypeUsage extends system.data.metadata.edm.MetadataItem  {
         java.lang.Object retObjectCreateBinaryTypeUsage = null;
         try {
             retObjectCreateBinaryTypeUsage = classType.Invoke("CreateBinaryTypeUsage", primitiveType == null ? null : primitiveType.getJCOInstance(), isFixedLength);
-            JCObject objCreateBinaryTypeUsage = (JCObject)retObjectCreateBinaryTypeUsage;
-            return new TypeUsage(objCreateBinaryTypeUsage);
+            return new TypeUsage(retObjectCreateBinaryTypeUsage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBinaryTypeUsage != null ? retObjectCreateBinaryTypeUsage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBinaryTypeUsage != null ? retObjectCreateBinaryTypeUsage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -246,10 +245,9 @@ public class TypeUsage extends system.data.metadata.edm.MetadataItem  {
         java.lang.Object retObjectCreateBinaryTypeUsage = null;
         try {
             retObjectCreateBinaryTypeUsage = classType.Invoke("CreateBinaryTypeUsage", primitiveType == null ? null : primitiveType.getJCOInstance(), isFixedLength, maxLength);
-            JCObject objCreateBinaryTypeUsage = (JCObject)retObjectCreateBinaryTypeUsage;
-            return new TypeUsage(objCreateBinaryTypeUsage);
+            return new TypeUsage(retObjectCreateBinaryTypeUsage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBinaryTypeUsage != null ? retObjectCreateBinaryTypeUsage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBinaryTypeUsage != null ? retObjectCreateBinaryTypeUsage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +278,9 @@ public class TypeUsage extends system.data.metadata.edm.MetadataItem  {
         java.lang.Object retObjectCreateDateTimeOffsetTypeUsage = null;
         try {
             retObjectCreateDateTimeOffsetTypeUsage = classType.Invoke("CreateDateTimeOffsetTypeUsage", primitiveType == null ? null : primitiveType.getJCOInstance(), precision == null ? null : precision.getJCOInstance());
-            JCObject objCreateDateTimeOffsetTypeUsage = (JCObject)retObjectCreateDateTimeOffsetTypeUsage;
-            return new TypeUsage(objCreateDateTimeOffsetTypeUsage);
+            return new TypeUsage(retObjectCreateDateTimeOffsetTypeUsage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDateTimeOffsetTypeUsage != null ? retObjectCreateDateTimeOffsetTypeUsage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDateTimeOffsetTypeUsage != null ? retObjectCreateDateTimeOffsetTypeUsage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -314,10 +311,9 @@ public class TypeUsage extends system.data.metadata.edm.MetadataItem  {
         java.lang.Object retObjectCreateDateTimeTypeUsage = null;
         try {
             retObjectCreateDateTimeTypeUsage = classType.Invoke("CreateDateTimeTypeUsage", primitiveType == null ? null : primitiveType.getJCOInstance(), precision == null ? null : precision.getJCOInstance());
-            JCObject objCreateDateTimeTypeUsage = (JCObject)retObjectCreateDateTimeTypeUsage;
-            return new TypeUsage(objCreateDateTimeTypeUsage);
+            return new TypeUsage(retObjectCreateDateTimeTypeUsage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDateTimeTypeUsage != null ? retObjectCreateDateTimeTypeUsage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDateTimeTypeUsage != null ? retObjectCreateDateTimeTypeUsage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -347,10 +343,9 @@ public class TypeUsage extends system.data.metadata.edm.MetadataItem  {
         java.lang.Object retObjectCreateDecimalTypeUsage = null;
         try {
             retObjectCreateDecimalTypeUsage = classType.Invoke("CreateDecimalTypeUsage", primitiveType == null ? null : primitiveType.getJCOInstance());
-            JCObject objCreateDecimalTypeUsage = (JCObject)retObjectCreateDecimalTypeUsage;
-            return new TypeUsage(objCreateDecimalTypeUsage);
+            return new TypeUsage(retObjectCreateDecimalTypeUsage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDecimalTypeUsage != null ? retObjectCreateDecimalTypeUsage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDecimalTypeUsage != null ? retObjectCreateDecimalTypeUsage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -382,10 +377,9 @@ public class TypeUsage extends system.data.metadata.edm.MetadataItem  {
         java.lang.Object retObjectCreateDecimalTypeUsage = null;
         try {
             retObjectCreateDecimalTypeUsage = classType.Invoke("CreateDecimalTypeUsage", primitiveType == null ? null : primitiveType.getJCOInstance(), precision, scale);
-            JCObject objCreateDecimalTypeUsage = (JCObject)retObjectCreateDecimalTypeUsage;
-            return new TypeUsage(objCreateDecimalTypeUsage);
+            return new TypeUsage(retObjectCreateDecimalTypeUsage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDecimalTypeUsage != null ? retObjectCreateDecimalTypeUsage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDecimalTypeUsage != null ? retObjectCreateDecimalTypeUsage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -406,10 +400,9 @@ public class TypeUsage extends system.data.metadata.edm.MetadataItem  {
         java.lang.Object retObjectCreateDefaultTypeUsage = null;
         try {
             retObjectCreateDefaultTypeUsage = classType.Invoke("CreateDefaultTypeUsage", edmType == null ? null : edmType.getJCOInstance());
-            JCObject objCreateDefaultTypeUsage = (JCObject)retObjectCreateDefaultTypeUsage;
-            return new TypeUsage(objCreateDefaultTypeUsage);
+            return new TypeUsage(retObjectCreateDefaultTypeUsage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDefaultTypeUsage != null ? retObjectCreateDefaultTypeUsage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDefaultTypeUsage != null ? retObjectCreateDefaultTypeUsage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -441,10 +434,9 @@ public class TypeUsage extends system.data.metadata.edm.MetadataItem  {
         java.lang.Object retObjectCreateStringTypeUsage = null;
         try {
             retObjectCreateStringTypeUsage = classType.Invoke("CreateStringTypeUsage", primitiveType == null ? null : primitiveType.getJCOInstance(), isUnicode, isFixedLength);
-            JCObject objCreateStringTypeUsage = (JCObject)retObjectCreateStringTypeUsage;
-            return new TypeUsage(objCreateStringTypeUsage);
+            return new TypeUsage(retObjectCreateStringTypeUsage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateStringTypeUsage != null ? retObjectCreateStringTypeUsage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateStringTypeUsage != null ? retObjectCreateStringTypeUsage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -477,10 +469,9 @@ public class TypeUsage extends system.data.metadata.edm.MetadataItem  {
         java.lang.Object retObjectCreateStringTypeUsage = null;
         try {
             retObjectCreateStringTypeUsage = classType.Invoke("CreateStringTypeUsage", primitiveType == null ? null : primitiveType.getJCOInstance(), isUnicode, isFixedLength, maxLength);
-            JCObject objCreateStringTypeUsage = (JCObject)retObjectCreateStringTypeUsage;
-            return new TypeUsage(objCreateStringTypeUsage);
+            return new TypeUsage(retObjectCreateStringTypeUsage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateStringTypeUsage != null ? retObjectCreateStringTypeUsage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateStringTypeUsage != null ? retObjectCreateStringTypeUsage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -511,10 +502,9 @@ public class TypeUsage extends system.data.metadata.edm.MetadataItem  {
         java.lang.Object retObjectCreateTimeTypeUsage = null;
         try {
             retObjectCreateTimeTypeUsage = classType.Invoke("CreateTimeTypeUsage", primitiveType == null ? null : primitiveType.getJCOInstance(), precision == null ? null : precision.getJCOInstance());
-            JCObject objCreateTimeTypeUsage = (JCObject)retObjectCreateTimeTypeUsage;
-            return new TypeUsage(objCreateTimeTypeUsage);
+            return new TypeUsage(retObjectCreateTimeTypeUsage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTimeTypeUsage != null ? retObjectCreateTimeTypeUsage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTimeTypeUsage != null ? retObjectCreateTimeTypeUsage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -537,10 +527,9 @@ public class TypeUsage extends system.data.metadata.edm.MetadataItem  {
         java.lang.Object retObjectEdmType = null;
         try {
             retObjectEdmType = classInstance.Get("EdmType");
-            JCObject val = (JCObject)retObjectEdmType;
-            return new EdmType(val);
+            return new EdmType(retObjectEdmType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEdmType != null ? retObjectEdmType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEdmType != null ? retObjectEdmType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -568,10 +557,9 @@ public class TypeUsage extends system.data.metadata.edm.MetadataItem  {
         java.lang.Object retObjectFacets = null;
         try {
             retObjectFacets = classInstance.Get("Facets");
-            JCObject val = (JCObject)retObjectFacets;
-            return new ReadOnlyMetadataCollection_1(val);
+            return new ReadOnlyMetadataCollection_1(retObjectFacets);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFacets != null ? retObjectFacets.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFacets != null ? retObjectFacets.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -380,10 +380,9 @@ public class RadioButton extends system.windows.forms.ButtonBase  {
         java.lang.Object retObjectCheckAlign = null;
         try {
             retObjectCheckAlign = classInstance.Get("CheckAlign");
-            JCObject val = (JCObject)retObjectCheckAlign;
-            return new ContentAlignment(val);
+            return new ContentAlignment(retObjectCheckAlign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCheckAlign != null ? retObjectCheckAlign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCheckAlign != null ? retObjectCheckAlign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -437,10 +436,9 @@ public class RadioButton extends system.windows.forms.ButtonBase  {
         java.lang.Object retObjectAppearance = null;
         try {
             retObjectAppearance = classInstance.Get("Appearance");
-            JCObject val = (JCObject)retObjectAppearance;
-            return new Appearance(val);
+            return new Appearance(retObjectAppearance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAppearance != null ? retObjectAppearance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAppearance != null ? retObjectAppearance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

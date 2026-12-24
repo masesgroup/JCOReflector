@@ -188,10 +188,9 @@ public class NullFileProvider extends NetObject  {
         java.lang.Object retObjectGetDirectoryContents = null;
         try {
             retObjectGetDirectoryContents = classInstance.Invoke("GetDirectoryContents", subpath);
-            JCObject objGetDirectoryContents = (JCObject)retObjectGetDirectoryContents;
-            return new IDirectoryContentsImplementation(objGetDirectoryContents);
+            return new IDirectoryContentsImplementation(retObjectGetDirectoryContents);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDirectoryContents != null ? retObjectGetDirectoryContents.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDirectoryContents != null ? retObjectGetDirectoryContents.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -211,10 +210,9 @@ public class NullFileProvider extends NetObject  {
         java.lang.Object retObjectGetFileInfo = null;
         try {
             retObjectGetFileInfo = classInstance.Invoke("GetFileInfo", subpath);
-            JCObject objGetFileInfo = (JCObject)retObjectGetFileInfo;
-            return new IFileInfoImplementation(objGetFileInfo);
+            return new IFileInfoImplementation(retObjectGetFileInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFileInfo != null ? retObjectGetFileInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFileInfo != null ? retObjectGetFileInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -234,10 +232,9 @@ public class NullFileProvider extends NetObject  {
         java.lang.Object retObjectWatch = null;
         try {
             retObjectWatch = classInstance.Invoke("Watch", filter);
-            JCObject objWatch = (JCObject)retObjectWatch;
-            return new IChangeTokenImplementation(objWatch);
+            return new IChangeTokenImplementation(retObjectWatch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWatch != null ? retObjectWatch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWatch != null ? retObjectWatch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

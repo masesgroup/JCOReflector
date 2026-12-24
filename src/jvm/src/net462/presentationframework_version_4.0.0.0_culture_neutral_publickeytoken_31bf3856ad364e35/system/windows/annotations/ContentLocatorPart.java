@@ -210,10 +210,9 @@ public class ContentLocatorPart extends NetObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -236,10 +235,9 @@ public class ContentLocatorPart extends NetObject  {
         java.lang.Object retObjectNameValuePairs = null;
         try {
             retObjectNameValuePairs = classInstance.Get("NameValuePairs");
-            JCObject val = (JCObject)retObjectNameValuePairs;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectNameValuePairs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNameValuePairs != null ? retObjectNameValuePairs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNameValuePairs != null ? retObjectNameValuePairs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +256,9 @@ public class ContentLocatorPart extends NetObject  {
         java.lang.Object retObjectPartType = null;
         try {
             retObjectPartType = classInstance.Get("PartType");
-            JCObject val = (JCObject)retObjectPartType;
-            return new XmlQualifiedName(val);
+            return new XmlQualifiedName(retObjectPartType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPartType != null ? retObjectPartType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPartType != null ? retObjectPartType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

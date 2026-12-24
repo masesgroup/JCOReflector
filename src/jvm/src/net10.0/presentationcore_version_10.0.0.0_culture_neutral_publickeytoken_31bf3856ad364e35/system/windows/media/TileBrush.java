@@ -181,10 +181,9 @@ public class TileBrush extends system.windows.media.Brush  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new TileBrush(objClone);
+            return new TileBrush(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -213,10 +212,9 @@ public class TileBrush extends system.windows.media.Brush  {
         java.lang.Object retObjectCloneCurrentValue = null;
         try {
             retObjectCloneCurrentValue = classInstance.Invoke("CloneCurrentValue");
-            JCObject objCloneCurrentValue = (JCObject)retObjectCloneCurrentValue;
-            return new TileBrush(objCloneCurrentValue);
+            return new TileBrush(retObjectCloneCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -247,10 +245,9 @@ public class TileBrush extends system.windows.media.Brush  {
         java.lang.Object retObjectAlignmentX = null;
         try {
             retObjectAlignmentX = classInstance.Get("AlignmentX");
-            JCObject val = (JCObject)retObjectAlignmentX;
-            return new AlignmentX(val);
+            return new AlignmentX(retObjectAlignmentX);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlignmentX != null ? retObjectAlignmentX.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlignmentX != null ? retObjectAlignmentX.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -303,10 +300,9 @@ public class TileBrush extends system.windows.media.Brush  {
         java.lang.Object retObjectAlignmentY = null;
         try {
             retObjectAlignmentY = classInstance.Get("AlignmentY");
-            JCObject val = (JCObject)retObjectAlignmentY;
-            return new AlignmentY(val);
+            return new AlignmentY(retObjectAlignmentY);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlignmentY != null ? retObjectAlignmentY.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlignmentY != null ? retObjectAlignmentY.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -359,10 +355,9 @@ public class TileBrush extends system.windows.media.Brush  {
         java.lang.Object retObjectViewboxUnits = null;
         try {
             retObjectViewboxUnits = classInstance.Get("ViewboxUnits");
-            JCObject val = (JCObject)retObjectViewboxUnits;
-            return new BrushMappingMode(val);
+            return new BrushMappingMode(retObjectViewboxUnits);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectViewboxUnits != null ? retObjectViewboxUnits.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectViewboxUnits != null ? retObjectViewboxUnits.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -415,10 +410,9 @@ public class TileBrush extends system.windows.media.Brush  {
         java.lang.Object retObjectViewportUnits = null;
         try {
             retObjectViewportUnits = classInstance.Get("ViewportUnits");
-            JCObject val = (JCObject)retObjectViewportUnits;
-            return new BrushMappingMode(val);
+            return new BrushMappingMode(retObjectViewportUnits);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectViewportUnits != null ? retObjectViewportUnits.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectViewportUnits != null ? retObjectViewportUnits.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -471,10 +465,9 @@ public class TileBrush extends system.windows.media.Brush  {
         java.lang.Object retObjectStretch = null;
         try {
             retObjectStretch = classInstance.Get("Stretch");
-            JCObject val = (JCObject)retObjectStretch;
-            return new Stretch(val);
+            return new Stretch(retObjectStretch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStretch != null ? retObjectStretch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStretch != null ? retObjectStretch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -527,10 +520,9 @@ public class TileBrush extends system.windows.media.Brush  {
         java.lang.Object retObjectTileMode = null;
         try {
             retObjectTileMode = classInstance.Get("TileMode");
-            JCObject val = (JCObject)retObjectTileMode;
-            return new TileMode(val);
+            return new TileMode(retObjectTileMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTileMode != null ? retObjectTileMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTileMode != null ? retObjectTileMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -583,10 +575,9 @@ public class TileBrush extends system.windows.media.Brush  {
         java.lang.Object retObjectViewbox = null;
         try {
             retObjectViewbox = classInstance.Get("Viewbox");
-            JCObject val = (JCObject)retObjectViewbox;
-            return new Rect(val);
+            return new Rect(retObjectViewbox);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectViewbox != null ? retObjectViewbox.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectViewbox != null ? retObjectViewbox.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -639,10 +630,9 @@ public class TileBrush extends system.windows.media.Brush  {
         java.lang.Object retObjectViewport = null;
         try {
             retObjectViewport = classInstance.Get("Viewport");
-            JCObject val = (JCObject)retObjectViewport;
-            return new Rect(val);
+            return new Rect(retObjectViewport);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectViewport != null ? retObjectViewport.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectViewport != null ? retObjectViewport.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

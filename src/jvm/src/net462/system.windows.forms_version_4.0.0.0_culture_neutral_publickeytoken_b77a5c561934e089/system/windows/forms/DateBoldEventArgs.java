@@ -269,10 +269,9 @@ public class DateBoldEventArgs extends system.EventArgs  {
         java.lang.Object retObjectStartDate = null;
         try {
             retObjectStartDate = classInstance.Get("StartDate");
-            JCObject val = (JCObject)retObjectStartDate;
-            return new DateTime(val);
+            return new DateTime(retObjectStartDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartDate != null ? retObjectStartDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartDate != null ? retObjectStartDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

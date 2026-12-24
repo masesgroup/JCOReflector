@@ -601,10 +601,9 @@ public class CertificateRequest extends NetObject  {
         java.lang.Object retObjectLoadSigningRequest = null;
         try {
             retObjectLoadSigningRequest = classType.Invoke("LoadSigningRequest", pkcs10, signerHashAlgorithm == null ? null : signerHashAlgorithm.getJCOInstance(), options == null ? null : options.getJCOInstance(), signerSignaturePadding == null ? null : signerSignaturePadding.getJCOInstance());
-            JCObject objLoadSigningRequest = (JCObject)retObjectLoadSigningRequest;
-            return new CertificateRequest(objLoadSigningRequest);
+            return new CertificateRequest(retObjectLoadSigningRequest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadSigningRequest != null ? retObjectLoadSigningRequest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadSigningRequest != null ? retObjectLoadSigningRequest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -641,10 +640,9 @@ public class CertificateRequest extends NetObject  {
         java.lang.Object retObjectLoadSigningRequest = null;
         try {
             retObjectLoadSigningRequest = classType.Invoke("LoadSigningRequest", dupParam0.getJCRefOut(), dupParam1 == null ? null : dupParam1.getJCOInstance(), dupParam2 == null ? null : dupParam2.getJCOInstance(), dupParam3 == null ? null : dupParam3.getJCOInstance());
-            JCObject objLoadSigningRequest = (JCObject)retObjectLoadSigningRequest;
-            return new CertificateRequest(objLoadSigningRequest);
+            return new CertificateRequest(retObjectLoadSigningRequest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadSigningRequest != null ? retObjectLoadSigningRequest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadSigningRequest != null ? retObjectLoadSigningRequest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -681,10 +679,9 @@ public class CertificateRequest extends NetObject  {
         java.lang.Object retObjectLoadSigningRequestPem = null;
         try {
             retObjectLoadSigningRequestPem = classType.Invoke("LoadSigningRequestPem", pkcs10Pem, signerHashAlgorithm == null ? null : signerHashAlgorithm.getJCOInstance(), options == null ? null : options.getJCOInstance(), signerSignaturePadding == null ? null : signerSignaturePadding.getJCOInstance());
-            JCObject objLoadSigningRequestPem = (JCObject)retObjectLoadSigningRequestPem;
-            return new CertificateRequest(objLoadSigningRequestPem);
+            return new CertificateRequest(retObjectLoadSigningRequestPem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadSigningRequestPem != null ? retObjectLoadSigningRequestPem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadSigningRequestPem != null ? retObjectLoadSigningRequestPem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -723,10 +720,9 @@ public class CertificateRequest extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classInstance.Invoke("Create", issuerName == null ? null : issuerName.getJCOInstance(), generator == null ? null : generator.getJCOInstance(), notBefore == null ? null : notBefore.getJCOInstance(), notAfter == null ? null : notAfter.getJCOInstance(), serialNumber);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new X509Certificate2(objCreate);
+            return new X509Certificate2(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -765,10 +761,9 @@ public class CertificateRequest extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classInstance.Invoke("Create", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1 == null ? null : dupParam1.getJCOInstance(), dupParam2 == null ? null : dupParam2.getJCOInstance(), dupParam3 == null ? null : dupParam3.getJCOInstance(), dupParam4.getJCRefOut());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new X509Certificate2(objCreate);
+            return new X509Certificate2(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -810,10 +805,9 @@ public class CertificateRequest extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classInstance.Invoke("Create", issuerCertificate == null ? null : issuerCertificate.getJCOInstance(), notBefore == null ? null : notBefore.getJCOInstance(), notAfter == null ? null : notAfter.getJCOInstance(), serialNumber);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new X509Certificate2(objCreate);
+            return new X509Certificate2(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -855,10 +849,9 @@ public class CertificateRequest extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classInstance.Invoke("Create", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1 == null ? null : dupParam1.getJCOInstance(), dupParam2 == null ? null : dupParam2.getJCOInstance(), dupParam3.getJCRefOut());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new X509Certificate2(objCreate);
+            return new X509Certificate2(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -898,10 +891,9 @@ public class CertificateRequest extends NetObject  {
         java.lang.Object retObjectCreateSelfSigned = null;
         try {
             retObjectCreateSelfSigned = classInstance.Invoke("CreateSelfSigned", notBefore == null ? null : notBefore.getJCOInstance(), notAfter == null ? null : notAfter.getJCOInstance());
-            JCObject objCreateSelfSigned = (JCObject)retObjectCreateSelfSigned;
-            return new X509Certificate2(objCreateSelfSigned);
+            return new X509Certificate2(retObjectCreateSelfSigned);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSelfSigned != null ? retObjectCreateSelfSigned.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSelfSigned != null ? retObjectCreateSelfSigned.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -993,10 +985,9 @@ public class CertificateRequest extends NetObject  {
         java.lang.Object retObjectOtherRequestAttributes = null;
         try {
             retObjectOtherRequestAttributes = classInstance.Get("OtherRequestAttributes");
-            JCObject val = (JCObject)retObjectOtherRequestAttributes;
-            return new Collection_1(val);
+            return new Collection_1(retObjectOtherRequestAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOtherRequestAttributes != null ? retObjectOtherRequestAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOtherRequestAttributes != null ? retObjectOtherRequestAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1015,10 +1006,9 @@ public class CertificateRequest extends NetObject  {
         java.lang.Object retObjectCertificateExtensions = null;
         try {
             retObjectCertificateExtensions = classInstance.Get("CertificateExtensions");
-            JCObject val = (JCObject)retObjectCertificateExtensions;
-            return new Collection_1(val);
+            return new Collection_1(retObjectCertificateExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCertificateExtensions != null ? retObjectCertificateExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCertificateExtensions != null ? retObjectCertificateExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1037,10 +1027,9 @@ public class CertificateRequest extends NetObject  {
         java.lang.Object retObjectHashAlgorithm = null;
         try {
             retObjectHashAlgorithm = classInstance.Get("HashAlgorithm");
-            JCObject val = (JCObject)retObjectHashAlgorithm;
-            return new HashAlgorithmName(val);
+            return new HashAlgorithmName(retObjectHashAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHashAlgorithm != null ? retObjectHashAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHashAlgorithm != null ? retObjectHashAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1059,10 +1048,9 @@ public class CertificateRequest extends NetObject  {
         java.lang.Object retObjectPublicKey = null;
         try {
             retObjectPublicKey = classInstance.Get("PublicKey");
-            JCObject val = (JCObject)retObjectPublicKey;
-            return new PublicKey(val);
+            return new PublicKey(retObjectPublicKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPublicKey != null ? retObjectPublicKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPublicKey != null ? retObjectPublicKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1081,10 +1069,9 @@ public class CertificateRequest extends NetObject  {
         java.lang.Object retObjectSubjectName = null;
         try {
             retObjectSubjectName = classInstance.Get("SubjectName");
-            JCObject val = (JCObject)retObjectSubjectName;
-            return new X500DistinguishedName(val);
+            return new X500DistinguishedName(retObjectSubjectName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubjectName != null ? retObjectSubjectName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubjectName != null ? retObjectSubjectName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

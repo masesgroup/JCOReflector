@@ -182,10 +182,9 @@ public class XmlDocumentType extends system.xml.XmlLinkedNode  {
         java.lang.Object retObjectCloneNode = null;
         try {
             retObjectCloneNode = classInstance.Invoke("CloneNode", deep);
-            JCObject objCloneNode = (JCObject)retObjectCloneNode;
-            return new XmlNode(objCloneNode);
+            return new XmlNode(retObjectCloneNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneNode != null ? retObjectCloneNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneNode != null ? retObjectCloneNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -305,10 +304,9 @@ public class XmlDocumentType extends system.xml.XmlLinkedNode  {
         java.lang.Object retObjectEntities = null;
         try {
             retObjectEntities = classInstance.Get("Entities");
-            JCObject val = (JCObject)retObjectEntities;
-            return new XmlNamedNodeMap(val);
+            return new XmlNamedNodeMap(retObjectEntities);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEntities != null ? retObjectEntities.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEntities != null ? retObjectEntities.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -327,10 +325,9 @@ public class XmlDocumentType extends system.xml.XmlLinkedNode  {
         java.lang.Object retObjectNotations = null;
         try {
             retObjectNotations = classInstance.Get("Notations");
-            JCObject val = (JCObject)retObjectNotations;
-            return new XmlNamedNodeMap(val);
+            return new XmlNamedNodeMap(retObjectNotations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNotations != null ? retObjectNotations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNotations != null ? retObjectNotations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

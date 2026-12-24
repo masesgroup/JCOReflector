@@ -2138,10 +2138,9 @@ public class DatePrototype extends microsoft.jscript.DateObject  {
         java.lang.Object retObjectgetVarDate = null;
         try {
             retObjectgetVarDate = classType.Invoke("getVarDate", thisob == null ? null : thisob.getJCOInstance());
-            JCObject objgetVarDate = (JCObject)retObjectgetVarDate;
-            return new NetObject(objgetVarDate);
+            return new NetObject(retObjectgetVarDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectgetVarDate != null ? retObjectgetVarDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectgetVarDate != null ? retObjectgetVarDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2408,10 +2407,9 @@ public class DatePrototype extends microsoft.jscript.DateObject  {
         java.lang.Object retObjectconstructor = null;
         try {
             retObjectconstructor = classType.Get("constructor");
-            JCObject val = (JCObject)retObjectconstructor;
-            return new DateConstructor(val);
+            return new DateConstructor(retObjectconstructor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectconstructor != null ? retObjectconstructor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectconstructor != null ? retObjectconstructor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

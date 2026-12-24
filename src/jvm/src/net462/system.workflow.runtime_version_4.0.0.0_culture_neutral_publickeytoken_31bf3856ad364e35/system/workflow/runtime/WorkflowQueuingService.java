@@ -216,10 +216,9 @@ public class WorkflowQueuingService extends NetObject  {
         java.lang.Object retObjectCreateWorkflowQueue = null;
         try {
             retObjectCreateWorkflowQueue = classInstance.Invoke("CreateWorkflowQueue", queueName == null ? null : queueName.getJCOInstance(), transactional);
-            JCObject objCreateWorkflowQueue = (JCObject)retObjectCreateWorkflowQueue;
-            return new WorkflowQueue(objCreateWorkflowQueue);
+            return new WorkflowQueue(retObjectCreateWorkflowQueue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateWorkflowQueue != null ? retObjectCreateWorkflowQueue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateWorkflowQueue != null ? retObjectCreateWorkflowQueue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -249,10 +248,9 @@ public class WorkflowQueuingService extends NetObject  {
         java.lang.Object retObjectGetWorkflowQueue = null;
         try {
             retObjectGetWorkflowQueue = classInstance.Invoke("GetWorkflowQueue", queueName == null ? null : queueName.getJCOInstance());
-            JCObject objGetWorkflowQueue = (JCObject)retObjectGetWorkflowQueue;
-            return new WorkflowQueue(objGetWorkflowQueue);
+            return new WorkflowQueue(retObjectGetWorkflowQueue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetWorkflowQueue != null ? retObjectGetWorkflowQueue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetWorkflowQueue != null ? retObjectGetWorkflowQueue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

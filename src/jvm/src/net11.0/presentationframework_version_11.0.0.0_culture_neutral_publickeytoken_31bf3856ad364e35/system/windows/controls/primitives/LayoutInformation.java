@@ -179,10 +179,9 @@ public class LayoutInformation extends NetObject  {
         java.lang.Object retObjectGetLayoutClip = null;
         try {
             retObjectGetLayoutClip = classType.Invoke("GetLayoutClip", element == null ? null : element.getJCOInstance());
-            JCObject objGetLayoutClip = (JCObject)retObjectGetLayoutClip;
-            return new Geometry(objGetLayoutClip);
+            return new Geometry(retObjectGetLayoutClip);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLayoutClip != null ? retObjectGetLayoutClip.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLayoutClip != null ? retObjectGetLayoutClip.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -207,10 +206,9 @@ public class LayoutInformation extends NetObject  {
         java.lang.Object retObjectGetLayoutSlot = null;
         try {
             retObjectGetLayoutSlot = classType.Invoke("GetLayoutSlot", element == null ? null : element.getJCOInstance());
-            JCObject objGetLayoutSlot = (JCObject)retObjectGetLayoutSlot;
-            return new Rect(objGetLayoutSlot);
+            return new Rect(retObjectGetLayoutSlot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLayoutSlot != null ? retObjectGetLayoutSlot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLayoutSlot != null ? retObjectGetLayoutSlot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -242,10 +240,9 @@ public class LayoutInformation extends NetObject  {
         java.lang.Object retObjectGetLayoutExceptionElement = null;
         try {
             retObjectGetLayoutExceptionElement = classType.Invoke("GetLayoutExceptionElement", dispatcher == null ? null : dispatcher.getJCOInstance());
-            JCObject objGetLayoutExceptionElement = (JCObject)retObjectGetLayoutExceptionElement;
-            return new UIElement(objGetLayoutExceptionElement);
+            return new UIElement(retObjectGetLayoutExceptionElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLayoutExceptionElement != null ? retObjectGetLayoutExceptionElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLayoutExceptionElement != null ? retObjectGetLayoutExceptionElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

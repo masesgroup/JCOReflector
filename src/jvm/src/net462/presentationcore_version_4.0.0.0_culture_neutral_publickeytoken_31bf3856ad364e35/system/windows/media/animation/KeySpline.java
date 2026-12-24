@@ -356,10 +356,9 @@ public class KeySpline extends system.windows.Freezable  {
         java.lang.Object retObjectControlPoint1 = null;
         try {
             retObjectControlPoint1 = classInstance.Get("ControlPoint1");
-            JCObject val = (JCObject)retObjectControlPoint1;
-            return new Point(val);
+            return new Point(retObjectControlPoint1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectControlPoint1 != null ? retObjectControlPoint1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectControlPoint1 != null ? retObjectControlPoint1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -408,10 +407,9 @@ public class KeySpline extends system.windows.Freezable  {
         java.lang.Object retObjectControlPoint2 = null;
         try {
             retObjectControlPoint2 = classInstance.Get("ControlPoint2");
-            JCObject val = (JCObject)retObjectControlPoint2;
-            return new Point(val);
+            return new Point(retObjectControlPoint2);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectControlPoint2 != null ? retObjectControlPoint2.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectControlPoint2 != null ? retObjectControlPoint2.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

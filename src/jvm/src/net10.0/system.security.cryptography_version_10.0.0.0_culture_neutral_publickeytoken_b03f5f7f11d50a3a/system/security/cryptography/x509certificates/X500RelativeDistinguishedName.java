@@ -179,10 +179,9 @@ public class X500RelativeDistinguishedName extends NetObject  {
         java.lang.Object retObjectGetSingleElementType = null;
         try {
             retObjectGetSingleElementType = classInstance.Invoke("GetSingleElementType");
-            JCObject objGetSingleElementType = (JCObject)retObjectGetSingleElementType;
-            return new Oid(objGetSingleElementType);
+            return new Oid(retObjectGetSingleElementType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSingleElementType != null ? retObjectGetSingleElementType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSingleElementType != null ? retObjectGetSingleElementType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -259,10 +258,9 @@ public class X500RelativeDistinguishedName extends NetObject  {
         java.lang.Object retObjectRawData = null;
         try {
             retObjectRawData = classInstance.Get("RawData");
-            JCObject val = (JCObject)retObjectRawData;
-            return new ReadOnlyMemory_1(val);
+            return new ReadOnlyMemory_1(retObjectRawData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRawData != null ? retObjectRawData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRawData != null ? retObjectRawData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

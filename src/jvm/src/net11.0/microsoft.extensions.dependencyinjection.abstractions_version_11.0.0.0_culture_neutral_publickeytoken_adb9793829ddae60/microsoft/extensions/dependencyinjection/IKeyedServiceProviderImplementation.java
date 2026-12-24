@@ -160,10 +160,9 @@ public class IKeyedServiceProviderImplementation extends NetObject implements IK
         java.lang.Object retObjectGetKeyedService = null;
         try {
             retObjectGetKeyedService = classInstance.Invoke("GetKeyedService", serviceType == null ? null : serviceType.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance());
-            JCObject objGetKeyedService = (JCObject)retObjectGetKeyedService;
-            return new NetObject(objGetKeyedService);
+            return new NetObject(retObjectGetKeyedService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetKeyedService != null ? retObjectGetKeyedService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetKeyedService != null ? retObjectGetKeyedService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -184,10 +183,9 @@ public class IKeyedServiceProviderImplementation extends NetObject implements IK
         java.lang.Object retObjectGetRequiredKeyedService = null;
         try {
             retObjectGetRequiredKeyedService = classInstance.Invoke("GetRequiredKeyedService", serviceType == null ? null : serviceType.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance());
-            JCObject objGetRequiredKeyedService = (JCObject)retObjectGetRequiredKeyedService;
-            return new NetObject(objGetRequiredKeyedService);
+            return new NetObject(retObjectGetRequiredKeyedService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRequiredKeyedService != null ? retObjectGetRequiredKeyedService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRequiredKeyedService != null ? retObjectGetRequiredKeyedService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -207,10 +205,9 @@ public class IKeyedServiceProviderImplementation extends NetObject implements IK
         java.lang.Object retObjectGetService = null;
         try {
             retObjectGetService = classInstance.Invoke("GetService", serviceType == null ? null : serviceType.getJCOInstance());
-            JCObject objGetService = (JCObject)retObjectGetService;
-            return new NetObject(objGetService);
+            return new NetObject(retObjectGetService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetService != null ? retObjectGetService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetService != null ? retObjectGetService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

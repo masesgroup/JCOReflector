@@ -205,10 +205,9 @@ public class Viewbox extends system.windows.controls.Decorator  {
         java.lang.Object retObjectStretchDirection = null;
         try {
             retObjectStretchDirection = classInstance.Get("StretchDirection");
-            JCObject val = (JCObject)retObjectStretchDirection;
-            return new StretchDirection(val);
+            return new StretchDirection(retObjectStretchDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStretchDirection != null ? retObjectStretchDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStretchDirection != null ? retObjectStretchDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -260,10 +259,9 @@ public class Viewbox extends system.windows.controls.Decorator  {
         java.lang.Object retObjectStretch = null;
         try {
             retObjectStretch = classInstance.Get("Stretch");
-            JCObject val = (JCObject)retObjectStretch;
-            return new Stretch(val);
+            return new Stretch(retObjectStretch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStretch != null ? retObjectStretch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStretch != null ? retObjectStretch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

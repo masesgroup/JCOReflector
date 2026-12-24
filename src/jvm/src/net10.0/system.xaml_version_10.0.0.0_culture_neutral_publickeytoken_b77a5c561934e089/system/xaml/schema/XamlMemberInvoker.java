@@ -210,10 +210,9 @@ public class XamlMemberInvoker extends NetObject  {
         java.lang.Object retObjectGetValue = null;
         try {
             retObjectGetValue = classInstance.Invoke("GetValue", instance == null ? null : instance.getJCOInstance());
-            JCObject objGetValue = (JCObject)retObjectGetValue;
-            return new NetObject(objGetValue);
+            return new NetObject(retObjectGetValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValue != null ? retObjectGetValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValue != null ? retObjectGetValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -242,10 +241,9 @@ public class XamlMemberInvoker extends NetObject  {
         java.lang.Object retObjectShouldSerializeValue = null;
         try {
             retObjectShouldSerializeValue = classInstance.Invoke("ShouldSerializeValue", instance == null ? null : instance.getJCOInstance());
-            JCObject objShouldSerializeValue = (JCObject)retObjectShouldSerializeValue;
-            return new ShouldSerializeResult(objShouldSerializeValue);
+            return new ShouldSerializeResult(retObjectShouldSerializeValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShouldSerializeValue != null ? retObjectShouldSerializeValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShouldSerializeValue != null ? retObjectShouldSerializeValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -300,10 +298,9 @@ public class XamlMemberInvoker extends NetObject  {
         java.lang.Object retObjectUnderlyingGetter = null;
         try {
             retObjectUnderlyingGetter = classInstance.Get("UnderlyingGetter");
-            JCObject val = (JCObject)retObjectUnderlyingGetter;
-            return new MethodInfo(val);
+            return new MethodInfo(retObjectUnderlyingGetter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnderlyingGetter != null ? retObjectUnderlyingGetter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnderlyingGetter != null ? retObjectUnderlyingGetter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -326,10 +323,9 @@ public class XamlMemberInvoker extends NetObject  {
         java.lang.Object retObjectUnderlyingSetter = null;
         try {
             retObjectUnderlyingSetter = classInstance.Get("UnderlyingSetter");
-            JCObject val = (JCObject)retObjectUnderlyingSetter;
-            return new MethodInfo(val);
+            return new MethodInfo(retObjectUnderlyingSetter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnderlyingSetter != null ? retObjectUnderlyingSetter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnderlyingSetter != null ? retObjectUnderlyingSetter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -348,10 +344,9 @@ public class XamlMemberInvoker extends NetObject  {
         java.lang.Object retObjectUnknownInvoker = null;
         try {
             retObjectUnknownInvoker = classType.Get("UnknownInvoker");
-            JCObject val = (JCObject)retObjectUnknownInvoker;
-            return new XamlMemberInvoker(val);
+            return new XamlMemberInvoker(retObjectUnknownInvoker);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnknownInvoker != null ? retObjectUnknownInvoker.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnknownInvoker != null ? retObjectUnknownInvoker.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

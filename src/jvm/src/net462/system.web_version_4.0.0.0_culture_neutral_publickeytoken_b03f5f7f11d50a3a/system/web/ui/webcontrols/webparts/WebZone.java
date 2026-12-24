@@ -185,10 +185,9 @@ public class WebZone extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectGetEffectiveChromeType = null;
         try {
             retObjectGetEffectiveChromeType = classInstance.Invoke("GetEffectiveChromeType", part == null ? null : part.getJCOInstance());
-            JCObject objGetEffectiveChromeType = (JCObject)retObjectGetEffectiveChromeType;
-            return new PartChromeType(objGetEffectiveChromeType);
+            return new PartChromeType(retObjectGetEffectiveChromeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEffectiveChromeType != null ? retObjectGetEffectiveChromeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEffectiveChromeType != null ? retObjectGetEffectiveChromeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -503,10 +502,9 @@ public class WebZone extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectVerbButtonType = null;
         try {
             retObjectVerbButtonType = classInstance.Get("VerbButtonType");
-            JCObject val = (JCObject)retObjectVerbButtonType;
-            return new ButtonType(val);
+            return new ButtonType(retObjectVerbButtonType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerbButtonType != null ? retObjectVerbButtonType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerbButtonType != null ? retObjectVerbButtonType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -551,10 +549,9 @@ public class WebZone extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectEmptyZoneTextStyle = null;
         try {
             retObjectEmptyZoneTextStyle = classInstance.Get("EmptyZoneTextStyle");
-            JCObject val = (JCObject)retObjectEmptyZoneTextStyle;
-            return new Style(val);
+            return new Style(retObjectEmptyZoneTextStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEmptyZoneTextStyle != null ? retObjectEmptyZoneTextStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEmptyZoneTextStyle != null ? retObjectEmptyZoneTextStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -580,10 +577,9 @@ public class WebZone extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectErrorStyle = null;
         try {
             retObjectErrorStyle = classInstance.Get("ErrorStyle");
-            JCObject val = (JCObject)retObjectErrorStyle;
-            return new Style(val);
+            return new Style(retObjectErrorStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectErrorStyle != null ? retObjectErrorStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectErrorStyle != null ? retObjectErrorStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -603,10 +599,9 @@ public class WebZone extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectPartChromeStyle = null;
         try {
             retObjectPartChromeStyle = classInstance.Get("PartChromeStyle");
-            JCObject val = (JCObject)retObjectPartChromeStyle;
-            return new Style(val);
+            return new Style(retObjectPartChromeStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPartChromeStyle != null ? retObjectPartChromeStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPartChromeStyle != null ? retObjectPartChromeStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -626,10 +621,9 @@ public class WebZone extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectVerbStyle = null;
         try {
             retObjectVerbStyle = classInstance.Get("VerbStyle");
-            JCObject val = (JCObject)retObjectVerbStyle;
-            return new Style(val);
+            return new Style(retObjectVerbStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerbStyle != null ? retObjectVerbStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerbStyle != null ? retObjectVerbStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -649,10 +643,9 @@ public class WebZone extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectPartStyle = null;
         try {
             retObjectPartStyle = classInstance.Get("PartStyle");
-            JCObject val = (JCObject)retObjectPartStyle;
-            return new TableStyle(val);
+            return new TableStyle(retObjectPartStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPartStyle != null ? retObjectPartStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPartStyle != null ? retObjectPartStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -680,10 +673,9 @@ public class WebZone extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectPartChromePadding = null;
         try {
             retObjectPartChromePadding = classInstance.Get("PartChromePadding");
-            JCObject val = (JCObject)retObjectPartChromePadding;
-            return new Unit(val);
+            return new Unit(retObjectPartChromePadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPartChromePadding != null ? retObjectPartChromePadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPartChromePadding != null ? retObjectPartChromePadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -736,10 +728,9 @@ public class WebZone extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectPartChromeType = null;
         try {
             retObjectPartChromeType = classInstance.Get("PartChromeType");
-            JCObject val = (JCObject)retObjectPartChromeType;
-            return new PartChromeType(val);
+            return new PartChromeType(retObjectPartChromeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPartChromeType != null ? retObjectPartChromeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPartChromeType != null ? retObjectPartChromeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -790,10 +781,9 @@ public class WebZone extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectFooterStyle = null;
         try {
             retObjectFooterStyle = classInstance.Get("FooterStyle");
-            JCObject val = (JCObject)retObjectFooterStyle;
-            return new TitleStyle(val);
+            return new TitleStyle(retObjectFooterStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFooterStyle != null ? retObjectFooterStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFooterStyle != null ? retObjectFooterStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -819,10 +809,9 @@ public class WebZone extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectHeaderStyle = null;
         try {
             retObjectHeaderStyle = classInstance.Get("HeaderStyle");
-            JCObject val = (JCObject)retObjectHeaderStyle;
-            return new TitleStyle(val);
+            return new TitleStyle(retObjectHeaderStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderStyle != null ? retObjectHeaderStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderStyle != null ? retObjectHeaderStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -848,10 +837,9 @@ public class WebZone extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectPartTitleStyle = null;
         try {
             retObjectPartTitleStyle = classInstance.Get("PartTitleStyle");
-            JCObject val = (JCObject)retObjectPartTitleStyle;
-            return new TitleStyle(val);
+            return new TitleStyle(retObjectPartTitleStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPartTitleStyle != null ? retObjectPartTitleStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPartTitleStyle != null ? retObjectPartTitleStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

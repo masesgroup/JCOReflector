@@ -247,10 +247,9 @@ public class DataGridViewTextBoxEditingControl extends system.windows.forms.Text
         java.lang.Object retObjectGetEditingControlFormattedValue = null;
         try {
             retObjectGetEditingControlFormattedValue = classInstance.Invoke("GetEditingControlFormattedValue", context == null ? null : context.getJCOInstance());
-            JCObject objGetEditingControlFormattedValue = (JCObject)retObjectGetEditingControlFormattedValue;
-            return new NetObject(objGetEditingControlFormattedValue);
+            return new NetObject(retObjectGetEditingControlFormattedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEditingControlFormattedValue != null ? retObjectGetEditingControlFormattedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEditingControlFormattedValue != null ? retObjectGetEditingControlFormattedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -475,10 +474,9 @@ public class DataGridViewTextBoxEditingControl extends system.windows.forms.Text
         java.lang.Object retObjectEditingControlFormattedValue = null;
         try {
             retObjectEditingControlFormattedValue = classInstance.Get("EditingControlFormattedValue");
-            JCObject val = (JCObject)retObjectEditingControlFormattedValue;
-            return new NetObject(val);
+            return new NetObject(retObjectEditingControlFormattedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEditingControlFormattedValue != null ? retObjectEditingControlFormattedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEditingControlFormattedValue != null ? retObjectEditingControlFormattedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -527,10 +525,9 @@ public class DataGridViewTextBoxEditingControl extends system.windows.forms.Text
         java.lang.Object retObjectEditingPanelCursor = null;
         try {
             retObjectEditingPanelCursor = classInstance.Get("EditingPanelCursor");
-            JCObject val = (JCObject)retObjectEditingPanelCursor;
-            return new Cursor(val);
+            return new Cursor(retObjectEditingPanelCursor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEditingPanelCursor != null ? retObjectEditingPanelCursor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEditingPanelCursor != null ? retObjectEditingPanelCursor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -549,10 +546,9 @@ public class DataGridViewTextBoxEditingControl extends system.windows.forms.Text
         java.lang.Object retObjectEditingControlDataGridView = null;
         try {
             retObjectEditingControlDataGridView = classInstance.Get("EditingControlDataGridView");
-            JCObject val = (JCObject)retObjectEditingControlDataGridView;
-            return new DataGridView(val);
+            return new DataGridView(retObjectEditingControlDataGridView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEditingControlDataGridView != null ? retObjectEditingControlDataGridView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEditingControlDataGridView != null ? retObjectEditingControlDataGridView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

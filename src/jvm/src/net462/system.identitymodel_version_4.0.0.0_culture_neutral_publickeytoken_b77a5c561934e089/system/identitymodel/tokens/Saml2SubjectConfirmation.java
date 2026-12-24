@@ -234,10 +234,9 @@ public class Saml2SubjectConfirmation extends NetObject  {
         java.lang.Object retObjectNameIdentifier = null;
         try {
             retObjectNameIdentifier = classInstance.Get("NameIdentifier");
-            JCObject val = (JCObject)retObjectNameIdentifier;
-            return new Saml2NameIdentifier(val);
+            return new Saml2NameIdentifier(retObjectNameIdentifier);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNameIdentifier != null ? retObjectNameIdentifier.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNameIdentifier != null ? retObjectNameIdentifier.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -273,10 +272,9 @@ public class Saml2SubjectConfirmation extends NetObject  {
         java.lang.Object retObjectSubjectConfirmationData = null;
         try {
             retObjectSubjectConfirmationData = classInstance.Get("SubjectConfirmationData");
-            JCObject val = (JCObject)retObjectSubjectConfirmationData;
-            return new Saml2SubjectConfirmationData(val);
+            return new Saml2SubjectConfirmationData(retObjectSubjectConfirmationData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubjectConfirmationData != null ? retObjectSubjectConfirmationData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubjectConfirmationData != null ? retObjectSubjectConfirmationData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -312,10 +310,9 @@ public class Saml2SubjectConfirmation extends NetObject  {
         java.lang.Object retObjectMethod = null;
         try {
             retObjectMethod = classInstance.Get("Method");
-            JCObject val = (JCObject)retObjectMethod;
-            return new Uri(val);
+            return new Uri(retObjectMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMethod != null ? retObjectMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMethod != null ? retObjectMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

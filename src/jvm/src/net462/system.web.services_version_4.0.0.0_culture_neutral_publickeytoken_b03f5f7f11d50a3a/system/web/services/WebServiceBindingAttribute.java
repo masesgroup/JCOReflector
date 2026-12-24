@@ -393,10 +393,9 @@ public class WebServiceBindingAttribute extends system.Attribute  {
         java.lang.Object retObjectConformsTo = null;
         try {
             retObjectConformsTo = classInstance.Get("ConformsTo");
-            JCObject val = (JCObject)retObjectConformsTo;
-            return new WsiProfiles(val);
+            return new WsiProfiles(retObjectConformsTo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConformsTo != null ? retObjectConformsTo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConformsTo != null ? retObjectConformsTo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

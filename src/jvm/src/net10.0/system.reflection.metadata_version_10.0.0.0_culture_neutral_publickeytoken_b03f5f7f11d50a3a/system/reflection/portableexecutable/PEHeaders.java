@@ -673,10 +673,9 @@ public class PEHeaders extends NetObject  {
         java.lang.Object retObjectSectionHeaders = null;
         try {
             retObjectSectionHeaders = classInstance.Get("SectionHeaders");
-            JCObject val = (JCObject)retObjectSectionHeaders;
-            return new ImmutableArray_1(val);
+            return new ImmutableArray_1(retObjectSectionHeaders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSectionHeaders != null ? retObjectSectionHeaders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSectionHeaders != null ? retObjectSectionHeaders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -695,10 +694,9 @@ public class PEHeaders extends NetObject  {
         java.lang.Object retObjectCoffHeader = null;
         try {
             retObjectCoffHeader = classInstance.Get("CoffHeader");
-            JCObject val = (JCObject)retObjectCoffHeader;
-            return new CoffHeader(val);
+            return new CoffHeader(retObjectCoffHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCoffHeader != null ? retObjectCoffHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCoffHeader != null ? retObjectCoffHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -717,10 +715,9 @@ public class PEHeaders extends NetObject  {
         java.lang.Object retObjectCorHeader = null;
         try {
             retObjectCorHeader = classInstance.Get("CorHeader");
-            JCObject val = (JCObject)retObjectCorHeader;
-            return new CorHeader(val);
+            return new CorHeader(retObjectCorHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCorHeader != null ? retObjectCorHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCorHeader != null ? retObjectCorHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -739,10 +736,9 @@ public class PEHeaders extends NetObject  {
         java.lang.Object retObjectPEHeader = null;
         try {
             retObjectPEHeader = classInstance.Get("PEHeader");
-            JCObject val = (JCObject)retObjectPEHeader;
-            return new PEHeader(val);
+            return new PEHeader(retObjectPEHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPEHeader != null ? retObjectPEHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPEHeader != null ? retObjectPEHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

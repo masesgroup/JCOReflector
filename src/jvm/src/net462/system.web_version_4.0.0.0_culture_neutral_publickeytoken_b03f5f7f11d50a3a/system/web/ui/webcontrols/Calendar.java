@@ -649,10 +649,9 @@ public class Calendar extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectSelectedDate = null;
         try {
             retObjectSelectedDate = classInstance.Get("SelectedDate");
-            JCObject val = (JCObject)retObjectSelectedDate;
-            return new DateTime(val);
+            return new DateTime(retObjectSelectedDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedDate != null ? retObjectSelectedDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedDate != null ? retObjectSelectedDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -699,10 +698,9 @@ public class Calendar extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectTodaysDate = null;
         try {
             retObjectTodaysDate = classInstance.Get("TodaysDate");
-            JCObject val = (JCObject)retObjectTodaysDate;
-            return new DateTime(val);
+            return new DateTime(retObjectTodaysDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTodaysDate != null ? retObjectTodaysDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTodaysDate != null ? retObjectTodaysDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -755,10 +753,9 @@ public class Calendar extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectVisibleDate = null;
         try {
             retObjectVisibleDate = classInstance.Get("VisibleDate");
-            JCObject val = (JCObject)retObjectVisibleDate;
-            return new DateTime(val);
+            return new DateTime(retObjectVisibleDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVisibleDate != null ? retObjectVisibleDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVisibleDate != null ? retObjectVisibleDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1086,10 +1083,9 @@ public class Calendar extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectSelectionMode = null;
         try {
             retObjectSelectionMode = classInstance.Get("SelectionMode");
-            JCObject val = (JCObject)retObjectSelectionMode;
-            return new CalendarSelectionMode(val);
+            return new CalendarSelectionMode(retObjectSelectionMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionMode != null ? retObjectSelectionMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionMode != null ? retObjectSelectionMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1142,10 +1138,9 @@ public class Calendar extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectDayNameFormat = null;
         try {
             retObjectDayNameFormat = classInstance.Get("DayNameFormat");
-            JCObject val = (JCObject)retObjectDayNameFormat;
-            return new DayNameFormat(val);
+            return new DayNameFormat(retObjectDayNameFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDayNameFormat != null ? retObjectDayNameFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDayNameFormat != null ? retObjectDayNameFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1198,10 +1193,9 @@ public class Calendar extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectFirstDayOfWeek = null;
         try {
             retObjectFirstDayOfWeek = classInstance.Get("FirstDayOfWeek");
-            JCObject val = (JCObject)retObjectFirstDayOfWeek;
-            return new FirstDayOfWeek(val);
+            return new FirstDayOfWeek(retObjectFirstDayOfWeek);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFirstDayOfWeek != null ? retObjectFirstDayOfWeek.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFirstDayOfWeek != null ? retObjectFirstDayOfWeek.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1254,10 +1248,9 @@ public class Calendar extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectNextPrevFormat = null;
         try {
             retObjectNextPrevFormat = classInstance.Get("NextPrevFormat");
-            JCObject val = (JCObject)retObjectNextPrevFormat;
-            return new NextPrevFormat(val);
+            return new NextPrevFormat(retObjectNextPrevFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextPrevFormat != null ? retObjectNextPrevFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNextPrevFormat != null ? retObjectNextPrevFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1301,10 +1294,9 @@ public class Calendar extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectSelectedDates = null;
         try {
             retObjectSelectedDates = classInstance.Get("SelectedDates");
-            JCObject val = (JCObject)retObjectSelectedDates;
-            return new SelectedDatesCollection(val);
+            return new SelectedDatesCollection(retObjectSelectedDates);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedDates != null ? retObjectSelectedDates.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedDates != null ? retObjectSelectedDates.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1332,10 +1324,9 @@ public class Calendar extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectCaptionAlign = null;
         try {
             retObjectCaptionAlign = classInstance.Get("CaptionAlign");
-            JCObject val = (JCObject)retObjectCaptionAlign;
-            return new TableCaptionAlign(val);
+            return new TableCaptionAlign(retObjectCaptionAlign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCaptionAlign != null ? retObjectCaptionAlign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCaptionAlign != null ? retObjectCaptionAlign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1380,10 +1371,9 @@ public class Calendar extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectDayHeaderStyle = null;
         try {
             retObjectDayHeaderStyle = classInstance.Get("DayHeaderStyle");
-            JCObject val = (JCObject)retObjectDayHeaderStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectDayHeaderStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDayHeaderStyle != null ? retObjectDayHeaderStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDayHeaderStyle != null ? retObjectDayHeaderStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1403,10 +1393,9 @@ public class Calendar extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectDayStyle = null;
         try {
             retObjectDayStyle = classInstance.Get("DayStyle");
-            JCObject val = (JCObject)retObjectDayStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectDayStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDayStyle != null ? retObjectDayStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDayStyle != null ? retObjectDayStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1426,10 +1415,9 @@ public class Calendar extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectNextPrevStyle = null;
         try {
             retObjectNextPrevStyle = classInstance.Get("NextPrevStyle");
-            JCObject val = (JCObject)retObjectNextPrevStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectNextPrevStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextPrevStyle != null ? retObjectNextPrevStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNextPrevStyle != null ? retObjectNextPrevStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1449,10 +1437,9 @@ public class Calendar extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectOtherMonthDayStyle = null;
         try {
             retObjectOtherMonthDayStyle = classInstance.Get("OtherMonthDayStyle");
-            JCObject val = (JCObject)retObjectOtherMonthDayStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectOtherMonthDayStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOtherMonthDayStyle != null ? retObjectOtherMonthDayStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOtherMonthDayStyle != null ? retObjectOtherMonthDayStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1472,10 +1459,9 @@ public class Calendar extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectSelectedDayStyle = null;
         try {
             retObjectSelectedDayStyle = classInstance.Get("SelectedDayStyle");
-            JCObject val = (JCObject)retObjectSelectedDayStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectSelectedDayStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedDayStyle != null ? retObjectSelectedDayStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedDayStyle != null ? retObjectSelectedDayStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1495,10 +1481,9 @@ public class Calendar extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectSelectorStyle = null;
         try {
             retObjectSelectorStyle = classInstance.Get("SelectorStyle");
-            JCObject val = (JCObject)retObjectSelectorStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectSelectorStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectorStyle != null ? retObjectSelectorStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectorStyle != null ? retObjectSelectorStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1518,10 +1503,9 @@ public class Calendar extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectTitleStyle = null;
         try {
             retObjectTitleStyle = classInstance.Get("TitleStyle");
-            JCObject val = (JCObject)retObjectTitleStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectTitleStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTitleStyle != null ? retObjectTitleStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTitleStyle != null ? retObjectTitleStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1541,10 +1525,9 @@ public class Calendar extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectTodayDayStyle = null;
         try {
             retObjectTodayDayStyle = classInstance.Get("TodayDayStyle");
-            JCObject val = (JCObject)retObjectTodayDayStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectTodayDayStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTodayDayStyle != null ? retObjectTodayDayStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTodayDayStyle != null ? retObjectTodayDayStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1564,10 +1547,9 @@ public class Calendar extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectWeekendDayStyle = null;
         try {
             retObjectWeekendDayStyle = classInstance.Get("WeekendDayStyle");
-            JCObject val = (JCObject)retObjectWeekendDayStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectWeekendDayStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWeekendDayStyle != null ? retObjectWeekendDayStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWeekendDayStyle != null ? retObjectWeekendDayStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1595,10 +1577,9 @@ public class Calendar extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectTitleFormat = null;
         try {
             retObjectTitleFormat = classInstance.Get("TitleFormat");
-            JCObject val = (JCObject)retObjectTitleFormat;
-            return new TitleFormat(val);
+            return new TitleFormat(retObjectTitleFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTitleFormat != null ? retObjectTitleFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTitleFormat != null ? retObjectTitleFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

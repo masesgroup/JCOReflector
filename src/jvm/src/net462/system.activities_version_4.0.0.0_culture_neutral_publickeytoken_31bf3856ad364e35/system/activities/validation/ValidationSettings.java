@@ -344,10 +344,9 @@ public class ValidationSettings extends NetObject  {
         java.lang.Object retObjectEnvironment = null;
         try {
             retObjectEnvironment = classInstance.Get("Environment");
-            JCObject val = (JCObject)retObjectEnvironment;
-            return new LocationReferenceEnvironment(val);
+            return new LocationReferenceEnvironment(retObjectEnvironment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnvironment != null ? retObjectEnvironment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnvironment != null ? retObjectEnvironment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -385,10 +384,9 @@ public class ValidationSettings extends NetObject  {
         java.lang.Object retObjectAdditionalConstraints = null;
         try {
             retObjectAdditionalConstraints = classInstance.Get("AdditionalConstraints");
-            JCObject val = (JCObject)retObjectAdditionalConstraints;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectAdditionalConstraints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdditionalConstraints != null ? retObjectAdditionalConstraints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdditionalConstraints != null ? retObjectAdditionalConstraints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -407,10 +405,9 @@ public class ValidationSettings extends NetObject  {
         java.lang.Object retObjectCancellationToken = null;
         try {
             retObjectCancellationToken = classInstance.Get("CancellationToken");
-            JCObject val = (JCObject)retObjectCancellationToken;
-            return new CancellationToken(val);
+            return new CancellationToken(retObjectCancellationToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCancellationToken != null ? retObjectCancellationToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCancellationToken != null ? retObjectCancellationToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

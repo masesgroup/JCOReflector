@@ -197,10 +197,9 @@ public class BindingCollectionElement extends system.configuration.Configuration
         java.lang.Object retObjectConfiguredBindings = null;
         try {
             retObjectConfiguredBindings = classInstance.Get("ConfiguredBindings");
-            JCObject val = (JCObject)retObjectConfiguredBindings;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectConfiguredBindings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConfiguredBindings != null ? retObjectConfiguredBindings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConfiguredBindings != null ? retObjectConfiguredBindings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -254,10 +253,9 @@ public class BindingCollectionElement extends system.configuration.Configuration
         java.lang.Object retObjectBindingType = null;
         try {
             retObjectBindingType = classInstance.Get("BindingType");
-            JCObject val = (JCObject)retObjectBindingType;
-            return new NetType(val);
+            return new NetType(retObjectBindingType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBindingType != null ? retObjectBindingType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBindingType != null ? retObjectBindingType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

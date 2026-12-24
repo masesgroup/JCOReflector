@@ -184,10 +184,9 @@ public class X509CertificateValidator extends NetObject  {
         java.lang.Object retObjectCreateChainTrustValidator = null;
         try {
             retObjectCreateChainTrustValidator = classType.Invoke("CreateChainTrustValidator", useMachineContext, chainPolicy == null ? null : chainPolicy.getJCOInstance());
-            JCObject objCreateChainTrustValidator = (JCObject)retObjectCreateChainTrustValidator;
-            return new X509CertificateValidator(objCreateChainTrustValidator);
+            return new X509CertificateValidator(retObjectCreateChainTrustValidator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateChainTrustValidator != null ? retObjectCreateChainTrustValidator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateChainTrustValidator != null ? retObjectCreateChainTrustValidator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +218,9 @@ public class X509CertificateValidator extends NetObject  {
         java.lang.Object retObjectCreatePeerOrChainTrustValidator = null;
         try {
             retObjectCreatePeerOrChainTrustValidator = classType.Invoke("CreatePeerOrChainTrustValidator", useMachineContext, chainPolicy == null ? null : chainPolicy.getJCOInstance());
-            JCObject objCreatePeerOrChainTrustValidator = (JCObject)retObjectCreatePeerOrChainTrustValidator;
-            return new X509CertificateValidator(objCreatePeerOrChainTrustValidator);
+            return new X509CertificateValidator(retObjectCreatePeerOrChainTrustValidator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePeerOrChainTrustValidator != null ? retObjectCreatePeerOrChainTrustValidator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePeerOrChainTrustValidator != null ? retObjectCreatePeerOrChainTrustValidator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -294,10 +292,9 @@ public class X509CertificateValidator extends NetObject  {
         java.lang.Object retObjectChainTrust = null;
         try {
             retObjectChainTrust = classType.Get("ChainTrust");
-            JCObject val = (JCObject)retObjectChainTrust;
-            return new X509CertificateValidator(val);
+            return new X509CertificateValidator(retObjectChainTrust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChainTrust != null ? retObjectChainTrust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChainTrust != null ? retObjectChainTrust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -316,10 +313,9 @@ public class X509CertificateValidator extends NetObject  {
         java.lang.Object retObjectNone = null;
         try {
             retObjectNone = classType.Get("None");
-            JCObject val = (JCObject)retObjectNone;
-            return new X509CertificateValidator(val);
+            return new X509CertificateValidator(retObjectNone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNone != null ? retObjectNone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNone != null ? retObjectNone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -338,10 +334,9 @@ public class X509CertificateValidator extends NetObject  {
         java.lang.Object retObjectPeerOrChainTrust = null;
         try {
             retObjectPeerOrChainTrust = classType.Get("PeerOrChainTrust");
-            JCObject val = (JCObject)retObjectPeerOrChainTrust;
-            return new X509CertificateValidator(val);
+            return new X509CertificateValidator(retObjectPeerOrChainTrust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPeerOrChainTrust != null ? retObjectPeerOrChainTrust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPeerOrChainTrust != null ? retObjectPeerOrChainTrust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -360,10 +355,9 @@ public class X509CertificateValidator extends NetObject  {
         java.lang.Object retObjectPeerTrust = null;
         try {
             retObjectPeerTrust = classType.Get("PeerTrust");
-            JCObject val = (JCObject)retObjectPeerTrust;
-            return new X509CertificateValidator(val);
+            return new X509CertificateValidator(retObjectPeerTrust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPeerTrust != null ? retObjectPeerTrust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPeerTrust != null ? retObjectPeerTrust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -284,10 +284,9 @@ public class IForwardingLoggerImplementation extends NetObject implements IForwa
         java.lang.Object retObjectBuildEventRedirector = null;
         try {
             retObjectBuildEventRedirector = classInstance.Get("BuildEventRedirector");
-            JCObject val = (JCObject)retObjectBuildEventRedirector;
-            return new IEventRedirectorImplementation(val);
+            return new IEventRedirectorImplementation(retObjectBuildEventRedirector);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildEventRedirector != null ? retObjectBuildEventRedirector.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildEventRedirector != null ? retObjectBuildEventRedirector.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +322,9 @@ public class IForwardingLoggerImplementation extends NetObject implements IForwa
         java.lang.Object retObjectVerbosity = null;
         try {
             retObjectVerbosity = classInstance.Get("Verbosity");
-            JCObject val = (JCObject)retObjectVerbosity;
-            return new LoggerVerbosity(val);
+            return new LoggerVerbosity(retObjectVerbosity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerbosity != null ? retObjectVerbosity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerbosity != null ? retObjectVerbosity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

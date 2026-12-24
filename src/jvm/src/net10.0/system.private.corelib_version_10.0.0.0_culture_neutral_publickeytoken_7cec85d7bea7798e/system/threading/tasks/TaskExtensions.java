@@ -186,10 +186,9 @@ public class TaskExtensions extends NetObject  {
         java.lang.Object retObjectUnwrap = null;
         try {
             retObjectUnwrap = classType.Invoke("Unwrap", task == null ? null : task.getJCOInstance());
-            JCObject objUnwrap = (JCObject)retObjectUnwrap;
-            return new Task(objUnwrap);
+            return new Task(retObjectUnwrap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnwrap != null ? retObjectUnwrap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnwrap != null ? retObjectUnwrap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

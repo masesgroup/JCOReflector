@@ -162,10 +162,9 @@ public class IQueryProviderImplementation extends NetObject implements IQueryPro
         java.lang.Object retObjectCreateQuery = null;
         try {
             retObjectCreateQuery = classInstance.Invoke("CreateQuery", expression == null ? null : expression.getJCOInstance());
-            JCObject objCreateQuery = (JCObject)retObjectCreateQuery;
-            return new IQueryableImplementation(objCreateQuery);
+            return new IQueryableImplementation(retObjectCreateQuery);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateQuery != null ? retObjectCreateQuery.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateQuery != null ? retObjectCreateQuery.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -185,10 +184,9 @@ public class IQueryProviderImplementation extends NetObject implements IQueryPro
         java.lang.Object retObjectExecute = null;
         try {
             retObjectExecute = classInstance.Invoke("Execute", expression == null ? null : expression.getJCOInstance());
-            JCObject objExecute = (JCObject)retObjectExecute;
-            return new NetObject(objExecute);
+            return new NetObject(retObjectExecute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExecute != null ? retObjectExecute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExecute != null ? retObjectExecute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -158,10 +158,9 @@ public class IOptionsChangeTokenSource_1Implementation<TOptions extends IJCOBrid
         java.lang.Object retObjectGetChangeToken = null;
         try {
             retObjectGetChangeToken = classInstance.Invoke("GetChangeToken");
-            JCObject objGetChangeToken = (JCObject)retObjectGetChangeToken;
-            return new IChangeTokenImplementation(objGetChangeToken);
+            return new IChangeTokenImplementation(retObjectGetChangeToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetChangeToken != null ? retObjectGetChangeToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetChangeToken != null ? retObjectGetChangeToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

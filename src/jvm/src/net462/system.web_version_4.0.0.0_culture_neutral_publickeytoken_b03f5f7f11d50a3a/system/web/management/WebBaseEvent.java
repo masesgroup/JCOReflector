@@ -502,10 +502,9 @@ public class WebBaseEvent extends NetObject  {
         java.lang.Object retObjectEventTime = null;
         try {
             retObjectEventTime = classInstance.Get("EventTime");
-            JCObject val = (JCObject)retObjectEventTime;
-            return new DateTime(val);
+            return new DateTime(retObjectEventTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEventTime != null ? retObjectEventTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEventTime != null ? retObjectEventTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -524,10 +523,9 @@ public class WebBaseEvent extends NetObject  {
         java.lang.Object retObjectEventTimeUtc = null;
         try {
             retObjectEventTimeUtc = classInstance.Get("EventTimeUtc");
-            JCObject val = (JCObject)retObjectEventTimeUtc;
-            return new DateTime(val);
+            return new DateTime(retObjectEventTimeUtc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEventTimeUtc != null ? retObjectEventTimeUtc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEventTimeUtc != null ? retObjectEventTimeUtc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -547,10 +545,9 @@ public class WebBaseEvent extends NetObject  {
         java.lang.Object retObjectEventID = null;
         try {
             retObjectEventID = classInstance.Get("EventID");
-            JCObject val = (JCObject)retObjectEventID;
-            return new Guid(val);
+            return new Guid(retObjectEventID);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEventID != null ? retObjectEventID.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEventID != null ? retObjectEventID.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -569,10 +566,9 @@ public class WebBaseEvent extends NetObject  {
         java.lang.Object retObjectEventSource = null;
         try {
             retObjectEventSource = classInstance.Get("EventSource");
-            JCObject val = (JCObject)retObjectEventSource;
-            return new NetObject(val);
+            return new NetObject(retObjectEventSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEventSource != null ? retObjectEventSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEventSource != null ? retObjectEventSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -612,10 +608,9 @@ public class WebBaseEvent extends NetObject  {
         java.lang.Object retObjectApplicationInformation = null;
         try {
             retObjectApplicationInformation = classType.Get("ApplicationInformation");
-            JCObject val = (JCObject)retObjectApplicationInformation;
-            return new WebApplicationInformation(val);
+            return new WebApplicationInformation(retObjectApplicationInformation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplicationInformation != null ? retObjectApplicationInformation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplicationInformation != null ? retObjectApplicationInformation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

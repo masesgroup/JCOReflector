@@ -257,10 +257,9 @@ public class IImmutableDictionary_2Implementation<TKey extends IJCOBridgeReflect
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", key == null ? null : ((IJCOBridgeReflected)key).getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new IImmutableDictionary_2Implementation(objAdd);
+            return new IImmutableDictionary_2Implementation(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +279,9 @@ public class IImmutableDictionary_2Implementation<TKey extends IJCOBridgeReflect
         java.lang.Object retObjectAddRange = null;
         try {
             retObjectAddRange = classInstance.Invoke("AddRange", pairs == null ? null : pairs.getJCOInstance());
-            JCObject objAddRange = (JCObject)retObjectAddRange;
-            return new IImmutableDictionary_2Implementation(objAddRange);
+            return new IImmutableDictionary_2Implementation(retObjectAddRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddRange != null ? retObjectAddRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddRange != null ? retObjectAddRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -302,10 +300,9 @@ public class IImmutableDictionary_2Implementation<TKey extends IJCOBridgeReflect
         java.lang.Object retObjectClear = null;
         try {
             retObjectClear = classInstance.Invoke("Clear");
-            JCObject objClear = (JCObject)retObjectClear;
-            return new IImmutableDictionary_2Implementation(objClear);
+            return new IImmutableDictionary_2Implementation(retObjectClear);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClear != null ? retObjectClear.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClear != null ? retObjectClear.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -325,10 +322,9 @@ public class IImmutableDictionary_2Implementation<TKey extends IJCOBridgeReflect
         java.lang.Object retObjectRemove = null;
         try {
             retObjectRemove = classInstance.Invoke("Remove", key == null ? null : ((IJCOBridgeReflected)key).getJCOInstance());
-            JCObject objRemove = (JCObject)retObjectRemove;
-            return new IImmutableDictionary_2Implementation(objRemove);
+            return new IImmutableDictionary_2Implementation(retObjectRemove);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemove != null ? retObjectRemove.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemove != null ? retObjectRemove.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -348,10 +344,9 @@ public class IImmutableDictionary_2Implementation<TKey extends IJCOBridgeReflect
         java.lang.Object retObjectRemoveRange = null;
         try {
             retObjectRemoveRange = classInstance.Invoke("RemoveRange", keys == null ? null : keys.getJCOInstance());
-            JCObject objRemoveRange = (JCObject)retObjectRemoveRange;
-            return new IImmutableDictionary_2Implementation(objRemoveRange);
+            return new IImmutableDictionary_2Implementation(retObjectRemoveRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveRange != null ? retObjectRemoveRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveRange != null ? retObjectRemoveRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -372,10 +367,9 @@ public class IImmutableDictionary_2Implementation<TKey extends IJCOBridgeReflect
         java.lang.Object retObjectSetItem = null;
         try {
             retObjectSetItem = classInstance.Invoke("SetItem", key == null ? null : ((IJCOBridgeReflected)key).getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
-            JCObject objSetItem = (JCObject)retObjectSetItem;
-            return new IImmutableDictionary_2Implementation(objSetItem);
+            return new IImmutableDictionary_2Implementation(retObjectSetItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetItem != null ? retObjectSetItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetItem != null ? retObjectSetItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -395,10 +389,9 @@ public class IImmutableDictionary_2Implementation<TKey extends IJCOBridgeReflect
         java.lang.Object retObjectSetItems = null;
         try {
             retObjectSetItems = classInstance.Invoke("SetItems", items == null ? null : items.getJCOInstance());
-            JCObject objSetItems = (JCObject)retObjectSetItems;
-            return new IImmutableDictionary_2Implementation(objSetItems);
+            return new IImmutableDictionary_2Implementation(retObjectSetItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetItems != null ? retObjectSetItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetItems != null ? retObjectSetItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -468,10 +461,9 @@ public class IImmutableDictionary_2Implementation<TKey extends IJCOBridgeReflect
         java.lang.Object retObjectKeys = null;
         try {
             retObjectKeys = classInstance.Get("Keys");
-            JCObject val = (JCObject)retObjectKeys;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectKeys);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeys != null ? retObjectKeys.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeys != null ? retObjectKeys.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -490,10 +482,9 @@ public class IImmutableDictionary_2Implementation<TKey extends IJCOBridgeReflect
         java.lang.Object retObjectValues = null;
         try {
             retObjectValues = classInstance.Get("Values");
-            JCObject val = (JCObject)retObjectValues;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

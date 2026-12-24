@@ -176,10 +176,9 @@ public class Binder extends NetObject  {
         java.lang.Object retObjectChangeType = null;
         try {
             retObjectChangeType = classInstance.Invoke("ChangeType", value == null ? null : value.getJCOInstance(), type == null ? null : type.getJCOInstance(), culture == null ? null : culture.getJCOInstance());
-            JCObject objChangeType = (JCObject)retObjectChangeType;
-            return new NetObject(objChangeType);
+            return new NetObject(retObjectChangeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChangeType != null ? retObjectChangeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChangeType != null ? retObjectChangeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -202,10 +201,9 @@ public class Binder extends NetObject  {
         java.lang.Object retObjectBindToField = null;
         try {
             retObjectBindToField = classInstance.Invoke("BindToField", bindingAttr == null ? null : bindingAttr.getJCOInstance(), toObjectFromArray(match), value == null ? null : value.getJCOInstance(), culture == null ? null : culture.getJCOInstance());
-            JCObject objBindToField = (JCObject)retObjectBindToField;
-            return new FieldInfo(objBindToField);
+            return new FieldInfo(retObjectBindToField);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBindToField != null ? retObjectBindToField.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBindToField != null ? retObjectBindToField.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -231,10 +229,9 @@ public class Binder extends NetObject  {
         java.lang.Object retObjectBindToMethod = null;
         try {
             retObjectBindToMethod = classInstance.Invoke("BindToMethod", bindingAttr == null ? null : bindingAttr.getJCOInstance(), toObjectFromArray(match), args.getJCRefOut(), toObjectFromArray(modifiers), culture == null ? null : culture.getJCOInstance(), names, state.getJCRefOut());
-            JCObject objBindToMethod = (JCObject)retObjectBindToMethod;
-            return new MethodBase(objBindToMethod);
+            return new MethodBase(retObjectBindToMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBindToMethod != null ? retObjectBindToMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBindToMethod != null ? retObjectBindToMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -257,10 +254,9 @@ public class Binder extends NetObject  {
         java.lang.Object retObjectSelectMethod = null;
         try {
             retObjectSelectMethod = classInstance.Invoke("SelectMethod", bindingAttr == null ? null : bindingAttr.getJCOInstance(), toObjectFromArray(match), toObjectFromArray(types), toObjectFromArray(modifiers));
-            JCObject objSelectMethod = (JCObject)retObjectSelectMethod;
-            return new MethodBase(objSelectMethod);
+            return new MethodBase(retObjectSelectMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectMethod != null ? retObjectSelectMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectMethod != null ? retObjectSelectMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -284,10 +280,9 @@ public class Binder extends NetObject  {
         java.lang.Object retObjectSelectProperty = null;
         try {
             retObjectSelectProperty = classInstance.Invoke("SelectProperty", bindingAttr == null ? null : bindingAttr.getJCOInstance(), toObjectFromArray(match), returnType == null ? null : returnType.getJCOInstance(), toObjectFromArray(indexes), toObjectFromArray(modifiers));
-            JCObject objSelectProperty = (JCObject)retObjectSelectProperty;
-            return new PropertyInfo(objSelectProperty);
+            return new PropertyInfo(retObjectSelectProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectProperty != null ? retObjectSelectProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectProperty != null ? retObjectSelectProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

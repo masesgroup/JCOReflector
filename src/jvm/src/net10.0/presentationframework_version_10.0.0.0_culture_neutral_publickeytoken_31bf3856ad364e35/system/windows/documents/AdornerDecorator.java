@@ -201,10 +201,9 @@ public class AdornerDecorator extends system.windows.controls.Decorator  {
         java.lang.Object retObjectAdornerLayer = null;
         try {
             retObjectAdornerLayer = classInstance.Get("AdornerLayer");
-            JCObject val = (JCObject)retObjectAdornerLayer;
-            return new AdornerLayer(val);
+            return new AdornerLayer(retObjectAdornerLayer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdornerLayer != null ? retObjectAdornerLayer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdornerLayer != null ? retObjectAdornerLayer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

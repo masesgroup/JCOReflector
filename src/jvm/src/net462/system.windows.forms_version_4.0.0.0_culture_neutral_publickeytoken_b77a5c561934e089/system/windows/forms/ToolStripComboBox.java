@@ -573,10 +573,9 @@ public class ToolStripComboBox extends system.windows.forms.ToolStripControlHost
         java.lang.Object retObjectGetPreferredSize = null;
         try {
             retObjectGetPreferredSize = classInstance.Invoke("GetPreferredSize", constrainingSize == null ? null : constrainingSize.getJCOInstance());
-            JCObject objGetPreferredSize = (JCObject)retObjectGetPreferredSize;
-            return new Size(objGetPreferredSize);
+            return new Size(retObjectGetPreferredSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPreferredSize != null ? retObjectGetPreferredSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPreferredSize != null ? retObjectGetPreferredSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1485,10 +1484,9 @@ public class ToolStripComboBox extends system.windows.forms.ToolStripControlHost
         java.lang.Object retObjectSelectedItem = null;
         try {
             retObjectSelectedItem = classInstance.Get("SelectedItem");
-            JCObject val = (JCObject)retObjectSelectedItem;
-            return new NetObject(val);
+            return new NetObject(retObjectSelectedItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedItem != null ? retObjectSelectedItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedItem != null ? retObjectSelectedItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1591,10 +1589,9 @@ public class ToolStripComboBox extends system.windows.forms.ToolStripControlHost
         java.lang.Object retObjectAutoCompleteMode = null;
         try {
             retObjectAutoCompleteMode = classInstance.Get("AutoCompleteMode");
-            JCObject val = (JCObject)retObjectAutoCompleteMode;
-            return new AutoCompleteMode(val);
+            return new AutoCompleteMode(retObjectAutoCompleteMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoCompleteMode != null ? retObjectAutoCompleteMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoCompleteMode != null ? retObjectAutoCompleteMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1656,10 +1653,9 @@ public class ToolStripComboBox extends system.windows.forms.ToolStripControlHost
         java.lang.Object retObjectAutoCompleteSource = null;
         try {
             retObjectAutoCompleteSource = classInstance.Get("AutoCompleteSource");
-            JCObject val = (JCObject)retObjectAutoCompleteSource;
-            return new AutoCompleteSource(val);
+            return new AutoCompleteSource(retObjectAutoCompleteSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoCompleteSource != null ? retObjectAutoCompleteSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoCompleteSource != null ? retObjectAutoCompleteSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1737,10 +1733,9 @@ public class ToolStripComboBox extends system.windows.forms.ToolStripControlHost
         java.lang.Object retObjectAutoCompleteCustomSource = null;
         try {
             retObjectAutoCompleteCustomSource = classInstance.Get("AutoCompleteCustomSource");
-            JCObject val = (JCObject)retObjectAutoCompleteCustomSource;
-            return new AutoCompleteStringCollection(val);
+            return new AutoCompleteStringCollection(retObjectAutoCompleteCustomSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoCompleteCustomSource != null ? retObjectAutoCompleteCustomSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoCompleteCustomSource != null ? retObjectAutoCompleteCustomSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1791,10 +1786,9 @@ public class ToolStripComboBox extends system.windows.forms.ToolStripControlHost
         java.lang.Object retObjectComboBox = null;
         try {
             retObjectComboBox = classInstance.Get("ComboBox");
-            JCObject val = (JCObject)retObjectComboBox;
-            return new ComboBox(val);
+            return new ComboBox(retObjectComboBox);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComboBox != null ? retObjectComboBox.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComboBox != null ? retObjectComboBox.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1813,10 +1807,9 @@ public class ToolStripComboBox extends system.windows.forms.ToolStripControlHost
         java.lang.Object retObjectDropDownStyle = null;
         try {
             retObjectDropDownStyle = classInstance.Get("DropDownStyle");
-            JCObject val = (JCObject)retObjectDropDownStyle;
-            return new ComboBoxStyle(val);
+            return new ComboBoxStyle(retObjectDropDownStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDropDownStyle != null ? retObjectDropDownStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDropDownStyle != null ? retObjectDropDownStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1873,10 +1866,9 @@ public class ToolStripComboBox extends system.windows.forms.ToolStripControlHost
         java.lang.Object retObjectFlatStyle = null;
         try {
             retObjectFlatStyle = classInstance.Get("FlatStyle");
-            JCObject val = (JCObject)retObjectFlatStyle;
-            return new FlatStyle(val);
+            return new FlatStyle(retObjectFlatStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlatStyle != null ? retObjectFlatStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlatStyle != null ? retObjectFlatStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

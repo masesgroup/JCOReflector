@@ -223,10 +223,9 @@ public class ServiceMetadataExtension extends NetObject  {
         java.lang.Object retObjectMetadata = null;
         try {
             retObjectMetadata = classInstance.Get("Metadata");
-            JCObject val = (JCObject)retObjectMetadata;
-            return new MetadataSet(val);
+            return new MetadataSet(retObjectMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMetadata != null ? retObjectMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMetadata != null ? retObjectMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -256,10 +255,9 @@ public class ServiceMetadataExtension extends NetObject  {
         java.lang.Object retObjectSingleWsdl = null;
         try {
             retObjectSingleWsdl = classInstance.Get("SingleWsdl");
-            JCObject val = (JCObject)retObjectSingleWsdl;
-            return new ServiceDescription(val);
+            return new ServiceDescription(retObjectSingleWsdl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSingleWsdl != null ? retObjectSingleWsdl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSingleWsdl != null ? retObjectSingleWsdl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -492,10 +492,9 @@ public class FlatTrackingData extends NetObject  {
         java.lang.Object retObjectGetLastWriteTimeUtc = null;
         try {
             retObjectGetLastWriteTimeUtc = classInstance.Invoke("GetLastWriteTimeUtc", file);
-            JCObject objGetLastWriteTimeUtc = (JCObject)retObjectGetLastWriteTimeUtc;
-            return new DateTime(objGetLastWriteTimeUtc);
+            return new DateTime(retObjectGetLastWriteTimeUtc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLastWriteTimeUtc != null ? retObjectGetLastWriteTimeUtc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLastWriteTimeUtc != null ? retObjectGetLastWriteTimeUtc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -808,10 +807,9 @@ public class FlatTrackingData extends NetObject  {
         java.lang.Object retObjectDependencyTable = null;
         try {
             retObjectDependencyTable = classInstance.Get("DependencyTable");
-            JCObject val = (JCObject)retObjectDependencyTable;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectDependencyTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDependencyTable != null ? retObjectDependencyTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDependencyTable != null ? retObjectDependencyTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -830,10 +828,9 @@ public class FlatTrackingData extends NetObject  {
         java.lang.Object retObjectMissingFiles = null;
         try {
             retObjectMissingFiles = classInstance.Get("MissingFiles");
-            JCObject val = (JCObject)retObjectMissingFiles;
-            return new List_1(val);
+            return new List_1(retObjectMissingFiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMissingFiles != null ? retObjectMissingFiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMissingFiles != null ? retObjectMissingFiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -874,10 +871,9 @@ public class FlatTrackingData extends NetObject  {
         java.lang.Object retObjectNewestFileTime = null;
         try {
             retObjectNewestFileTime = classInstance.Get("NewestFileTime");
-            JCObject val = (JCObject)retObjectNewestFileTime;
-            return new DateTime(val);
+            return new DateTime(retObjectNewestFileTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewestFileTime != null ? retObjectNewestFileTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewestFileTime != null ? retObjectNewestFileTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -922,10 +918,9 @@ public class FlatTrackingData extends NetObject  {
         java.lang.Object retObjectNewestFileTimeUtc = null;
         try {
             retObjectNewestFileTimeUtc = classInstance.Get("NewestFileTimeUtc");
-            JCObject val = (JCObject)retObjectNewestFileTimeUtc;
-            return new DateTime(val);
+            return new DateTime(retObjectNewestFileTimeUtc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewestFileTimeUtc != null ? retObjectNewestFileTimeUtc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewestFileTimeUtc != null ? retObjectNewestFileTimeUtc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -975,10 +970,9 @@ public class FlatTrackingData extends NetObject  {
         java.lang.Object retObjectNewestTLogTime = null;
         try {
             retObjectNewestTLogTime = classInstance.Get("NewestTLogTime");
-            JCObject val = (JCObject)retObjectNewestTLogTime;
-            return new DateTime(val);
+            return new DateTime(retObjectNewestTLogTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewestTLogTime != null ? retObjectNewestTLogTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewestTLogTime != null ? retObjectNewestTLogTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1023,10 +1017,9 @@ public class FlatTrackingData extends NetObject  {
         java.lang.Object retObjectNewestTLogTimeUtc = null;
         try {
             retObjectNewestTLogTimeUtc = classInstance.Get("NewestTLogTimeUtc");
-            JCObject val = (JCObject)retObjectNewestTLogTimeUtc;
-            return new DateTime(val);
+            return new DateTime(retObjectNewestTLogTimeUtc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewestTLogTimeUtc != null ? retObjectNewestTLogTimeUtc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewestTLogTimeUtc != null ? retObjectNewestTLogTimeUtc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1076,10 +1069,9 @@ public class FlatTrackingData extends NetObject  {
         java.lang.Object retObjectOldestFileTime = null;
         try {
             retObjectOldestFileTime = classInstance.Get("OldestFileTime");
-            JCObject val = (JCObject)retObjectOldestFileTime;
-            return new DateTime(val);
+            return new DateTime(retObjectOldestFileTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOldestFileTime != null ? retObjectOldestFileTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOldestFileTime != null ? retObjectOldestFileTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1124,10 +1116,9 @@ public class FlatTrackingData extends NetObject  {
         java.lang.Object retObjectOldestFileTimeUtc = null;
         try {
             retObjectOldestFileTimeUtc = classInstance.Get("OldestFileTimeUtc");
-            JCObject val = (JCObject)retObjectOldestFileTimeUtc;
-            return new DateTime(val);
+            return new DateTime(retObjectOldestFileTimeUtc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOldestFileTimeUtc != null ? retObjectOldestFileTimeUtc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOldestFileTimeUtc != null ? retObjectOldestFileTimeUtc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -258,10 +258,9 @@ public class JsonException extends NetException {
         java.lang.Object retObjectBytePositionInLine = null;
         try {
             retObjectBytePositionInLine = classInstance.Get("BytePositionInLine");
-            JCObject val = (JCObject)retObjectBytePositionInLine;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectBytePositionInLine);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBytePositionInLine != null ? retObjectBytePositionInLine.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBytePositionInLine != null ? retObjectBytePositionInLine.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -297,10 +296,9 @@ public class JsonException extends NetException {
         java.lang.Object retObjectLineNumber = null;
         try {
             retObjectLineNumber = classInstance.Get("LineNumber");
-            JCObject val = (JCObject)retObjectLineNumber;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectLineNumber);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLineNumber != null ? retObjectLineNumber.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLineNumber != null ? retObjectLineNumber.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

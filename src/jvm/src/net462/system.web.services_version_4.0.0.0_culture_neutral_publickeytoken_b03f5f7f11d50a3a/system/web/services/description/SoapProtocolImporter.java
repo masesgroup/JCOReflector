@@ -198,10 +198,9 @@ public class SoapProtocolImporter extends system.web.services.description.Protoc
         java.lang.Object retObjectSoapBinding = null;
         try {
             retObjectSoapBinding = classInstance.Get("SoapBinding");
-            JCObject val = (JCObject)retObjectSoapBinding;
-            return new SoapBinding(val);
+            return new SoapBinding(retObjectSoapBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSoapBinding != null ? retObjectSoapBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSoapBinding != null ? retObjectSoapBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -220,10 +219,9 @@ public class SoapProtocolImporter extends system.web.services.description.Protoc
         java.lang.Object retObjectSoapExporter = null;
         try {
             retObjectSoapExporter = classInstance.Get("SoapExporter");
-            JCObject val = (JCObject)retObjectSoapExporter;
-            return new SoapCodeExporter(val);
+            return new SoapCodeExporter(retObjectSoapExporter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSoapExporter != null ? retObjectSoapExporter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSoapExporter != null ? retObjectSoapExporter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -242,10 +240,9 @@ public class SoapProtocolImporter extends system.web.services.description.Protoc
         java.lang.Object retObjectSoapImporter = null;
         try {
             retObjectSoapImporter = classInstance.Get("SoapImporter");
-            JCObject val = (JCObject)retObjectSoapImporter;
-            return new SoapSchemaImporter(val);
+            return new SoapSchemaImporter(retObjectSoapImporter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSoapImporter != null ? retObjectSoapImporter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSoapImporter != null ? retObjectSoapImporter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -264,10 +261,9 @@ public class SoapProtocolImporter extends system.web.services.description.Protoc
         java.lang.Object retObjectXmlExporter = null;
         try {
             retObjectXmlExporter = classInstance.Get("XmlExporter");
-            JCObject val = (JCObject)retObjectXmlExporter;
-            return new XmlCodeExporter(val);
+            return new XmlCodeExporter(retObjectXmlExporter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlExporter != null ? retObjectXmlExporter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlExporter != null ? retObjectXmlExporter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +282,9 @@ public class SoapProtocolImporter extends system.web.services.description.Protoc
         java.lang.Object retObjectXmlImporter = null;
         try {
             retObjectXmlImporter = classInstance.Get("XmlImporter");
-            JCObject val = (JCObject)retObjectXmlImporter;
-            return new XmlSchemaImporter(val);
+            return new XmlSchemaImporter(retObjectXmlImporter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlImporter != null ? retObjectXmlImporter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlImporter != null ? retObjectXmlImporter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

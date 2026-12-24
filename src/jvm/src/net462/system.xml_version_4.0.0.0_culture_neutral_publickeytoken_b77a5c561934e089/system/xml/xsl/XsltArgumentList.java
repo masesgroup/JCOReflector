@@ -193,10 +193,9 @@ public class XsltArgumentList extends NetObject  {
         java.lang.Object retObjectGetExtensionObject = null;
         try {
             retObjectGetExtensionObject = classInstance.Invoke("GetExtensionObject", namespaceUri);
-            JCObject objGetExtensionObject = (JCObject)retObjectGetExtensionObject;
-            return new NetObject(objGetExtensionObject);
+            return new NetObject(retObjectGetExtensionObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetExtensionObject != null ? retObjectGetExtensionObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetExtensionObject != null ? retObjectGetExtensionObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -220,10 +219,9 @@ public class XsltArgumentList extends NetObject  {
         java.lang.Object retObjectGetParam = null;
         try {
             retObjectGetParam = classInstance.Invoke("GetParam", name, namespaceUri);
-            JCObject objGetParam = (JCObject)retObjectGetParam;
-            return new NetObject(objGetParam);
+            return new NetObject(retObjectGetParam);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetParam != null ? retObjectGetParam.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetParam != null ? retObjectGetParam.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -246,10 +244,9 @@ public class XsltArgumentList extends NetObject  {
         java.lang.Object retObjectRemoveExtensionObject = null;
         try {
             retObjectRemoveExtensionObject = classInstance.Invoke("RemoveExtensionObject", namespaceUri);
-            JCObject objRemoveExtensionObject = (JCObject)retObjectRemoveExtensionObject;
-            return new NetObject(objRemoveExtensionObject);
+            return new NetObject(retObjectRemoveExtensionObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveExtensionObject != null ? retObjectRemoveExtensionObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveExtensionObject != null ? retObjectRemoveExtensionObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -273,10 +270,9 @@ public class XsltArgumentList extends NetObject  {
         java.lang.Object retObjectRemoveParam = null;
         try {
             retObjectRemoveParam = classInstance.Invoke("RemoveParam", name, namespaceUri);
-            JCObject objRemoveParam = (JCObject)retObjectRemoveParam;
-            return new NetObject(objRemoveParam);
+            return new NetObject(retObjectRemoveParam);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveParam != null ? retObjectRemoveParam.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveParam != null ? retObjectRemoveParam.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

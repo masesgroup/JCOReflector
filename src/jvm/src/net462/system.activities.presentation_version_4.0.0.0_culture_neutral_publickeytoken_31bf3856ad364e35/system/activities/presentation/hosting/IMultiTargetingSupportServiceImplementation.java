@@ -181,10 +181,9 @@ public class IMultiTargetingSupportServiceImplementation extends NetObject imple
         java.lang.Object retObjectGetReflectionAssembly = null;
         try {
             retObjectGetReflectionAssembly = classInstance.Invoke("GetReflectionAssembly", targetAssemblyName == null ? null : targetAssemblyName.getJCOInstance());
-            JCObject objGetReflectionAssembly = (JCObject)retObjectGetReflectionAssembly;
-            return new Assembly(objGetReflectionAssembly);
+            return new Assembly(retObjectGetReflectionAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetReflectionAssembly != null ? retObjectGetReflectionAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetReflectionAssembly != null ? retObjectGetReflectionAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -204,10 +203,9 @@ public class IMultiTargetingSupportServiceImplementation extends NetObject imple
         java.lang.Object retObjectGetRuntimeType = null;
         try {
             retObjectGetRuntimeType = classInstance.Invoke("GetRuntimeType", reflectionType == null ? null : reflectionType.getJCOInstance());
-            JCObject objGetRuntimeType = (JCObject)retObjectGetRuntimeType;
-            return new NetType(objGetRuntimeType);
+            return new NetType(retObjectGetRuntimeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRuntimeType != null ? retObjectGetRuntimeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRuntimeType != null ? retObjectGetRuntimeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

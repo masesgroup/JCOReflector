@@ -197,10 +197,9 @@ public class ServiceModelActivitiesSectionGroup extends system.configuration.Con
         java.lang.Object retObjectGetSectionGroup = null;
         try {
             retObjectGetSectionGroup = classType.Invoke("GetSectionGroup", config == null ? null : config.getJCOInstance());
-            JCObject objGetSectionGroup = (JCObject)retObjectGetSectionGroup;
-            return new ServiceModelActivitiesSectionGroup(objGetSectionGroup);
+            return new ServiceModelActivitiesSectionGroup(retObjectGetSectionGroup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSectionGroup != null ? retObjectGetSectionGroup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSectionGroup != null ? retObjectGetSectionGroup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -236,10 +235,9 @@ public class ServiceModelActivitiesSectionGroup extends system.configuration.Con
         java.lang.Object retObjectWorkflowHostingOptionsSection = null;
         try {
             retObjectWorkflowHostingOptionsSection = classInstance.Get("WorkflowHostingOptionsSection");
-            JCObject val = (JCObject)retObjectWorkflowHostingOptionsSection;
-            return new WorkflowHostingOptionsSection(val);
+            return new WorkflowHostingOptionsSection(retObjectWorkflowHostingOptionsSection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkflowHostingOptionsSection != null ? retObjectWorkflowHostingOptionsSection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkflowHostingOptionsSection != null ? retObjectWorkflowHostingOptionsSection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

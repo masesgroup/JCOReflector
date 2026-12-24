@@ -241,10 +241,9 @@ public class ArrayShape extends system.ValueType  {
         java.lang.Object retObjectLowerBounds = null;
         try {
             retObjectLowerBounds = classInstance.Get("LowerBounds");
-            JCObject val = (JCObject)retObjectLowerBounds;
-            return new ImmutableArray_1(val);
+            return new ImmutableArray_1(retObjectLowerBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLowerBounds != null ? retObjectLowerBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLowerBounds != null ? retObjectLowerBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -263,10 +262,9 @@ public class ArrayShape extends system.ValueType  {
         java.lang.Object retObjectSizes = null;
         try {
             retObjectSizes = classInstance.Get("Sizes");
-            JCObject val = (JCObject)retObjectSizes;
-            return new ImmutableArray_1(val);
+            return new ImmutableArray_1(retObjectSizes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizes != null ? retObjectSizes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSizes != null ? retObjectSizes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

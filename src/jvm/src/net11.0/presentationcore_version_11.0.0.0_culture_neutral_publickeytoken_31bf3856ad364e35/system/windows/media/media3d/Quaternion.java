@@ -299,10 +299,9 @@ public class Quaternion extends system.ValueType  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classType.Invoke("Add", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new Quaternion(objAdd);
+            return new Quaternion(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +322,9 @@ public class Quaternion extends system.ValueType  {
         java.lang.Object retObjectMultiply = null;
         try {
             retObjectMultiply = classType.Invoke("Multiply", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objMultiply = (JCObject)retObjectMultiply;
-            return new Quaternion(objMultiply);
+            return new Quaternion(retObjectMultiply);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -355,10 +353,9 @@ public class Quaternion extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", source);
-            JCObject objParse = (JCObject)retObjectParse;
-            return new Quaternion(objParse);
+            return new Quaternion(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -383,10 +380,9 @@ public class Quaternion extends system.ValueType  {
         java.lang.Object retObjectSlerp = null;
         try {
             retObjectSlerp = classType.Invoke("Slerp", from == null ? null : from.getJCOInstance(), to == null ? null : to.getJCOInstance(), t, useShortestPath);
-            JCObject objSlerp = (JCObject)retObjectSlerp;
-            return new Quaternion(objSlerp);
+            return new Quaternion(retObjectSlerp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSlerp != null ? retObjectSlerp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSlerp != null ? retObjectSlerp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -410,10 +406,9 @@ public class Quaternion extends system.ValueType  {
         java.lang.Object retObjectSlerp = null;
         try {
             retObjectSlerp = classType.Invoke("Slerp", from == null ? null : from.getJCOInstance(), to == null ? null : to.getJCOInstance(), t);
-            JCObject objSlerp = (JCObject)retObjectSlerp;
-            return new Quaternion(objSlerp);
+            return new Quaternion(retObjectSlerp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSlerp != null ? retObjectSlerp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSlerp != null ? retObjectSlerp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -434,10 +429,9 @@ public class Quaternion extends system.ValueType  {
         java.lang.Object retObjectSubtract = null;
         try {
             retObjectSubtract = classType.Invoke("Subtract", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objSubtract = (JCObject)retObjectSubtract;
-            return new Quaternion(objSubtract);
+            return new Quaternion(retObjectSubtract);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -876,10 +870,9 @@ public class Quaternion extends system.ValueType  {
         java.lang.Object retObjectIdentity = null;
         try {
             retObjectIdentity = classType.Get("Identity");
-            JCObject val = (JCObject)retObjectIdentity;
-            return new Quaternion(val);
+            return new Quaternion(retObjectIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIdentity != null ? retObjectIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIdentity != null ? retObjectIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -900,10 +893,9 @@ public class Quaternion extends system.ValueType  {
         java.lang.Object retObjectAxis = null;
         try {
             retObjectAxis = classInstance.Get("Axis");
-            JCObject val = (JCObject)retObjectAxis;
-            return new Vector3D(val);
+            return new Vector3D(retObjectAxis);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAxis != null ? retObjectAxis.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAxis != null ? retObjectAxis.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

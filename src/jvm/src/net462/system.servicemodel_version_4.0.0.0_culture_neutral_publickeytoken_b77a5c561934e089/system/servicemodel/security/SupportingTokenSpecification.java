@@ -237,10 +237,9 @@ public class SupportingTokenSpecification extends system.servicemodel.security.S
         java.lang.Object retObjectSecurityTokenAttachmentMode = null;
         try {
             retObjectSecurityTokenAttachmentMode = classInstance.Get("SecurityTokenAttachmentMode");
-            JCObject val = (JCObject)retObjectSecurityTokenAttachmentMode;
-            return new SecurityTokenAttachmentMode(val);
+            return new SecurityTokenAttachmentMode(retObjectSecurityTokenAttachmentMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityTokenAttachmentMode != null ? retObjectSecurityTokenAttachmentMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityTokenAttachmentMode != null ? retObjectSecurityTokenAttachmentMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -241,10 +241,9 @@ public class ButtonBase extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectCommandParameter = null;
         try {
             retObjectCommandParameter = classInstance.Get("CommandParameter");
-            JCObject val = (JCObject)retObjectCommandParameter;
-            return new NetObject(val);
+            return new NetObject(retObjectCommandParameter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommandParameter != null ? retObjectCommandParameter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommandParameter != null ? retObjectCommandParameter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -297,10 +296,9 @@ public class ButtonBase extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectClickMode = null;
         try {
             retObjectClickMode = classInstance.Get("ClickMode");
-            JCObject val = (JCObject)retObjectClickMode;
-            return new ClickMode(val);
+            return new ClickMode(retObjectClickMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClickMode != null ? retObjectClickMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClickMode != null ? retObjectClickMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -353,10 +351,9 @@ public class ButtonBase extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectCommandTarget = null;
         try {
             retObjectCommandTarget = classInstance.Get("CommandTarget");
-            JCObject val = (JCObject)retObjectCommandTarget;
-            return new IInputElementImplementation(val);
+            return new IInputElementImplementation(retObjectCommandTarget);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommandTarget != null ? retObjectCommandTarget.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommandTarget != null ? retObjectCommandTarget.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -409,10 +406,9 @@ public class ButtonBase extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectCommand = null;
         try {
             retObjectCommand = classInstance.Get("Command");
-            JCObject val = (JCObject)retObjectCommand;
-            return new ICommandImplementation(val);
+            return new ICommandImplementation(retObjectCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommand != null ? retObjectCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommand != null ? retObjectCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -363,10 +363,9 @@ public class XmlSchemaImporter extends system.xml.serialization.SchemaImporter  
         java.lang.Object retObjectImportAnyType = null;
         try {
             retObjectImportAnyType = classInstance.Invoke("ImportAnyType", typeName == null ? null : typeName.getJCOInstance(), elementName);
-            JCObject objImportAnyType = (JCObject)retObjectImportAnyType;
-            return new XmlMembersMapping(objImportAnyType);
+            return new XmlMembersMapping(retObjectImportAnyType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportAnyType != null ? retObjectImportAnyType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportAnyType != null ? retObjectImportAnyType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -404,10 +403,9 @@ public class XmlSchemaImporter extends system.xml.serialization.SchemaImporter  
         java.lang.Object retObjectImportMembersMapping = null;
         try {
             retObjectImportMembersMapping = classInstance.Invoke("ImportMembersMapping", name, ns, toObjectFromArray(members));
-            JCObject objImportMembersMapping = (JCObject)retObjectImportMembersMapping;
-            return new XmlMembersMapping(objImportMembersMapping);
+            return new XmlMembersMapping(retObjectImportMembersMapping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportMembersMapping != null ? retObjectImportMembersMapping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportMembersMapping != null ? retObjectImportMembersMapping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -440,10 +438,9 @@ public class XmlSchemaImporter extends system.xml.serialization.SchemaImporter  
         java.lang.Object retObjectImportMembersMapping = null;
         try {
             retObjectImportMembersMapping = classInstance.Invoke("ImportMembersMapping", name == null ? null : name.getJCOInstance());
-            JCObject objImportMembersMapping = (JCObject)retObjectImportMembersMapping;
-            return new XmlMembersMapping(objImportMembersMapping);
+            return new XmlMembersMapping(retObjectImportMembersMapping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportMembersMapping != null ? retObjectImportMembersMapping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportMembersMapping != null ? retObjectImportMembersMapping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -473,10 +470,9 @@ public class XmlSchemaImporter extends system.xml.serialization.SchemaImporter  
         java.lang.Object retObjectImportMembersMapping = null;
         try {
             retObjectImportMembersMapping = classInstance.Invoke("ImportMembersMapping", (java.lang.Object)toObjectFromArray(names));
-            JCObject objImportMembersMapping = (JCObject)retObjectImportMembersMapping;
-            return new XmlMembersMapping(objImportMembersMapping);
+            return new XmlMembersMapping(retObjectImportMembersMapping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportMembersMapping != null ? retObjectImportMembersMapping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportMembersMapping != null ? retObjectImportMembersMapping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -511,10 +507,9 @@ public class XmlSchemaImporter extends system.xml.serialization.SchemaImporter  
         java.lang.Object retObjectImportMembersMapping = null;
         try {
             retObjectImportMembersMapping = classInstance.Invoke("ImportMembersMapping", toObjectFromArray(names), baseType == null ? null : baseType.getJCOInstance(), baseTypeCanBeIndirect);
-            JCObject objImportMembersMapping = (JCObject)retObjectImportMembersMapping;
-            return new XmlMembersMapping(objImportMembersMapping);
+            return new XmlMembersMapping(retObjectImportMembersMapping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportMembersMapping != null ? retObjectImportMembersMapping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportMembersMapping != null ? retObjectImportMembersMapping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -545,10 +540,9 @@ public class XmlSchemaImporter extends system.xml.serialization.SchemaImporter  
         java.lang.Object retObjectImportDerivedTypeMapping = null;
         try {
             retObjectImportDerivedTypeMapping = classInstance.Invoke("ImportDerivedTypeMapping", name == null ? null : name.getJCOInstance(), baseType == null ? null : baseType.getJCOInstance());
-            JCObject objImportDerivedTypeMapping = (JCObject)retObjectImportDerivedTypeMapping;
-            return new XmlTypeMapping(objImportDerivedTypeMapping);
+            return new XmlTypeMapping(retObjectImportDerivedTypeMapping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportDerivedTypeMapping != null ? retObjectImportDerivedTypeMapping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportDerivedTypeMapping != null ? retObjectImportDerivedTypeMapping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -582,10 +576,9 @@ public class XmlSchemaImporter extends system.xml.serialization.SchemaImporter  
         java.lang.Object retObjectImportDerivedTypeMapping = null;
         try {
             retObjectImportDerivedTypeMapping = classInstance.Invoke("ImportDerivedTypeMapping", name == null ? null : name.getJCOInstance(), baseType == null ? null : baseType.getJCOInstance(), baseTypeCanBeIndirect);
-            JCObject objImportDerivedTypeMapping = (JCObject)retObjectImportDerivedTypeMapping;
-            return new XmlTypeMapping(objImportDerivedTypeMapping);
+            return new XmlTypeMapping(retObjectImportDerivedTypeMapping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportDerivedTypeMapping != null ? retObjectImportDerivedTypeMapping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportDerivedTypeMapping != null ? retObjectImportDerivedTypeMapping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -614,10 +607,9 @@ public class XmlSchemaImporter extends system.xml.serialization.SchemaImporter  
         java.lang.Object retObjectImportSchemaType = null;
         try {
             retObjectImportSchemaType = classInstance.Invoke("ImportSchemaType", typeName == null ? null : typeName.getJCOInstance());
-            JCObject objImportSchemaType = (JCObject)retObjectImportSchemaType;
-            return new XmlTypeMapping(objImportSchemaType);
+            return new XmlTypeMapping(retObjectImportSchemaType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportSchemaType != null ? retObjectImportSchemaType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportSchemaType != null ? retObjectImportSchemaType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -647,10 +639,9 @@ public class XmlSchemaImporter extends system.xml.serialization.SchemaImporter  
         java.lang.Object retObjectImportSchemaType = null;
         try {
             retObjectImportSchemaType = classInstance.Invoke("ImportSchemaType", typeName == null ? null : typeName.getJCOInstance(), baseType == null ? null : baseType.getJCOInstance());
-            JCObject objImportSchemaType = (JCObject)retObjectImportSchemaType;
-            return new XmlTypeMapping(objImportSchemaType);
+            return new XmlTypeMapping(retObjectImportSchemaType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportSchemaType != null ? retObjectImportSchemaType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportSchemaType != null ? retObjectImportSchemaType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -685,10 +676,9 @@ public class XmlSchemaImporter extends system.xml.serialization.SchemaImporter  
         java.lang.Object retObjectImportSchemaType = null;
         try {
             retObjectImportSchemaType = classInstance.Invoke("ImportSchemaType", typeName == null ? null : typeName.getJCOInstance(), baseType == null ? null : baseType.getJCOInstance(), baseTypeCanBeIndirect);
-            JCObject objImportSchemaType = (JCObject)retObjectImportSchemaType;
-            return new XmlTypeMapping(objImportSchemaType);
+            return new XmlTypeMapping(retObjectImportSchemaType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportSchemaType != null ? retObjectImportSchemaType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportSchemaType != null ? retObjectImportSchemaType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -716,10 +706,9 @@ public class XmlSchemaImporter extends system.xml.serialization.SchemaImporter  
         java.lang.Object retObjectImportTypeMapping = null;
         try {
             retObjectImportTypeMapping = classInstance.Invoke("ImportTypeMapping", name == null ? null : name.getJCOInstance());
-            JCObject objImportTypeMapping = (JCObject)retObjectImportTypeMapping;
-            return new XmlTypeMapping(objImportTypeMapping);
+            return new XmlTypeMapping(retObjectImportTypeMapping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportTypeMapping != null ? retObjectImportTypeMapping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportTypeMapping != null ? retObjectImportTypeMapping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

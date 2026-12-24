@@ -179,10 +179,9 @@ public class OperationDescriptionCollection extends system.collections.objectmod
         java.lang.Object retObjectFindAll = null;
         try {
             retObjectFindAll = classInstance.Invoke("FindAll", name);
-            JCObject objFindAll = (JCObject)retObjectFindAll;
-            return new Collection_1(objFindAll);
+            return new Collection_1(retObjectFindAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindAll != null ? retObjectFindAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindAll != null ? retObjectFindAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -209,10 +208,9 @@ public class OperationDescriptionCollection extends system.collections.objectmod
         java.lang.Object retObjectFind = null;
         try {
             retObjectFind = classInstance.Invoke("Find", name);
-            JCObject objFind = (JCObject)retObjectFind;
-            return new OperationDescription(objFind);
+            return new OperationDescription(retObjectFind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

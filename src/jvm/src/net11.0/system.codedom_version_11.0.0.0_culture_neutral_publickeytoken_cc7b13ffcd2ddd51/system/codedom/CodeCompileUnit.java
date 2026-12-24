@@ -190,10 +190,9 @@ public class CodeCompileUnit extends system.codedom.CodeObject  {
         java.lang.Object retObjectAssemblyCustomAttributes = null;
         try {
             retObjectAssemblyCustomAttributes = classInstance.Get("AssemblyCustomAttributes");
-            JCObject val = (JCObject)retObjectAssemblyCustomAttributes;
-            return new CodeAttributeDeclarationCollection(val);
+            return new CodeAttributeDeclarationCollection(retObjectAssemblyCustomAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssemblyCustomAttributes != null ? retObjectAssemblyCustomAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssemblyCustomAttributes != null ? retObjectAssemblyCustomAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -212,10 +211,9 @@ public class CodeCompileUnit extends system.codedom.CodeObject  {
         java.lang.Object retObjectEndDirectives = null;
         try {
             retObjectEndDirectives = classInstance.Get("EndDirectives");
-            JCObject val = (JCObject)retObjectEndDirectives;
-            return new CodeDirectiveCollection(val);
+            return new CodeDirectiveCollection(retObjectEndDirectives);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndDirectives != null ? retObjectEndDirectives.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndDirectives != null ? retObjectEndDirectives.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -234,10 +232,9 @@ public class CodeCompileUnit extends system.codedom.CodeObject  {
         java.lang.Object retObjectStartDirectives = null;
         try {
             retObjectStartDirectives = classInstance.Get("StartDirectives");
-            JCObject val = (JCObject)retObjectStartDirectives;
-            return new CodeDirectiveCollection(val);
+            return new CodeDirectiveCollection(retObjectStartDirectives);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartDirectives != null ? retObjectStartDirectives.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartDirectives != null ? retObjectStartDirectives.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -256,10 +253,9 @@ public class CodeCompileUnit extends system.codedom.CodeObject  {
         java.lang.Object retObjectNamespaces = null;
         try {
             retObjectNamespaces = classInstance.Get("Namespaces");
-            JCObject val = (JCObject)retObjectNamespaces;
-            return new CodeNamespaceCollection(val);
+            return new CodeNamespaceCollection(retObjectNamespaces);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNamespaces != null ? retObjectNamespaces.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNamespaces != null ? retObjectNamespaces.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -278,10 +274,9 @@ public class CodeCompileUnit extends system.codedom.CodeObject  {
         java.lang.Object retObjectReferencedAssemblies = null;
         try {
             retObjectReferencedAssemblies = classInstance.Get("ReferencedAssemblies");
-            JCObject val = (JCObject)retObjectReferencedAssemblies;
-            return new StringCollection(val);
+            return new StringCollection(retObjectReferencedAssemblies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReferencedAssemblies != null ? retObjectReferencedAssemblies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReferencedAssemblies != null ? retObjectReferencedAssemblies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -159,10 +159,9 @@ public class IContainItemStorageImplementation extends NetObject implements ICon
         java.lang.Object retObjectReadItemValue = null;
         try {
             retObjectReadItemValue = classInstance.Invoke("ReadItemValue", item == null ? null : item.getJCOInstance(), dp == null ? null : dp.getJCOInstance());
-            JCObject objReadItemValue = (JCObject)retObjectReadItemValue;
-            return new NetObject(objReadItemValue);
+            return new NetObject(retObjectReadItemValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadItemValue != null ? retObjectReadItemValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadItemValue != null ? retObjectReadItemValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

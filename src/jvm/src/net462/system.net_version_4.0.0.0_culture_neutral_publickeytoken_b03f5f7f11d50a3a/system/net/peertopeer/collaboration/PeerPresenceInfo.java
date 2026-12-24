@@ -204,10 +204,9 @@ public class PeerPresenceInfo extends NetObject  {
         java.lang.Object retObjectPresenceStatus = null;
         try {
             retObjectPresenceStatus = classInstance.Get("PresenceStatus");
-            JCObject val = (JCObject)retObjectPresenceStatus;
-            return new PeerPresenceStatus(val);
+            return new PeerPresenceStatus(retObjectPresenceStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPresenceStatus != null ? retObjectPresenceStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPresenceStatus != null ? retObjectPresenceStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -189,10 +189,9 @@ public class UriTemplateMatch extends NetObject  {
         java.lang.Object retObjectRelativePathSegments = null;
         try {
             retObjectRelativePathSegments = classInstance.Get("RelativePathSegments");
-            JCObject val = (JCObject)retObjectRelativePathSegments;
-            return new Collection_1(val);
+            return new Collection_1(retObjectRelativePathSegments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRelativePathSegments != null ? retObjectRelativePathSegments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRelativePathSegments != null ? retObjectRelativePathSegments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -212,10 +211,9 @@ public class UriTemplateMatch extends NetObject  {
         java.lang.Object retObjectWildcardPathSegments = null;
         try {
             retObjectWildcardPathSegments = classInstance.Get("WildcardPathSegments");
-            JCObject val = (JCObject)retObjectWildcardPathSegments;
-            return new Collection_1(val);
+            return new Collection_1(retObjectWildcardPathSegments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWildcardPathSegments != null ? retObjectWildcardPathSegments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWildcardPathSegments != null ? retObjectWildcardPathSegments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -237,10 +235,9 @@ public class UriTemplateMatch extends NetObject  {
         java.lang.Object retObjectBoundVariables = null;
         try {
             retObjectBoundVariables = classInstance.Get("BoundVariables");
-            JCObject val = (JCObject)retObjectBoundVariables;
-            return new NameValueCollection(val);
+            return new NameValueCollection(retObjectBoundVariables);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBoundVariables != null ? retObjectBoundVariables.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBoundVariables != null ? retObjectBoundVariables.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -272,10 +269,9 @@ public class UriTemplateMatch extends NetObject  {
         java.lang.Object retObjectQueryParameters = null;
         try {
             retObjectQueryParameters = classInstance.Get("QueryParameters");
-            JCObject val = (JCObject)retObjectQueryParameters;
-            return new NameValueCollection(val);
+            return new NameValueCollection(retObjectQueryParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQueryParameters != null ? retObjectQueryParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQueryParameters != null ? retObjectQueryParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -294,10 +290,9 @@ public class UriTemplateMatch extends NetObject  {
         java.lang.Object retObjectData = null;
         try {
             retObjectData = classInstance.Get("Data");
-            JCObject val = (JCObject)retObjectData;
-            return new NetObject(val);
+            return new NetObject(retObjectData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectData != null ? retObjectData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectData != null ? retObjectData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -343,10 +338,9 @@ public class UriTemplateMatch extends NetObject  {
         java.lang.Object retObjectBaseUri = null;
         try {
             retObjectBaseUri = classInstance.Get("BaseUri");
-            JCObject val = (JCObject)retObjectBaseUri;
-            return new Uri(val);
+            return new Uri(retObjectBaseUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaseUri != null ? retObjectBaseUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaseUri != null ? retObjectBaseUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -382,10 +376,9 @@ public class UriTemplateMatch extends NetObject  {
         java.lang.Object retObjectRequestUri = null;
         try {
             retObjectRequestUri = classInstance.Get("RequestUri");
-            JCObject val = (JCObject)retObjectRequestUri;
-            return new Uri(val);
+            return new Uri(retObjectRequestUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRequestUri != null ? retObjectRequestUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRequestUri != null ? retObjectRequestUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -421,10 +414,9 @@ public class UriTemplateMatch extends NetObject  {
         java.lang.Object retObjectTemplate = null;
         try {
             retObjectTemplate = classInstance.Get("Template");
-            JCObject val = (JCObject)retObjectTemplate;
-            return new UriTemplate(val);
+            return new UriTemplate(retObjectTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTemplate != null ? retObjectTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTemplate != null ? retObjectTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

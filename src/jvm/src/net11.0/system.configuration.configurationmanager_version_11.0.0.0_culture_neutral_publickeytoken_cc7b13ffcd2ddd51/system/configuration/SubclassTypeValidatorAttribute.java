@@ -192,10 +192,9 @@ public class SubclassTypeValidatorAttribute extends system.configuration.Configu
         java.lang.Object retObjectBaseClass = null;
         try {
             retObjectBaseClass = classInstance.Get("BaseClass");
-            JCObject val = (JCObject)retObjectBaseClass;
-            return new NetType(val);
+            return new NetType(retObjectBaseClass);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaseClass != null ? retObjectBaseClass.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaseClass != null ? retObjectBaseClass.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

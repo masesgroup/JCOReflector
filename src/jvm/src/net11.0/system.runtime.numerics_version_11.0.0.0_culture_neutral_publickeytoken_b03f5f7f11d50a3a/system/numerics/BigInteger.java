@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.ValueType;
-import system.Single;
 import system.Decimal;
 import system.UInt32;
 import system.UInt64;
@@ -249,7 +248,7 @@ public class BigInteger extends system.ValueType  {
     /**
      * Initializes a new instance by invoking the .NET constructor.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @throws Throwable if the .NET constructor fails
      * @throws system.NotSupportedException if the .NET member raises it
      * @throws system.PlatformNotSupportedException if the .NET member raises it
@@ -260,11 +259,11 @@ public class BigInteger extends system.ValueType  {
      * @throws system.OverflowException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.BigInteger.-ctor" target="_top">.NET documentation</a>
      */
-    public BigInteger(Single value) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.OverflowException {
+    public BigInteger(float value) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.OverflowException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(value == null ? null : value.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(value));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1276,10 +1275,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectAbs = null;
         try {
             retObjectAbs = classType.Invoke("Abs", value == null ? null : value.getJCOInstance());
-            JCObject objAbs = (JCObject)retObjectAbs;
-            return new BigInteger(objAbs);
+            return new BigInteger(retObjectAbs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAbs != null ? retObjectAbs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAbs != null ? retObjectAbs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1308,10 +1306,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classType.Invoke("Add", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new BigInteger(objAdd);
+            return new BigInteger(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1339,10 +1336,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectClamp = null;
         try {
             retObjectClamp = classType.Invoke("Clamp", value == null ? null : value.getJCOInstance(), min == null ? null : min.getJCOInstance(), max == null ? null : max.getJCOInstance());
-            JCObject objClamp = (JCObject)retObjectClamp;
-            return new BigInteger(objClamp);
+            return new BigInteger(retObjectClamp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClamp != null ? retObjectClamp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClamp != null ? retObjectClamp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1363,10 +1359,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectCopySign = null;
         try {
             retObjectCopySign = classType.Invoke("CopySign", value == null ? null : value.getJCOInstance(), sign == null ? null : sign.getJCOInstance());
-            JCObject objCopySign = (JCObject)retObjectCopySign;
-            return new BigInteger(objCopySign);
+            return new BigInteger(retObjectCopySign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopySign != null ? retObjectCopySign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopySign != null ? retObjectCopySign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1393,10 +1388,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectCreateChecked = null;
         try {
             retObjectCreateChecked = classType.Invoke("CreateChecked", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
-            JCObject objCreateChecked = (JCObject)retObjectCreateChecked;
-            return new BigInteger(objCreateChecked);
+            return new BigInteger(retObjectCreateChecked);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateChecked != null ? retObjectCreateChecked.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateChecked != null ? retObjectCreateChecked.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1423,10 +1417,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectCreateSaturating = null;
         try {
             retObjectCreateSaturating = classType.Invoke("CreateSaturating", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
-            JCObject objCreateSaturating = (JCObject)retObjectCreateSaturating;
-            return new BigInteger(objCreateSaturating);
+            return new BigInteger(retObjectCreateSaturating);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSaturating != null ? retObjectCreateSaturating.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSaturating != null ? retObjectCreateSaturating.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1453,10 +1446,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectCreateTruncating = null;
         try {
             retObjectCreateTruncating = classType.Invoke("CreateTruncating", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
-            JCObject objCreateTruncating = (JCObject)retObjectCreateTruncating;
-            return new BigInteger(objCreateTruncating);
+            return new BigInteger(retObjectCreateTruncating);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTruncating != null ? retObjectCreateTruncating.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTruncating != null ? retObjectCreateTruncating.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1486,10 +1478,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectDivide = null;
         try {
             retObjectDivide = classType.Invoke("Divide", dividend == null ? null : dividend.getJCOInstance(), divisor == null ? null : divisor.getJCOInstance());
-            JCObject objDivide = (JCObject)retObjectDivide;
-            return new BigInteger(objDivide);
+            return new BigInteger(retObjectDivide);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDivide != null ? retObjectDivide.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDivide != null ? retObjectDivide.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1520,10 +1511,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectDivRem = null;
         try {
             retObjectDivRem = classType.Invoke("DivRem", dividend == null ? null : dividend.getJCOInstance(), divisor == null ? null : divisor.getJCOInstance(), remainder.getJCRefOut());
-            JCObject objDivRem = (JCObject)retObjectDivRem;
-            return new BigInteger(objDivRem);
+            return new BigInteger(retObjectDivRem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDivRem != null ? retObjectDivRem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDivRem != null ? retObjectDivRem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1553,10 +1543,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectGreatestCommonDivisor = null;
         try {
             retObjectGreatestCommonDivisor = classType.Invoke("GreatestCommonDivisor", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objGreatestCommonDivisor = (JCObject)retObjectGreatestCommonDivisor;
-            return new BigInteger(objGreatestCommonDivisor);
+            return new BigInteger(retObjectGreatestCommonDivisor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGreatestCommonDivisor != null ? retObjectGreatestCommonDivisor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGreatestCommonDivisor != null ? retObjectGreatestCommonDivisor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1580,10 +1569,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectLeadingZeroCount = null;
         try {
             retObjectLeadingZeroCount = classType.Invoke("LeadingZeroCount", value == null ? null : value.getJCOInstance());
-            JCObject objLeadingZeroCount = (JCObject)retObjectLeadingZeroCount;
-            return new BigInteger(objLeadingZeroCount);
+            return new BigInteger(retObjectLeadingZeroCount);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLeadingZeroCount != null ? retObjectLeadingZeroCount.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLeadingZeroCount != null ? retObjectLeadingZeroCount.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1612,10 +1600,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectLog2 = null;
         try {
             retObjectLog2 = classType.Invoke("Log2", value == null ? null : value.getJCOInstance());
-            JCObject objLog2 = (JCObject)retObjectLog2;
-            return new BigInteger(objLog2);
+            return new BigInteger(retObjectLog2);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLog2 != null ? retObjectLog2.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLog2 != null ? retObjectLog2.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1640,10 +1627,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectMax = null;
         try {
             retObjectMax = classType.Invoke("Max", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objMax = (JCObject)retObjectMax;
-            return new BigInteger(objMax);
+            return new BigInteger(retObjectMax);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMax != null ? retObjectMax.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMax != null ? retObjectMax.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1668,10 +1654,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectMaxMagnitude = null;
         try {
             retObjectMaxMagnitude = classType.Invoke("MaxMagnitude", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMaxMagnitude = (JCObject)retObjectMaxMagnitude;
-            return new BigInteger(objMaxMagnitude);
+            return new BigInteger(retObjectMaxMagnitude);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxMagnitude != null ? retObjectMaxMagnitude.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxMagnitude != null ? retObjectMaxMagnitude.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1696,10 +1681,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectMin = null;
         try {
             retObjectMin = classType.Invoke("Min", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objMin = (JCObject)retObjectMin;
-            return new BigInteger(objMin);
+            return new BigInteger(retObjectMin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMin != null ? retObjectMin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMin != null ? retObjectMin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1724,10 +1708,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectMinMagnitude = null;
         try {
             retObjectMinMagnitude = classType.Invoke("MinMagnitude", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMinMagnitude = (JCObject)retObjectMinMagnitude;
-            return new BigInteger(objMinMagnitude);
+            return new BigInteger(retObjectMinMagnitude);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinMagnitude != null ? retObjectMinMagnitude.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinMagnitude != null ? retObjectMinMagnitude.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1761,10 +1744,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectModPow = null;
         try {
             retObjectModPow = classType.Invoke("ModPow", value == null ? null : value.getJCOInstance(), exponent == null ? null : exponent.getJCOInstance(), modulus == null ? null : modulus.getJCOInstance());
-            JCObject objModPow = (JCObject)retObjectModPow;
-            return new BigInteger(objModPow);
+            return new BigInteger(retObjectModPow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModPow != null ? retObjectModPow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModPow != null ? retObjectModPow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1793,10 +1775,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectMultiply = null;
         try {
             retObjectMultiply = classType.Invoke("Multiply", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objMultiply = (JCObject)retObjectMultiply;
-            return new BigInteger(objMultiply);
+            return new BigInteger(retObjectMultiply);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1816,10 +1797,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectNegate = null;
         try {
             retObjectNegate = classType.Invoke("Negate", value == null ? null : value.getJCOInstance());
-            JCObject objNegate = (JCObject)retObjectNegate;
-            return new BigInteger(objNegate);
+            return new BigInteger(retObjectNegate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNegate != null ? retObjectNegate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNegate != null ? retObjectNegate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1852,10 +1832,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", value, style == null ? null : style.getJCOInstance(), provider == null ? null : provider.getJCOInstance());
-            JCObject objParse = (JCObject)retObjectParse;
-            return new BigInteger(objParse);
+            return new BigInteger(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1886,10 +1865,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", value, style == null ? null : style.getJCOInstance());
-            JCObject objParse = (JCObject)retObjectParse;
-            return new BigInteger(objParse);
+            return new BigInteger(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1920,10 +1898,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", value, provider == null ? null : provider.getJCOInstance());
-            JCObject objParse = (JCObject)retObjectParse;
-            return new BigInteger(objParse);
+            return new BigInteger(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1953,10 +1930,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", value);
-            JCObject objParse = (JCObject)retObjectParse;
-            return new BigInteger(objParse);
+            return new BigInteger(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1980,10 +1956,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectPopCount = null;
         try {
             retObjectPopCount = classType.Invoke("PopCount", value == null ? null : value.getJCOInstance());
-            JCObject objPopCount = (JCObject)retObjectPopCount;
-            return new BigInteger(objPopCount);
+            return new BigInteger(retObjectPopCount);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPopCount != null ? retObjectPopCount.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPopCount != null ? retObjectPopCount.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2015,10 +1990,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectPow = null;
         try {
             retObjectPow = classType.Invoke("Pow", value == null ? null : value.getJCOInstance(), exponent);
-            JCObject objPow = (JCObject)retObjectPow;
-            return new BigInteger(objPow);
+            return new BigInteger(retObjectPow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPow != null ? retObjectPow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPow != null ? retObjectPow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2048,10 +2022,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectRemainder = null;
         try {
             retObjectRemainder = classType.Invoke("Remainder", dividend == null ? null : dividend.getJCOInstance(), divisor == null ? null : divisor.getJCOInstance());
-            JCObject objRemainder = (JCObject)retObjectRemainder;
-            return new BigInteger(objRemainder);
+            return new BigInteger(retObjectRemainder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemainder != null ? retObjectRemainder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemainder != null ? retObjectRemainder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2081,10 +2054,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectRotateLeft = null;
         try {
             retObjectRotateLeft = classType.Invoke("RotateLeft", value == null ? null : value.getJCOInstance(), rotateAmount);
-            JCObject objRotateLeft = (JCObject)retObjectRotateLeft;
-            return new BigInteger(objRotateLeft);
+            return new BigInteger(retObjectRotateLeft);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRotateLeft != null ? retObjectRotateLeft.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRotateLeft != null ? retObjectRotateLeft.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2114,10 +2086,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectRotateRight = null;
         try {
             retObjectRotateRight = classType.Invoke("RotateRight", value == null ? null : value.getJCOInstance(), rotateAmount);
-            JCObject objRotateRight = (JCObject)retObjectRotateRight;
-            return new BigInteger(objRotateRight);
+            return new BigInteger(retObjectRotateRight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRotateRight != null ? retObjectRotateRight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRotateRight != null ? retObjectRotateRight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2146,10 +2117,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectSubtract = null;
         try {
             retObjectSubtract = classType.Invoke("Subtract", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objSubtract = (JCObject)retObjectSubtract;
-            return new BigInteger(objSubtract);
+            return new BigInteger(retObjectSubtract);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2172,10 +2142,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectTrailingZeroCount = null;
         try {
             retObjectTrailingZeroCount = classType.Invoke("TrailingZeroCount", value == null ? null : value.getJCOInstance());
-            JCObject objTrailingZeroCount = (JCObject)retObjectTrailingZeroCount;
-            return new BigInteger(objTrailingZeroCount);
+            return new BigInteger(retObjectTrailingZeroCount);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrailingZeroCount != null ? retObjectTrailingZeroCount.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrailingZeroCount != null ? retObjectTrailingZeroCount.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2309,10 +2278,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectDivRem = null;
         try {
             retObjectDivRem = classType.Invoke("DivRem", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objDivRem = (JCObject)retObjectDivRem;
-            return new ValueTuple_2(objDivRem);
+            return new ValueTuple_2(retObjectDivRem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDivRem != null ? retObjectDivRem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDivRem != null ? retObjectDivRem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3271,10 +3239,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectMinusOne = null;
         try {
             retObjectMinusOne = classType.Get("MinusOne");
-            JCObject val = (JCObject)retObjectMinusOne;
-            return new BigInteger(val);
+            return new BigInteger(retObjectMinusOne);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinusOne != null ? retObjectMinusOne.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinusOne != null ? retObjectMinusOne.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3293,10 +3260,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectOne = null;
         try {
             retObjectOne = classType.Get("One");
-            JCObject val = (JCObject)retObjectOne;
-            return new BigInteger(val);
+            return new BigInteger(retObjectOne);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOne != null ? retObjectOne.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOne != null ? retObjectOne.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3315,10 +3281,9 @@ public class BigInteger extends system.ValueType  {
         java.lang.Object retObjectZero = null;
         try {
             retObjectZero = classType.Get("Zero");
-            JCObject val = (JCObject)retObjectZero;
-            return new BigInteger(val);
+            return new BigInteger(retObjectZero);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectZero != null ? retObjectZero.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectZero != null ? retObjectZero.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

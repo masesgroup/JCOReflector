@@ -204,10 +204,9 @@ public class AssemblyContextControlItem extends system.activities.presentation.C
         java.lang.Object retObjectGetEnvironmentAssemblies = null;
         try {
             retObjectGetEnvironmentAssemblies = classInstance.Invoke("GetEnvironmentAssemblies", multiTargetingService == null ? null : multiTargetingService.getJCOInstance());
-            JCObject objGetEnvironmentAssemblies = (JCObject)retObjectGetEnvironmentAssemblies;
-            return new IEnumerable_1Implementation(objGetEnvironmentAssemblies);
+            return new IEnumerable_1Implementation(retObjectGetEnvironmentAssemblies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEnvironmentAssemblies != null ? retObjectGetEnvironmentAssemblies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEnvironmentAssemblies != null ? retObjectGetEnvironmentAssemblies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -228,10 +227,9 @@ public class AssemblyContextControlItem extends system.activities.presentation.C
         java.lang.Object retObjectGetEnvironmentAssemblyNames = null;
         try {
             retObjectGetEnvironmentAssemblyNames = classInstance.Invoke("GetEnvironmentAssemblyNames");
-            JCObject objGetEnvironmentAssemblyNames = (JCObject)retObjectGetEnvironmentAssemblyNames;
-            return new IEnumerable_1Implementation(objGetEnvironmentAssemblyNames);
+            return new IEnumerable_1Implementation(retObjectGetEnvironmentAssemblyNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEnvironmentAssemblyNames != null ? retObjectGetEnvironmentAssemblyNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEnvironmentAssemblyNames != null ? retObjectGetEnvironmentAssemblyNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +264,9 @@ public class AssemblyContextControlItem extends system.activities.presentation.C
         java.lang.Object retObjectGetAssembly = null;
         try {
             retObjectGetAssembly = classType.Invoke("GetAssembly", assemblyName == null ? null : assemblyName.getJCOInstance(), multiTargetingService == null ? null : multiTargetingService.getJCOInstance());
-            JCObject objGetAssembly = (JCObject)retObjectGetAssembly;
-            return new Assembly(objGetAssembly);
+            return new Assembly(retObjectGetAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAssembly != null ? retObjectGetAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAssembly != null ? retObjectGetAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -292,10 +289,9 @@ public class AssemblyContextControlItem extends system.activities.presentation.C
         java.lang.Object retObjectAllAssemblyNamesInContext = null;
         try {
             retObjectAllAssemblyNamesInContext = classInstance.Get("AllAssemblyNamesInContext");
-            JCObject val = (JCObject)retObjectAllAssemblyNamesInContext;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectAllAssemblyNamesInContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllAssemblyNamesInContext != null ? retObjectAllAssemblyNamesInContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllAssemblyNamesInContext != null ? retObjectAllAssemblyNamesInContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -314,10 +310,9 @@ public class AssemblyContextControlItem extends system.activities.presentation.C
         java.lang.Object retObjectReferencedAssemblyNames = null;
         try {
             retObjectReferencedAssemblyNames = classInstance.Get("ReferencedAssemblyNames");
-            JCObject val = (JCObject)retObjectReferencedAssemblyNames;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectReferencedAssemblyNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReferencedAssemblyNames != null ? retObjectReferencedAssemblyNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReferencedAssemblyNames != null ? retObjectReferencedAssemblyNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -353,10 +348,9 @@ public class AssemblyContextControlItem extends system.activities.presentation.C
         java.lang.Object retObjectLocalAssemblyName = null;
         try {
             retObjectLocalAssemblyName = classInstance.Get("LocalAssemblyName");
-            JCObject val = (JCObject)retObjectLocalAssemblyName;
-            return new AssemblyName(val);
+            return new AssemblyName(retObjectLocalAssemblyName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalAssemblyName != null ? retObjectLocalAssemblyName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalAssemblyName != null ? retObjectLocalAssemblyName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

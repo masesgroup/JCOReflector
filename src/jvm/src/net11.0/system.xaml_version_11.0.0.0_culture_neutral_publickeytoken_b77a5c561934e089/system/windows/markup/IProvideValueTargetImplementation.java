@@ -160,10 +160,9 @@ public class IProvideValueTargetImplementation extends NetObject implements IPro
         java.lang.Object retObjectTargetObject = null;
         try {
             retObjectTargetObject = classInstance.Get("TargetObject");
-            JCObject val = (JCObject)retObjectTargetObject;
-            return new NetObject(val);
+            return new NetObject(retObjectTargetObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTargetObject != null ? retObjectTargetObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTargetObject != null ? retObjectTargetObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -182,10 +181,9 @@ public class IProvideValueTargetImplementation extends NetObject implements IPro
         java.lang.Object retObjectTargetProperty = null;
         try {
             retObjectTargetProperty = classInstance.Get("TargetProperty");
-            JCObject val = (JCObject)retObjectTargetProperty;
-            return new NetObject(val);
+            return new NetObject(retObjectTargetProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTargetProperty != null ? retObjectTargetProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTargetProperty != null ? retObjectTargetProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

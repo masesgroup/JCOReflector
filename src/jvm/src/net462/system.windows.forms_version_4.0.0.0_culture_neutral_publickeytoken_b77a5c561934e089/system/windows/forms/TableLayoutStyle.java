@@ -172,10 +172,9 @@ public class TableLayoutStyle extends NetObject  {
         java.lang.Object retObjectSizeType = null;
         try {
             retObjectSizeType = classInstance.Get("SizeType");
-            JCObject val = (JCObject)retObjectSizeType;
-            return new SizeType(val);
+            return new SizeType(retObjectSizeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizeType != null ? retObjectSizeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSizeType != null ? retObjectSizeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

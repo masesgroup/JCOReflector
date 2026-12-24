@@ -249,10 +249,9 @@ public class Rfc3161TimestampToken extends NetObject  {
         java.lang.Object retObjectAsSignedCms = null;
         try {
             retObjectAsSignedCms = classInstance.Invoke("AsSignedCms");
-            JCObject objAsSignedCms = (JCObject)retObjectAsSignedCms;
-            return new SignedCms(objAsSignedCms);
+            return new SignedCms(retObjectAsSignedCms);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsSignedCms != null ? retObjectAsSignedCms.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsSignedCms != null ? retObjectAsSignedCms.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -275,10 +274,9 @@ public class Rfc3161TimestampToken extends NetObject  {
         java.lang.Object retObjectTokenInfo = null;
         try {
             retObjectTokenInfo = classInstance.Get("TokenInfo");
-            JCObject val = (JCObject)retObjectTokenInfo;
-            return new Rfc3161TimestampTokenInfo(val);
+            return new Rfc3161TimestampTokenInfo(retObjectTokenInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTokenInfo != null ? retObjectTokenInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTokenInfo != null ? retObjectTokenInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

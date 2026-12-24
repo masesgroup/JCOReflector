@@ -777,10 +777,9 @@ public class SendPacketsElement extends NetObject  {
         java.lang.Object retObjectFileStream = null;
         try {
             retObjectFileStream = classInstance.Get("FileStream");
-            JCObject val = (JCObject)retObjectFileStream;
-            return new FileStream(val);
+            return new FileStream(retObjectFileStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFileStream != null ? retObjectFileStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFileStream != null ? retObjectFileStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -816,10 +815,9 @@ public class SendPacketsElement extends NetObject  {
         java.lang.Object retObjectMemoryBuffer = null;
         try {
             retObjectMemoryBuffer = classInstance.Get("MemoryBuffer");
-            JCObject val = (JCObject)retObjectMemoryBuffer;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectMemoryBuffer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMemoryBuffer != null ? retObjectMemoryBuffer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMemoryBuffer != null ? retObjectMemoryBuffer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

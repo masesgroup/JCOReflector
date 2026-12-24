@@ -225,10 +225,9 @@ public class CodeAttachEventStatement extends system.codedom.CodeStatement  {
         java.lang.Object retObjectEvent = null;
         try {
             retObjectEvent = classInstance.Get("Event");
-            JCObject val = (JCObject)retObjectEvent;
-            return new CodeEventReferenceExpression(val);
+            return new CodeEventReferenceExpression(retObjectEvent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEvent != null ? retObjectEvent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEvent != null ? retObjectEvent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -264,10 +263,9 @@ public class CodeAttachEventStatement extends system.codedom.CodeStatement  {
         java.lang.Object retObjectListener = null;
         try {
             retObjectListener = classInstance.Get("Listener");
-            JCObject val = (JCObject)retObjectListener;
-            return new CodeExpression(val);
+            return new CodeExpression(retObjectListener);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectListener != null ? retObjectListener.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectListener != null ? retObjectListener.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

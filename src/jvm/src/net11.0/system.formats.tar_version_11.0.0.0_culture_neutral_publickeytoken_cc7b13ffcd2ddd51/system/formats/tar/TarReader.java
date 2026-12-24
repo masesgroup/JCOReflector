@@ -217,10 +217,9 @@ public class TarReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetNextEntry = null;
         try {
             retObjectGetNextEntry = classInstance.Invoke("GetNextEntry", copyData);
-            JCObject objGetNextEntry = (JCObject)retObjectGetNextEntry;
-            return new TarEntry(objGetNextEntry);
+            return new TarEntry(retObjectGetNextEntry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNextEntry != null ? retObjectGetNextEntry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNextEntry != null ? retObjectGetNextEntry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -247,10 +246,9 @@ public class TarReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectDisposeAsync = null;
         try {
             retObjectDisposeAsync = classInstance.Invoke("DisposeAsync");
-            JCObject objDisposeAsync = (JCObject)retObjectDisposeAsync;
-            return new ValueTask(objDisposeAsync);
+            return new ValueTask(retObjectDisposeAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisposeAsync != null ? retObjectDisposeAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisposeAsync != null ? retObjectDisposeAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -288,10 +286,9 @@ public class TarReader extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetNextEntryAsync = null;
         try {
             retObjectGetNextEntryAsync = classInstance.Invoke("GetNextEntryAsync", copyData, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objGetNextEntryAsync = (JCObject)retObjectGetNextEntryAsync;
-            return new ValueTask_1(objGetNextEntryAsync);
+            return new ValueTask_1(retObjectGetNextEntryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNextEntryAsync != null ? retObjectGetNextEntryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNextEntryAsync != null ? retObjectGetNextEntryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -229,10 +229,9 @@ public class XmlImplementation extends NetObject  {
         java.lang.Object retObjectCreateDocument = null;
         try {
             retObjectCreateDocument = classInstance.Invoke("CreateDocument");
-            JCObject objCreateDocument = (JCObject)retObjectCreateDocument;
-            return new XmlDocument(objCreateDocument);
+            return new XmlDocument(retObjectCreateDocument);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDocument != null ? retObjectCreateDocument.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDocument != null ? retObjectCreateDocument.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -219,10 +219,9 @@ public class CompilerWrapper extends NetObject  {
         java.lang.Object retObjectCompile = null;
         try {
             retObjectCompile = classInstance.Invoke("Compile", parameters == null ? null : parameters.getJCOInstance(), files);
-            JCObject objCompile = (JCObject)retObjectCompile;
-            return new WorkflowCompilerResults(objCompile);
+            return new WorkflowCompilerResults(retObjectCompile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompile != null ? retObjectCompile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompile != null ? retObjectCompile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -277,10 +276,9 @@ public class CompilerWrapper extends NetObject  {
         java.lang.Object retObjectCompile = null;
         try {
             retObjectCompile = classInstance.Invoke("Compile", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1.getJCRefOut());
-            JCObject objCompile = (JCObject)retObjectCompile;
-            return new WorkflowCompilerResults(objCompile);
+            return new WorkflowCompilerResults(retObjectCompile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompile != null ? retObjectCompile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompile != null ? retObjectCompile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

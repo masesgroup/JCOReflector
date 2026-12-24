@@ -240,10 +240,9 @@ public class WindowChrome extends system.windows.Freezable  {
         java.lang.Object retObjectGetResizeGripDirection = null;
         try {
             retObjectGetResizeGripDirection = classType.Invoke("GetResizeGripDirection", inputElement == null ? null : inputElement.getJCOInstance());
-            JCObject objGetResizeGripDirection = (JCObject)retObjectGetResizeGripDirection;
-            return new ResizeGripDirection(objGetResizeGripDirection);
+            return new ResizeGripDirection(retObjectGetResizeGripDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetResizeGripDirection != null ? retObjectGetResizeGripDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetResizeGripDirection != null ? retObjectGetResizeGripDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -271,10 +270,9 @@ public class WindowChrome extends system.windows.Freezable  {
         java.lang.Object retObjectGetWindowChrome = null;
         try {
             retObjectGetWindowChrome = classType.Invoke("GetWindowChrome", window == null ? null : window.getJCOInstance());
-            JCObject objGetWindowChrome = (JCObject)retObjectGetWindowChrome;
-            return new WindowChrome(objGetWindowChrome);
+            return new WindowChrome(retObjectGetWindowChrome);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetWindowChrome != null ? retObjectGetWindowChrome.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetWindowChrome != null ? retObjectGetWindowChrome.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -515,10 +513,9 @@ public class WindowChrome extends system.windows.Freezable  {
         java.lang.Object retObjectCornerRadius = null;
         try {
             retObjectCornerRadius = classInstance.Get("CornerRadius");
-            JCObject val = (JCObject)retObjectCornerRadius;
-            return new CornerRadius(val);
+            return new CornerRadius(retObjectCornerRadius);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCornerRadius != null ? retObjectCornerRadius.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCornerRadius != null ? retObjectCornerRadius.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -570,10 +567,9 @@ public class WindowChrome extends system.windows.Freezable  {
         java.lang.Object retObjectNonClientFrameEdges = null;
         try {
             retObjectNonClientFrameEdges = classInstance.Get("NonClientFrameEdges");
-            JCObject val = (JCObject)retObjectNonClientFrameEdges;
-            return new NonClientFrameEdges(val);
+            return new NonClientFrameEdges(retObjectNonClientFrameEdges);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNonClientFrameEdges != null ? retObjectNonClientFrameEdges.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNonClientFrameEdges != null ? retObjectNonClientFrameEdges.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -617,10 +613,9 @@ public class WindowChrome extends system.windows.Freezable  {
         java.lang.Object retObjectGlassFrameCompleteThickness = null;
         try {
             retObjectGlassFrameCompleteThickness = classType.Get("GlassFrameCompleteThickness");
-            JCObject val = (JCObject)retObjectGlassFrameCompleteThickness;
-            return new Thickness(val);
+            return new Thickness(retObjectGlassFrameCompleteThickness);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGlassFrameCompleteThickness != null ? retObjectGlassFrameCompleteThickness.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGlassFrameCompleteThickness != null ? retObjectGlassFrameCompleteThickness.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -647,10 +642,9 @@ public class WindowChrome extends system.windows.Freezable  {
         java.lang.Object retObjectGlassFrameThickness = null;
         try {
             retObjectGlassFrameThickness = classInstance.Get("GlassFrameThickness");
-            JCObject val = (JCObject)retObjectGlassFrameThickness;
-            return new Thickness(val);
+            return new Thickness(retObjectGlassFrameThickness);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGlassFrameThickness != null ? retObjectGlassFrameThickness.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGlassFrameThickness != null ? retObjectGlassFrameThickness.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -702,10 +696,9 @@ public class WindowChrome extends system.windows.Freezable  {
         java.lang.Object retObjectResizeBorderThickness = null;
         try {
             retObjectResizeBorderThickness = classInstance.Get("ResizeBorderThickness");
-            JCObject val = (JCObject)retObjectResizeBorderThickness;
-            return new Thickness(val);
+            return new Thickness(retObjectResizeBorderThickness);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResizeBorderThickness != null ? retObjectResizeBorderThickness.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResizeBorderThickness != null ? retObjectResizeBorderThickness.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

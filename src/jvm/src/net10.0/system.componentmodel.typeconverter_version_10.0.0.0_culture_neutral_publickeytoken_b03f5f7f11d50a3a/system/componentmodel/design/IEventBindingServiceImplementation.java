@@ -231,10 +231,9 @@ public class IEventBindingServiceImplementation extends NetObject implements IEv
         java.lang.Object retObjectGetCompatibleMethods = null;
         try {
             retObjectGetCompatibleMethods = classInstance.Invoke("GetCompatibleMethods", e == null ? null : e.getJCOInstance());
-            JCObject objGetCompatibleMethods = (JCObject)retObjectGetCompatibleMethods;
-            return new ICollectionImplementation(objGetCompatibleMethods);
+            return new ICollectionImplementation(retObjectGetCompatibleMethods);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCompatibleMethods != null ? retObjectGetCompatibleMethods.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCompatibleMethods != null ? retObjectGetCompatibleMethods.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -254,10 +253,9 @@ public class IEventBindingServiceImplementation extends NetObject implements IEv
         java.lang.Object retObjectGetEvent = null;
         try {
             retObjectGetEvent = classInstance.Invoke("GetEvent", property == null ? null : property.getJCOInstance());
-            JCObject objGetEvent = (JCObject)retObjectGetEvent;
-            return new EventDescriptor(objGetEvent);
+            return new EventDescriptor(retObjectGetEvent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEvent != null ? retObjectGetEvent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEvent != null ? retObjectGetEvent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -277,10 +275,9 @@ public class IEventBindingServiceImplementation extends NetObject implements IEv
         java.lang.Object retObjectGetEventProperty = null;
         try {
             retObjectGetEventProperty = classInstance.Invoke("GetEventProperty", e == null ? null : e.getJCOInstance());
-            JCObject objGetEventProperty = (JCObject)retObjectGetEventProperty;
-            return new PropertyDescriptor(objGetEventProperty);
+            return new PropertyDescriptor(retObjectGetEventProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEventProperty != null ? retObjectGetEventProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEventProperty != null ? retObjectGetEventProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -300,10 +297,9 @@ public class IEventBindingServiceImplementation extends NetObject implements IEv
         java.lang.Object retObjectGetEventProperties = null;
         try {
             retObjectGetEventProperties = classInstance.Invoke("GetEventProperties", events == null ? null : events.getJCOInstance());
-            JCObject objGetEventProperties = (JCObject)retObjectGetEventProperties;
-            return new PropertyDescriptorCollection(objGetEventProperties);
+            return new PropertyDescriptorCollection(retObjectGetEventProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEventProperties != null ? retObjectGetEventProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEventProperties != null ? retObjectGetEventProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

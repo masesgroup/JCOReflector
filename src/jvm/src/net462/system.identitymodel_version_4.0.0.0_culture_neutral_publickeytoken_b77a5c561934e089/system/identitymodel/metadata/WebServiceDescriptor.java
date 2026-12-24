@@ -177,10 +177,9 @@ public class WebServiceDescriptor extends system.identitymodel.metadata.RoleDesc
         java.lang.Object retObjectClaimTypesOffered = null;
         try {
             retObjectClaimTypesOffered = classInstance.Get("ClaimTypesOffered");
-            JCObject val = (JCObject)retObjectClaimTypesOffered;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectClaimTypesOffered);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClaimTypesOffered != null ? retObjectClaimTypesOffered.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClaimTypesOffered != null ? retObjectClaimTypesOffered.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -199,10 +198,9 @@ public class WebServiceDescriptor extends system.identitymodel.metadata.RoleDesc
         java.lang.Object retObjectClaimTypesRequested = null;
         try {
             retObjectClaimTypesRequested = classInstance.Get("ClaimTypesRequested");
-            JCObject val = (JCObject)retObjectClaimTypesRequested;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectClaimTypesRequested);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClaimTypesRequested != null ? retObjectClaimTypesRequested.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClaimTypesRequested != null ? retObjectClaimTypesRequested.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -221,10 +219,9 @@ public class WebServiceDescriptor extends system.identitymodel.metadata.RoleDesc
         java.lang.Object retObjectTargetScopes = null;
         try {
             retObjectTargetScopes = classInstance.Get("TargetScopes");
-            JCObject val = (JCObject)retObjectTargetScopes;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectTargetScopes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTargetScopes != null ? retObjectTargetScopes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTargetScopes != null ? retObjectTargetScopes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +240,9 @@ public class WebServiceDescriptor extends system.identitymodel.metadata.RoleDesc
         java.lang.Object retObjectTokenTypesOffered = null;
         try {
             retObjectTokenTypesOffered = classInstance.Get("TokenTypesOffered");
-            JCObject val = (JCObject)retObjectTokenTypesOffered;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectTokenTypesOffered);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTokenTypesOffered != null ? retObjectTokenTypesOffered.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTokenTypesOffered != null ? retObjectTokenTypesOffered.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

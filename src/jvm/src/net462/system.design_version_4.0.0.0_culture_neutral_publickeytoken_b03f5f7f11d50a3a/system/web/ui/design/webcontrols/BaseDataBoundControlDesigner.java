@@ -239,10 +239,9 @@ public class BaseDataBoundControlDesigner extends system.web.ui.design.ControlDe
         java.lang.Object retObjectShowCreateDataSourceDialog = null;
         try {
             retObjectShowCreateDataSourceDialog = classType.Invoke("ShowCreateDataSourceDialog", controlDesigner == null ? null : controlDesigner.getJCOInstance(), dataSourceType == null ? null : dataSourceType.getJCOInstance(), configure, dataSourceID.getJCRefOut());
-            JCObject objShowCreateDataSourceDialog = (JCObject)retObjectShowCreateDataSourceDialog;
-            return new DialogResult(objShowCreateDataSourceDialog);
+            return new DialogResult(retObjectShowCreateDataSourceDialog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShowCreateDataSourceDialog != null ? retObjectShowCreateDataSourceDialog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShowCreateDataSourceDialog != null ? retObjectShowCreateDataSourceDialog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

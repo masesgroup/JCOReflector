@@ -223,10 +223,9 @@ public class TemplateControl extends system.web.ui.Control implements system.web
         java.lang.Object retObjectReadStringResource = null;
         try {
             retObjectReadStringResource = classInstance.Invoke("ReadStringResource");
-            JCObject objReadStringResource = (JCObject)retObjectReadStringResource;
-            return new NetObject(objReadStringResource);
+            return new NetObject(retObjectReadStringResource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadStringResource != null ? retObjectReadStringResource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadStringResource != null ? retObjectReadStringResource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +257,9 @@ public class TemplateControl extends system.web.ui.Control implements system.web
         java.lang.Object retObjectReadStringResource = null;
         try {
             retObjectReadStringResource = classType.Invoke("ReadStringResource", t == null ? null : t.getJCOInstance());
-            JCObject objReadStringResource = (JCObject)retObjectReadStringResource;
-            return new NetObject(objReadStringResource);
+            return new NetObject(retObjectReadStringResource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadStringResource != null ? retObjectReadStringResource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadStringResource != null ? retObjectReadStringResource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -300,10 +298,9 @@ public class TemplateControl extends system.web.ui.Control implements system.web
         java.lang.Object retObjectLoadControl = null;
         try {
             retObjectLoadControl = classInstance.Invoke("LoadControl", virtualPath);
-            JCObject objLoadControl = (JCObject)retObjectLoadControl;
-            return new Control(objLoadControl);
+            return new Control(retObjectLoadControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadControl != null ? retObjectLoadControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadControl != null ? retObjectLoadControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -339,10 +336,9 @@ public class TemplateControl extends system.web.ui.Control implements system.web
         java.lang.Object retObjectLoadControl = null;
         try {
             retObjectLoadControl = classInstance.Invoke("LoadControl", t == null ? null : t.getJCOInstance(), toObjectFromArray(parameters));
-            JCObject objLoadControl = (JCObject)retObjectLoadControl;
-            return new Control(objLoadControl);
+            return new Control(retObjectLoadControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadControl != null ? retObjectLoadControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadControl != null ? retObjectLoadControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -372,10 +368,9 @@ public class TemplateControl extends system.web.ui.Control implements system.web
         java.lang.Object retObjectParseControl = null;
         try {
             retObjectParseControl = classInstance.Invoke("ParseControl", content);
-            JCObject objParseControl = (JCObject)retObjectParseControl;
-            return new Control(objParseControl);
+            return new Control(retObjectParseControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParseControl != null ? retObjectParseControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParseControl != null ? retObjectParseControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -410,10 +405,9 @@ public class TemplateControl extends system.web.ui.Control implements system.web
         java.lang.Object retObjectParseControl = null;
         try {
             retObjectParseControl = classInstance.Invoke("ParseControl", content, ignoreParserFilter);
-            JCObject objParseControl = (JCObject)retObjectParseControl;
-            return new Control(objParseControl);
+            return new Control(retObjectParseControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParseControl != null ? retObjectParseControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParseControl != null ? retObjectParseControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -448,10 +442,9 @@ public class TemplateControl extends system.web.ui.Control implements system.web
         java.lang.Object retObjectLoadTemplate = null;
         try {
             retObjectLoadTemplate = classInstance.Invoke("LoadTemplate", virtualPath);
-            JCObject objLoadTemplate = (JCObject)retObjectLoadTemplate;
-            return new ITemplateImplementation(objLoadTemplate);
+            return new ITemplateImplementation(retObjectLoadTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadTemplate != null ? retObjectLoadTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadTemplate != null ? retObjectLoadTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

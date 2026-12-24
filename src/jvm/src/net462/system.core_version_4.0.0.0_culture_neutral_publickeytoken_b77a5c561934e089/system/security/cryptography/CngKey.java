@@ -368,10 +368,9 @@ public class CngKey extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", algorithm == null ? null : algorithm.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new CngKey(objCreate);
+            return new CngKey(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -404,10 +403,9 @@ public class CngKey extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", algorithm == null ? null : algorithm.getJCOInstance(), keyName);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new CngKey(objCreate);
+            return new CngKey(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -441,10 +439,9 @@ public class CngKey extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", algorithm == null ? null : algorithm.getJCOInstance(), keyName, creationParameters == null ? null : creationParameters.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new CngKey(objCreate);
+            return new CngKey(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -478,10 +475,9 @@ public class CngKey extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImport = null;
         try {
             retObjectImport = classType.Invoke("Import", keyBlob, format == null ? null : format.getJCOInstance());
-            JCObject objImport = (JCObject)retObjectImport;
-            return new CngKey(objImport);
+            return new CngKey(retObjectImport);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImport != null ? retObjectImport.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImport != null ? retObjectImport.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -515,10 +511,9 @@ public class CngKey extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImport = null;
         try {
             retObjectImport = classType.Invoke("Import", dupParam0.getJCRefOut(), dupParam1 == null ? null : dupParam1.getJCOInstance());
-            JCObject objImport = (JCObject)retObjectImport;
-            return new CngKey(objImport);
+            return new CngKey(retObjectImport);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImport != null ? retObjectImport.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImport != null ? retObjectImport.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -555,10 +550,9 @@ public class CngKey extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImport = null;
         try {
             retObjectImport = classType.Invoke("Import", keyBlob, format == null ? null : format.getJCOInstance(), provider == null ? null : provider.getJCOInstance());
-            JCObject objImport = (JCObject)retObjectImport;
-            return new CngKey(objImport);
+            return new CngKey(retObjectImport);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImport != null ? retObjectImport.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImport != null ? retObjectImport.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -595,10 +589,9 @@ public class CngKey extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImport = null;
         try {
             retObjectImport = classType.Invoke("Import", dupParam0.getJCRefOut(), dupParam1 == null ? null : dupParam1.getJCOInstance(), dupParam2 == null ? null : dupParam2.getJCOInstance());
-            JCObject objImport = (JCObject)retObjectImport;
-            return new CngKey(objImport);
+            return new CngKey(retObjectImport);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImport != null ? retObjectImport.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImport != null ? retObjectImport.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -631,10 +624,9 @@ public class CngKey extends NetObject implements AutoCloseable {
         java.lang.Object retObjectOpen = null;
         try {
             retObjectOpen = classType.Invoke("Open", keyHandle == null ? null : keyHandle.getJCOInstance(), keyHandleOpenOptions == null ? null : keyHandleOpenOptions.getJCOInstance());
-            JCObject objOpen = (JCObject)retObjectOpen;
-            return new CngKey(objOpen);
+            return new CngKey(retObjectOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -667,10 +659,9 @@ public class CngKey extends NetObject implements AutoCloseable {
         java.lang.Object retObjectOpen = null;
         try {
             retObjectOpen = classType.Invoke("Open", keyName);
-            JCObject objOpen = (JCObject)retObjectOpen;
-            return new CngKey(objOpen);
+            return new CngKey(retObjectOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -705,10 +696,9 @@ public class CngKey extends NetObject implements AutoCloseable {
         java.lang.Object retObjectOpen = null;
         try {
             retObjectOpen = classType.Invoke("Open", keyName, provider == null ? null : provider.getJCOInstance());
-            JCObject objOpen = (JCObject)retObjectOpen;
-            return new CngKey(objOpen);
+            return new CngKey(retObjectOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -745,10 +735,9 @@ public class CngKey extends NetObject implements AutoCloseable {
         java.lang.Object retObjectOpen = null;
         try {
             retObjectOpen = classType.Invoke("Open", keyName, provider == null ? null : provider.getJCOInstance(), openOptions == null ? null : openOptions.getJCOInstance());
-            JCObject objOpen = (JCObject)retObjectOpen;
-            return new CngKey(objOpen);
+            return new CngKey(retObjectOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -773,10 +762,9 @@ public class CngKey extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetProperty = null;
         try {
             retObjectGetProperty = classInstance.Invoke("GetProperty", name, options == null ? null : options.getJCOInstance());
-            JCObject objGetProperty = (JCObject)retObjectGetProperty;
-            return new CngProperty(objGetProperty);
+            return new CngProperty(retObjectGetProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProperty != null ? retObjectGetProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProperty != null ? retObjectGetProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1001,10 +989,9 @@ public class CngKey extends NetObject implements AutoCloseable {
         java.lang.Object retObjectHandle = null;
         try {
             retObjectHandle = classInstance.Get("Handle");
-            JCObject val = (JCObject)retObjectHandle;
-            return new SafeNCryptKeyHandle(val);
+            return new SafeNCryptKeyHandle(retObjectHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHandle != null ? retObjectHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHandle != null ? retObjectHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1030,10 +1017,9 @@ public class CngKey extends NetObject implements AutoCloseable {
         java.lang.Object retObjectProviderHandle = null;
         try {
             retObjectProviderHandle = classInstance.Get("ProviderHandle");
-            JCObject val = (JCObject)retObjectProviderHandle;
-            return new SafeNCryptProviderHandle(val);
+            return new SafeNCryptProviderHandle(retObjectProviderHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProviderHandle != null ? retObjectProviderHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProviderHandle != null ? retObjectProviderHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1065,10 +1051,9 @@ public class CngKey extends NetObject implements AutoCloseable {
         java.lang.Object retObjectAlgorithm = null;
         try {
             retObjectAlgorithm = classInstance.Get("Algorithm");
-            JCObject val = (JCObject)retObjectAlgorithm;
-            return new CngAlgorithm(val);
+            return new CngAlgorithm(retObjectAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlgorithm != null ? retObjectAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlgorithm != null ? retObjectAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1100,10 +1085,9 @@ public class CngKey extends NetObject implements AutoCloseable {
         java.lang.Object retObjectAlgorithmGroup = null;
         try {
             retObjectAlgorithmGroup = classInstance.Get("AlgorithmGroup");
-            JCObject val = (JCObject)retObjectAlgorithmGroup;
-            return new CngAlgorithmGroup(val);
+            return new CngAlgorithmGroup(retObjectAlgorithmGroup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlgorithmGroup != null ? retObjectAlgorithmGroup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlgorithmGroup != null ? retObjectAlgorithmGroup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1127,10 +1111,9 @@ public class CngKey extends NetObject implements AutoCloseable {
         java.lang.Object retObjectExportPolicy = null;
         try {
             retObjectExportPolicy = classInstance.Get("ExportPolicy");
-            JCObject val = (JCObject)retObjectExportPolicy;
-            return new CngExportPolicies(val);
+            return new CngExportPolicies(retObjectExportPolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExportPolicy != null ? retObjectExportPolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExportPolicy != null ? retObjectExportPolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1175,10 +1158,9 @@ public class CngKey extends NetObject implements AutoCloseable {
         java.lang.Object retObjectKeyUsage = null;
         try {
             retObjectKeyUsage = classInstance.Get("KeyUsage");
-            JCObject val = (JCObject)retObjectKeyUsage;
-            return new CngKeyUsages(val);
+            return new CngKeyUsages(retObjectKeyUsage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyUsage != null ? retObjectKeyUsage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyUsage != null ? retObjectKeyUsage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1210,10 +1192,9 @@ public class CngKey extends NetObject implements AutoCloseable {
         java.lang.Object retObjectProvider = null;
         try {
             retObjectProvider = classInstance.Get("Provider");
-            JCObject val = (JCObject)retObjectProvider;
-            return new CngProvider(val);
+            return new CngProvider(retObjectProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProvider != null ? retObjectProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProvider != null ? retObjectProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1242,10 +1223,9 @@ public class CngKey extends NetObject implements AutoCloseable {
         java.lang.Object retObjectUIPolicy = null;
         try {
             retObjectUIPolicy = classInstance.Get("UIPolicy");
-            JCObject val = (JCObject)retObjectUIPolicy;
-            return new CngUIPolicy(val);
+            return new CngUIPolicy(retObjectUIPolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUIPolicy != null ? retObjectUIPolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUIPolicy != null ? retObjectUIPolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -185,10 +185,9 @@ public class MarkupWriter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetMarkupObjectFor = null;
         try {
             retObjectGetMarkupObjectFor = classType.Invoke("GetMarkupObjectFor", instance == null ? null : instance.getJCOInstance());
-            JCObject objGetMarkupObjectFor = (JCObject)retObjectGetMarkupObjectFor;
-            return new MarkupObject(objGetMarkupObjectFor);
+            return new MarkupObject(retObjectGetMarkupObjectFor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMarkupObjectFor != null ? retObjectGetMarkupObjectFor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMarkupObjectFor != null ? retObjectGetMarkupObjectFor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -210,10 +209,9 @@ public class MarkupWriter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetMarkupObjectFor = null;
         try {
             retObjectGetMarkupObjectFor = classType.Invoke("GetMarkupObjectFor", instance == null ? null : instance.getJCOInstance(), manager == null ? null : manager.getJCOInstance());
-            JCObject objGetMarkupObjectFor = (JCObject)retObjectGetMarkupObjectFor;
-            return new MarkupObject(objGetMarkupObjectFor);
+            return new MarkupObject(retObjectGetMarkupObjectFor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMarkupObjectFor != null ? retObjectGetMarkupObjectFor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMarkupObjectFor != null ? retObjectGetMarkupObjectFor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

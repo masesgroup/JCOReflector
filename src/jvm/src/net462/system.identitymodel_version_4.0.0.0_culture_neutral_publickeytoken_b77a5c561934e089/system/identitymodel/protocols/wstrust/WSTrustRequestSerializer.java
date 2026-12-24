@@ -201,10 +201,9 @@ public class WSTrustRequestSerializer extends NetObject  {
         java.lang.Object retObjectCreateRequestSecurityToken = null;
         try {
             retObjectCreateRequestSecurityToken = classInstance.Invoke("CreateRequestSecurityToken");
-            JCObject objCreateRequestSecurityToken = (JCObject)retObjectCreateRequestSecurityToken;
-            return new RequestSecurityToken(objCreateRequestSecurityToken);
+            return new RequestSecurityToken(retObjectCreateRequestSecurityToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateRequestSecurityToken != null ? retObjectCreateRequestSecurityToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRequestSecurityToken != null ? retObjectCreateRequestSecurityToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -225,10 +224,9 @@ public class WSTrustRequestSerializer extends NetObject  {
         java.lang.Object retObjectReadXml = null;
         try {
             retObjectReadXml = classInstance.Invoke("ReadXml", reader == null ? null : reader.getJCOInstance(), context == null ? null : context.getJCOInstance());
-            JCObject objReadXml = (JCObject)retObjectReadXml;
-            return new RequestSecurityToken(objReadXml);
+            return new RequestSecurityToken(retObjectReadXml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadXml != null ? retObjectReadXml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadXml != null ? retObjectReadXml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

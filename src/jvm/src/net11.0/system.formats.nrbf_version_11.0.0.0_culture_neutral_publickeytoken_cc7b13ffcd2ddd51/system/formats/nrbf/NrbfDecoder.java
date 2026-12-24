@@ -217,10 +217,9 @@ public class NrbfDecoder extends NetObject  {
         java.lang.Object retObjectDecodeClassRecord = null;
         try {
             retObjectDecodeClassRecord = classType.Invoke("DecodeClassRecord", payload == null ? null : payload.getJCOInstance(), options == null ? null : options.getJCOInstance(), leaveOpen);
-            JCObject objDecodeClassRecord = (JCObject)retObjectDecodeClassRecord;
-            return new ClassRecord(objDecodeClassRecord);
+            return new ClassRecord(retObjectDecodeClassRecord);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecodeClassRecord != null ? retObjectDecodeClassRecord.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecodeClassRecord != null ? retObjectDecodeClassRecord.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -254,10 +253,9 @@ public class NrbfDecoder extends NetObject  {
         java.lang.Object retObjectDecode = null;
         try {
             retObjectDecode = classType.Invoke("Decode", payload == null ? null : payload.getJCOInstance(), recordMap.getJCRefOut(), options == null ? null : options.getJCOInstance(), leaveOpen);
-            JCObject objDecode = (JCObject)retObjectDecode;
-            return new SerializationRecord(objDecode);
+            return new SerializationRecord(retObjectDecode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecode != null ? retObjectDecode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecode != null ? retObjectDecode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -289,10 +287,9 @@ public class NrbfDecoder extends NetObject  {
         java.lang.Object retObjectDecode = null;
         try {
             retObjectDecode = classType.Invoke("Decode", payload == null ? null : payload.getJCOInstance(), options == null ? null : options.getJCOInstance(), leaveOpen);
-            JCObject objDecode = (JCObject)retObjectDecode;
-            return new SerializationRecord(objDecode);
+            return new SerializationRecord(retObjectDecode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecode != null ? retObjectDecode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecode != null ? retObjectDecode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

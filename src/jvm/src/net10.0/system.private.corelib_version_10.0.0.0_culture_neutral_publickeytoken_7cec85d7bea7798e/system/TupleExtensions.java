@@ -185,10 +185,9 @@ public class TupleExtensions extends NetObject  {
         java.lang.Object retObjectToTuple = null;
         try {
             retObjectToTuple = classType.Invoke("ToTuple", value == null ? null : value.getJCOInstance());
-            JCObject objToTuple = (JCObject)retObjectToTuple;
-            return new Tuple_1(objToTuple);
+            return new Tuple_1(retObjectToTuple);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -210,10 +209,9 @@ public class TupleExtensions extends NetObject  {
         java.lang.Object retObjectToTuple = null;
         try {
             retObjectToTuple = classType.Invoke("ToTuple", value == null ? null : value.getJCOInstance());
-            JCObject objToTuple = (JCObject)retObjectToTuple;
-            return new Tuple_2(objToTuple);
+            return new Tuple_2(retObjectToTuple);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -236,10 +234,9 @@ public class TupleExtensions extends NetObject  {
         java.lang.Object retObjectToTuple = null;
         try {
             retObjectToTuple = classType.Invoke("ToTuple", value == null ? null : value.getJCOInstance());
-            JCObject objToTuple = (JCObject)retObjectToTuple;
-            return new Tuple_3(objToTuple);
+            return new Tuple_3(retObjectToTuple);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -263,10 +260,9 @@ public class TupleExtensions extends NetObject  {
         java.lang.Object retObjectToTuple = null;
         try {
             retObjectToTuple = classType.Invoke("ToTuple", value == null ? null : value.getJCOInstance());
-            JCObject objToTuple = (JCObject)retObjectToTuple;
-            return new Tuple_4(objToTuple);
+            return new Tuple_4(retObjectToTuple);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -291,10 +287,9 @@ public class TupleExtensions extends NetObject  {
         java.lang.Object retObjectToTuple = null;
         try {
             retObjectToTuple = classType.Invoke("ToTuple", value == null ? null : value.getJCOInstance());
-            JCObject objToTuple = (JCObject)retObjectToTuple;
-            return new Tuple_5(objToTuple);
+            return new Tuple_5(retObjectToTuple);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -320,10 +315,9 @@ public class TupleExtensions extends NetObject  {
         java.lang.Object retObjectToTuple = null;
         try {
             retObjectToTuple = classType.Invoke("ToTuple", value == null ? null : value.getJCOInstance());
-            JCObject objToTuple = (JCObject)retObjectToTuple;
-            return new Tuple_6(objToTuple);
+            return new Tuple_6(retObjectToTuple);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -350,10 +344,9 @@ public class TupleExtensions extends NetObject  {
         java.lang.Object retObjectToTuple = null;
         try {
             retObjectToTuple = classType.Invoke("ToTuple", value == null ? null : value.getJCOInstance());
-            JCObject objToTuple = (JCObject)retObjectToTuple;
-            return new Tuple_7(objToTuple);
+            return new Tuple_7(retObjectToTuple);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -391,10 +384,9 @@ public class TupleExtensions extends NetObject  {
         java.lang.Object retObjectToTuple = null;
         try {
             retObjectToTuple = classType.Invoke("ToTuple", value == null ? null : value.getJCOInstance());
-            JCObject objToTuple = (JCObject)retObjectToTuple;
-            return new Tuple_8(objToTuple);
+            return new Tuple_8(retObjectToTuple);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -415,10 +407,9 @@ public class TupleExtensions extends NetObject  {
         java.lang.Object retObjectToValueTuple = null;
         try {
             retObjectToValueTuple = classType.Invoke("ToValueTuple", value == null ? null : value.getJCOInstance());
-            JCObject objToValueTuple = (JCObject)retObjectToValueTuple;
-            return new ValueTuple_1(objToValueTuple);
+            return new ValueTuple_1(retObjectToValueTuple);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -440,10 +431,9 @@ public class TupleExtensions extends NetObject  {
         java.lang.Object retObjectToValueTuple = null;
         try {
             retObjectToValueTuple = classType.Invoke("ToValueTuple", value == null ? null : value.getJCOInstance());
-            JCObject objToValueTuple = (JCObject)retObjectToValueTuple;
-            return new ValueTuple_2(objToValueTuple);
+            return new ValueTuple_2(retObjectToValueTuple);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -466,10 +456,9 @@ public class TupleExtensions extends NetObject  {
         java.lang.Object retObjectToValueTuple = null;
         try {
             retObjectToValueTuple = classType.Invoke("ToValueTuple", value == null ? null : value.getJCOInstance());
-            JCObject objToValueTuple = (JCObject)retObjectToValueTuple;
-            return new ValueTuple_3(objToValueTuple);
+            return new ValueTuple_3(retObjectToValueTuple);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -493,10 +482,9 @@ public class TupleExtensions extends NetObject  {
         java.lang.Object retObjectToValueTuple = null;
         try {
             retObjectToValueTuple = classType.Invoke("ToValueTuple", value == null ? null : value.getJCOInstance());
-            JCObject objToValueTuple = (JCObject)retObjectToValueTuple;
-            return new ValueTuple_4(objToValueTuple);
+            return new ValueTuple_4(retObjectToValueTuple);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -521,10 +509,9 @@ public class TupleExtensions extends NetObject  {
         java.lang.Object retObjectToValueTuple = null;
         try {
             retObjectToValueTuple = classType.Invoke("ToValueTuple", value == null ? null : value.getJCOInstance());
-            JCObject objToValueTuple = (JCObject)retObjectToValueTuple;
-            return new ValueTuple_5(objToValueTuple);
+            return new ValueTuple_5(retObjectToValueTuple);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -550,10 +537,9 @@ public class TupleExtensions extends NetObject  {
         java.lang.Object retObjectToValueTuple = null;
         try {
             retObjectToValueTuple = classType.Invoke("ToValueTuple", value == null ? null : value.getJCOInstance());
-            JCObject objToValueTuple = (JCObject)retObjectToValueTuple;
-            return new ValueTuple_6(objToValueTuple);
+            return new ValueTuple_6(retObjectToValueTuple);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -580,10 +566,9 @@ public class TupleExtensions extends NetObject  {
         java.lang.Object retObjectToValueTuple = null;
         try {
             retObjectToValueTuple = classType.Invoke("ToValueTuple", value == null ? null : value.getJCOInstance());
-            JCObject objToValueTuple = (JCObject)retObjectToValueTuple;
-            return new ValueTuple_7(objToValueTuple);
+            return new ValueTuple_7(retObjectToValueTuple);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -621,10 +606,9 @@ public class TupleExtensions extends NetObject  {
         java.lang.Object retObjectToValueTuple = null;
         try {
             retObjectToValueTuple = classType.Invoke("ToValueTuple", value == null ? null : value.getJCOInstance());
-            JCObject objToValueTuple = (JCObject)retObjectToValueTuple;
-            return new ValueTuple_8(objToValueTuple);
+            return new ValueTuple_8(retObjectToValueTuple);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

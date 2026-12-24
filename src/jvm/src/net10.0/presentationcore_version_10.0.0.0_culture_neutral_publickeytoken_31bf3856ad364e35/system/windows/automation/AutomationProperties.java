@@ -665,10 +665,9 @@ public class AutomationProperties extends NetObject  {
         java.lang.Object retObjectGetHeadingLevel = null;
         try {
             retObjectGetHeadingLevel = classType.Invoke("GetHeadingLevel", element == null ? null : element.getJCOInstance());
-            JCObject objGetHeadingLevel = (JCObject)retObjectGetHeadingLevel;
-            return new AutomationHeadingLevel(objGetHeadingLevel);
+            return new AutomationHeadingLevel(retObjectGetHeadingLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHeadingLevel != null ? retObjectGetHeadingLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHeadingLevel != null ? retObjectGetHeadingLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -699,10 +698,9 @@ public class AutomationProperties extends NetObject  {
         java.lang.Object retObjectGetLiveSetting = null;
         try {
             retObjectGetLiveSetting = classType.Invoke("GetLiveSetting", element == null ? null : element.getJCOInstance());
-            JCObject objGetLiveSetting = (JCObject)retObjectGetLiveSetting;
-            return new AutomationLiveSetting(objGetLiveSetting);
+            return new AutomationLiveSetting(retObjectGetLiveSetting);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLiveSetting != null ? retObjectGetLiveSetting.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLiveSetting != null ? retObjectGetLiveSetting.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -733,10 +731,9 @@ public class AutomationProperties extends NetObject  {
         java.lang.Object retObjectGetIsOffscreenBehavior = null;
         try {
             retObjectGetIsOffscreenBehavior = classType.Invoke("GetIsOffscreenBehavior", element == null ? null : element.getJCOInstance());
-            JCObject objGetIsOffscreenBehavior = (JCObject)retObjectGetIsOffscreenBehavior;
-            return new IsOffscreenBehavior(objGetIsOffscreenBehavior);
+            return new IsOffscreenBehavior(retObjectGetIsOffscreenBehavior);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIsOffscreenBehavior != null ? retObjectGetIsOffscreenBehavior.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIsOffscreenBehavior != null ? retObjectGetIsOffscreenBehavior.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -767,10 +764,9 @@ public class AutomationProperties extends NetObject  {
         java.lang.Object retObjectGetLabeledBy = null;
         try {
             retObjectGetLabeledBy = classType.Invoke("GetLabeledBy", element == null ? null : element.getJCOInstance());
-            JCObject objGetLabeledBy = (JCObject)retObjectGetLabeledBy;
-            return new UIElement(objGetLabeledBy);
+            return new UIElement(retObjectGetLabeledBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLabeledBy != null ? retObjectGetLabeledBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLabeledBy != null ? retObjectGetLabeledBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

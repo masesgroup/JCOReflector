@@ -268,10 +268,9 @@ public class AttributeUsageAttribute extends system.Attribute  {
         java.lang.Object retObjectValidOn = null;
         try {
             retObjectValidOn = classInstance.Get("ValidOn");
-            JCObject val = (JCObject)retObjectValidOn;
-            return new AttributeTargets(val);
+            return new AttributeTargets(retObjectValidOn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidOn != null ? retObjectValidOn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidOn != null ? retObjectValidOn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -171,10 +171,9 @@ public class MetadataExchangeBindings extends NetObject  {
         java.lang.Object retObjectCreateMexHttpBinding = null;
         try {
             retObjectCreateMexHttpBinding = classType.Invoke("CreateMexHttpBinding");
-            JCObject objCreateMexHttpBinding = (JCObject)retObjectCreateMexHttpBinding;
-            return new system.servicemodel.channels.Binding(objCreateMexHttpBinding);
+            return new system.servicemodel.channels.Binding(retObjectCreateMexHttpBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMexHttpBinding != null ? retObjectCreateMexHttpBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMexHttpBinding != null ? retObjectCreateMexHttpBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -198,10 +197,9 @@ public class MetadataExchangeBindings extends NetObject  {
         java.lang.Object retObjectCreateMexHttpsBinding = null;
         try {
             retObjectCreateMexHttpsBinding = classType.Invoke("CreateMexHttpsBinding");
-            JCObject objCreateMexHttpsBinding = (JCObject)retObjectCreateMexHttpsBinding;
-            return new system.servicemodel.channels.Binding(objCreateMexHttpsBinding);
+            return new system.servicemodel.channels.Binding(retObjectCreateMexHttpsBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMexHttpsBinding != null ? retObjectCreateMexHttpsBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMexHttpsBinding != null ? retObjectCreateMexHttpsBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +228,9 @@ public class MetadataExchangeBindings extends NetObject  {
         java.lang.Object retObjectCreateMexNamedPipeBinding = null;
         try {
             retObjectCreateMexNamedPipeBinding = classType.Invoke("CreateMexNamedPipeBinding");
-            JCObject objCreateMexNamedPipeBinding = (JCObject)retObjectCreateMexNamedPipeBinding;
-            return new system.servicemodel.channels.Binding(objCreateMexNamedPipeBinding);
+            return new system.servicemodel.channels.Binding(retObjectCreateMexNamedPipeBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMexNamedPipeBinding != null ? retObjectCreateMexNamedPipeBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMexNamedPipeBinding != null ? retObjectCreateMexNamedPipeBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -262,10 +259,9 @@ public class MetadataExchangeBindings extends NetObject  {
         java.lang.Object retObjectCreateMexTcpBinding = null;
         try {
             retObjectCreateMexTcpBinding = classType.Invoke("CreateMexTcpBinding");
-            JCObject objCreateMexTcpBinding = (JCObject)retObjectCreateMexTcpBinding;
-            return new system.servicemodel.channels.Binding(objCreateMexTcpBinding);
+            return new system.servicemodel.channels.Binding(retObjectCreateMexTcpBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMexTcpBinding != null ? retObjectCreateMexTcpBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMexTcpBinding != null ? retObjectCreateMexTcpBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

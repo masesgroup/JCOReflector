@@ -1057,10 +1057,9 @@ public class Uri extends NetObject  {
         java.lang.Object retObjectMakeRelativeUri = null;
         try {
             retObjectMakeRelativeUri = classInstance.Invoke("MakeRelativeUri", uri == null ? null : uri.getJCOInstance());
-            JCObject objMakeRelativeUri = (JCObject)retObjectMakeRelativeUri;
-            return new Uri(objMakeRelativeUri);
+            return new Uri(retObjectMakeRelativeUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeRelativeUri != null ? retObjectMakeRelativeUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeRelativeUri != null ? retObjectMakeRelativeUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1086,10 +1085,9 @@ public class Uri extends NetObject  {
         java.lang.Object retObjectCheckHostName = null;
         try {
             retObjectCheckHostName = classType.Invoke("CheckHostName", name);
-            JCObject objCheckHostName = (JCObject)retObjectCheckHostName;
-            return new UriHostNameType(objCheckHostName);
+            return new UriHostNameType(retObjectCheckHostName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCheckHostName != null ? retObjectCheckHostName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCheckHostName != null ? retObjectCheckHostName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1867,10 +1865,9 @@ public class Uri extends NetObject  {
         java.lang.Object retObjectHostNameType = null;
         try {
             retObjectHostNameType = classInstance.Get("HostNameType");
-            JCObject val = (JCObject)retObjectHostNameType;
-            return new UriHostNameType(val);
+            return new UriHostNameType(retObjectHostNameType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHostNameType != null ? retObjectHostNameType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHostNameType != null ? retObjectHostNameType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

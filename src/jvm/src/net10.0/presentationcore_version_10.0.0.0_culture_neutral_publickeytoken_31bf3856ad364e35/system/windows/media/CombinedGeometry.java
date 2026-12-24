@@ -392,10 +392,9 @@ public class CombinedGeometry extends system.windows.media.Geometry  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new CombinedGeometry(objClone);
+            return new CombinedGeometry(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -424,10 +423,9 @@ public class CombinedGeometry extends system.windows.media.Geometry  {
         java.lang.Object retObjectCloneCurrentValue = null;
         try {
             retObjectCloneCurrentValue = classInstance.Invoke("CloneCurrentValue");
-            JCObject objCloneCurrentValue = (JCObject)retObjectCloneCurrentValue;
-            return new CombinedGeometry(objCloneCurrentValue);
+            return new CombinedGeometry(retObjectCloneCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -458,10 +456,9 @@ public class CombinedGeometry extends system.windows.media.Geometry  {
         java.lang.Object retObjectGeometry1 = null;
         try {
             retObjectGeometry1 = classInstance.Get("Geometry1");
-            JCObject val = (JCObject)retObjectGeometry1;
-            return new Geometry(val);
+            return new Geometry(retObjectGeometry1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometry1 != null ? retObjectGeometry1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometry1 != null ? retObjectGeometry1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -514,10 +511,9 @@ public class CombinedGeometry extends system.windows.media.Geometry  {
         java.lang.Object retObjectGeometry2 = null;
         try {
             retObjectGeometry2 = classInstance.Get("Geometry2");
-            JCObject val = (JCObject)retObjectGeometry2;
-            return new Geometry(val);
+            return new Geometry(retObjectGeometry2);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometry2 != null ? retObjectGeometry2.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometry2 != null ? retObjectGeometry2.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -570,10 +566,9 @@ public class CombinedGeometry extends system.windows.media.Geometry  {
         java.lang.Object retObjectGeometryCombineMode = null;
         try {
             retObjectGeometryCombineMode = classInstance.Get("GeometryCombineMode");
-            JCObject val = (JCObject)retObjectGeometryCombineMode;
-            return new GeometryCombineMode(val);
+            return new GeometryCombineMode(retObjectGeometryCombineMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryCombineMode != null ? retObjectGeometryCombineMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryCombineMode != null ? retObjectGeometryCombineMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

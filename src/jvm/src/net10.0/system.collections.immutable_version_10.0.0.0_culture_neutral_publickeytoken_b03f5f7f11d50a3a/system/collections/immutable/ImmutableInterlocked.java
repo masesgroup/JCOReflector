@@ -469,10 +469,9 @@ public class ImmutableInterlocked extends NetObject  {
         java.lang.Object retObjectInterlockedCompareExchange = null;
         try {
             retObjectInterlockedCompareExchange = classType.Invoke("InterlockedCompareExchange", location.getJCRefOut(), value == null ? null : value.getJCOInstance(), comparand == null ? null : comparand.getJCOInstance());
-            JCObject objInterlockedCompareExchange = (JCObject)retObjectInterlockedCompareExchange;
-            return new ImmutableArray_1(objInterlockedCompareExchange);
+            return new ImmutableArray_1(retObjectInterlockedCompareExchange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInterlockedCompareExchange != null ? retObjectInterlockedCompareExchange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInterlockedCompareExchange != null ? retObjectInterlockedCompareExchange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -505,10 +504,9 @@ public class ImmutableInterlocked extends NetObject  {
         java.lang.Object retObjectInterlockedExchange = null;
         try {
             retObjectInterlockedExchange = classType.Invoke("InterlockedExchange", location.getJCRefOut(), value == null ? null : value.getJCOInstance());
-            JCObject objInterlockedExchange = (JCObject)retObjectInterlockedExchange;
-            return new ImmutableArray_1(objInterlockedExchange);
+            return new ImmutableArray_1(retObjectInterlockedExchange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInterlockedExchange != null ? retObjectInterlockedExchange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInterlockedExchange != null ? retObjectInterlockedExchange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

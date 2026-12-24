@@ -193,10 +193,9 @@ public class ActiveTextPositionChangedEventArgs extends system.windows.automatio
         java.lang.Object retObjectTextRange = null;
         try {
             retObjectTextRange = classInstance.Get("TextRange");
-            JCObject val = (JCObject)retObjectTextRange;
-            return new ITextRangeProviderImplementation(val);
+            return new ITextRangeProviderImplementation(retObjectTextRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextRange != null ? retObjectTextRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextRange != null ? retObjectTextRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -174,10 +174,9 @@ public class WebBaseErrorEvent extends system.web.management.WebManagementEvent 
         java.lang.Object retObjectErrorException = null;
         try {
             retObjectErrorException = classInstance.Get("ErrorException");
-            JCObject val = (JCObject)retObjectErrorException;
-            return new NetException(val);
+            return new NetException(retObjectErrorException);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectErrorException != null ? retObjectErrorException.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectErrorException != null ? retObjectErrorException.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -195,10 +195,9 @@ public class ServicePointManager extends NetObject  {
         java.lang.Object retObjectFindServicePoint = null;
         try {
             retObjectFindServicePoint = classType.Invoke("FindServicePoint", uriString, proxy == null ? null : proxy.getJCOInstance());
-            JCObject objFindServicePoint = (JCObject)retObjectFindServicePoint;
-            return new ServicePoint(objFindServicePoint);
+            return new ServicePoint(retObjectFindServicePoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindServicePoint != null ? retObjectFindServicePoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindServicePoint != null ? retObjectFindServicePoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -235,10 +234,9 @@ public class ServicePointManager extends NetObject  {
         java.lang.Object retObjectFindServicePoint = null;
         try {
             retObjectFindServicePoint = classType.Invoke("FindServicePoint", address == null ? null : address.getJCOInstance(), proxy == null ? null : proxy.getJCOInstance());
-            JCObject objFindServicePoint = (JCObject)retObjectFindServicePoint;
-            return new ServicePoint(objFindServicePoint);
+            return new ServicePoint(retObjectFindServicePoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindServicePoint != null ? retObjectFindServicePoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindServicePoint != null ? retObjectFindServicePoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -272,10 +270,9 @@ public class ServicePointManager extends NetObject  {
         java.lang.Object retObjectFindServicePoint = null;
         try {
             retObjectFindServicePoint = classType.Invoke("FindServicePoint", address == null ? null : address.getJCOInstance());
-            JCObject objFindServicePoint = (JCObject)retObjectFindServicePoint;
-            return new ServicePoint(objFindServicePoint);
+            return new ServicePoint(retObjectFindServicePoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindServicePoint != null ? retObjectFindServicePoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindServicePoint != null ? retObjectFindServicePoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -804,10 +801,9 @@ public class ServicePointManager extends NetObject  {
         java.lang.Object retObjectEncryptionPolicy = null;
         try {
             retObjectEncryptionPolicy = classType.Get("EncryptionPolicy");
-            JCObject val = (JCObject)retObjectEncryptionPolicy;
-            return new EncryptionPolicy(val);
+            return new EncryptionPolicy(retObjectEncryptionPolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncryptionPolicy != null ? retObjectEncryptionPolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncryptionPolicy != null ? retObjectEncryptionPolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -864,10 +860,9 @@ public class ServicePointManager extends NetObject  {
         java.lang.Object retObjectSecurityProtocol = null;
         try {
             retObjectSecurityProtocol = classType.Get("SecurityProtocol");
-            JCObject val = (JCObject)retObjectSecurityProtocol;
-            return new SecurityProtocolType(val);
+            return new SecurityProtocolType(retObjectSecurityProtocol);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityProtocol != null ? retObjectSecurityProtocol.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityProtocol != null ? retObjectSecurityProtocol.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

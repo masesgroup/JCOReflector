@@ -318,10 +318,9 @@ public class InstancePersistenceException extends NetException {
         java.lang.Object retObjectCommandName = null;
         try {
             retObjectCommandName = classInstance.Get("CommandName");
-            JCObject val = (JCObject)retObjectCommandName;
-            return new XName(val);
+            return new XName(retObjectCommandName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommandName != null ? retObjectCommandName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommandName != null ? retObjectCommandName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

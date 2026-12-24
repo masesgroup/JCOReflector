@@ -712,10 +712,9 @@ public class ECDsa extends system.security.cryptography.AsymmetricAlgorithm  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create");
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ECDsa(objCreate);
+            return new ECDsa(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -752,10 +751,9 @@ public class ECDsa extends system.security.cryptography.AsymmetricAlgorithm  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", curve == null ? null : curve.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ECDsa(objCreate);
+            return new ECDsa(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -792,10 +790,9 @@ public class ECDsa extends system.security.cryptography.AsymmetricAlgorithm  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", parameters == null ? null : parameters.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ECDsa(objCreate);
+            return new ECDsa(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -828,10 +825,9 @@ public class ECDsa extends system.security.cryptography.AsymmetricAlgorithm  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", algorithm);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ECDsa(objCreate);
+            return new ECDsa(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -862,10 +858,9 @@ public class ECDsa extends system.security.cryptography.AsymmetricAlgorithm  {
         java.lang.Object retObjectExportExplicitParameters = null;
         try {
             retObjectExportExplicitParameters = classInstance.Invoke("ExportExplicitParameters", includePrivateParameters);
-            JCObject objExportExplicitParameters = (JCObject)retObjectExportExplicitParameters;
-            return new ECParameters(objExportExplicitParameters);
+            return new ECParameters(retObjectExportExplicitParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExportExplicitParameters != null ? retObjectExportExplicitParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExportExplicitParameters != null ? retObjectExportExplicitParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -896,10 +891,9 @@ public class ECDsa extends system.security.cryptography.AsymmetricAlgorithm  {
         java.lang.Object retObjectExportParameters = null;
         try {
             retObjectExportParameters = classInstance.Invoke("ExportParameters", includePrivateParameters);
-            JCObject objExportParameters = (JCObject)retObjectExportParameters;
-            return new ECParameters(objExportParameters);
+            return new ECParameters(retObjectExportParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExportParameters != null ? retObjectExportParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExportParameters != null ? retObjectExportParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

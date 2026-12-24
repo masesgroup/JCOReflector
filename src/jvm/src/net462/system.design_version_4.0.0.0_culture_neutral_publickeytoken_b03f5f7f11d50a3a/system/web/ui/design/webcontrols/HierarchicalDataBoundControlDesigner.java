@@ -190,10 +190,9 @@ public class HierarchicalDataBoundControlDesigner extends system.web.ui.design.w
         java.lang.Object retObjectDesignerView = null;
         try {
             retObjectDesignerView = classInstance.Get("DesignerView");
-            JCObject val = (JCObject)retObjectDesignerView;
-            return new DesignerHierarchicalDataSourceView(val);
+            return new DesignerHierarchicalDataSourceView(retObjectDesignerView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerView != null ? retObjectDesignerView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerView != null ? retObjectDesignerView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -212,10 +211,9 @@ public class HierarchicalDataBoundControlDesigner extends system.web.ui.design.w
         java.lang.Object retObjectDataSourceDesigner = null;
         try {
             retObjectDataSourceDesigner = classInstance.Get("DataSourceDesigner");
-            JCObject val = (JCObject)retObjectDataSourceDesigner;
-            return new IHierarchicalDataSourceDesignerImplementation(val);
+            return new IHierarchicalDataSourceDesignerImplementation(retObjectDataSourceDesigner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataSourceDesigner != null ? retObjectDataSourceDesigner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataSourceDesigner != null ? retObjectDataSourceDesigner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -611,10 +611,9 @@ public class OracleParameter extends system.data.common.DbParameter  {
         java.lang.Object retObjectOracleType = null;
         try {
             retObjectOracleType = classInstance.Get("OracleType");
-            JCObject val = (JCObject)retObjectOracleType;
-            return new OracleType(val);
+            return new OracleType(retObjectOracleType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOracleType != null ? retObjectOracleType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOracleType != null ? retObjectOracleType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

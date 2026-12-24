@@ -336,10 +336,9 @@ public class RequiresFramework35SP1Assembly extends microsoft.build.tasks.TaskEx
         java.lang.Object retObjectDeploymentManifestEntryPoint = null;
         try {
             retObjectDeploymentManifestEntryPoint = classInstance.Get("DeploymentManifestEntryPoint");
-            JCObject val = (JCObject)retObjectDeploymentManifestEntryPoint;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectDeploymentManifestEntryPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeploymentManifestEntryPoint != null ? retObjectDeploymentManifestEntryPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeploymentManifestEntryPoint != null ? retObjectDeploymentManifestEntryPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -375,10 +374,9 @@ public class RequiresFramework35SP1Assembly extends microsoft.build.tasks.TaskEx
         java.lang.Object retObjectEntryPoint = null;
         try {
             retObjectEntryPoint = classInstance.Get("EntryPoint");
-            JCObject val = (JCObject)retObjectEntryPoint;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectEntryPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEntryPoint != null ? retObjectEntryPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEntryPoint != null ? retObjectEntryPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

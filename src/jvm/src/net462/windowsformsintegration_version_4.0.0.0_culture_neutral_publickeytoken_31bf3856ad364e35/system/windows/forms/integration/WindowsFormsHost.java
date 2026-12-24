@@ -440,10 +440,9 @@ public class WindowsFormsHost extends system.windows.interop.HwndHost  {
         java.lang.Object retObjectFontStyle = null;
         try {
             retObjectFontStyle = classInstance.Get("FontStyle");
-            JCObject val = (JCObject)retObjectFontStyle;
-            return new FontStyle(val);
+            return new FontStyle(retObjectFontStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFontStyle != null ? retObjectFontStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFontStyle != null ? retObjectFontStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -495,10 +494,9 @@ public class WindowsFormsHost extends system.windows.interop.HwndHost  {
         java.lang.Object retObjectFontWeight = null;
         try {
             retObjectFontWeight = classInstance.Get("FontWeight");
-            JCObject val = (JCObject)retObjectFontWeight;
-            return new FontWeight(val);
+            return new FontWeight(retObjectFontWeight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFontWeight != null ? retObjectFontWeight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFontWeight != null ? retObjectFontWeight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -542,10 +540,9 @@ public class WindowsFormsHost extends system.windows.interop.HwndHost  {
         java.lang.Object retObjectChild = null;
         try {
             retObjectChild = classInstance.Get("Child");
-            JCObject val = (JCObject)retObjectChild;
-            return new Control(val);
+            return new Control(retObjectChild);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChild != null ? retObjectChild.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChild != null ? retObjectChild.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -601,10 +598,9 @@ public class WindowsFormsHost extends system.windows.interop.HwndHost  {
         java.lang.Object retObjectPropertyMap = null;
         try {
             retObjectPropertyMap = classInstance.Get("PropertyMap");
-            JCObject val = (JCObject)retObjectPropertyMap;
-            return new PropertyMap(val);
+            return new PropertyMap(retObjectPropertyMap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertyMap != null ? retObjectPropertyMap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertyMap != null ? retObjectPropertyMap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -631,10 +627,9 @@ public class WindowsFormsHost extends system.windows.interop.HwndHost  {
         java.lang.Object retObjectBackground = null;
         try {
             retObjectBackground = classInstance.Get("Background");
-            JCObject val = (JCObject)retObjectBackground;
-            return new Brush(val);
+            return new Brush(retObjectBackground);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBackground != null ? retObjectBackground.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBackground != null ? retObjectBackground.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -686,10 +681,9 @@ public class WindowsFormsHost extends system.windows.interop.HwndHost  {
         java.lang.Object retObjectForeground = null;
         try {
             retObjectForeground = classInstance.Get("Foreground");
-            JCObject val = (JCObject)retObjectForeground;
-            return new Brush(val);
+            return new Brush(retObjectForeground);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForeground != null ? retObjectForeground.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForeground != null ? retObjectForeground.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -741,10 +735,9 @@ public class WindowsFormsHost extends system.windows.interop.HwndHost  {
         java.lang.Object retObjectFontFamily = null;
         try {
             retObjectFontFamily = classInstance.Get("FontFamily");
-            JCObject val = (JCObject)retObjectFontFamily;
-            return new FontFamily(val);
+            return new FontFamily(retObjectFontFamily);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFontFamily != null ? retObjectFontFamily.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFontFamily != null ? retObjectFontFamily.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -796,10 +789,9 @@ public class WindowsFormsHost extends system.windows.interop.HwndHost  {
         java.lang.Object retObjectPadding = null;
         try {
             retObjectPadding = classInstance.Get("Padding");
-            JCObject val = (JCObject)retObjectPadding;
-            return new Thickness(val);
+            return new Thickness(retObjectPadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

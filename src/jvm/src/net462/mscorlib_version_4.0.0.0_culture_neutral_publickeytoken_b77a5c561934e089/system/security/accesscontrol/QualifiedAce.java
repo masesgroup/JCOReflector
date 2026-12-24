@@ -327,10 +327,9 @@ public class QualifiedAce extends system.security.accesscontrol.KnownAce  {
         java.lang.Object retObjectAceQualifier = null;
         try {
             retObjectAceQualifier = classInstance.Get("AceQualifier");
-            JCObject val = (JCObject)retObjectAceQualifier;
-            return new AceQualifier(val);
+            return new AceQualifier(retObjectAceQualifier);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAceQualifier != null ? retObjectAceQualifier.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAceQualifier != null ? retObjectAceQualifier.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

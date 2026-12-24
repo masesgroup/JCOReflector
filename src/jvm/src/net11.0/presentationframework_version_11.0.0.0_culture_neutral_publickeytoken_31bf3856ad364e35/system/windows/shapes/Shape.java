@@ -430,10 +430,9 @@ public class Shape extends system.windows.FrameworkElement  {
         java.lang.Object retObjectFill = null;
         try {
             retObjectFill = classInstance.Get("Fill");
-            JCObject val = (JCObject)retObjectFill;
-            return new Brush(val);
+            return new Brush(retObjectFill);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFill != null ? retObjectFill.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFill != null ? retObjectFill.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -486,10 +485,9 @@ public class Shape extends system.windows.FrameworkElement  {
         java.lang.Object retObjectStroke = null;
         try {
             retObjectStroke = classInstance.Get("Stroke");
-            JCObject val = (JCObject)retObjectStroke;
-            return new Brush(val);
+            return new Brush(retObjectStroke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStroke != null ? retObjectStroke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStroke != null ? retObjectStroke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -542,10 +540,9 @@ public class Shape extends system.windows.FrameworkElement  {
         java.lang.Object retObjectStrokeDashArray = null;
         try {
             retObjectStrokeDashArray = classInstance.Get("StrokeDashArray");
-            JCObject val = (JCObject)retObjectStrokeDashArray;
-            return new DoubleCollection(val);
+            return new DoubleCollection(retObjectStrokeDashArray);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStrokeDashArray != null ? retObjectStrokeDashArray.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStrokeDashArray != null ? retObjectStrokeDashArray.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -596,10 +593,9 @@ public class Shape extends system.windows.FrameworkElement  {
         java.lang.Object retObjectRenderedGeometry = null;
         try {
             retObjectRenderedGeometry = classInstance.Get("RenderedGeometry");
-            JCObject val = (JCObject)retObjectRenderedGeometry;
-            return new Geometry(val);
+            return new Geometry(retObjectRenderedGeometry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRenderedGeometry != null ? retObjectRenderedGeometry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRenderedGeometry != null ? retObjectRenderedGeometry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -626,10 +622,9 @@ public class Shape extends system.windows.FrameworkElement  {
         java.lang.Object retObjectStrokeDashCap = null;
         try {
             retObjectStrokeDashCap = classInstance.Get("StrokeDashCap");
-            JCObject val = (JCObject)retObjectStrokeDashCap;
-            return new PenLineCap(val);
+            return new PenLineCap(retObjectStrokeDashCap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStrokeDashCap != null ? retObjectStrokeDashCap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStrokeDashCap != null ? retObjectStrokeDashCap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -682,10 +677,9 @@ public class Shape extends system.windows.FrameworkElement  {
         java.lang.Object retObjectStrokeEndLineCap = null;
         try {
             retObjectStrokeEndLineCap = classInstance.Get("StrokeEndLineCap");
-            JCObject val = (JCObject)retObjectStrokeEndLineCap;
-            return new PenLineCap(val);
+            return new PenLineCap(retObjectStrokeEndLineCap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStrokeEndLineCap != null ? retObjectStrokeEndLineCap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStrokeEndLineCap != null ? retObjectStrokeEndLineCap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -738,10 +732,9 @@ public class Shape extends system.windows.FrameworkElement  {
         java.lang.Object retObjectStrokeStartLineCap = null;
         try {
             retObjectStrokeStartLineCap = classInstance.Get("StrokeStartLineCap");
-            JCObject val = (JCObject)retObjectStrokeStartLineCap;
-            return new PenLineCap(val);
+            return new PenLineCap(retObjectStrokeStartLineCap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStrokeStartLineCap != null ? retObjectStrokeStartLineCap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStrokeStartLineCap != null ? retObjectStrokeStartLineCap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -794,10 +787,9 @@ public class Shape extends system.windows.FrameworkElement  {
         java.lang.Object retObjectStrokeLineJoin = null;
         try {
             retObjectStrokeLineJoin = classInstance.Get("StrokeLineJoin");
-            JCObject val = (JCObject)retObjectStrokeLineJoin;
-            return new PenLineJoin(val);
+            return new PenLineJoin(retObjectStrokeLineJoin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStrokeLineJoin != null ? retObjectStrokeLineJoin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStrokeLineJoin != null ? retObjectStrokeLineJoin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -850,10 +842,9 @@ public class Shape extends system.windows.FrameworkElement  {
         java.lang.Object retObjectStretch = null;
         try {
             retObjectStretch = classInstance.Get("Stretch");
-            JCObject val = (JCObject)retObjectStretch;
-            return new Stretch(val);
+            return new Stretch(retObjectStretch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStretch != null ? retObjectStretch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStretch != null ? retObjectStretch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -906,10 +897,9 @@ public class Shape extends system.windows.FrameworkElement  {
         java.lang.Object retObjectGeometryTransform = null;
         try {
             retObjectGeometryTransform = classInstance.Get("GeometryTransform");
-            JCObject val = (JCObject)retObjectGeometryTransform;
-            return new Transform(val);
+            return new Transform(retObjectGeometryTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryTransform != null ? retObjectGeometryTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryTransform != null ? retObjectGeometryTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

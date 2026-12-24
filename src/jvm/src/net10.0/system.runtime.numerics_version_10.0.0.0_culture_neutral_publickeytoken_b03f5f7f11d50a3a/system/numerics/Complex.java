@@ -686,10 +686,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectAcos = null;
         try {
             retObjectAcos = classType.Invoke("Acos", value == null ? null : value.getJCOInstance());
-            JCObject objAcos = (JCObject)retObjectAcos;
-            return new Complex(objAcos);
+            return new Complex(retObjectAcos);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcos != null ? retObjectAcos.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcos != null ? retObjectAcos.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -710,10 +709,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classType.Invoke("Add", left, right == null ? null : right.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new Complex(objAdd);
+            return new Complex(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -734,10 +732,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classType.Invoke("Add", left == null ? null : left.getJCOInstance(), right);
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new Complex(objAdd);
+            return new Complex(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -758,10 +755,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classType.Invoke("Add", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new Complex(objAdd);
+            return new Complex(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -784,10 +780,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectAsin = null;
         try {
             retObjectAsin = classType.Invoke("Asin", value == null ? null : value.getJCOInstance());
-            JCObject objAsin = (JCObject)retObjectAsin;
-            return new Complex(objAsin);
+            return new Complex(retObjectAsin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsin != null ? retObjectAsin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsin != null ? retObjectAsin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -809,10 +804,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectAtan = null;
         try {
             retObjectAtan = classType.Invoke("Atan", value == null ? null : value.getJCOInstance());
-            JCObject objAtan = (JCObject)retObjectAtan;
-            return new Complex(objAtan);
+            return new Complex(retObjectAtan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAtan != null ? retObjectAtan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAtan != null ? retObjectAtan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -832,10 +826,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectConjugate = null;
         try {
             retObjectConjugate = classType.Invoke("Conjugate", value == null ? null : value.getJCOInstance());
-            JCObject objConjugate = (JCObject)retObjectConjugate;
-            return new Complex(objConjugate);
+            return new Complex(retObjectConjugate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConjugate != null ? retObjectConjugate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConjugate != null ? retObjectConjugate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -855,10 +848,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectCos = null;
         try {
             retObjectCos = classType.Invoke("Cos", value == null ? null : value.getJCOInstance());
-            JCObject objCos = (JCObject)retObjectCos;
-            return new Complex(objCos);
+            return new Complex(retObjectCos);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCos != null ? retObjectCos.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCos != null ? retObjectCos.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -878,10 +870,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectCosh = null;
         try {
             retObjectCosh = classType.Invoke("Cosh", value == null ? null : value.getJCOInstance());
-            JCObject objCosh = (JCObject)retObjectCosh;
-            return new Complex(objCosh);
+            return new Complex(retObjectCosh);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCosh != null ? retObjectCosh.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCosh != null ? retObjectCosh.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -907,10 +898,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectCreateChecked = null;
         try {
             retObjectCreateChecked = classType.Invoke("CreateChecked", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
-            JCObject objCreateChecked = (JCObject)retObjectCreateChecked;
-            return new Complex(objCreateChecked);
+            return new Complex(retObjectCreateChecked);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateChecked != null ? retObjectCreateChecked.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateChecked != null ? retObjectCreateChecked.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -936,10 +926,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectCreateSaturating = null;
         try {
             retObjectCreateSaturating = classType.Invoke("CreateSaturating", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
-            JCObject objCreateSaturating = (JCObject)retObjectCreateSaturating;
-            return new Complex(objCreateSaturating);
+            return new Complex(retObjectCreateSaturating);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSaturating != null ? retObjectCreateSaturating.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSaturating != null ? retObjectCreateSaturating.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -965,10 +954,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectCreateTruncating = null;
         try {
             retObjectCreateTruncating = classType.Invoke("CreateTruncating", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
-            JCObject objCreateTruncating = (JCObject)retObjectCreateTruncating;
-            return new Complex(objCreateTruncating);
+            return new Complex(retObjectCreateTruncating);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTruncating != null ? retObjectCreateTruncating.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTruncating != null ? retObjectCreateTruncating.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -991,10 +979,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectDivide = null;
         try {
             retObjectDivide = classType.Invoke("Divide", dividend, divisor == null ? null : divisor.getJCOInstance());
-            JCObject objDivide = (JCObject)retObjectDivide;
-            return new Complex(objDivide);
+            return new Complex(retObjectDivide);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDivide != null ? retObjectDivide.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDivide != null ? retObjectDivide.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1017,10 +1004,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectDivide = null;
         try {
             retObjectDivide = classType.Invoke("Divide", dividend == null ? null : dividend.getJCOInstance(), divisor);
-            JCObject objDivide = (JCObject)retObjectDivide;
-            return new Complex(objDivide);
+            return new Complex(retObjectDivide);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDivide != null ? retObjectDivide.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDivide != null ? retObjectDivide.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1043,10 +1029,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectDivide = null;
         try {
             retObjectDivide = classType.Invoke("Divide", dividend == null ? null : dividend.getJCOInstance(), divisor == null ? null : divisor.getJCOInstance());
-            JCObject objDivide = (JCObject)retObjectDivide;
-            return new Complex(objDivide);
+            return new Complex(retObjectDivide);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDivide != null ? retObjectDivide.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDivide != null ? retObjectDivide.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1066,10 +1051,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectExp = null;
         try {
             retObjectExp = classType.Invoke("Exp", value == null ? null : value.getJCOInstance());
-            JCObject objExp = (JCObject)retObjectExp;
-            return new Complex(objExp);
+            return new Complex(retObjectExp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExp != null ? retObjectExp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExp != null ? retObjectExp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1090,10 +1074,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectFromPolarCoordinates = null;
         try {
             retObjectFromPolarCoordinates = classType.Invoke("FromPolarCoordinates", magnitude, phase);
-            JCObject objFromPolarCoordinates = (JCObject)retObjectFromPolarCoordinates;
-            return new Complex(objFromPolarCoordinates);
+            return new Complex(retObjectFromPolarCoordinates);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromPolarCoordinates != null ? retObjectFromPolarCoordinates.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromPolarCoordinates != null ? retObjectFromPolarCoordinates.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1116,10 +1099,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectLog = null;
         try {
             retObjectLog = classType.Invoke("Log", value == null ? null : value.getJCOInstance(), baseValue);
-            JCObject objLog = (JCObject)retObjectLog;
-            return new Complex(objLog);
+            return new Complex(retObjectLog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLog != null ? retObjectLog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLog != null ? retObjectLog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1141,10 +1123,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectLog = null;
         try {
             retObjectLog = classType.Invoke("Log", value == null ? null : value.getJCOInstance());
-            JCObject objLog = (JCObject)retObjectLog;
-            return new Complex(objLog);
+            return new Complex(retObjectLog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLog != null ? retObjectLog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLog != null ? retObjectLog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1166,10 +1147,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectLog10 = null;
         try {
             retObjectLog10 = classType.Invoke("Log10", value == null ? null : value.getJCOInstance());
-            JCObject objLog10 = (JCObject)retObjectLog10;
-            return new Complex(objLog10);
+            return new Complex(retObjectLog10);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLog10 != null ? retObjectLog10.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLog10 != null ? retObjectLog10.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1192,10 +1172,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectMaxMagnitude = null;
         try {
             retObjectMaxMagnitude = classType.Invoke("MaxMagnitude", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMaxMagnitude = (JCObject)retObjectMaxMagnitude;
-            return new Complex(objMaxMagnitude);
+            return new Complex(retObjectMaxMagnitude);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxMagnitude != null ? retObjectMaxMagnitude.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxMagnitude != null ? retObjectMaxMagnitude.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1218,10 +1197,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectMinMagnitude = null;
         try {
             retObjectMinMagnitude = classType.Invoke("MinMagnitude", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMinMagnitude = (JCObject)retObjectMinMagnitude;
-            return new Complex(objMinMagnitude);
+            return new Complex(retObjectMinMagnitude);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinMagnitude != null ? retObjectMinMagnitude.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinMagnitude != null ? retObjectMinMagnitude.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1244,10 +1222,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectMultiply = null;
         try {
             retObjectMultiply = classType.Invoke("Multiply", left, right == null ? null : right.getJCOInstance());
-            JCObject objMultiply = (JCObject)retObjectMultiply;
-            return new Complex(objMultiply);
+            return new Complex(retObjectMultiply);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1270,10 +1247,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectMultiply = null;
         try {
             retObjectMultiply = classType.Invoke("Multiply", left == null ? null : left.getJCOInstance(), right);
-            JCObject objMultiply = (JCObject)retObjectMultiply;
-            return new Complex(objMultiply);
+            return new Complex(retObjectMultiply);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1294,10 +1270,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectMultiply = null;
         try {
             retObjectMultiply = classType.Invoke("Multiply", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objMultiply = (JCObject)retObjectMultiply;
-            return new Complex(objMultiply);
+            return new Complex(retObjectMultiply);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1317,10 +1292,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectNegate = null;
         try {
             retObjectNegate = classType.Invoke("Negate", value == null ? null : value.getJCOInstance());
-            JCObject objNegate = (JCObject)retObjectNegate;
-            return new Complex(objNegate);
+            return new Complex(retObjectNegate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNegate != null ? retObjectNegate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNegate != null ? retObjectNegate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1354,10 +1328,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", s, style == null ? null : style.getJCOInstance(), provider == null ? null : provider.getJCOInstance());
-            JCObject objParse = (JCObject)retObjectParse;
-            return new Complex(objParse);
+            return new Complex(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1387,10 +1360,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", s, provider == null ? null : provider.getJCOInstance());
-            JCObject objParse = (JCObject)retObjectParse;
-            return new Complex(objParse);
+            return new Complex(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1413,10 +1385,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectPow = null;
         try {
             retObjectPow = classType.Invoke("Pow", value == null ? null : value.getJCOInstance(), power);
-            JCObject objPow = (JCObject)retObjectPow;
-            return new Complex(objPow);
+            return new Complex(retObjectPow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPow != null ? retObjectPow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPow != null ? retObjectPow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1439,10 +1410,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectPow = null;
         try {
             retObjectPow = classType.Invoke("Pow", value == null ? null : value.getJCOInstance(), power == null ? null : power.getJCOInstance());
-            JCObject objPow = (JCObject)retObjectPow;
-            return new Complex(objPow);
+            return new Complex(retObjectPow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPow != null ? retObjectPow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPow != null ? retObjectPow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1464,10 +1434,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectReciprocal = null;
         try {
             retObjectReciprocal = classType.Invoke("Reciprocal", value == null ? null : value.getJCOInstance());
-            JCObject objReciprocal = (JCObject)retObjectReciprocal;
-            return new Complex(objReciprocal);
+            return new Complex(retObjectReciprocal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReciprocal != null ? retObjectReciprocal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReciprocal != null ? retObjectReciprocal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1487,10 +1456,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectSin = null;
         try {
             retObjectSin = classType.Invoke("Sin", value == null ? null : value.getJCOInstance());
-            JCObject objSin = (JCObject)retObjectSin;
-            return new Complex(objSin);
+            return new Complex(retObjectSin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSin != null ? retObjectSin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSin != null ? retObjectSin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1510,10 +1478,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectSinh = null;
         try {
             retObjectSinh = classType.Invoke("Sinh", value == null ? null : value.getJCOInstance());
-            JCObject objSinh = (JCObject)retObjectSinh;
-            return new Complex(objSinh);
+            return new Complex(retObjectSinh);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSinh != null ? retObjectSinh.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSinh != null ? retObjectSinh.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1535,10 +1502,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectSqrt = null;
         try {
             retObjectSqrt = classType.Invoke("Sqrt", value == null ? null : value.getJCOInstance());
-            JCObject objSqrt = (JCObject)retObjectSqrt;
-            return new Complex(objSqrt);
+            return new Complex(retObjectSqrt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSqrt != null ? retObjectSqrt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSqrt != null ? retObjectSqrt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1559,10 +1525,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectSubtract = null;
         try {
             retObjectSubtract = classType.Invoke("Subtract", left, right == null ? null : right.getJCOInstance());
-            JCObject objSubtract = (JCObject)retObjectSubtract;
-            return new Complex(objSubtract);
+            return new Complex(retObjectSubtract);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1583,10 +1548,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectSubtract = null;
         try {
             retObjectSubtract = classType.Invoke("Subtract", left == null ? null : left.getJCOInstance(), right);
-            JCObject objSubtract = (JCObject)retObjectSubtract;
-            return new Complex(objSubtract);
+            return new Complex(retObjectSubtract);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1607,10 +1571,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectSubtract = null;
         try {
             retObjectSubtract = classType.Invoke("Subtract", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objSubtract = (JCObject)retObjectSubtract;
-            return new Complex(objSubtract);
+            return new Complex(retObjectSubtract);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1633,10 +1596,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectTan = null;
         try {
             retObjectTan = classType.Invoke("Tan", value == null ? null : value.getJCOInstance());
-            JCObject objTan = (JCObject)retObjectTan;
-            return new Complex(objTan);
+            return new Complex(retObjectTan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTan != null ? retObjectTan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTan != null ? retObjectTan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1658,10 +1620,9 @@ public class Complex extends system.ValueType  {
         java.lang.Object retObjectTanh = null;
         try {
             retObjectTanh = classType.Invoke("Tanh", value == null ? null : value.getJCOInstance());
-            JCObject objTanh = (JCObject)retObjectTanh;
-            return new Complex(objTanh);
+            return new Complex(retObjectTanh);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTanh != null ? retObjectTanh.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTanh != null ? retObjectTanh.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

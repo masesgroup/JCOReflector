@@ -779,10 +779,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectOfType = null;
         try {
             retObjectOfType = classInstance.Invoke("OfType");
-            JCObject objOfType = (JCObject)retObjectOfType;
-            return new IEnumerable_1Implementation(objOfType);
+            return new IEnumerable_1Implementation(retObjectOfType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOfType != null ? retObjectOfType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOfType != null ? retObjectOfType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -808,10 +807,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new ImmutableArray_1(objAdd);
+            return new ImmutableArray_1(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -830,10 +828,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectClear = null;
         try {
             retObjectClear = classInstance.Invoke("Clear");
-            JCObject objClear = (JCObject)retObjectClear;
-            return new ImmutableArray_1(objClear);
+            return new ImmutableArray_1(retObjectClear);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClear != null ? retObjectClear.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClear != null ? retObjectClear.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -863,10 +860,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectInsert = null;
         try {
             retObjectInsert = classInstance.Invoke("Insert", index, item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
-            JCObject objInsert = (JCObject)retObjectInsert;
-            return new ImmutableArray_1(objInsert);
+            return new ImmutableArray_1(retObjectInsert);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInsert != null ? retObjectInsert.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInsert != null ? retObjectInsert.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -898,10 +894,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectInsertRange = null;
         try {
             retObjectInsertRange = classInstance.Invoke("InsertRange", index, items == null ? null : items.getJCOInstance());
-            JCObject objInsertRange = (JCObject)retObjectInsertRange;
-            return new ImmutableArray_1(objInsertRange);
+            return new ImmutableArray_1(retObjectInsertRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInsertRange != null ? retObjectInsertRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInsertRange != null ? retObjectInsertRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -931,10 +926,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectInsertRange = null;
         try {
             retObjectInsertRange = classInstance.Invoke("InsertRange", index, items == null ? null : items.getJCOInstance());
-            JCObject objInsertRange = (JCObject)retObjectInsertRange;
-            return new ImmutableArray_1(objInsertRange);
+            return new ImmutableArray_1(retObjectInsertRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInsertRange != null ? retObjectInsertRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInsertRange != null ? retObjectInsertRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -964,10 +958,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectInsertRange = null;
         try {
             retObjectInsertRange = classInstance.Invoke("InsertRange", index, items == null ? null : toObjectFromArray(items));
-            JCObject objInsertRange = (JCObject)retObjectInsertRange;
-            return new ImmutableArray_1(objInsertRange);
+            return new ImmutableArray_1(retObjectInsertRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInsertRange != null ? retObjectInsertRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInsertRange != null ? retObjectInsertRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -995,10 +988,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectRemove = null;
         try {
             retObjectRemove = classInstance.Invoke("Remove", item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance(), equalityComparer == null ? null : equalityComparer.getJCOInstance());
-            JCObject objRemove = (JCObject)retObjectRemove;
-            return new ImmutableArray_1(objRemove);
+            return new ImmutableArray_1(retObjectRemove);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemove != null ? retObjectRemove.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemove != null ? retObjectRemove.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1028,10 +1020,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectRemove = null;
         try {
             retObjectRemove = classInstance.Invoke("Remove", item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
-            JCObject objRemove = (JCObject)retObjectRemove;
-            return new ImmutableArray_1(objRemove);
+            return new ImmutableArray_1(retObjectRemove);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemove != null ? retObjectRemove.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemove != null ? retObjectRemove.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1060,10 +1051,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectRemoveAll = null;
         try {
             retObjectRemoveAll = classInstance.Invoke("RemoveAll", match);
-            JCObject objRemoveAll = (JCObject)retObjectRemoveAll;
-            return new ImmutableArray_1(objRemoveAll);
+            return new ImmutableArray_1(retObjectRemoveAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveAll != null ? retObjectRemoveAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveAll != null ? retObjectRemoveAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1089,10 +1079,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectRemoveAt = null;
         try {
             retObjectRemoveAt = classInstance.Invoke("RemoveAt", index);
-            JCObject objRemoveAt = (JCObject)retObjectRemoveAt;
-            return new ImmutableArray_1(objRemoveAt);
+            return new ImmutableArray_1(retObjectRemoveAt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveAt != null ? retObjectRemoveAt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveAt != null ? retObjectRemoveAt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1122,10 +1111,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectRemoveRange = null;
         try {
             retObjectRemoveRange = classInstance.Invoke("RemoveRange", index, length);
-            JCObject objRemoveRange = (JCObject)retObjectRemoveRange;
-            return new ImmutableArray_1(objRemoveRange);
+            return new ImmutableArray_1(retObjectRemoveRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveRange != null ? retObjectRemoveRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveRange != null ? retObjectRemoveRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1155,10 +1143,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectRemoveRange = null;
         try {
             retObjectRemoveRange = classInstance.Invoke("RemoveRange", items == null ? null : items.getJCOInstance(), equalityComparer == null ? null : equalityComparer.getJCOInstance());
-            JCObject objRemoveRange = (JCObject)retObjectRemoveRange;
-            return new ImmutableArray_1(objRemoveRange);
+            return new ImmutableArray_1(retObjectRemoveRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveRange != null ? retObjectRemoveRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveRange != null ? retObjectRemoveRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1184,10 +1171,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectRemoveRange = null;
         try {
             retObjectRemoveRange = classInstance.Invoke("RemoveRange", items == null ? null : items.getJCOInstance());
-            JCObject objRemoveRange = (JCObject)retObjectRemoveRange;
-            return new ImmutableArray_1(objRemoveRange);
+            return new ImmutableArray_1(retObjectRemoveRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveRange != null ? retObjectRemoveRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveRange != null ? retObjectRemoveRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1218,10 +1204,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectRemoveRange = null;
         try {
             retObjectRemoveRange = classInstance.Invoke("RemoveRange", items == null ? null : items.getJCOInstance(), equalityComparer == null ? null : equalityComparer.getJCOInstance());
-            JCObject objRemoveRange = (JCObject)retObjectRemoveRange;
-            return new ImmutableArray_1(objRemoveRange);
+            return new ImmutableArray_1(retObjectRemoveRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveRange != null ? retObjectRemoveRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveRange != null ? retObjectRemoveRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1248,10 +1233,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectRemoveRange = null;
         try {
             retObjectRemoveRange = classInstance.Invoke("RemoveRange", items == null ? null : items.getJCOInstance());
-            JCObject objRemoveRange = (JCObject)retObjectRemoveRange;
-            return new ImmutableArray_1(objRemoveRange);
+            return new ImmutableArray_1(retObjectRemoveRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveRange != null ? retObjectRemoveRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveRange != null ? retObjectRemoveRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1282,10 +1266,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectRemoveRange = null;
         try {
             retObjectRemoveRange = classInstance.Invoke("RemoveRange", items == null ? null : toObjectFromArray(items), equalityComparer == null ? null : equalityComparer.getJCOInstance());
-            JCObject objRemoveRange = (JCObject)retObjectRemoveRange;
-            return new ImmutableArray_1(objRemoveRange);
+            return new ImmutableArray_1(retObjectRemoveRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveRange != null ? retObjectRemoveRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveRange != null ? retObjectRemoveRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1314,10 +1297,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectReplace = null;
         try {
             retObjectReplace = classInstance.Invoke("Replace", oldValue == null ? null : ((IJCOBridgeReflected)oldValue).getJCOInstance(), newValue == null ? null : ((IJCOBridgeReflected)newValue).getJCOInstance(), equalityComparer == null ? null : equalityComparer.getJCOInstance());
-            JCObject objReplace = (JCObject)retObjectReplace;
-            return new ImmutableArray_1(objReplace);
+            return new ImmutableArray_1(retObjectReplace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReplace != null ? retObjectReplace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReplace != null ? retObjectReplace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1348,10 +1330,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectReplace = null;
         try {
             retObjectReplace = classInstance.Invoke("Replace", oldValue == null ? null : ((IJCOBridgeReflected)oldValue).getJCOInstance(), newValue == null ? null : ((IJCOBridgeReflected)newValue).getJCOInstance());
-            JCObject objReplace = (JCObject)retObjectReplace;
-            return new ImmutableArray_1(objReplace);
+            return new ImmutableArray_1(retObjectReplace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReplace != null ? retObjectReplace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReplace != null ? retObjectReplace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1381,10 +1362,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectSetItem = null;
         try {
             retObjectSetItem = classInstance.Invoke("SetItem", index, item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
-            JCObject objSetItem = (JCObject)retObjectSetItem;
-            return new ImmutableArray_1(objSetItem);
+            return new ImmutableArray_1(retObjectSetItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetItem != null ? retObjectSetItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetItem != null ? retObjectSetItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1409,10 +1389,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectSlice = null;
         try {
             retObjectSlice = classInstance.Invoke("Slice", start, length);
-            JCObject objSlice = (JCObject)retObjectSlice;
-            return new ImmutableArray_1(objSlice);
+            return new ImmutableArray_1(retObjectSlice);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSlice != null ? retObjectSlice.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSlice != null ? retObjectSlice.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1438,10 +1417,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectSort = null;
         try {
             retObjectSort = classInstance.Invoke("Sort");
-            JCObject objSort = (JCObject)retObjectSort;
-            return new ImmutableArray_1(objSort);
+            return new ImmutableArray_1(retObjectSort);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSort != null ? retObjectSort.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSort != null ? retObjectSort.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1472,10 +1450,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectSort = null;
         try {
             retObjectSort = classInstance.Invoke("Sort", index, count, comparer == null ? null : comparer.getJCOInstance());
-            JCObject objSort = (JCObject)retObjectSort;
-            return new ImmutableArray_1(objSort);
+            return new ImmutableArray_1(retObjectSort);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSort != null ? retObjectSort.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSort != null ? retObjectSort.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1502,10 +1479,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectSort = null;
         try {
             retObjectSort = classInstance.Invoke("Sort", comparer == null ? null : comparer.getJCOInstance());
-            JCObject objSort = (JCObject)retObjectSort;
-            return new ImmutableArray_1(objSort);
+            return new ImmutableArray_1(retObjectSort);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSort != null ? retObjectSort.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSort != null ? retObjectSort.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1534,10 +1510,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectSort = null;
         try {
             retObjectSort = classInstance.Invoke("Sort", comparison);
-            JCObject objSort = (JCObject)retObjectSort;
-            return new ImmutableArray_1(objSort);
+            return new ImmutableArray_1(retObjectSort);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSort != null ? retObjectSort.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSort != null ? retObjectSort.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1557,10 +1532,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectAs = null;
         try {
             retObjectAs = classInstance.Invoke("As");
-            JCObject objAs = (JCObject)retObjectAs;
-            return new ImmutableArray_1(objAs);
+            return new ImmutableArray_1(retObjectAs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAs != null ? retObjectAs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAs != null ? retObjectAs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1580,10 +1554,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectCastArray = null;
         try {
             retObjectCastArray = classInstance.Invoke("CastArray");
-            JCObject objCastArray = (JCObject)retObjectCastArray;
-            return new ImmutableArray_1(objCastArray);
+            return new ImmutableArray_1(retObjectCastArray);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCastArray != null ? retObjectCastArray.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCastArray != null ? retObjectCastArray.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1602,10 +1575,9 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectAsMemory = null;
         try {
             retObjectAsMemory = classInstance.Invoke("AsMemory");
-            JCObject objAsMemory = (JCObject)retObjectAsMemory;
-            return new ReadOnlyMemory_1(objAsMemory);
+            return new ReadOnlyMemory_1(retObjectAsMemory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsMemory != null ? retObjectAsMemory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsMemory != null ? retObjectAsMemory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1625,13 +1597,12 @@ public class ImmutableArray_1<T extends IJCOBridgeReflected> extends system.Valu
         java.lang.Object retObjectItemRef = null;
         try {
             retObjectItemRef = classInstance.Invoke("ItemRef", index);
-            JCObject objItemRef = (JCObject)retObjectItemRef;
             // "new T(...)" is never legal Java when
             // T is a class-level generic parameter (erasure);
             // build it reflectively instead, via the Class<T> captured at construction time.
-            return this.<T>instantiateGenericArgument(0, objItemRef);
+            return this.<T>instantiateGenericArgument(0, retObjectItemRef);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemRef != null ? retObjectItemRef.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemRef != null ? retObjectItemRef.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

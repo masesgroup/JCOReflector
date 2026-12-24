@@ -1097,10 +1097,9 @@ public class StringSegment extends system.ValueType  {
         java.lang.Object retObjectSubsegment = null;
         try {
             retObjectSubsegment = classInstance.Invoke("Subsegment", offset, length);
-            JCObject objSubsegment = (JCObject)retObjectSubsegment;
-            return new StringSegment(objSubsegment);
+            return new StringSegment(retObjectSubsegment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubsegment != null ? retObjectSubsegment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubsegment != null ? retObjectSubsegment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1124,10 +1123,9 @@ public class StringSegment extends system.ValueType  {
         java.lang.Object retObjectSubsegment = null;
         try {
             retObjectSubsegment = classInstance.Invoke("Subsegment", offset);
-            JCObject objSubsegment = (JCObject)retObjectSubsegment;
-            return new StringSegment(objSubsegment);
+            return new StringSegment(retObjectSubsegment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubsegment != null ? retObjectSubsegment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubsegment != null ? retObjectSubsegment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1151,10 +1149,9 @@ public class StringSegment extends system.ValueType  {
         java.lang.Object retObjectTrim = null;
         try {
             retObjectTrim = classInstance.Invoke("Trim");
-            JCObject objTrim = (JCObject)retObjectTrim;
-            return new StringSegment(objTrim);
+            return new StringSegment(retObjectTrim);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrim != null ? retObjectTrim.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrim != null ? retObjectTrim.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1179,10 +1176,9 @@ public class StringSegment extends system.ValueType  {
         java.lang.Object retObjectTrimEnd = null;
         try {
             retObjectTrimEnd = classInstance.Invoke("TrimEnd");
-            JCObject objTrimEnd = (JCObject)retObjectTrimEnd;
-            return new StringSegment(objTrimEnd);
+            return new StringSegment(retObjectTrimEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrimEnd != null ? retObjectTrimEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrimEnd != null ? retObjectTrimEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1207,10 +1203,9 @@ public class StringSegment extends system.ValueType  {
         java.lang.Object retObjectTrimStart = null;
         try {
             retObjectTrimStart = classInstance.Invoke("TrimStart");
-            JCObject objTrimStart = (JCObject)retObjectTrimStart;
-            return new StringSegment(objTrimStart);
+            return new StringSegment(retObjectTrimStart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrimStart != null ? retObjectTrimStart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrimStart != null ? retObjectTrimStart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1238,10 +1233,9 @@ public class StringSegment extends system.ValueType  {
         java.lang.Object retObjectSplit = null;
         try {
             retObjectSplit = classInstance.Invoke("Split", (java.lang.Object)chars);
-            JCObject objSplit = (JCObject)retObjectSplit;
-            return new StringTokenizer(objSplit);
+            return new StringTokenizer(retObjectSplit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSplit != null ? retObjectSplit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSplit != null ? retObjectSplit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1269,10 +1263,9 @@ public class StringSegment extends system.ValueType  {
         java.lang.Object retObjectSplit = null;
         try {
             retObjectSplit = classInstance.Invoke("Split", (java.lang.Object)dupParam0.getJCRefOut());
-            JCObject objSplit = (JCObject)retObjectSplit;
-            return new StringTokenizer(objSplit);
+            return new StringTokenizer(retObjectSplit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSplit != null ? retObjectSplit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSplit != null ? retObjectSplit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1297,10 +1290,9 @@ public class StringSegment extends system.ValueType  {
         java.lang.Object retObjectAsMemory = null;
         try {
             retObjectAsMemory = classInstance.Invoke("AsMemory");
-            JCObject objAsMemory = (JCObject)retObjectAsMemory;
-            return new ReadOnlyMemory_1(objAsMemory);
+            return new ReadOnlyMemory_1(retObjectAsMemory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsMemory != null ? retObjectAsMemory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsMemory != null ? retObjectAsMemory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

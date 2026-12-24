@@ -180,10 +180,9 @@ public class ProcessInputEventArgs extends system.windows.input.NotifyInputEvent
         java.lang.Object retObjectPeekInput = null;
         try {
             retObjectPeekInput = classInstance.Invoke("PeekInput");
-            JCObject objPeekInput = (JCObject)retObjectPeekInput;
-            return new StagingAreaInputItem(objPeekInput);
+            return new StagingAreaInputItem(retObjectPeekInput);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPeekInput != null ? retObjectPeekInput.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPeekInput != null ? retObjectPeekInput.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -210,10 +209,9 @@ public class ProcessInputEventArgs extends system.windows.input.NotifyInputEvent
         java.lang.Object retObjectPopInput = null;
         try {
             retObjectPopInput = classInstance.Invoke("PopInput");
-            JCObject objPopInput = (JCObject)retObjectPopInput;
-            return new StagingAreaInputItem(objPopInput);
+            return new StagingAreaInputItem(retObjectPopInput);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPopInput != null ? retObjectPopInput.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPopInput != null ? retObjectPopInput.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -246,10 +244,9 @@ public class ProcessInputEventArgs extends system.windows.input.NotifyInputEvent
         java.lang.Object retObjectPushInput = null;
         try {
             retObjectPushInput = classInstance.Invoke("PushInput", input == null ? null : input.getJCOInstance(), promote == null ? null : promote.getJCOInstance());
-            JCObject objPushInput = (JCObject)retObjectPushInput;
-            return new StagingAreaInputItem(objPushInput);
+            return new StagingAreaInputItem(retObjectPushInput);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPushInput != null ? retObjectPushInput.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPushInput != null ? retObjectPushInput.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -281,10 +278,9 @@ public class ProcessInputEventArgs extends system.windows.input.NotifyInputEvent
         java.lang.Object retObjectPushInput = null;
         try {
             retObjectPushInput = classInstance.Invoke("PushInput", input == null ? null : input.getJCOInstance());
-            JCObject objPushInput = (JCObject)retObjectPushInput;
-            return new StagingAreaInputItem(objPushInput);
+            return new StagingAreaInputItem(retObjectPushInput);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPushInput != null ? retObjectPushInput.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPushInput != null ? retObjectPushInput.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

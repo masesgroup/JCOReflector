@@ -262,10 +262,9 @@ public class GenericXmlSecurityToken extends system.identitymodel.tokens.Securit
         java.lang.Object retObjectAuthorizationPolicies = null;
         try {
             retObjectAuthorizationPolicies = classInstance.Get("AuthorizationPolicies");
-            JCObject val = (JCObject)retObjectAuthorizationPolicies;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectAuthorizationPolicies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthorizationPolicies != null ? retObjectAuthorizationPolicies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthorizationPolicies != null ? retObjectAuthorizationPolicies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -284,10 +283,9 @@ public class GenericXmlSecurityToken extends system.identitymodel.tokens.Securit
         java.lang.Object retObjectExternalTokenReference = null;
         try {
             retObjectExternalTokenReference = classInstance.Get("ExternalTokenReference");
-            JCObject val = (JCObject)retObjectExternalTokenReference;
-            return new SecurityKeyIdentifierClause(val);
+            return new SecurityKeyIdentifierClause(retObjectExternalTokenReference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExternalTokenReference != null ? retObjectExternalTokenReference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExternalTokenReference != null ? retObjectExternalTokenReference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -306,10 +304,9 @@ public class GenericXmlSecurityToken extends system.identitymodel.tokens.Securit
         java.lang.Object retObjectInternalTokenReference = null;
         try {
             retObjectInternalTokenReference = classInstance.Get("InternalTokenReference");
-            JCObject val = (JCObject)retObjectInternalTokenReference;
-            return new SecurityKeyIdentifierClause(val);
+            return new SecurityKeyIdentifierClause(retObjectInternalTokenReference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInternalTokenReference != null ? retObjectInternalTokenReference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInternalTokenReference != null ? retObjectInternalTokenReference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -328,10 +325,9 @@ public class GenericXmlSecurityToken extends system.identitymodel.tokens.Securit
         java.lang.Object retObjectProofToken = null;
         try {
             retObjectProofToken = classInstance.Get("ProofToken");
-            JCObject val = (JCObject)retObjectProofToken;
-            return new SecurityToken(val);
+            return new SecurityToken(retObjectProofToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProofToken != null ? retObjectProofToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProofToken != null ? retObjectProofToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -350,10 +346,9 @@ public class GenericXmlSecurityToken extends system.identitymodel.tokens.Securit
         java.lang.Object retObjectTokenXml = null;
         try {
             retObjectTokenXml = classInstance.Get("TokenXml");
-            JCObject val = (JCObject)retObjectTokenXml;
-            return new XmlElement(val);
+            return new XmlElement(retObjectTokenXml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTokenXml != null ? retObjectTokenXml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTokenXml != null ? retObjectTokenXml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

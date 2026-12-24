@@ -163,10 +163,9 @@ public class ICallContextInitializerImplementation extends NetObject implements 
         java.lang.Object retObjectBeforeInvoke = null;
         try {
             retObjectBeforeInvoke = classInstance.Invoke("BeforeInvoke", instanceContext == null ? null : instanceContext.getJCOInstance(), channel == null ? null : channel.getJCOInstance(), message == null ? null : message.getJCOInstance());
-            JCObject objBeforeInvoke = (JCObject)retObjectBeforeInvoke;
-            return new NetObject(objBeforeInvoke);
+            return new NetObject(retObjectBeforeInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeforeInvoke != null ? retObjectBeforeInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeforeInvoke != null ? retObjectBeforeInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

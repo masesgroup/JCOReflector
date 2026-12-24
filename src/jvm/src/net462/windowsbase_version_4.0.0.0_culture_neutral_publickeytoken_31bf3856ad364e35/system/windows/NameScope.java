@@ -358,10 +358,9 @@ public class NameScope extends NetObjectEnumerable  {
         java.lang.Object retObjectFindName = null;
         try {
             retObjectFindName = classInstance.Invoke("FindName", name);
-            JCObject objFindName = (JCObject)retObjectFindName;
-            return new NetObject(objFindName);
+            return new NetObject(retObjectFindName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindName != null ? retObjectFindName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindName != null ? retObjectFindName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +388,9 @@ public class NameScope extends NetObjectEnumerable  {
         java.lang.Object retObjectGetNameScope = null;
         try {
             retObjectGetNameScope = classType.Invoke("GetNameScope", dependencyObject == null ? null : dependencyObject.getJCOInstance());
-            JCObject objGetNameScope = (JCObject)retObjectGetNameScope;
-            return new INameScopeImplementation(objGetNameScope);
+            return new INameScopeImplementation(retObjectGetNameScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNameScope != null ? retObjectGetNameScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNameScope != null ? retObjectGetNameScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -671,10 +669,9 @@ public class NameScope extends NetObjectEnumerable  {
         java.lang.Object retObjectValues = null;
         try {
             retObjectValues = classInstance.Get("Values");
-            JCObject val = (JCObject)retObjectValues;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -694,10 +691,9 @@ public class NameScope extends NetObjectEnumerable  {
         java.lang.Object retObjectKeys = null;
         try {
             retObjectKeys = classInstance.Get("Keys");
-            JCObject val = (JCObject)retObjectKeys;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectKeys);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeys != null ? retObjectKeys.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeys != null ? retObjectKeys.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

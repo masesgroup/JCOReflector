@@ -180,10 +180,9 @@ public class XmlText extends system.xml.XmlCharacterData  {
         java.lang.Object retObjectCloneNode = null;
         try {
             retObjectCloneNode = classInstance.Invoke("CloneNode", deep);
-            JCObject objCloneNode = (JCObject)retObjectCloneNode;
-            return new XmlNode(objCloneNode);
+            return new XmlNode(retObjectCloneNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneNode != null ? retObjectCloneNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneNode != null ? retObjectCloneNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -214,10 +213,9 @@ public class XmlText extends system.xml.XmlCharacterData  {
         java.lang.Object retObjectSplitText = null;
         try {
             retObjectSplitText = classInstance.Invoke("SplitText", offset);
-            JCObject objSplitText = (JCObject)retObjectSplitText;
-            return new XmlText(objSplitText);
+            return new XmlText(retObjectSplitText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSplitText != null ? retObjectSplitText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSplitText != null ? retObjectSplitText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

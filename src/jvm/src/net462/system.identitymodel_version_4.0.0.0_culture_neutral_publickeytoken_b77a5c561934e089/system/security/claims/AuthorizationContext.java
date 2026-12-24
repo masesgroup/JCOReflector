@@ -237,10 +237,9 @@ public class AuthorizationContext extends NetObject  {
         java.lang.Object retObjectAction = null;
         try {
             retObjectAction = classInstance.Get("Action");
-            JCObject val = (JCObject)retObjectAction;
-            return new Collection_1(val);
+            return new Collection_1(retObjectAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -259,10 +258,9 @@ public class AuthorizationContext extends NetObject  {
         java.lang.Object retObjectResource = null;
         try {
             retObjectResource = classInstance.Get("Resource");
-            JCObject val = (JCObject)retObjectResource;
-            return new Collection_1(val);
+            return new Collection_1(retObjectResource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResource != null ? retObjectResource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResource != null ? retObjectResource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -281,10 +279,9 @@ public class AuthorizationContext extends NetObject  {
         java.lang.Object retObjectPrincipal = null;
         try {
             retObjectPrincipal = classInstance.Get("Principal");
-            JCObject val = (JCObject)retObjectPrincipal;
-            return new ClaimsPrincipal(val);
+            return new ClaimsPrincipal(retObjectPrincipal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrincipal != null ? retObjectPrincipal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrincipal != null ? retObjectPrincipal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

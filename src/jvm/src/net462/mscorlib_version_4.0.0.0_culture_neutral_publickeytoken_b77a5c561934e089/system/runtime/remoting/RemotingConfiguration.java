@@ -230,10 +230,9 @@ public class RemotingConfiguration extends NetObject  {
         java.lang.Object retObjectIsRemotelyActivatedClientType = null;
         try {
             retObjectIsRemotelyActivatedClientType = classType.Invoke("IsRemotelyActivatedClientType", typeName, assemblyName);
-            JCObject objIsRemotelyActivatedClientType = (JCObject)retObjectIsRemotelyActivatedClientType;
-            return new ActivatedClientTypeEntry(objIsRemotelyActivatedClientType);
+            return new ActivatedClientTypeEntry(retObjectIsRemotelyActivatedClientType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsRemotelyActivatedClientType != null ? retObjectIsRemotelyActivatedClientType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsRemotelyActivatedClientType != null ? retObjectIsRemotelyActivatedClientType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -263,10 +262,9 @@ public class RemotingConfiguration extends NetObject  {
         java.lang.Object retObjectIsRemotelyActivatedClientType = null;
         try {
             retObjectIsRemotelyActivatedClientType = classType.Invoke("IsRemotelyActivatedClientType", svrType == null ? null : svrType.getJCOInstance());
-            JCObject objIsRemotelyActivatedClientType = (JCObject)retObjectIsRemotelyActivatedClientType;
-            return new ActivatedClientTypeEntry(objIsRemotelyActivatedClientType);
+            return new ActivatedClientTypeEntry(retObjectIsRemotelyActivatedClientType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsRemotelyActivatedClientType != null ? retObjectIsRemotelyActivatedClientType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsRemotelyActivatedClientType != null ? retObjectIsRemotelyActivatedClientType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -348,10 +346,9 @@ public class RemotingConfiguration extends NetObject  {
         java.lang.Object retObjectIsWellKnownClientType = null;
         try {
             retObjectIsWellKnownClientType = classType.Invoke("IsWellKnownClientType", typeName, assemblyName);
-            JCObject objIsWellKnownClientType = (JCObject)retObjectIsWellKnownClientType;
-            return new WellKnownClientTypeEntry(objIsWellKnownClientType);
+            return new WellKnownClientTypeEntry(retObjectIsWellKnownClientType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsWellKnownClientType != null ? retObjectIsWellKnownClientType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsWellKnownClientType != null ? retObjectIsWellKnownClientType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -376,10 +373,9 @@ public class RemotingConfiguration extends NetObject  {
         java.lang.Object retObjectIsWellKnownClientType = null;
         try {
             retObjectIsWellKnownClientType = classType.Invoke("IsWellKnownClientType", svrType == null ? null : svrType.getJCOInstance());
-            JCObject objIsWellKnownClientType = (JCObject)retObjectIsWellKnownClientType;
-            return new WellKnownClientTypeEntry(objIsWellKnownClientType);
+            return new WellKnownClientTypeEntry(retObjectIsWellKnownClientType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsWellKnownClientType != null ? retObjectIsWellKnownClientType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsWellKnownClientType != null ? retObjectIsWellKnownClientType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -737,10 +733,9 @@ public class RemotingConfiguration extends NetObject  {
         java.lang.Object retObjectCustomErrorsMode = null;
         try {
             retObjectCustomErrorsMode = classType.Get("CustomErrorsMode");
-            JCObject val = (JCObject)retObjectCustomErrorsMode;
-            return new CustomErrorsModes(val);
+            return new CustomErrorsModes(retObjectCustomErrorsMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCustomErrorsMode != null ? retObjectCustomErrorsMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCustomErrorsMode != null ? retObjectCustomErrorsMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

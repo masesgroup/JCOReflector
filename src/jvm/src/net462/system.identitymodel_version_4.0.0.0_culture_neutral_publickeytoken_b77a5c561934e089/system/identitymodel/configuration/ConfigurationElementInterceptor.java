@@ -192,10 +192,9 @@ public class ConfigurationElementInterceptor extends system.configuration.Config
         java.lang.Object retObjectElementAsXml = null;
         try {
             retObjectElementAsXml = classInstance.Get("ElementAsXml");
-            JCObject val = (JCObject)retObjectElementAsXml;
-            return new XmlElement(val);
+            return new XmlElement(retObjectElementAsXml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectElementAsXml != null ? retObjectElementAsXml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectElementAsXml != null ? retObjectElementAsXml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -214,10 +213,9 @@ public class ConfigurationElementInterceptor extends system.configuration.Config
         java.lang.Object retObjectChildNodes = null;
         try {
             retObjectChildNodes = classInstance.Get("ChildNodes");
-            JCObject val = (JCObject)retObjectChildNodes;
-            return new XmlNodeList(val);
+            return new XmlNodeList(retObjectChildNodes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChildNodes != null ? retObjectChildNodes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChildNodes != null ? retObjectChildNodes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

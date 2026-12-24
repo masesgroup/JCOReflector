@@ -160,10 +160,9 @@ public class IImmutableQueue_1Implementation<T extends IJCOBridgeReflected> exte
         java.lang.Object retObjectClear = null;
         try {
             retObjectClear = classInstance.Invoke("Clear");
-            JCObject objClear = (JCObject)retObjectClear;
-            return new IImmutableQueue_1Implementation(objClear);
+            return new IImmutableQueue_1Implementation(retObjectClear);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClear != null ? retObjectClear.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClear != null ? retObjectClear.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -182,10 +181,9 @@ public class IImmutableQueue_1Implementation<T extends IJCOBridgeReflected> exte
         java.lang.Object retObjectDequeue = null;
         try {
             retObjectDequeue = classInstance.Invoke("Dequeue");
-            JCObject objDequeue = (JCObject)retObjectDequeue;
-            return new IImmutableQueue_1Implementation(objDequeue);
+            return new IImmutableQueue_1Implementation(retObjectDequeue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDequeue != null ? retObjectDequeue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDequeue != null ? retObjectDequeue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -205,10 +203,9 @@ public class IImmutableQueue_1Implementation<T extends IJCOBridgeReflected> exte
         java.lang.Object retObjectEnqueue = null;
         try {
             retObjectEnqueue = classInstance.Invoke("Enqueue", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
-            JCObject objEnqueue = (JCObject)retObjectEnqueue;
-            return new IImmutableQueue_1Implementation(objEnqueue);
+            return new IImmutableQueue_1Implementation(retObjectEnqueue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnqueue != null ? retObjectEnqueue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnqueue != null ? retObjectEnqueue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -240,10 +240,9 @@ public class RadialGradientBrush extends system.windows.media.GradientBrush  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new RadialGradientBrush(objClone);
+            return new RadialGradientBrush(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -268,10 +267,9 @@ public class RadialGradientBrush extends system.windows.media.GradientBrush  {
         java.lang.Object retObjectCloneCurrentValue = null;
         try {
             retObjectCloneCurrentValue = classInstance.Invoke("CloneCurrentValue");
-            JCObject objCloneCurrentValue = (JCObject)retObjectCloneCurrentValue;
-            return new RadialGradientBrush(objCloneCurrentValue);
+            return new RadialGradientBrush(retObjectCloneCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -462,10 +460,9 @@ public class RadialGradientBrush extends system.windows.media.GradientBrush  {
         java.lang.Object retObjectCenter = null;
         try {
             retObjectCenter = classInstance.Get("Center");
-            JCObject val = (JCObject)retObjectCenter;
-            return new Point(val);
+            return new Point(retObjectCenter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCenter != null ? retObjectCenter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCenter != null ? retObjectCenter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -517,10 +514,9 @@ public class RadialGradientBrush extends system.windows.media.GradientBrush  {
         java.lang.Object retObjectGradientOrigin = null;
         try {
             retObjectGradientOrigin = classInstance.Get("GradientOrigin");
-            JCObject val = (JCObject)retObjectGradientOrigin;
-            return new Point(val);
+            return new Point(retObjectGradientOrigin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGradientOrigin != null ? retObjectGradientOrigin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGradientOrigin != null ? retObjectGradientOrigin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

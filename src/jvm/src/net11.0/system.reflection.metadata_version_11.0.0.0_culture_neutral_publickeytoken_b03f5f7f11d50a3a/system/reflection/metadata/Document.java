@@ -180,10 +180,9 @@ public class Document extends system.ValueType  {
         java.lang.Object retObjectHash = null;
         try {
             retObjectHash = classInstance.Get("Hash");
-            JCObject val = (JCObject)retObjectHash;
-            return new BlobHandle(val);
+            return new BlobHandle(retObjectHash);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHash != null ? retObjectHash.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHash != null ? retObjectHash.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -205,10 +204,9 @@ public class Document extends system.ValueType  {
         java.lang.Object retObjectName = null;
         try {
             retObjectName = classInstance.Get("Name");
-            JCObject val = (JCObject)retObjectName;
-            return new DocumentNameBlobHandle(val);
+            return new DocumentNameBlobHandle(retObjectName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectName != null ? retObjectName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectName != null ? retObjectName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +228,9 @@ public class Document extends system.ValueType  {
         java.lang.Object retObjectHashAlgorithm = null;
         try {
             retObjectHashAlgorithm = classInstance.Get("HashAlgorithm");
-            JCObject val = (JCObject)retObjectHashAlgorithm;
-            return new GuidHandle(val);
+            return new GuidHandle(retObjectHashAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHashAlgorithm != null ? retObjectHashAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHashAlgorithm != null ? retObjectHashAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -255,10 +252,9 @@ public class Document extends system.ValueType  {
         java.lang.Object retObjectLanguage = null;
         try {
             retObjectLanguage = classInstance.Get("Language");
-            JCObject val = (JCObject)retObjectLanguage;
-            return new GuidHandle(val);
+            return new GuidHandle(retObjectLanguage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLanguage != null ? retObjectLanguage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLanguage != null ? retObjectLanguage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

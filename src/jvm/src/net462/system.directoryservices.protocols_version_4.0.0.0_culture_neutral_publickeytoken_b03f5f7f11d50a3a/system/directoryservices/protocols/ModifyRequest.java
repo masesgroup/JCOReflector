@@ -255,10 +255,9 @@ public class ModifyRequest extends system.directoryservices.protocols.DirectoryR
         java.lang.Object retObjectModifications = null;
         try {
             retObjectModifications = classInstance.Get("Modifications");
-            JCObject val = (JCObject)retObjectModifications;
-            return new DirectoryAttributeModificationCollection(val);
+            return new DirectoryAttributeModificationCollection(retObjectModifications);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModifications != null ? retObjectModifications.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModifications != null ? retObjectModifications.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -266,10 +266,9 @@ public class VisualStateManager extends system.windows.DependencyObject  {
         java.lang.Object retObjectGetVisualStateGroups = null;
         try {
             retObjectGetVisualStateGroups = classType.Invoke("GetVisualStateGroups", obj == null ? null : obj.getJCOInstance());
-            JCObject objGetVisualStateGroups = (JCObject)retObjectGetVisualStateGroups;
-            return new IListImplementation(objGetVisualStateGroups);
+            return new IListImplementation(retObjectGetVisualStateGroups);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetVisualStateGroups != null ? retObjectGetVisualStateGroups.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetVisualStateGroups != null ? retObjectGetVisualStateGroups.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -297,10 +296,9 @@ public class VisualStateManager extends system.windows.DependencyObject  {
         java.lang.Object retObjectGetCustomVisualStateManager = null;
         try {
             retObjectGetCustomVisualStateManager = classType.Invoke("GetCustomVisualStateManager", obj == null ? null : obj.getJCOInstance());
-            JCObject objGetCustomVisualStateManager = (JCObject)retObjectGetCustomVisualStateManager;
-            return new VisualStateManager(objGetCustomVisualStateManager);
+            return new VisualStateManager(retObjectGetCustomVisualStateManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCustomVisualStateManager != null ? retObjectGetCustomVisualStateManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCustomVisualStateManager != null ? retObjectGetCustomVisualStateManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

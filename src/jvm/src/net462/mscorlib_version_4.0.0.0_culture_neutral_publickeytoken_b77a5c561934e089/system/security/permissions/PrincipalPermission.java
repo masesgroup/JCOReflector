@@ -283,10 +283,9 @@ public class PrincipalPermission extends NetObject  {
         java.lang.Object retObjectCopy = null;
         try {
             retObjectCopy = classInstance.Invoke("Copy");
-            JCObject objCopy = (JCObject)retObjectCopy;
-            return new IPermissionImplementation(objCopy);
+            return new IPermissionImplementation(retObjectCopy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopy != null ? retObjectCopy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopy != null ? retObjectCopy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -318,10 +317,9 @@ public class PrincipalPermission extends NetObject  {
         java.lang.Object retObjectIntersect = null;
         try {
             retObjectIntersect = classInstance.Invoke("Intersect", target == null ? null : target.getJCOInstance());
-            JCObject objIntersect = (JCObject)retObjectIntersect;
-            return new IPermissionImplementation(objIntersect);
+            return new IPermissionImplementation(retObjectIntersect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIntersect != null ? retObjectIntersect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntersect != null ? retObjectIntersect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -352,10 +350,9 @@ public class PrincipalPermission extends NetObject  {
         java.lang.Object retObjectUnion = null;
         try {
             retObjectUnion = classInstance.Invoke("Union", other == null ? null : other.getJCOInstance());
-            JCObject objUnion = (JCObject)retObjectUnion;
-            return new IPermissionImplementation(objUnion);
+            return new IPermissionImplementation(retObjectUnion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnion != null ? retObjectUnion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnion != null ? retObjectUnion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -386,10 +383,9 @@ public class PrincipalPermission extends NetObject  {
         java.lang.Object retObjectToXml = null;
         try {
             retObjectToXml = classInstance.Invoke("ToXml");
-            JCObject objToXml = (JCObject)retObjectToXml;
-            return new SecurityElement(objToXml);
+            return new SecurityElement(retObjectToXml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToXml != null ? retObjectToXml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToXml != null ? retObjectToXml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

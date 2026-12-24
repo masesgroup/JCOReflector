@@ -194,10 +194,9 @@ public class PngBitmapEncoder extends system.windows.media.imaging.BitmapEncoder
         java.lang.Object retObjectInterlace = null;
         try {
             retObjectInterlace = classInstance.Get("Interlace");
-            JCObject val = (JCObject)retObjectInterlace;
-            return new PngInterlaceOption(val);
+            return new PngInterlaceOption(retObjectInterlace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInterlace != null ? retObjectInterlace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInterlace != null ? retObjectInterlace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

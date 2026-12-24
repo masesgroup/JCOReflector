@@ -193,10 +193,9 @@ public class StartupEventArgs extends system.componentmodel.CancelEventArgs  {
         java.lang.Object retObjectCommandLine = null;
         try {
             retObjectCommandLine = classInstance.Get("CommandLine");
-            JCObject val = (JCObject)retObjectCommandLine;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectCommandLine);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommandLine != null ? retObjectCommandLine.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommandLine != null ? retObjectCommandLine.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

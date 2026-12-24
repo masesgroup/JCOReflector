@@ -179,10 +179,9 @@ public class BufferedLogRecord extends NetObject  {
         java.lang.Object retObjectEventId = null;
         try {
             retObjectEventId = classInstance.Get("EventId");
-            JCObject val = (JCObject)retObjectEventId;
-            return new EventId(val);
+            return new EventId(retObjectEventId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEventId != null ? retObjectEventId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEventId != null ? retObjectEventId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -201,10 +200,9 @@ public class BufferedLogRecord extends NetObject  {
         java.lang.Object retObjectLogLevel = null;
         try {
             retObjectLogLevel = classInstance.Get("LogLevel");
-            JCObject val = (JCObject)retObjectLogLevel;
-            return new LogLevel(val);
+            return new LogLevel(retObjectLogLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLogLevel != null ? retObjectLogLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLogLevel != null ? retObjectLogLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -223,10 +221,9 @@ public class BufferedLogRecord extends NetObject  {
         java.lang.Object retObjectAttributes = null;
         try {
             retObjectAttributes = classInstance.Get("Attributes");
-            JCObject val = (JCObject)retObjectAttributes;
-            return new IReadOnlyList_1Implementation(val);
+            return new IReadOnlyList_1Implementation(retObjectAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +242,9 @@ public class BufferedLogRecord extends NetObject  {
         java.lang.Object retObjectTimestamp = null;
         try {
             retObjectTimestamp = classInstance.Get("Timestamp");
-            JCObject val = (JCObject)retObjectTimestamp;
-            return new DateTimeOffset(val);
+            return new DateTimeOffset(retObjectTimestamp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimestamp != null ? retObjectTimestamp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimestamp != null ? retObjectTimestamp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -267,10 +263,9 @@ public class BufferedLogRecord extends NetObject  {
         java.lang.Object retObjectActivitySpanId = null;
         try {
             retObjectActivitySpanId = classInstance.Get("ActivitySpanId");
-            JCObject val = (JCObject)retObjectActivitySpanId;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectActivitySpanId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivitySpanId != null ? retObjectActivitySpanId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivitySpanId != null ? retObjectActivitySpanId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -289,10 +284,9 @@ public class BufferedLogRecord extends NetObject  {
         java.lang.Object retObjectActivityTraceId = null;
         try {
             retObjectActivityTraceId = classInstance.Get("ActivityTraceId");
-            JCObject val = (JCObject)retObjectActivityTraceId;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectActivityTraceId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivityTraceId != null ? retObjectActivityTraceId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivityTraceId != null ? retObjectActivityTraceId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -311,10 +305,9 @@ public class BufferedLogRecord extends NetObject  {
         java.lang.Object retObjectManagedThreadId = null;
         try {
             retObjectManagedThreadId = classInstance.Get("ManagedThreadId");
-            JCObject val = (JCObject)retObjectManagedThreadId;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectManagedThreadId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectManagedThreadId != null ? retObjectManagedThreadId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectManagedThreadId != null ? retObjectManagedThreadId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

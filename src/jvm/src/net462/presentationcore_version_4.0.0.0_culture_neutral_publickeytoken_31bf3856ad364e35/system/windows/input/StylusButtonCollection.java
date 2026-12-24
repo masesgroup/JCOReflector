@@ -173,10 +173,9 @@ public class StylusButtonCollection extends system.collections.objectmodel.ReadO
         java.lang.Object retObjectGetStylusButtonByGuid = null;
         try {
             retObjectGetStylusButtonByGuid = classInstance.Invoke("GetStylusButtonByGuid", guid == null ? null : guid.getJCOInstance());
-            JCObject objGetStylusButtonByGuid = (JCObject)retObjectGetStylusButtonByGuid;
-            return new StylusButton(objGetStylusButtonByGuid);
+            return new StylusButton(retObjectGetStylusButtonByGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStylusButtonByGuid != null ? retObjectGetStylusButtonByGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStylusButtonByGuid != null ? retObjectGetStylusButtonByGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

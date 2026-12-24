@@ -1417,10 +1417,9 @@ public class XmlTextWriter extends system.xml.XmlWriter  {
         java.lang.Object retObjectBaseStream = null;
         try {
             retObjectBaseStream = classInstance.Get("BaseStream");
-            JCObject val = (JCObject)retObjectBaseStream;
-            return new Stream(val);
+            return new Stream(retObjectBaseStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaseStream != null ? retObjectBaseStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaseStream != null ? retObjectBaseStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1439,10 +1438,9 @@ public class XmlTextWriter extends system.xml.XmlWriter  {
         java.lang.Object retObjectFormatting = null;
         try {
             retObjectFormatting = classInstance.Get("Formatting");
-            JCObject val = (JCObject)retObjectFormatting;
-            return new Formatting(val);
+            return new Formatting(retObjectFormatting);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFormatting != null ? retObjectFormatting.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFormatting != null ? retObjectFormatting.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

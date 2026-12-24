@@ -317,10 +317,9 @@ public class ComposablePartExportProvider extends system.componentmodel.composit
         java.lang.Object retObjectSourceProvider = null;
         try {
             retObjectSourceProvider = classInstance.Get("SourceProvider");
-            JCObject val = (JCObject)retObjectSourceProvider;
-            return new ExportProvider(val);
+            return new ExportProvider(retObjectSourceProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSourceProvider != null ? retObjectSourceProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSourceProvider != null ? retObjectSourceProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

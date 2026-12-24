@@ -231,10 +231,9 @@ public class PackagePart extends NetObject  {
         java.lang.Object retObjectCreateRelationship = null;
         try {
             retObjectCreateRelationship = classInstance.Invoke("CreateRelationship", targetUri == null ? null : targetUri.getJCOInstance(), targetMode == null ? null : targetMode.getJCOInstance(), relationshipType);
-            JCObject objCreateRelationship = (JCObject)retObjectCreateRelationship;
-            return new PackageRelationship(objCreateRelationship);
+            return new PackageRelationship(retObjectCreateRelationship);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateRelationship != null ? retObjectCreateRelationship.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRelationship != null ? retObjectCreateRelationship.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +273,9 @@ public class PackagePart extends NetObject  {
         java.lang.Object retObjectCreateRelationship = null;
         try {
             retObjectCreateRelationship = classInstance.Invoke("CreateRelationship", targetUri == null ? null : targetUri.getJCOInstance(), targetMode == null ? null : targetMode.getJCOInstance(), relationshipType, id);
-            JCObject objCreateRelationship = (JCObject)retObjectCreateRelationship;
-            return new PackageRelationship(objCreateRelationship);
+            return new PackageRelationship(retObjectCreateRelationship);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateRelationship != null ? retObjectCreateRelationship.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRelationship != null ? retObjectCreateRelationship.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -313,10 +311,9 @@ public class PackagePart extends NetObject  {
         java.lang.Object retObjectGetRelationship = null;
         try {
             retObjectGetRelationship = classInstance.Invoke("GetRelationship", id);
-            JCObject objGetRelationship = (JCObject)retObjectGetRelationship;
-            return new PackageRelationship(objGetRelationship);
+            return new PackageRelationship(retObjectGetRelationship);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRelationship != null ? retObjectGetRelationship.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRelationship != null ? retObjectGetRelationship.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -349,10 +346,9 @@ public class PackagePart extends NetObject  {
         java.lang.Object retObjectGetRelationships = null;
         try {
             retObjectGetRelationships = classInstance.Invoke("GetRelationships");
-            JCObject objGetRelationships = (JCObject)retObjectGetRelationships;
-            return new PackageRelationshipCollection(objGetRelationships);
+            return new PackageRelationshipCollection(retObjectGetRelationships);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRelationships != null ? retObjectGetRelationships.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRelationships != null ? retObjectGetRelationships.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -387,10 +383,9 @@ public class PackagePart extends NetObject  {
         java.lang.Object retObjectGetRelationshipsByType = null;
         try {
             retObjectGetRelationshipsByType = classInstance.Invoke("GetRelationshipsByType", relationshipType);
-            JCObject objGetRelationshipsByType = (JCObject)retObjectGetRelationshipsByType;
-            return new PackageRelationshipCollection(objGetRelationshipsByType);
+            return new PackageRelationshipCollection(retObjectGetRelationshipsByType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRelationshipsByType != null ? retObjectGetRelationshipsByType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRelationshipsByType != null ? retObjectGetRelationshipsByType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -418,10 +413,9 @@ public class PackagePart extends NetObject  {
         java.lang.Object retObjectGetStream = null;
         try {
             retObjectGetStream = classInstance.Invoke("GetStream");
-            JCObject objGetStream = (JCObject)retObjectGetStream;
-            return new Stream(objGetStream);
+            return new Stream(retObjectGetStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStream != null ? retObjectGetStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStream != null ? retObjectGetStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -450,10 +444,9 @@ public class PackagePart extends NetObject  {
         java.lang.Object retObjectGetStream = null;
         try {
             retObjectGetStream = classInstance.Invoke("GetStream", mode == null ? null : mode.getJCOInstance());
-            JCObject objGetStream = (JCObject)retObjectGetStream;
-            return new Stream(objGetStream);
+            return new Stream(retObjectGetStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStream != null ? retObjectGetStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStream != null ? retObjectGetStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -483,10 +476,9 @@ public class PackagePart extends NetObject  {
         java.lang.Object retObjectGetStream = null;
         try {
             retObjectGetStream = classInstance.Invoke("GetStream", mode == null ? null : mode.getJCOInstance(), access == null ? null : access.getJCOInstance());
-            JCObject objGetStream = (JCObject)retObjectGetStream;
-            return new Stream(objGetStream);
+            return new Stream(retObjectGetStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStream != null ? retObjectGetStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStream != null ? retObjectGetStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -551,10 +543,9 @@ public class PackagePart extends NetObject  {
         java.lang.Object retObjectCompressionOption = null;
         try {
             retObjectCompressionOption = classInstance.Get("CompressionOption");
-            JCObject val = (JCObject)retObjectCompressionOption;
-            return new CompressionOption(val);
+            return new CompressionOption(retObjectCompressionOption);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompressionOption != null ? retObjectCompressionOption.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompressionOption != null ? retObjectCompressionOption.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -580,10 +571,9 @@ public class PackagePart extends NetObject  {
         java.lang.Object retObjectPackage = null;
         try {
             retObjectPackage = classInstance.Get("Package");
-            JCObject val = (JCObject)retObjectPackage;
-            return new Package(val);
+            return new Package(retObjectPackage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPackage != null ? retObjectPackage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPackage != null ? retObjectPackage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -641,10 +631,9 @@ public class PackagePart extends NetObject  {
         java.lang.Object retObjectUri = null;
         try {
             retObjectUri = classInstance.Get("Uri");
-            JCObject val = (JCObject)retObjectUri;
-            return new Uri(val);
+            return new Uri(retObjectUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUri != null ? retObjectUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUri != null ? retObjectUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

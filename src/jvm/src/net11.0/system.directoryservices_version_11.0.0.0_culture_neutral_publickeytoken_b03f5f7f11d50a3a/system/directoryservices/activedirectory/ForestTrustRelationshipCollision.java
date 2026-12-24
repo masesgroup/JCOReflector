@@ -176,10 +176,9 @@ public class ForestTrustRelationshipCollision extends NetObject  {
         java.lang.Object retObjectDomainCollisionOption = null;
         try {
             retObjectDomainCollisionOption = classInstance.Get("DomainCollisionOption");
-            JCObject val = (JCObject)retObjectDomainCollisionOption;
-            return new DomainCollisionOptions(val);
+            return new DomainCollisionOptions(retObjectDomainCollisionOption);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDomainCollisionOption != null ? retObjectDomainCollisionOption.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDomainCollisionOption != null ? retObjectDomainCollisionOption.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -198,10 +197,9 @@ public class ForestTrustRelationshipCollision extends NetObject  {
         java.lang.Object retObjectCollisionType = null;
         try {
             retObjectCollisionType = classInstance.Get("CollisionType");
-            JCObject val = (JCObject)retObjectCollisionType;
-            return new ForestTrustCollisionType(val);
+            return new ForestTrustCollisionType(retObjectCollisionType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCollisionType != null ? retObjectCollisionType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCollisionType != null ? retObjectCollisionType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -220,10 +218,9 @@ public class ForestTrustRelationshipCollision extends NetObject  {
         java.lang.Object retObjectTopLevelNameCollisionOption = null;
         try {
             retObjectTopLevelNameCollisionOption = classInstance.Get("TopLevelNameCollisionOption");
-            JCObject val = (JCObject)retObjectTopLevelNameCollisionOption;
-            return new TopLevelNameCollisionOptions(val);
+            return new TopLevelNameCollisionOptions(retObjectTopLevelNameCollisionOption);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTopLevelNameCollisionOption != null ? retObjectTopLevelNameCollisionOption.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTopLevelNameCollisionOption != null ? retObjectTopLevelNameCollisionOption.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

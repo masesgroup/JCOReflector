@@ -213,10 +213,9 @@ public class Validation extends NetObject  {
         java.lang.Object retObjectGetErrors = null;
         try {
             retObjectGetErrors = classType.Invoke("GetErrors", element == null ? null : element.getJCOInstance());
-            JCObject objGetErrors = (JCObject)retObjectGetErrors;
-            return new ReadOnlyObservableCollection_1(objGetErrors);
+            return new ReadOnlyObservableCollection_1(retObjectGetErrors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetErrors != null ? retObjectGetErrors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetErrors != null ? retObjectGetErrors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -244,10 +243,9 @@ public class Validation extends NetObject  {
         java.lang.Object retObjectGetErrorTemplate = null;
         try {
             retObjectGetErrorTemplate = classType.Invoke("GetErrorTemplate", element == null ? null : element.getJCOInstance());
-            JCObject objGetErrorTemplate = (JCObject)retObjectGetErrorTemplate;
-            return new ControlTemplate(objGetErrorTemplate);
+            return new ControlTemplate(retObjectGetErrorTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetErrorTemplate != null ? retObjectGetErrorTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetErrorTemplate != null ? retObjectGetErrorTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -275,10 +273,9 @@ public class Validation extends NetObject  {
         java.lang.Object retObjectGetValidationAdornerSite = null;
         try {
             retObjectGetValidationAdornerSite = classType.Invoke("GetValidationAdornerSite", element == null ? null : element.getJCOInstance());
-            JCObject objGetValidationAdornerSite = (JCObject)retObjectGetValidationAdornerSite;
-            return new DependencyObject(objGetValidationAdornerSite);
+            return new DependencyObject(retObjectGetValidationAdornerSite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValidationAdornerSite != null ? retObjectGetValidationAdornerSite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValidationAdornerSite != null ? retObjectGetValidationAdornerSite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -306,10 +303,9 @@ public class Validation extends NetObject  {
         java.lang.Object retObjectGetValidationAdornerSiteFor = null;
         try {
             retObjectGetValidationAdornerSiteFor = classType.Invoke("GetValidationAdornerSiteFor", element == null ? null : element.getJCOInstance());
-            JCObject objGetValidationAdornerSiteFor = (JCObject)retObjectGetValidationAdornerSiteFor;
-            return new DependencyObject(objGetValidationAdornerSiteFor);
+            return new DependencyObject(retObjectGetValidationAdornerSiteFor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValidationAdornerSiteFor != null ? retObjectGetValidationAdornerSiteFor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValidationAdornerSiteFor != null ? retObjectGetValidationAdornerSiteFor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

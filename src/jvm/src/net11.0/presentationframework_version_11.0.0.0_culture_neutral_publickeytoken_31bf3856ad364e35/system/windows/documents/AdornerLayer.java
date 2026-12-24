@@ -221,10 +221,9 @@ public class AdornerLayer extends system.windows.FrameworkElement  {
         java.lang.Object retObjectGetAdornerLayer = null;
         try {
             retObjectGetAdornerLayer = classType.Invoke("GetAdornerLayer", visual == null ? null : visual.getJCOInstance());
-            JCObject objGetAdornerLayer = (JCObject)retObjectGetAdornerLayer;
-            return new AdornerLayer(objGetAdornerLayer);
+            return new AdornerLayer(retObjectGetAdornerLayer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAdornerLayer != null ? retObjectGetAdornerLayer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAdornerLayer != null ? retObjectGetAdornerLayer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -255,10 +254,9 @@ public class AdornerLayer extends system.windows.FrameworkElement  {
         java.lang.Object retObjectAdornerHitTest = null;
         try {
             retObjectAdornerHitTest = classInstance.Invoke("AdornerHitTest", point == null ? null : point.getJCOInstance());
-            JCObject objAdornerHitTest = (JCObject)retObjectAdornerHitTest;
-            return new AdornerHitTestResult(objAdornerHitTest);
+            return new AdornerHitTestResult(retObjectAdornerHitTest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdornerHitTest != null ? retObjectAdornerHitTest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdornerHitTest != null ? retObjectAdornerHitTest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

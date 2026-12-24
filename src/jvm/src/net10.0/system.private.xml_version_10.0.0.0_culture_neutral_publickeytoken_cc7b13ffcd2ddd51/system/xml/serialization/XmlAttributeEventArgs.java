@@ -269,10 +269,9 @@ public class XmlAttributeEventArgs extends system.EventArgs  {
         java.lang.Object retObjectObjectBeingDeserialized = null;
         try {
             retObjectObjectBeingDeserialized = classInstance.Get("ObjectBeingDeserialized");
-            JCObject val = (JCObject)retObjectObjectBeingDeserialized;
-            return new NetObject(val);
+            return new NetObject(retObjectObjectBeingDeserialized);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectObjectBeingDeserialized != null ? retObjectObjectBeingDeserialized.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectObjectBeingDeserialized != null ? retObjectObjectBeingDeserialized.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -312,10 +311,9 @@ public class XmlAttributeEventArgs extends system.EventArgs  {
         java.lang.Object retObjectAttr = null;
         try {
             retObjectAttr = classInstance.Get("Attr");
-            JCObject val = (JCObject)retObjectAttr;
-            return new XmlAttribute(val);
+            return new XmlAttribute(retObjectAttr);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttr != null ? retObjectAttr.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttr != null ? retObjectAttr.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

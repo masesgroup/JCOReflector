@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.io.TextWriter;
-import system.Single;
 import system.UInt32;
 import system.text.Encoding;
 
@@ -433,7 +432,7 @@ public class IndentedTextWriter extends system.io.TextWriter  {
     /**
      * Invokes the .NET member Write.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentOutOfRangeException if the .NET member raises it
@@ -446,11 +445,11 @@ public class IndentedTextWriter extends system.io.TextWriter  {
      * @throws system.globalization.CultureNotFoundException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.CodeDom.Compiler.IndentedTextWriter.Write" target="_top">.NET documentation</a>
      */
-    public void Write(Single value) throws Throwable, system.ArgumentNullException, system.ArgumentOutOfRangeException, system.ArgumentException, system.TypeLoadException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotSupportedException, system.globalization.CultureNotFoundException {
+    public void Write(float value) throws Throwable, system.ArgumentNullException, system.ArgumentOutOfRangeException, system.ArgumentException, system.TypeLoadException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotSupportedException, system.globalization.CultureNotFoundException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("Write", value == null ? null : value.getJCOInstance());
+            classInstance.Invoke("Write", value);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -808,7 +807,7 @@ public class IndentedTextWriter extends system.io.TextWriter  {
     /**
      * Invokes the .NET member WriteLine.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentOutOfRangeException if the .NET member raises it
@@ -819,11 +818,11 @@ public class IndentedTextWriter extends system.io.TextWriter  {
      * @throws system.globalization.CultureNotFoundException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.CodeDom.Compiler.IndentedTextWriter.WriteLine" target="_top">.NET documentation</a>
      */
-    public void WriteLine(Single value) throws Throwable, system.ArgumentNullException, system.ArgumentOutOfRangeException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.globalization.CultureNotFoundException {
+    public void WriteLine(float value) throws Throwable, system.ArgumentNullException, system.ArgumentOutOfRangeException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.globalization.CultureNotFoundException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("WriteLine", value == null ? null : value.getJCOInstance());
+            classInstance.Invoke("WriteLine", value);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1088,10 +1087,9 @@ public class IndentedTextWriter extends system.io.TextWriter  {
         java.lang.Object retObjectInnerWriter = null;
         try {
             retObjectInnerWriter = classInstance.Get("InnerWriter");
-            JCObject val = (JCObject)retObjectInnerWriter;
-            return new TextWriter(val);
+            return new TextWriter(retObjectInnerWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInnerWriter != null ? retObjectInnerWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInnerWriter != null ? retObjectInnerWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

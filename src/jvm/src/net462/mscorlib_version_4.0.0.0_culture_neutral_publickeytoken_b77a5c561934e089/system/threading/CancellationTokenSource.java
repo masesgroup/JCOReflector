@@ -241,10 +241,9 @@ public class CancellationTokenSource extends NetObject implements AutoCloseable 
         java.lang.Object retObjectCreateLinkedTokenSource = null;
         try {
             retObjectCreateLinkedTokenSource = classType.Invoke("CreateLinkedTokenSource", token1 == null ? null : token1.getJCOInstance(), token2 == null ? null : token2.getJCOInstance());
-            JCObject objCreateLinkedTokenSource = (JCObject)retObjectCreateLinkedTokenSource;
-            return new CancellationTokenSource(objCreateLinkedTokenSource);
+            return new CancellationTokenSource(retObjectCreateLinkedTokenSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateLinkedTokenSource != null ? retObjectCreateLinkedTokenSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateLinkedTokenSource != null ? retObjectCreateLinkedTokenSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -273,10 +272,9 @@ public class CancellationTokenSource extends NetObject implements AutoCloseable 
         java.lang.Object retObjectCreateLinkedTokenSource = null;
         try {
             retObjectCreateLinkedTokenSource = classType.Invoke("CreateLinkedTokenSource", (java.lang.Object)toObjectFromArray(tokens));
-            JCObject objCreateLinkedTokenSource = (JCObject)retObjectCreateLinkedTokenSource;
-            return new CancellationTokenSource(objCreateLinkedTokenSource);
+            return new CancellationTokenSource(retObjectCreateLinkedTokenSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateLinkedTokenSource != null ? retObjectCreateLinkedTokenSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateLinkedTokenSource != null ? retObjectCreateLinkedTokenSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -463,10 +461,9 @@ public class CancellationTokenSource extends NetObject implements AutoCloseable 
         java.lang.Object retObjectToken = null;
         try {
             retObjectToken = classInstance.Get("Token");
-            JCObject val = (JCObject)retObjectToken;
-            return new CancellationToken(val);
+            return new CancellationToken(retObjectToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToken != null ? retObjectToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToken != null ? retObjectToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

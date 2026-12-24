@@ -175,10 +175,9 @@ public class TemplateBindingExpression extends system.windows.Expression  {
         java.lang.Object retObjectTemplateBindingExtension = null;
         try {
             retObjectTemplateBindingExtension = classInstance.Get("TemplateBindingExtension");
-            JCObject val = (JCObject)retObjectTemplateBindingExtension;
-            return new TemplateBindingExtension(val);
+            return new TemplateBindingExtension(retObjectTemplateBindingExtension);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTemplateBindingExtension != null ? retObjectTemplateBindingExtension.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTemplateBindingExtension != null ? retObjectTemplateBindingExtension.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

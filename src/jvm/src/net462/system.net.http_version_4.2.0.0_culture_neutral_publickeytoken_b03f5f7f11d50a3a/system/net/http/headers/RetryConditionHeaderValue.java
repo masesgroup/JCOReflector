@@ -243,10 +243,9 @@ public class RetryConditionHeaderValue extends NetObject  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", input);
-            JCObject objParse = (JCObject)retObjectParse;
-            return new RetryConditionHeaderValue(objParse);
+            return new RetryConditionHeaderValue(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -282,10 +281,9 @@ public class RetryConditionHeaderValue extends NetObject  {
         java.lang.Object retObjectDate = null;
         try {
             retObjectDate = classInstance.Get("Date");
-            JCObject val = (JCObject)retObjectDate;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDate != null ? retObjectDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDate != null ? retObjectDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -304,10 +302,9 @@ public class RetryConditionHeaderValue extends NetObject  {
         java.lang.Object retObjectDelta = null;
         try {
             retObjectDelta = classInstance.Get("Delta");
-            JCObject val = (JCObject)retObjectDelta;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectDelta);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDelta != null ? retObjectDelta.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDelta != null ? retObjectDelta.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

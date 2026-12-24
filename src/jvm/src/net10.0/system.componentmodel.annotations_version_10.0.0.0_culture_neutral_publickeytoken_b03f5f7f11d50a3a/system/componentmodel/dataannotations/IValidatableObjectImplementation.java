@@ -161,10 +161,9 @@ public class IValidatableObjectImplementation extends NetObject implements IVali
         java.lang.Object retObjectValidate = null;
         try {
             retObjectValidate = classInstance.Invoke("Validate", validationContext == null ? null : validationContext.getJCOInstance());
-            JCObject objValidate = (JCObject)retObjectValidate;
-            return new IEnumerable_1Implementation(objValidate);
+            return new IEnumerable_1Implementation(retObjectValidate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidate != null ? retObjectValidate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidate != null ? retObjectValidate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

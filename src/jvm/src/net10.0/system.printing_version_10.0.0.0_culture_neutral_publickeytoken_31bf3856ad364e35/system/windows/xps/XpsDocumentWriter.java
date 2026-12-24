@@ -192,10 +192,9 @@ public class XpsDocumentWriter extends system.windows.documents.serialization.Se
         java.lang.Object retObjectCreateVisualsCollator = null;
         try {
             retObjectCreateVisualsCollator = classInstance.Invoke("CreateVisualsCollator");
-            JCObject objCreateVisualsCollator = (JCObject)retObjectCreateVisualsCollator;
-            return new SerializerWriterCollator(objCreateVisualsCollator);
+            return new SerializerWriterCollator(retObjectCreateVisualsCollator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateVisualsCollator != null ? retObjectCreateVisualsCollator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateVisualsCollator != null ? retObjectCreateVisualsCollator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +229,9 @@ public class XpsDocumentWriter extends system.windows.documents.serialization.Se
         java.lang.Object retObjectCreateVisualsCollator = null;
         try {
             retObjectCreateVisualsCollator = classInstance.Invoke("CreateVisualsCollator", documentSequencePrintTicket == null ? null : documentSequencePrintTicket.getJCOInstance(), documentPrintTicket == null ? null : documentPrintTicket.getJCOInstance());
-            JCObject objCreateVisualsCollator = (JCObject)retObjectCreateVisualsCollator;
-            return new SerializerWriterCollator(objCreateVisualsCollator);
+            return new SerializerWriterCollator(retObjectCreateVisualsCollator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateVisualsCollator != null ? retObjectCreateVisualsCollator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateVisualsCollator != null ? retObjectCreateVisualsCollator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -219,10 +219,9 @@ public class DiscoveryClientProtocol extends system.web.services.protocols.HttpW
         java.lang.Object retObjectDownload = null;
         try {
             retObjectDownload = classInstance.Invoke("Download", url.getJCRefOut());
-            JCObject objDownload = (JCObject)retObjectDownload;
-            return new Stream(objDownload);
+            return new Stream(retObjectDownload);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDownload != null ? retObjectDownload.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDownload != null ? retObjectDownload.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +265,9 @@ public class DiscoveryClientProtocol extends system.web.services.protocols.HttpW
         java.lang.Object retObjectDownload = null;
         try {
             retObjectDownload = classInstance.Invoke("Download", url.getJCRefOut(), contentType.getJCRefOut());
-            JCObject objDownload = (JCObject)retObjectDownload;
-            return new Stream(objDownload);
+            return new Stream(retObjectDownload);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDownload != null ? retObjectDownload.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDownload != null ? retObjectDownload.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +317,9 @@ public class DiscoveryClientProtocol extends system.web.services.protocols.HttpW
         java.lang.Object retObjectReadAll = null;
         try {
             retObjectReadAll = classInstance.Invoke("ReadAll", topLevelFilename);
-            JCObject objReadAll = (JCObject)retObjectReadAll;
-            return new DiscoveryClientResultCollection(objReadAll);
+            return new DiscoveryClientResultCollection(retObjectReadAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadAll != null ? retObjectReadAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadAll != null ? retObjectReadAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -371,10 +368,9 @@ public class DiscoveryClientProtocol extends system.web.services.protocols.HttpW
         java.lang.Object retObjectWriteAll = null;
         try {
             retObjectWriteAll = classInstance.Invoke("WriteAll", directory, topLevelFilename);
-            JCObject objWriteAll = (JCObject)retObjectWriteAll;
-            return new DiscoveryClientResultCollection(objWriteAll);
+            return new DiscoveryClientResultCollection(retObjectWriteAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteAll != null ? retObjectWriteAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteAll != null ? retObjectWriteAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -410,10 +406,9 @@ public class DiscoveryClientProtocol extends system.web.services.protocols.HttpW
         java.lang.Object retObjectDiscover = null;
         try {
             retObjectDiscover = classInstance.Invoke("Discover", url);
-            JCObject objDiscover = (JCObject)retObjectDiscover;
-            return new DiscoveryDocument(objDiscover);
+            return new DiscoveryDocument(retObjectDiscover);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDiscover != null ? retObjectDiscover.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDiscover != null ? retObjectDiscover.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -458,10 +453,9 @@ public class DiscoveryClientProtocol extends system.web.services.protocols.HttpW
         java.lang.Object retObjectDiscoverAny = null;
         try {
             retObjectDiscoverAny = classInstance.Invoke("DiscoverAny", url);
-            JCObject objDiscoverAny = (JCObject)retObjectDiscoverAny;
-            return new DiscoveryDocument(objDiscoverAny);
+            return new DiscoveryDocument(retObjectDiscoverAny);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDiscoverAny != null ? retObjectDiscoverAny.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDiscoverAny != null ? retObjectDiscoverAny.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -567,10 +561,9 @@ public class DiscoveryClientProtocol extends system.web.services.protocols.HttpW
         java.lang.Object retObjectAdditionalInformation = null;
         try {
             retObjectAdditionalInformation = classInstance.Get("AdditionalInformation");
-            JCObject val = (JCObject)retObjectAdditionalInformation;
-            return new IListImplementation(val);
+            return new IListImplementation(retObjectAdditionalInformation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdditionalInformation != null ? retObjectAdditionalInformation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdditionalInformation != null ? retObjectAdditionalInformation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -589,10 +582,9 @@ public class DiscoveryClientProtocol extends system.web.services.protocols.HttpW
         java.lang.Object retObjectDocuments = null;
         try {
             retObjectDocuments = classInstance.Get("Documents");
-            JCObject val = (JCObject)retObjectDocuments;
-            return new DiscoveryClientDocumentCollection(val);
+            return new DiscoveryClientDocumentCollection(retObjectDocuments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocuments != null ? retObjectDocuments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocuments != null ? retObjectDocuments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -611,10 +603,9 @@ public class DiscoveryClientProtocol extends system.web.services.protocols.HttpW
         java.lang.Object retObjectReferences = null;
         try {
             retObjectReferences = classInstance.Get("References");
-            JCObject val = (JCObject)retObjectReferences;
-            return new DiscoveryClientReferenceCollection(val);
+            return new DiscoveryClientReferenceCollection(retObjectReferences);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReferences != null ? retObjectReferences.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReferences != null ? retObjectReferences.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -633,10 +624,9 @@ public class DiscoveryClientProtocol extends system.web.services.protocols.HttpW
         java.lang.Object retObjectErrors = null;
         try {
             retObjectErrors = classInstance.Get("Errors");
-            JCObject val = (JCObject)retObjectErrors;
-            return new DiscoveryExceptionDictionary(val);
+            return new DiscoveryExceptionDictionary(retObjectErrors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectErrors != null ? retObjectErrors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectErrors != null ? retObjectErrors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

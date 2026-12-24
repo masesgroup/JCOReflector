@@ -158,10 +158,9 @@ public class IDefineEventImplementation extends NetObject implements IDefineEven
         java.lang.Object retObjectAddEvent = null;
         try {
             retObjectAddEvent = classInstance.Invoke("AddEvent", code, startLine);
-            JCObject objAddEvent = (JCObject)retObjectAddEvent;
-            return new NetObject(objAddEvent);
+            return new NetObject(retObjectAddEvent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddEvent != null ? retObjectAddEvent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddEvent != null ? retObjectAddEvent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

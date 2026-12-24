@@ -346,10 +346,9 @@ public class DirectoryEntry extends system.componentmodel.Component  {
         java.lang.Object retObjectCopyTo = null;
         try {
             retObjectCopyTo = classInstance.Invoke("CopyTo", newParent == null ? null : newParent.getJCOInstance(), newName);
-            JCObject objCopyTo = (JCObject)retObjectCopyTo;
-            return new DirectoryEntry(objCopyTo);
+            return new DirectoryEntry(retObjectCopyTo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopyTo != null ? retObjectCopyTo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopyTo != null ? retObjectCopyTo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -381,10 +380,9 @@ public class DirectoryEntry extends system.componentmodel.Component  {
         java.lang.Object retObjectCopyTo = null;
         try {
             retObjectCopyTo = classInstance.Invoke("CopyTo", newParent == null ? null : newParent.getJCOInstance());
-            JCObject objCopyTo = (JCObject)retObjectCopyTo;
-            return new DirectoryEntry(objCopyTo);
+            return new DirectoryEntry(retObjectCopyTo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopyTo != null ? retObjectCopyTo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopyTo != null ? retObjectCopyTo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -418,10 +416,9 @@ public class DirectoryEntry extends system.componentmodel.Component  {
         java.lang.Object retObjectInvoke = null;
         try {
             retObjectInvoke = classInstance.Invoke("Invoke", methodName, toObjectFromArray(args));
-            JCObject objInvoke = (JCObject)retObjectInvoke;
-            return new NetObject(objInvoke);
+            return new NetObject(retObjectInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -453,10 +450,9 @@ public class DirectoryEntry extends system.componentmodel.Component  {
         java.lang.Object retObjectInvokeGet = null;
         try {
             retObjectInvokeGet = classInstance.Invoke("InvokeGet", propertyName);
-            JCObject objInvokeGet = (JCObject)retObjectInvokeGet;
-            return new NetObject(objInvokeGet);
+            return new NetObject(retObjectInvokeGet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvokeGet != null ? retObjectInvokeGet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvokeGet != null ? retObjectInvokeGet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -847,10 +843,9 @@ public class DirectoryEntry extends system.componentmodel.Component  {
         java.lang.Object retObjectObjectSecurity = null;
         try {
             retObjectObjectSecurity = classInstance.Get("ObjectSecurity");
-            JCObject val = (JCObject)retObjectObjectSecurity;
-            return new ActiveDirectorySecurity(val);
+            return new ActiveDirectorySecurity(retObjectObjectSecurity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectObjectSecurity != null ? retObjectObjectSecurity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectObjectSecurity != null ? retObjectObjectSecurity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -900,10 +895,9 @@ public class DirectoryEntry extends system.componentmodel.Component  {
         java.lang.Object retObjectAuthenticationType = null;
         try {
             retObjectAuthenticationType = classInstance.Get("AuthenticationType");
-            JCObject val = (JCObject)retObjectAuthenticationType;
-            return new AuthenticationTypes(val);
+            return new AuthenticationTypes(retObjectAuthenticationType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticationType != null ? retObjectAuthenticationType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticationType != null ? retObjectAuthenticationType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -950,10 +944,9 @@ public class DirectoryEntry extends system.componentmodel.Component  {
         java.lang.Object retObjectChildren = null;
         try {
             retObjectChildren = classInstance.Get("Children");
-            JCObject val = (JCObject)retObjectChildren;
-            return new DirectoryEntries(val);
+            return new DirectoryEntries(retObjectChildren);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChildren != null ? retObjectChildren.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChildren != null ? retObjectChildren.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -987,10 +980,9 @@ public class DirectoryEntry extends system.componentmodel.Component  {
         java.lang.Object retObjectParent = null;
         try {
             retObjectParent = classInstance.Get("Parent");
-            JCObject val = (JCObject)retObjectParent;
-            return new DirectoryEntry(val);
+            return new DirectoryEntry(retObjectParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1024,10 +1016,9 @@ public class DirectoryEntry extends system.componentmodel.Component  {
         java.lang.Object retObjectSchemaEntry = null;
         try {
             retObjectSchemaEntry = classInstance.Get("SchemaEntry");
-            JCObject val = (JCObject)retObjectSchemaEntry;
-            return new DirectoryEntry(val);
+            return new DirectoryEntry(retObjectSchemaEntry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchemaEntry != null ? retObjectSchemaEntry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchemaEntry != null ? retObjectSchemaEntry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1057,10 +1048,9 @@ public class DirectoryEntry extends system.componentmodel.Component  {
         java.lang.Object retObjectOptions = null;
         try {
             retObjectOptions = classInstance.Get("Options");
-            JCObject val = (JCObject)retObjectOptions;
-            return new DirectoryEntryConfiguration(val);
+            return new DirectoryEntryConfiguration(retObjectOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1083,10 +1073,9 @@ public class DirectoryEntry extends system.componentmodel.Component  {
         java.lang.Object retObjectProperties = null;
         try {
             retObjectProperties = classInstance.Get("Properties");
-            JCObject val = (JCObject)retObjectProperties;
-            return new PropertyCollection(val);
+            return new PropertyCollection(retObjectProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1115,10 +1104,9 @@ public class DirectoryEntry extends system.componentmodel.Component  {
         java.lang.Object retObjectGuid = null;
         try {
             retObjectGuid = classInstance.Get("Guid");
-            JCObject val = (JCObject)retObjectGuid;
-            return new Guid(val);
+            return new Guid(retObjectGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGuid != null ? retObjectGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGuid != null ? retObjectGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1152,10 +1140,9 @@ public class DirectoryEntry extends system.componentmodel.Component  {
         java.lang.Object retObjectNativeObject = null;
         try {
             retObjectNativeObject = classInstance.Get("NativeObject");
-            JCObject val = (JCObject)retObjectNativeObject;
-            return new NetObject(val);
+            return new NetObject(retObjectNativeObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNativeObject != null ? retObjectNativeObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNativeObject != null ? retObjectNativeObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

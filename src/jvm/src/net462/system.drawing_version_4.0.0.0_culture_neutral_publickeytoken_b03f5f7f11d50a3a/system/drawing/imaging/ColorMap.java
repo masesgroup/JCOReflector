@@ -186,10 +186,9 @@ public class ColorMap extends NetObject  {
         java.lang.Object retObjectNewColor = null;
         try {
             retObjectNewColor = classInstance.Get("NewColor");
-            JCObject val = (JCObject)retObjectNewColor;
-            return new Color(val);
+            return new Color(retObjectNewColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewColor != null ? retObjectNewColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewColor != null ? retObjectNewColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -225,10 +224,9 @@ public class ColorMap extends NetObject  {
         java.lang.Object retObjectOldColor = null;
         try {
             retObjectOldColor = classInstance.Get("OldColor");
-            JCObject val = (JCObject)retObjectOldColor;
-            return new Color(val);
+            return new Color(retObjectOldColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOldColor != null ? retObjectOldColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOldColor != null ? retObjectOldColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

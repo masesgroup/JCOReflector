@@ -172,10 +172,9 @@ public class XmlNamedNodeMap extends NetObjectEnumerable  {
         java.lang.Object retObjectGetNamedItem = null;
         try {
             retObjectGetNamedItem = classInstance.Invoke("GetNamedItem", name);
-            JCObject objGetNamedItem = (JCObject)retObjectGetNamedItem;
-            return new XmlNode(objGetNamedItem);
+            return new XmlNode(retObjectGetNamedItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNamedItem != null ? retObjectGetNamedItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNamedItem != null ? retObjectGetNamedItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -197,10 +196,9 @@ public class XmlNamedNodeMap extends NetObjectEnumerable  {
         java.lang.Object retObjectGetNamedItem = null;
         try {
             retObjectGetNamedItem = classInstance.Invoke("GetNamedItem", localName, namespaceURI);
-            JCObject objGetNamedItem = (JCObject)retObjectGetNamedItem;
-            return new XmlNode(objGetNamedItem);
+            return new XmlNode(retObjectGetNamedItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNamedItem != null ? retObjectGetNamedItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNamedItem != null ? retObjectGetNamedItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -232,10 +230,9 @@ public class XmlNamedNodeMap extends NetObjectEnumerable  {
         java.lang.Object retObjectItem = null;
         try {
             retObjectItem = classInstance.Invoke("Item", index);
-            JCObject objItem = (JCObject)retObjectItem;
-            return new XmlNode(objItem);
+            return new XmlNode(retObjectItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItem != null ? retObjectItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItem != null ? retObjectItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -264,10 +261,9 @@ public class XmlNamedNodeMap extends NetObjectEnumerable  {
         java.lang.Object retObjectRemoveNamedItem = null;
         try {
             retObjectRemoveNamedItem = classInstance.Invoke("RemoveNamedItem", name);
-            JCObject objRemoveNamedItem = (JCObject)retObjectRemoveNamedItem;
-            return new XmlNode(objRemoveNamedItem);
+            return new XmlNode(retObjectRemoveNamedItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveNamedItem != null ? retObjectRemoveNamedItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveNamedItem != null ? retObjectRemoveNamedItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -297,10 +293,9 @@ public class XmlNamedNodeMap extends NetObjectEnumerable  {
         java.lang.Object retObjectRemoveNamedItem = null;
         try {
             retObjectRemoveNamedItem = classInstance.Invoke("RemoveNamedItem", localName, namespaceURI);
-            JCObject objRemoveNamedItem = (JCObject)retObjectRemoveNamedItem;
-            return new XmlNode(objRemoveNamedItem);
+            return new XmlNode(retObjectRemoveNamedItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveNamedItem != null ? retObjectRemoveNamedItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveNamedItem != null ? retObjectRemoveNamedItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -329,10 +324,9 @@ public class XmlNamedNodeMap extends NetObjectEnumerable  {
         java.lang.Object retObjectSetNamedItem = null;
         try {
             retObjectSetNamedItem = classInstance.Invoke("SetNamedItem", node == null ? null : node.getJCOInstance());
-            JCObject objSetNamedItem = (JCObject)retObjectSetNamedItem;
-            return new XmlNode(objSetNamedItem);
+            return new XmlNode(retObjectSetNamedItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetNamedItem != null ? retObjectSetNamedItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetNamedItem != null ? retObjectSetNamedItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -159,10 +159,9 @@ public class ITypeLibImporterNotifySinkImplementation extends NetObject implemen
         java.lang.Object retObjectResolveRef = null;
         try {
             retObjectResolveRef = classInstance.Invoke("ResolveRef", typeLib == null ? null : typeLib.getJCOInstance());
-            JCObject objResolveRef = (JCObject)retObjectResolveRef;
-            return new Assembly(objResolveRef);
+            return new Assembly(retObjectResolveRef);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveRef != null ? retObjectResolveRef.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveRef != null ? retObjectResolveRef.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

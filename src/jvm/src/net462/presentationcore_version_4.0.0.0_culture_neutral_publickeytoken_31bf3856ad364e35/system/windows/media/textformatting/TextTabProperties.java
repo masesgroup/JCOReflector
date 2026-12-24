@@ -335,10 +335,9 @@ public class TextTabProperties extends NetObject  {
         java.lang.Object retObjectAlignment = null;
         try {
             retObjectAlignment = classInstance.Get("Alignment");
-            JCObject val = (JCObject)retObjectAlignment;
-            return new TextTabAlignment(val);
+            return new TextTabAlignment(retObjectAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlignment != null ? retObjectAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlignment != null ? retObjectAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

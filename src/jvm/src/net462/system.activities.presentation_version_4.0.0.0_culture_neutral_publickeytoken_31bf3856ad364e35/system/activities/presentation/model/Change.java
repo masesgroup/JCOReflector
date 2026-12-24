@@ -189,10 +189,9 @@ public class Change extends NetObject  {
         java.lang.Object retObjectGetInverse = null;
         try {
             retObjectGetInverse = classInstance.Invoke("GetInverse");
-            JCObject objGetInverse = (JCObject)retObjectGetInverse;
-            return new Change(objGetInverse);
+            return new Change(retObjectGetInverse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInverse != null ? retObjectGetInverse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInverse != null ? retObjectGetInverse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

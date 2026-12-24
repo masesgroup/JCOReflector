@@ -203,10 +203,9 @@ public class SystemWebCachingSectionGroup extends system.configuration.Configura
         java.lang.Object retObjectCache = null;
         try {
             retObjectCache = classInstance.Get("Cache");
-            JCObject val = (JCObject)retObjectCache;
-            return new CacheSection(val);
+            return new CacheSection(retObjectCache);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCache != null ? retObjectCache.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCache != null ? retObjectCache.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -238,10 +237,9 @@ public class SystemWebCachingSectionGroup extends system.configuration.Configura
         java.lang.Object retObjectOutputCache = null;
         try {
             retObjectOutputCache = classInstance.Get("OutputCache");
-            JCObject val = (JCObject)retObjectOutputCache;
-            return new OutputCacheSection(val);
+            return new OutputCacheSection(retObjectOutputCache);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutputCache != null ? retObjectOutputCache.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutputCache != null ? retObjectOutputCache.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -273,10 +271,9 @@ public class SystemWebCachingSectionGroup extends system.configuration.Configura
         java.lang.Object retObjectOutputCacheSettings = null;
         try {
             retObjectOutputCacheSettings = classInstance.Get("OutputCacheSettings");
-            JCObject val = (JCObject)retObjectOutputCacheSettings;
-            return new OutputCacheSettingsSection(val);
+            return new OutputCacheSettingsSection(retObjectOutputCacheSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutputCacheSettings != null ? retObjectOutputCacheSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutputCacheSettings != null ? retObjectOutputCacheSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -308,10 +305,9 @@ public class SystemWebCachingSectionGroup extends system.configuration.Configura
         java.lang.Object retObjectSqlCacheDependency = null;
         try {
             retObjectSqlCacheDependency = classInstance.Get("SqlCacheDependency");
-            JCObject val = (JCObject)retObjectSqlCacheDependency;
-            return new SqlCacheDependencySection(val);
+            return new SqlCacheDependencySection(retObjectSqlCacheDependency);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSqlCacheDependency != null ? retObjectSqlCacheDependency.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSqlCacheDependency != null ? retObjectSqlCacheDependency.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

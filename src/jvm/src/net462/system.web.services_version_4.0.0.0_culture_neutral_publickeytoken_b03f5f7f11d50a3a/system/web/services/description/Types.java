@@ -192,10 +192,9 @@ public class Types extends system.web.services.description.DocumentableItem  {
         java.lang.Object retObjectSchemas = null;
         try {
             retObjectSchemas = classInstance.Get("Schemas");
-            JCObject val = (JCObject)retObjectSchemas;
-            return new XmlSchemas(val);
+            return new XmlSchemas(retObjectSchemas);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchemas != null ? retObjectSchemas.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchemas != null ? retObjectSchemas.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

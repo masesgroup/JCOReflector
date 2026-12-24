@@ -516,10 +516,9 @@ public class Guid extends system.ValueType  {
         java.lang.Object retObjectNewGuid = null;
         try {
             retObjectNewGuid = classType.Invoke("NewGuid");
-            JCObject objNewGuid = (JCObject)retObjectNewGuid;
-            return new Guid(objNewGuid);
+            return new Guid(retObjectNewGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewGuid != null ? retObjectNewGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewGuid != null ? retObjectNewGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -544,10 +543,9 @@ public class Guid extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", input);
-            JCObject objParse = (JCObject)retObjectParse;
-            return new Guid(objParse);
+            return new Guid(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -573,10 +571,9 @@ public class Guid extends system.ValueType  {
         java.lang.Object retObjectParseExact = null;
         try {
             retObjectParseExact = classType.Invoke("ParseExact", input, format);
-            JCObject objParseExact = (JCObject)retObjectParseExact;
-            return new Guid(objParseExact);
+            return new Guid(retObjectParseExact);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParseExact != null ? retObjectParseExact.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParseExact != null ? retObjectParseExact.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

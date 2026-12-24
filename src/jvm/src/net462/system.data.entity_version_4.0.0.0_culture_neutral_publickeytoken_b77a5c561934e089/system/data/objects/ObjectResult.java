@@ -171,10 +171,9 @@ public class ObjectResult extends NetObjectEnumerable implements AutoCloseable {
         java.lang.Object retObjectGetNextResult = null;
         try {
             retObjectGetNextResult = classInstance.Invoke("GetNextResult");
-            JCObject objGetNextResult = (JCObject)retObjectGetNextResult;
-            return new ObjectResult_1(objGetNextResult);
+            return new ObjectResult_1(retObjectGetNextResult);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNextResult != null ? retObjectGetNextResult.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNextResult != null ? retObjectGetNextResult.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +238,9 @@ public class ObjectResult extends NetObjectEnumerable implements AutoCloseable {
         java.lang.Object retObjectElementType = null;
         try {
             retObjectElementType = classInstance.Get("ElementType");
-            JCObject val = (JCObject)retObjectElementType;
-            return new NetType(val);
+            return new NetType(retObjectElementType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectElementType != null ? retObjectElementType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectElementType != null ? retObjectElementType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

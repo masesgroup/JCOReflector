@@ -174,10 +174,9 @@ public class ObjectAuditRule extends system.security.accesscontrol.AuditRule  {
         java.lang.Object retObjectInheritedObjectType = null;
         try {
             retObjectInheritedObjectType = classInstance.Get("InheritedObjectType");
-            JCObject val = (JCObject)retObjectInheritedObjectType;
-            return new Guid(val);
+            return new Guid(retObjectInheritedObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInheritedObjectType != null ? retObjectInheritedObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInheritedObjectType != null ? retObjectInheritedObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -196,10 +195,9 @@ public class ObjectAuditRule extends system.security.accesscontrol.AuditRule  {
         java.lang.Object retObjectObjectType = null;
         try {
             retObjectObjectType = classInstance.Get("ObjectType");
-            JCObject val = (JCObject)retObjectObjectType;
-            return new Guid(val);
+            return new Guid(retObjectObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectObjectType != null ? retObjectObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectObjectType != null ? retObjectObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -218,10 +216,9 @@ public class ObjectAuditRule extends system.security.accesscontrol.AuditRule  {
         java.lang.Object retObjectObjectFlags = null;
         try {
             retObjectObjectFlags = classInstance.Get("ObjectFlags");
-            JCObject val = (JCObject)retObjectObjectFlags;
-            return new ObjectAceFlags(val);
+            return new ObjectAceFlags(retObjectObjectFlags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectObjectFlags != null ? retObjectObjectFlags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectObjectFlags != null ? retObjectObjectFlags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

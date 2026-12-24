@@ -304,10 +304,9 @@ public class Adorner extends NetObject  {
         java.lang.Object retObjectBehaviorService = null;
         try {
             retObjectBehaviorService = classInstance.Get("BehaviorService");
-            JCObject val = (JCObject)retObjectBehaviorService;
-            return new BehaviorService(val);
+            return new BehaviorService(retObjectBehaviorService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBehaviorService != null ? retObjectBehaviorService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBehaviorService != null ? retObjectBehaviorService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -343,10 +342,9 @@ public class Adorner extends NetObject  {
         java.lang.Object retObjectGlyphs = null;
         try {
             retObjectGlyphs = classInstance.Get("Glyphs");
-            JCObject val = (JCObject)retObjectGlyphs;
-            return new GlyphCollection(val);
+            return new GlyphCollection(retObjectGlyphs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGlyphs != null ? retObjectGlyphs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGlyphs != null ? retObjectGlyphs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

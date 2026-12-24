@@ -240,10 +240,9 @@ public class XmlNamespaceManager extends NetObjectEnumerable  {
         java.lang.Object retObjectGetNamespacesInScope = null;
         try {
             retObjectGetNamespacesInScope = classInstance.Invoke("GetNamespacesInScope", scope == null ? null : scope.getJCOInstance());
-            JCObject objGetNamespacesInScope = (JCObject)retObjectGetNamespacesInScope;
-            return new IDictionary_2Implementation(objGetNamespacesInScope);
+            return new IDictionary_2Implementation(retObjectGetNamespacesInScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNamespacesInScope != null ? retObjectGetNamespacesInScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNamespacesInScope != null ? retObjectGetNamespacesInScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -399,10 +398,9 @@ public class XmlNamespaceManager extends NetObjectEnumerable  {
         java.lang.Object retObjectNameTable = null;
         try {
             retObjectNameTable = classInstance.Get("NameTable");
-            JCObject val = (JCObject)retObjectNameTable;
-            return new XmlNameTable(val);
+            return new XmlNameTable(retObjectNameTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNameTable != null ? retObjectNameTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNameTable != null ? retObjectNameTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

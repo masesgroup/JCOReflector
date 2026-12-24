@@ -237,10 +237,9 @@ public class ProcessModule extends system.componentmodel.Component  {
         java.lang.Object retObjectFileVersionInfo = null;
         try {
             retObjectFileVersionInfo = classInstance.Get("FileVersionInfo");
-            JCObject val = (JCObject)retObjectFileVersionInfo;
-            return new FileVersionInfo(val);
+            return new FileVersionInfo(retObjectFileVersionInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFileVersionInfo != null ? retObjectFileVersionInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFileVersionInfo != null ? retObjectFileVersionInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

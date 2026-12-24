@@ -107,8 +107,8 @@ public class TextElementEnumerator extends NetObject implements Iterator<NetObje
      *
      * @param instance the underlying bridge object: it must be a {@code JCObject}
      */
-    public TextElementEnumerator(JCObject instance) {
-        classInstance = instance.iterator();
+    public TextElementEnumerator(java.lang.Object instance) {
+        classInstance = ((JCObject) instance).iterator();
     }
 
     public String getJCOAssemblyName() {

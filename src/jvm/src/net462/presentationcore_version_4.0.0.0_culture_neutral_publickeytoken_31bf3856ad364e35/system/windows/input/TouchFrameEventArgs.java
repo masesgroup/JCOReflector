@@ -176,10 +176,9 @@ public class TouchFrameEventArgs extends system.EventArgs  {
         java.lang.Object retObjectGetPrimaryTouchPoint = null;
         try {
             retObjectGetPrimaryTouchPoint = classInstance.Invoke("GetPrimaryTouchPoint", relativeTo == null ? null : relativeTo.getJCOInstance());
-            JCObject objGetPrimaryTouchPoint = (JCObject)retObjectGetPrimaryTouchPoint;
-            return new TouchPoint(objGetPrimaryTouchPoint);
+            return new TouchPoint(retObjectGetPrimaryTouchPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPrimaryTouchPoint != null ? retObjectGetPrimaryTouchPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPrimaryTouchPoint != null ? retObjectGetPrimaryTouchPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -201,10 +200,9 @@ public class TouchFrameEventArgs extends system.EventArgs  {
         java.lang.Object retObjectGetTouchPoints = null;
         try {
             retObjectGetTouchPoints = classInstance.Invoke("GetTouchPoints", relativeTo == null ? null : relativeTo.getJCOInstance());
-            JCObject objGetTouchPoints = (JCObject)retObjectGetTouchPoints;
-            return new TouchPointCollection(objGetTouchPoints);
+            return new TouchPointCollection(retObjectGetTouchPoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTouchPoints != null ? retObjectGetTouchPoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTouchPoints != null ? retObjectGetTouchPoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

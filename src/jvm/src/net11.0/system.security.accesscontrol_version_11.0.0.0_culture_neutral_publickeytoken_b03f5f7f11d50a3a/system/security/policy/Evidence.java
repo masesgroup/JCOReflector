@@ -237,10 +237,9 @@ public class Evidence extends NetObjectEnumerable  {
         java.lang.Object retObjectGetAssemblyEnumerator = null;
         try {
             retObjectGetAssemblyEnumerator = classInstance.Invoke("GetAssemblyEnumerator");
-            JCObject objGetAssemblyEnumerator = (JCObject)retObjectGetAssemblyEnumerator;
-            return new IEnumeratorImplementation(objGetAssemblyEnumerator);
+            return new IEnumeratorImplementation(retObjectGetAssemblyEnumerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAssemblyEnumerator != null ? retObjectGetAssemblyEnumerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAssemblyEnumerator != null ? retObjectGetAssemblyEnumerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -259,10 +258,9 @@ public class Evidence extends NetObjectEnumerable  {
         java.lang.Object retObjectGetHostEnumerator = null;
         try {
             retObjectGetHostEnumerator = classInstance.Invoke("GetHostEnumerator");
-            JCObject objGetHostEnumerator = (JCObject)retObjectGetHostEnumerator;
-            return new IEnumeratorImplementation(objGetHostEnumerator);
+            return new IEnumeratorImplementation(retObjectGetHostEnumerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHostEnumerator != null ? retObjectGetHostEnumerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHostEnumerator != null ? retObjectGetHostEnumerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -281,10 +279,9 @@ public class Evidence extends NetObjectEnumerable  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new Evidence(objClone);
+            return new Evidence(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -572,10 +569,9 @@ public class Evidence extends NetObjectEnumerable  {
         java.lang.Object retObjectSyncRoot = null;
         try {
             retObjectSyncRoot = classInstance.Get("SyncRoot");
-            JCObject val = (JCObject)retObjectSyncRoot;
-            return new NetObject(val);
+            return new NetObject(retObjectSyncRoot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

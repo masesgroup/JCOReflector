@@ -389,10 +389,9 @@ public class SecurityTokenRequirement extends NetObject  {
         java.lang.Object retObjectProperties = null;
         try {
             retObjectProperties = classInstance.Get("Properties");
-            JCObject val = (JCObject)retObjectProperties;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -427,10 +426,9 @@ public class SecurityTokenRequirement extends NetObject  {
         java.lang.Object retObjectKeyType = null;
         try {
             retObjectKeyType = classInstance.Get("KeyType");
-            JCObject val = (JCObject)retObjectKeyType;
-            return new SecurityKeyType(val);
+            return new SecurityKeyType(retObjectKeyType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyType != null ? retObjectKeyType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyType != null ? retObjectKeyType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -499,10 +497,9 @@ public class SecurityTokenRequirement extends NetObject  {
         java.lang.Object retObjectKeyUsage = null;
         try {
             retObjectKeyUsage = classInstance.Get("KeyUsage");
-            JCObject val = (JCObject)retObjectKeyUsage;
-            return new SecurityKeyUsage(val);
+            return new SecurityKeyUsage(retObjectKeyUsage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyUsage != null ? retObjectKeyUsage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyUsage != null ? retObjectKeyUsage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

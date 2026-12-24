@@ -172,10 +172,9 @@ public class DecimalType extends NetObject  {
         java.lang.Object retObjectFromBoolean = null;
         try {
             retObjectFromBoolean = classType.Invoke("FromBoolean", Value);
-            JCObject objFromBoolean = (JCObject)retObjectFromBoolean;
-            return new Decimal(objFromBoolean);
+            return new Decimal(retObjectFromBoolean);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromBoolean != null ? retObjectFromBoolean.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromBoolean != null ? retObjectFromBoolean.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -209,10 +208,9 @@ public class DecimalType extends NetObject  {
         java.lang.Object retObjectFromObject = null;
         try {
             retObjectFromObject = classType.Invoke("FromObject", Value == null ? null : Value.getJCOInstance());
-            JCObject objFromObject = (JCObject)retObjectFromObject;
-            return new Decimal(objFromObject);
+            return new Decimal(retObjectFromObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromObject != null ? retObjectFromObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromObject != null ? retObjectFromObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -246,10 +244,9 @@ public class DecimalType extends NetObject  {
         java.lang.Object retObjectFromObject = null;
         try {
             retObjectFromObject = classType.Invoke("FromObject", Value == null ? null : Value.getJCOInstance(), NumberFormat == null ? null : NumberFormat.getJCOInstance());
-            JCObject objFromObject = (JCObject)retObjectFromObject;
-            return new Decimal(objFromObject);
+            return new Decimal(retObjectFromObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromObject != null ? retObjectFromObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromObject != null ? retObjectFromObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -282,10 +279,9 @@ public class DecimalType extends NetObject  {
         java.lang.Object retObjectFromString = null;
         try {
             retObjectFromString = classType.Invoke("FromString", Value);
-            JCObject objFromString = (JCObject)retObjectFromString;
-            return new Decimal(objFromString);
+            return new Decimal(retObjectFromString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromString != null ? retObjectFromString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromString != null ? retObjectFromString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -322,10 +318,9 @@ public class DecimalType extends NetObject  {
         java.lang.Object retObjectFromString = null;
         try {
             retObjectFromString = classType.Invoke("FromString", Value, NumberFormat == null ? null : NumberFormat.getJCOInstance());
-            JCObject objFromString = (JCObject)retObjectFromString;
-            return new Decimal(objFromString);
+            return new Decimal(retObjectFromString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromString != null ? retObjectFromString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromString != null ? retObjectFromString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -358,10 +353,9 @@ public class DecimalType extends NetObject  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", Value, NumberFormat == null ? null : NumberFormat.getJCOInstance());
-            JCObject objParse = (JCObject)retObjectParse;
-            return new Decimal(objParse);
+            return new Decimal(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

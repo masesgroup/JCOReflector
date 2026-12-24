@@ -1479,10 +1479,9 @@ public class XmlTextReader extends system.xml.XmlReader  {
         java.lang.Object retObjectGetNamespacesInScope = null;
         try {
             retObjectGetNamespacesInScope = classInstance.Invoke("GetNamespacesInScope", scope == null ? null : scope.getJCOInstance());
-            JCObject objGetNamespacesInScope = (JCObject)retObjectGetNamespacesInScope;
-            return new IDictionary_2Implementation(objGetNamespacesInScope);
+            return new IDictionary_2Implementation(retObjectGetNamespacesInScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNamespacesInScope != null ? retObjectGetNamespacesInScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNamespacesInScope != null ? retObjectGetNamespacesInScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1516,10 +1515,9 @@ public class XmlTextReader extends system.xml.XmlReader  {
         java.lang.Object retObjectGetRemainder = null;
         try {
             retObjectGetRemainder = classInstance.Invoke("GetRemainder");
-            JCObject objGetRemainder = (JCObject)retObjectGetRemainder;
-            return new TextReader(objGetRemainder);
+            return new TextReader(retObjectGetRemainder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRemainder != null ? retObjectGetRemainder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRemainder != null ? retObjectGetRemainder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2007,10 +2005,9 @@ public class XmlTextReader extends system.xml.XmlReader  {
         java.lang.Object retObjectEncoding = null;
         try {
             retObjectEncoding = classInstance.Get("Encoding");
-            JCObject val = (JCObject)retObjectEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncoding != null ? retObjectEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncoding != null ? retObjectEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2029,10 +2026,9 @@ public class XmlTextReader extends system.xml.XmlReader  {
         java.lang.Object retObjectDtdProcessing = null;
         try {
             retObjectDtdProcessing = classInstance.Get("DtdProcessing");
-            JCObject val = (JCObject)retObjectDtdProcessing;
-            return new DtdProcessing(val);
+            return new DtdProcessing(retObjectDtdProcessing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDtdProcessing != null ? retObjectDtdProcessing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDtdProcessing != null ? retObjectDtdProcessing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2076,10 +2072,9 @@ public class XmlTextReader extends system.xml.XmlReader  {
         java.lang.Object retObjectEntityHandling = null;
         try {
             retObjectEntityHandling = classInstance.Get("EntityHandling");
-            JCObject val = (JCObject)retObjectEntityHandling;
-            return new EntityHandling(val);
+            return new EntityHandling(retObjectEntityHandling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEntityHandling != null ? retObjectEntityHandling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEntityHandling != null ? retObjectEntityHandling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2126,10 +2121,9 @@ public class XmlTextReader extends system.xml.XmlReader  {
         java.lang.Object retObjectWhitespaceHandling = null;
         try {
             retObjectWhitespaceHandling = classInstance.Get("WhitespaceHandling");
-            JCObject val = (JCObject)retObjectWhitespaceHandling;
-            return new WhitespaceHandling(val);
+            return new WhitespaceHandling(retObjectWhitespaceHandling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWhitespaceHandling != null ? retObjectWhitespaceHandling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWhitespaceHandling != null ? retObjectWhitespaceHandling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

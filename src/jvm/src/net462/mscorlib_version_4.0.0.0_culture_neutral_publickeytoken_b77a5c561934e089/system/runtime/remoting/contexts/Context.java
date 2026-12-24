@@ -259,10 +259,9 @@ public class Context extends NetObject  {
         java.lang.Object retObjectAllocateDataSlot = null;
         try {
             retObjectAllocateDataSlot = classType.Invoke("AllocateDataSlot");
-            JCObject objAllocateDataSlot = (JCObject)retObjectAllocateDataSlot;
-            return new LocalDataStoreSlot(objAllocateDataSlot);
+            return new LocalDataStoreSlot(retObjectAllocateDataSlot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllocateDataSlot != null ? retObjectAllocateDataSlot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllocateDataSlot != null ? retObjectAllocateDataSlot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -285,10 +284,9 @@ public class Context extends NetObject  {
         java.lang.Object retObjectAllocateNamedDataSlot = null;
         try {
             retObjectAllocateNamedDataSlot = classType.Invoke("AllocateNamedDataSlot", name);
-            JCObject objAllocateNamedDataSlot = (JCObject)retObjectAllocateNamedDataSlot;
-            return new LocalDataStoreSlot(objAllocateNamedDataSlot);
+            return new LocalDataStoreSlot(retObjectAllocateNamedDataSlot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllocateNamedDataSlot != null ? retObjectAllocateNamedDataSlot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllocateNamedDataSlot != null ? retObjectAllocateNamedDataSlot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -311,10 +309,9 @@ public class Context extends NetObject  {
         java.lang.Object retObjectGetNamedDataSlot = null;
         try {
             retObjectGetNamedDataSlot = classType.Invoke("GetNamedDataSlot", name);
-            JCObject objGetNamedDataSlot = (JCObject)retObjectGetNamedDataSlot;
-            return new LocalDataStoreSlot(objGetNamedDataSlot);
+            return new LocalDataStoreSlot(retObjectGetNamedDataSlot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNamedDataSlot != null ? retObjectGetNamedDataSlot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNamedDataSlot != null ? retObjectGetNamedDataSlot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -338,10 +335,9 @@ public class Context extends NetObject  {
         java.lang.Object retObjectGetData = null;
         try {
             retObjectGetData = classType.Invoke("GetData", slot == null ? null : slot.getJCOInstance());
-            JCObject objGetData = (JCObject)retObjectGetData;
-            return new NetObject(objGetData);
+            return new NetObject(retObjectGetData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetData != null ? retObjectGetData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetData != null ? retObjectGetData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -362,10 +358,9 @@ public class Context extends NetObject  {
         java.lang.Object retObjectGetProperty = null;
         try {
             retObjectGetProperty = classInstance.Invoke("GetProperty", name);
-            JCObject objGetProperty = (JCObject)retObjectGetProperty;
-            return new IContextPropertyImplementation(objGetProperty);
+            return new IContextPropertyImplementation(retObjectGetProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProperty != null ? retObjectGetProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProperty != null ? retObjectGetProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -542,10 +537,9 @@ public class Context extends NetObject  {
         java.lang.Object retObjectDefaultContext = null;
         try {
             retObjectDefaultContext = classType.Get("DefaultContext");
-            JCObject val = (JCObject)retObjectDefaultContext;
-            return new Context(val);
+            return new Context(retObjectDefaultContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultContext != null ? retObjectDefaultContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultContext != null ? retObjectDefaultContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

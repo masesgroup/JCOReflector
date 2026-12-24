@@ -182,10 +182,9 @@ public class ComVariant extends system.ValueType implements AutoCloseable {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ComVariant(objCreate);
+            return new ComVariant(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -218,10 +217,9 @@ public class ComVariant extends system.ValueType implements AutoCloseable {
         java.lang.Object retObjectCreateRaw = null;
         try {
             retObjectCreateRaw = classType.Invoke("CreateRaw", vt == null ? null : vt.getJCOInstance(), rawValue == null ? null : ((IJCOBridgeReflected)rawValue).getJCOInstance());
-            JCObject objCreateRaw = (JCObject)retObjectCreateRaw;
-            return new ComVariant(objCreateRaw);
+            return new ComVariant(retObjectCreateRaw);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateRaw != null ? retObjectCreateRaw.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRaw != null ? retObjectCreateRaw.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -273,10 +271,9 @@ public class ComVariant extends system.ValueType implements AutoCloseable {
         java.lang.Object retObjectNull = null;
         try {
             retObjectNull = classType.Get("Null");
-            JCObject val = (JCObject)retObjectNull;
-            return new ComVariant(val);
+            return new ComVariant(retObjectNull);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNull != null ? retObjectNull.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNull != null ? retObjectNull.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -295,10 +292,9 @@ public class ComVariant extends system.ValueType implements AutoCloseable {
         java.lang.Object retObjectVarType = null;
         try {
             retObjectVarType = classInstance.Get("VarType");
-            JCObject val = (JCObject)retObjectVarType;
-            return new VarEnum(val);
+            return new VarEnum(retObjectVarType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVarType != null ? retObjectVarType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVarType != null ? retObjectVarType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

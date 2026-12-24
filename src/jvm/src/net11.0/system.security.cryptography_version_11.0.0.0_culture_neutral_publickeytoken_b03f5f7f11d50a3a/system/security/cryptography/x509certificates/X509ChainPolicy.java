@@ -205,10 +205,9 @@ public class X509ChainPolicy extends NetObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new X509ChainPolicy(objClone);
+            return new X509ChainPolicy(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -332,10 +331,9 @@ public class X509ChainPolicy extends NetObject  {
         java.lang.Object retObjectVerificationTime = null;
         try {
             retObjectVerificationTime = classInstance.Get("VerificationTime");
-            JCObject val = (JCObject)retObjectVerificationTime;
-            return new DateTime(val);
+            return new DateTime(retObjectVerificationTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerificationTime != null ? retObjectVerificationTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerificationTime != null ? retObjectVerificationTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -371,10 +369,9 @@ public class X509ChainPolicy extends NetObject  {
         java.lang.Object retObjectApplicationPolicy = null;
         try {
             retObjectApplicationPolicy = classInstance.Get("ApplicationPolicy");
-            JCObject val = (JCObject)retObjectApplicationPolicy;
-            return new OidCollection(val);
+            return new OidCollection(retObjectApplicationPolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplicationPolicy != null ? retObjectApplicationPolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplicationPolicy != null ? retObjectApplicationPolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -393,10 +390,9 @@ public class X509ChainPolicy extends NetObject  {
         java.lang.Object retObjectCertificatePolicy = null;
         try {
             retObjectCertificatePolicy = classInstance.Get("CertificatePolicy");
-            JCObject val = (JCObject)retObjectCertificatePolicy;
-            return new OidCollection(val);
+            return new OidCollection(retObjectCertificatePolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCertificatePolicy != null ? retObjectCertificatePolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCertificatePolicy != null ? retObjectCertificatePolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -415,10 +411,9 @@ public class X509ChainPolicy extends NetObject  {
         java.lang.Object retObjectCustomTrustStore = null;
         try {
             retObjectCustomTrustStore = classInstance.Get("CustomTrustStore");
-            JCObject val = (JCObject)retObjectCustomTrustStore;
-            return new X509Certificate2Collection(val);
+            return new X509Certificate2Collection(retObjectCustomTrustStore);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCustomTrustStore != null ? retObjectCustomTrustStore.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCustomTrustStore != null ? retObjectCustomTrustStore.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -437,10 +432,9 @@ public class X509ChainPolicy extends NetObject  {
         java.lang.Object retObjectExtraStore = null;
         try {
             retObjectExtraStore = classInstance.Get("ExtraStore");
-            JCObject val = (JCObject)retObjectExtraStore;
-            return new X509Certificate2Collection(val);
+            return new X509Certificate2Collection(retObjectExtraStore);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtraStore != null ? retObjectExtraStore.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtraStore != null ? retObjectExtraStore.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -459,10 +453,9 @@ public class X509ChainPolicy extends NetObject  {
         java.lang.Object retObjectTrustMode = null;
         try {
             retObjectTrustMode = classInstance.Get("TrustMode");
-            JCObject val = (JCObject)retObjectTrustMode;
-            return new X509ChainTrustMode(val);
+            return new X509ChainTrustMode(retObjectTrustMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrustMode != null ? retObjectTrustMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrustMode != null ? retObjectTrustMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -506,10 +499,9 @@ public class X509ChainPolicy extends NetObject  {
         java.lang.Object retObjectRevocationFlag = null;
         try {
             retObjectRevocationFlag = classInstance.Get("RevocationFlag");
-            JCObject val = (JCObject)retObjectRevocationFlag;
-            return new X509RevocationFlag(val);
+            return new X509RevocationFlag(retObjectRevocationFlag);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRevocationFlag != null ? retObjectRevocationFlag.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRevocationFlag != null ? retObjectRevocationFlag.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -553,10 +545,9 @@ public class X509ChainPolicy extends NetObject  {
         java.lang.Object retObjectRevocationMode = null;
         try {
             retObjectRevocationMode = classInstance.Get("RevocationMode");
-            JCObject val = (JCObject)retObjectRevocationMode;
-            return new X509RevocationMode(val);
+            return new X509RevocationMode(retObjectRevocationMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRevocationMode != null ? retObjectRevocationMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRevocationMode != null ? retObjectRevocationMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -600,10 +591,9 @@ public class X509ChainPolicy extends NetObject  {
         java.lang.Object retObjectVerificationFlags = null;
         try {
             retObjectVerificationFlags = classInstance.Get("VerificationFlags");
-            JCObject val = (JCObject)retObjectVerificationFlags;
-            return new X509VerificationFlags(val);
+            return new X509VerificationFlags(retObjectVerificationFlags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerificationFlags != null ? retObjectVerificationFlags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerificationFlags != null ? retObjectVerificationFlags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -647,10 +637,9 @@ public class X509ChainPolicy extends NetObject  {
         java.lang.Object retObjectUrlRetrievalTimeout = null;
         try {
             retObjectUrlRetrievalTimeout = classInstance.Get("UrlRetrievalTimeout");
-            JCObject val = (JCObject)retObjectUrlRetrievalTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectUrlRetrievalTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUrlRetrievalTimeout != null ? retObjectUrlRetrievalTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUrlRetrievalTimeout != null ? retObjectUrlRetrievalTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

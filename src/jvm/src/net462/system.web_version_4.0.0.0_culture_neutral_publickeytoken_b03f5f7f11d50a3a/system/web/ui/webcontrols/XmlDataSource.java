@@ -219,10 +219,9 @@ public class XmlDataSource extends system.web.ui.HierarchicalDataSourceControl  
         java.lang.Object retObjectGetXmlDocument = null;
         try {
             retObjectGetXmlDocument = classInstance.Invoke("GetXmlDocument");
-            JCObject objGetXmlDocument = (JCObject)retObjectGetXmlDocument;
-            return new XmlDocument(objGetXmlDocument);
+            return new XmlDocument(retObjectGetXmlDocument);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetXmlDocument != null ? retObjectGetXmlDocument.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetXmlDocument != null ? retObjectGetXmlDocument.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -829,10 +828,9 @@ public class XmlDataSource extends system.web.ui.HierarchicalDataSourceControl  
         java.lang.Object retObjectCacheExpirationPolicy = null;
         try {
             retObjectCacheExpirationPolicy = classInstance.Get("CacheExpirationPolicy");
-            JCObject val = (JCObject)retObjectCacheExpirationPolicy;
-            return new DataSourceCacheExpiry(val);
+            return new DataSourceCacheExpiry(retObjectCacheExpirationPolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCacheExpirationPolicy != null ? retObjectCacheExpirationPolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCacheExpirationPolicy != null ? retObjectCacheExpirationPolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -875,10 +873,9 @@ public class XmlDataSource extends system.web.ui.HierarchicalDataSourceControl  
         java.lang.Object retObjectTransformArgumentList = null;
         try {
             retObjectTransformArgumentList = classInstance.Get("TransformArgumentList");
-            JCObject val = (JCObject)retObjectTransformArgumentList;
-            return new XsltArgumentList(val);
+            return new XsltArgumentList(retObjectTransformArgumentList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransformArgumentList != null ? retObjectTransformArgumentList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransformArgumentList != null ? retObjectTransformArgumentList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.windows.input.manipulations.InertiaParameters2D;
-import system.Single;
 import system.windows.input.manipulations.InertiaExpansionBehavior2D;
 import system.windows.input.manipulations.InertiaRotationBehavior2D;
 import system.windows.input.manipulations.InertiaTranslationBehavior2D;
@@ -308,16 +307,41 @@ public class InertiaProcessor2D extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.InertiaProcessor2D.InitialOriginX" target="_top">.NET documentation</a>
      */
-    public Single getInitialOriginX() throws Throwable {
+    public float getInitialOriginX() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectInitialOriginX = null;
         try {
             retObjectInitialOriginX = classInstance.Get("InitialOriginX");
-            JCObject val = (JCObject)retObjectInitialOriginX;
-            return new Single(val);
+            return (float)retObjectInitialOriginX;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInitialOriginX != null ? retObjectInitialOriginX.getClass() : "null"), cce);
+            boolean reportInitialOriginXError = true;
+            java.lang.String retObjectInitialOriginX_ToString = retObjectInitialOriginX == null ? "null" : retObjectInitialOriginX.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectInitialOriginX != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectInitialOriginXClass = retObjectInitialOriginX.getClass();
+                    // java.lang.reflect.Method retObjectInitialOriginXMethod = retObjectInitialOriginXClass.getMethod("floatValue");
+                    // return (float)retObjectInitialOriginXMethod.invoke(retObjectInitialOriginX);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectInitialOriginXNumber = java.text.NumberFormat.getInstance().parse(retObjectInitialOriginX_ToString);
+                    return retObjectInitialOriginXNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportInitialOriginXError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectInitialOriginX != null ? retObjectInitialOriginX.getClass() : "null", retObjectInitialOriginX_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportInitialOriginXError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -340,11 +364,11 @@ public class InertiaProcessor2D extends NetObject  {
      * @throws system.ObjectDisposedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.InertiaProcessor2D.InitialOriginX" target="_top">.NET documentation</a>
      */
-    public void setInitialOriginX(Single InitialOriginX) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
+    public void setInitialOriginX(float InitialOriginX) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Set("InitialOriginX", InitialOriginX == null ? null : InitialOriginX.getJCOInstance());
+            classInstance.Set("InitialOriginX", InitialOriginX);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -357,16 +381,41 @@ public class InertiaProcessor2D extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.InertiaProcessor2D.InitialOriginY" target="_top">.NET documentation</a>
      */
-    public Single getInitialOriginY() throws Throwable {
+    public float getInitialOriginY() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectInitialOriginY = null;
         try {
             retObjectInitialOriginY = classInstance.Get("InitialOriginY");
-            JCObject val = (JCObject)retObjectInitialOriginY;
-            return new Single(val);
+            return (float)retObjectInitialOriginY;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInitialOriginY != null ? retObjectInitialOriginY.getClass() : "null"), cce);
+            boolean reportInitialOriginYError = true;
+            java.lang.String retObjectInitialOriginY_ToString = retObjectInitialOriginY == null ? "null" : retObjectInitialOriginY.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectInitialOriginY != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectInitialOriginYClass = retObjectInitialOriginY.getClass();
+                    // java.lang.reflect.Method retObjectInitialOriginYMethod = retObjectInitialOriginYClass.getMethod("floatValue");
+                    // return (float)retObjectInitialOriginYMethod.invoke(retObjectInitialOriginY);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectInitialOriginYNumber = java.text.NumberFormat.getInstance().parse(retObjectInitialOriginY_ToString);
+                    return retObjectInitialOriginYNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportInitialOriginYError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectInitialOriginY != null ? retObjectInitialOriginY.getClass() : "null", retObjectInitialOriginY_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportInitialOriginYError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,11 +438,11 @@ public class InertiaProcessor2D extends NetObject  {
      * @throws system.ObjectDisposedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.InertiaProcessor2D.InitialOriginY" target="_top">.NET documentation</a>
      */
-    public void setInitialOriginY(Single InitialOriginY) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
+    public void setInitialOriginY(float InitialOriginY) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Set("InitialOriginY", InitialOriginY == null ? null : InitialOriginY.getJCOInstance());
+            classInstance.Set("InitialOriginY", InitialOriginY);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -412,10 +461,9 @@ public class InertiaProcessor2D extends NetObject  {
         java.lang.Object retObjectExpansionBehavior = null;
         try {
             retObjectExpansionBehavior = classInstance.Get("ExpansionBehavior");
-            JCObject val = (JCObject)retObjectExpansionBehavior;
-            return new InertiaExpansionBehavior2D(val);
+            return new InertiaExpansionBehavior2D(retObjectExpansionBehavior);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpansionBehavior != null ? retObjectExpansionBehavior.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpansionBehavior != null ? retObjectExpansionBehavior.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -462,10 +510,9 @@ public class InertiaProcessor2D extends NetObject  {
         java.lang.Object retObjectRotationBehavior = null;
         try {
             retObjectRotationBehavior = classInstance.Get("RotationBehavior");
-            JCObject val = (JCObject)retObjectRotationBehavior;
-            return new InertiaRotationBehavior2D(val);
+            return new InertiaRotationBehavior2D(retObjectRotationBehavior);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRotationBehavior != null ? retObjectRotationBehavior.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRotationBehavior != null ? retObjectRotationBehavior.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -512,10 +559,9 @@ public class InertiaProcessor2D extends NetObject  {
         java.lang.Object retObjectTranslationBehavior = null;
         try {
             retObjectTranslationBehavior = classInstance.Get("TranslationBehavior");
-            JCObject val = (JCObject)retObjectTranslationBehavior;
-            return new InertiaTranslationBehavior2D(val);
+            return new InertiaTranslationBehavior2D(retObjectTranslationBehavior);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTranslationBehavior != null ? retObjectTranslationBehavior.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTranslationBehavior != null ? retObjectTranslationBehavior.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

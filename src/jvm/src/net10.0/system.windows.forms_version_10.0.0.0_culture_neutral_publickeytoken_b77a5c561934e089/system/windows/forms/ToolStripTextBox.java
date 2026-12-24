@@ -538,10 +538,9 @@ public class ToolStripTextBox extends system.windows.forms.ToolStripControlHost 
         java.lang.Object retObjectGetPositionFromCharIndex = null;
         try {
             retObjectGetPositionFromCharIndex = classInstance.Invoke("GetPositionFromCharIndex", index);
-            JCObject objGetPositionFromCharIndex = (JCObject)retObjectGetPositionFromCharIndex;
-            return new Point(objGetPositionFromCharIndex);
+            return new Point(retObjectGetPositionFromCharIndex);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPositionFromCharIndex != null ? retObjectGetPositionFromCharIndex.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPositionFromCharIndex != null ? retObjectGetPositionFromCharIndex.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -569,10 +568,9 @@ public class ToolStripTextBox extends system.windows.forms.ToolStripControlHost 
         java.lang.Object retObjectGetPreferredSize = null;
         try {
             retObjectGetPreferredSize = classInstance.Invoke("GetPreferredSize", constrainingSize == null ? null : constrainingSize.getJCOInstance());
-            JCObject objGetPreferredSize = (JCObject)retObjectGetPreferredSize;
-            return new Size(objGetPreferredSize);
+            return new Size(retObjectGetPreferredSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPreferredSize != null ? retObjectGetPreferredSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPreferredSize != null ? retObjectGetPreferredSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1623,10 +1621,9 @@ public class ToolStripTextBox extends system.windows.forms.ToolStripControlHost 
         java.lang.Object retObjectAutoCompleteMode = null;
         try {
             retObjectAutoCompleteMode = classInstance.Get("AutoCompleteMode");
-            JCObject val = (JCObject)retObjectAutoCompleteMode;
-            return new AutoCompleteMode(val);
+            return new AutoCompleteMode(retObjectAutoCompleteMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoCompleteMode != null ? retObjectAutoCompleteMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoCompleteMode != null ? retObjectAutoCompleteMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1679,10 +1676,9 @@ public class ToolStripTextBox extends system.windows.forms.ToolStripControlHost 
         java.lang.Object retObjectAutoCompleteSource = null;
         try {
             retObjectAutoCompleteSource = classInstance.Get("AutoCompleteSource");
-            JCObject val = (JCObject)retObjectAutoCompleteSource;
-            return new AutoCompleteSource(val);
+            return new AutoCompleteSource(retObjectAutoCompleteSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoCompleteSource != null ? retObjectAutoCompleteSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoCompleteSource != null ? retObjectAutoCompleteSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1747,10 +1743,9 @@ public class ToolStripTextBox extends system.windows.forms.ToolStripControlHost 
         java.lang.Object retObjectAutoCompleteCustomSource = null;
         try {
             retObjectAutoCompleteCustomSource = classInstance.Get("AutoCompleteCustomSource");
-            JCObject val = (JCObject)retObjectAutoCompleteCustomSource;
-            return new AutoCompleteStringCollection(val);
+            return new AutoCompleteStringCollection(retObjectAutoCompleteCustomSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoCompleteCustomSource != null ? retObjectAutoCompleteCustomSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoCompleteCustomSource != null ? retObjectAutoCompleteCustomSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1799,10 +1794,9 @@ public class ToolStripTextBox extends system.windows.forms.ToolStripControlHost 
         java.lang.Object retObjectBorderStyle = null;
         try {
             retObjectBorderStyle = classInstance.Get("BorderStyle");
-            JCObject val = (JCObject)retObjectBorderStyle;
-            return new BorderStyle(val);
+            return new BorderStyle(retObjectBorderStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBorderStyle != null ? retObjectBorderStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBorderStyle != null ? retObjectBorderStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1852,10 +1846,9 @@ public class ToolStripTextBox extends system.windows.forms.ToolStripControlHost 
         java.lang.Object retObjectCharacterCasing = null;
         try {
             retObjectCharacterCasing = classInstance.Get("CharacterCasing");
-            JCObject val = (JCObject)retObjectCharacterCasing;
-            return new CharacterCasing(val);
+            return new CharacterCasing(retObjectCharacterCasing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCharacterCasing != null ? retObjectCharacterCasing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCharacterCasing != null ? retObjectCharacterCasing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1906,10 +1899,9 @@ public class ToolStripTextBox extends system.windows.forms.ToolStripControlHost 
         java.lang.Object retObjectTextBoxTextAlign = null;
         try {
             retObjectTextBoxTextAlign = classInstance.Get("TextBoxTextAlign");
-            JCObject val = (JCObject)retObjectTextBoxTextAlign;
-            return new HorizontalAlignment(val);
+            return new HorizontalAlignment(retObjectTextBoxTextAlign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextBoxTextAlign != null ? retObjectTextBoxTextAlign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextBoxTextAlign != null ? retObjectTextBoxTextAlign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1960,10 +1952,9 @@ public class ToolStripTextBox extends system.windows.forms.ToolStripControlHost 
         java.lang.Object retObjectTextBox = null;
         try {
             retObjectTextBox = classInstance.Get("TextBox");
-            JCObject val = (JCObject)retObjectTextBox;
-            return new TextBox(val);
+            return new TextBox(retObjectTextBox);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextBox != null ? retObjectTextBox.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextBox != null ? retObjectTextBox.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

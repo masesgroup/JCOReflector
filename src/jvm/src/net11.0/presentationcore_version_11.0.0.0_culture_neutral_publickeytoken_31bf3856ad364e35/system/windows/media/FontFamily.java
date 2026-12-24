@@ -272,10 +272,9 @@ public class FontFamily extends NetObject  {
         java.lang.Object retObjectGetTypefaces = null;
         try {
             retObjectGetTypefaces = classInstance.Invoke("GetTypefaces");
-            JCObject objGetTypefaces = (JCObject)retObjectGetTypefaces;
-            return new ICollection_1Implementation(objGetTypefaces);
+            return new ICollection_1Implementation(retObjectGetTypefaces);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTypefaces != null ? retObjectGetTypefaces.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTypefaces != null ? retObjectGetTypefaces.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -501,10 +500,9 @@ public class FontFamily extends NetObject  {
         java.lang.Object retObjectBaseUri = null;
         try {
             retObjectBaseUri = classInstance.Get("BaseUri");
-            JCObject val = (JCObject)retObjectBaseUri;
-            return new Uri(val);
+            return new Uri(retObjectBaseUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaseUri != null ? retObjectBaseUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaseUri != null ? retObjectBaseUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -542,10 +540,9 @@ public class FontFamily extends NetObject  {
         java.lang.Object retObjectFamilyTypefaces = null;
         try {
             retObjectFamilyTypefaces = classInstance.Get("FamilyTypefaces");
-            JCObject val = (JCObject)retObjectFamilyTypefaces;
-            return new FamilyTypefaceCollection(val);
+            return new FamilyTypefaceCollection(retObjectFamilyTypefaces);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFamilyTypefaces != null ? retObjectFamilyTypefaces.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFamilyTypefaces != null ? retObjectFamilyTypefaces.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -583,10 +580,9 @@ public class FontFamily extends NetObject  {
         java.lang.Object retObjectFamilyMaps = null;
         try {
             retObjectFamilyMaps = classInstance.Get("FamilyMaps");
-            JCObject val = (JCObject)retObjectFamilyMaps;
-            return new FontFamilyMapCollection(val);
+            return new FontFamilyMapCollection(retObjectFamilyMaps);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFamilyMaps != null ? retObjectFamilyMaps.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFamilyMaps != null ? retObjectFamilyMaps.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -624,10 +620,9 @@ public class FontFamily extends NetObject  {
         java.lang.Object retObjectFamilyNames = null;
         try {
             retObjectFamilyNames = classInstance.Get("FamilyNames");
-            JCObject val = (JCObject)retObjectFamilyNames;
-            return new LanguageSpecificStringDictionary(val);
+            return new LanguageSpecificStringDictionary(retObjectFamilyNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFamilyNames != null ? retObjectFamilyNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFamilyNames != null ? retObjectFamilyNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

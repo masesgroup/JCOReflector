@@ -192,10 +192,9 @@ public class MailMessageEventArgs extends system.web.ui.webcontrols.LoginCancelE
         java.lang.Object retObjectMessage = null;
         try {
             retObjectMessage = classInstance.Get("Message");
-            JCObject val = (JCObject)retObjectMessage;
-            return new MailMessage(val);
+            return new MailMessage(retObjectMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessage != null ? retObjectMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessage != null ? retObjectMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

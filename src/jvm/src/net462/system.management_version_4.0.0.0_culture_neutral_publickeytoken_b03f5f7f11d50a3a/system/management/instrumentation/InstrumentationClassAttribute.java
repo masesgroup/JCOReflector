@@ -210,10 +210,9 @@ public class InstrumentationClassAttribute extends system.Attribute  {
         java.lang.Object retObjectInstrumentationType = null;
         try {
             retObjectInstrumentationType = classInstance.Get("InstrumentationType");
-            JCObject val = (JCObject)retObjectInstrumentationType;
-            return new InstrumentationType(val);
+            return new InstrumentationType(retObjectInstrumentationType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstrumentationType != null ? retObjectInstrumentationType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstrumentationType != null ? retObjectInstrumentationType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

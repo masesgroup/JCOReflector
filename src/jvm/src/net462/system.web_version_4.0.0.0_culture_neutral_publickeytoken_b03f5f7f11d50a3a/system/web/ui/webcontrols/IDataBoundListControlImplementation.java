@@ -268,10 +268,9 @@ public class IDataBoundListControlImplementation extends NetObject implements ID
         java.lang.Object retObjectDataSource = null;
         try {
             retObjectDataSource = classInstance.Get("DataSource");
-            JCObject val = (JCObject)retObjectDataSource;
-            return new NetObject(val);
+            return new NetObject(retObjectDataSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataSource != null ? retObjectDataSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataSource != null ? retObjectDataSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -477,10 +476,9 @@ public class IDataBoundListControlImplementation extends NetObject implements ID
         java.lang.Object retObjectDataSourceObject = null;
         try {
             retObjectDataSourceObject = classInstance.Get("DataSourceObject");
-            JCObject val = (JCObject)retObjectDataSourceObject;
-            return new IDataSourceImplementation(val);
+            return new IDataSourceImplementation(retObjectDataSourceObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataSourceObject != null ? retObjectDataSourceObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataSourceObject != null ? retObjectDataSourceObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -499,10 +497,9 @@ public class IDataBoundListControlImplementation extends NetObject implements ID
         java.lang.Object retObjectSelectedDataKey = null;
         try {
             retObjectSelectedDataKey = classInstance.Get("SelectedDataKey");
-            JCObject val = (JCObject)retObjectSelectedDataKey;
-            return new DataKey(val);
+            return new DataKey(retObjectSelectedDataKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedDataKey != null ? retObjectSelectedDataKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedDataKey != null ? retObjectSelectedDataKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -521,10 +518,9 @@ public class IDataBoundListControlImplementation extends NetObject implements ID
         java.lang.Object retObjectDataKeys = null;
         try {
             retObjectDataKeys = classInstance.Get("DataKeys");
-            JCObject val = (JCObject)retObjectDataKeys;
-            return new DataKeyArray(val);
+            return new DataKeyArray(retObjectDataKeys);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataKeys != null ? retObjectDataKeys.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataKeys != null ? retObjectDataKeys.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -187,10 +187,9 @@ public class ILogger_1Implementation<TCategoryName extends IJCOBridgeReflected> 
         java.lang.Object retObjectBeginScope = null;
         try {
             retObjectBeginScope = classInstance.Invoke("BeginScope", state == null ? null : ((IJCOBridgeReflected)state).getJCOInstance());
-            JCObject objBeginScope = (JCObject)retObjectBeginScope;
-            return new IDisposableImplementation(objBeginScope);
+            return new IDisposableImplementation(retObjectBeginScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginScope != null ? retObjectBeginScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginScope != null ? retObjectBeginScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

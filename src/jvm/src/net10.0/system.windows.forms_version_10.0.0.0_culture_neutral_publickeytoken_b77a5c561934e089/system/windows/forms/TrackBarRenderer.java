@@ -182,10 +182,9 @@ public class TrackBarRenderer extends NetObject  {
         java.lang.Object retObjectGetBottomPointingThumbSize = null;
         try {
             retObjectGetBottomPointingThumbSize = classType.Invoke("GetBottomPointingThumbSize", g == null ? null : g.getJCOInstance(), state == null ? null : state.getJCOInstance());
-            JCObject objGetBottomPointingThumbSize = (JCObject)retObjectGetBottomPointingThumbSize;
-            return new Size(objGetBottomPointingThumbSize);
+            return new Size(retObjectGetBottomPointingThumbSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBottomPointingThumbSize != null ? retObjectGetBottomPointingThumbSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBottomPointingThumbSize != null ? retObjectGetBottomPointingThumbSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -214,10 +213,9 @@ public class TrackBarRenderer extends NetObject  {
         java.lang.Object retObjectGetLeftPointingThumbSize = null;
         try {
             retObjectGetLeftPointingThumbSize = classType.Invoke("GetLeftPointingThumbSize", g == null ? null : g.getJCOInstance(), state == null ? null : state.getJCOInstance());
-            JCObject objGetLeftPointingThumbSize = (JCObject)retObjectGetLeftPointingThumbSize;
-            return new Size(objGetLeftPointingThumbSize);
+            return new Size(retObjectGetLeftPointingThumbSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLeftPointingThumbSize != null ? retObjectGetLeftPointingThumbSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLeftPointingThumbSize != null ? retObjectGetLeftPointingThumbSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -246,10 +244,9 @@ public class TrackBarRenderer extends NetObject  {
         java.lang.Object retObjectGetRightPointingThumbSize = null;
         try {
             retObjectGetRightPointingThumbSize = classType.Invoke("GetRightPointingThumbSize", g == null ? null : g.getJCOInstance(), state == null ? null : state.getJCOInstance());
-            JCObject objGetRightPointingThumbSize = (JCObject)retObjectGetRightPointingThumbSize;
-            return new Size(objGetRightPointingThumbSize);
+            return new Size(retObjectGetRightPointingThumbSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRightPointingThumbSize != null ? retObjectGetRightPointingThumbSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRightPointingThumbSize != null ? retObjectGetRightPointingThumbSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -278,10 +275,9 @@ public class TrackBarRenderer extends NetObject  {
         java.lang.Object retObjectGetTopPointingThumbSize = null;
         try {
             retObjectGetTopPointingThumbSize = classType.Invoke("GetTopPointingThumbSize", g == null ? null : g.getJCOInstance(), state == null ? null : state.getJCOInstance());
-            JCObject objGetTopPointingThumbSize = (JCObject)retObjectGetTopPointingThumbSize;
-            return new Size(objGetTopPointingThumbSize);
+            return new Size(retObjectGetTopPointingThumbSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTopPointingThumbSize != null ? retObjectGetTopPointingThumbSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTopPointingThumbSize != null ? retObjectGetTopPointingThumbSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

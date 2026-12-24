@@ -378,10 +378,9 @@ public class IDbDataParameterImplementation extends NetObject implements IDbData
         java.lang.Object retObjectSourceVersion = null;
         try {
             retObjectSourceVersion = classInstance.Get("SourceVersion");
-            JCObject val = (JCObject)retObjectSourceVersion;
-            return new DataRowVersion(val);
+            return new DataRowVersion(retObjectSourceVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSourceVersion != null ? retObjectSourceVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSourceVersion != null ? retObjectSourceVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -417,10 +416,9 @@ public class IDbDataParameterImplementation extends NetObject implements IDbData
         java.lang.Object retObjectDbType = null;
         try {
             retObjectDbType = classInstance.Get("DbType");
-            JCObject val = (JCObject)retObjectDbType;
-            return new DbType(val);
+            return new DbType(retObjectDbType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDbType != null ? retObjectDbType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDbType != null ? retObjectDbType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -456,10 +454,9 @@ public class IDbDataParameterImplementation extends NetObject implements IDbData
         java.lang.Object retObjectDirection = null;
         try {
             retObjectDirection = classInstance.Get("Direction");
-            JCObject val = (JCObject)retObjectDirection;
-            return new ParameterDirection(val);
+            return new ParameterDirection(retObjectDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDirection != null ? retObjectDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDirection != null ? retObjectDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -495,10 +492,9 @@ public class IDbDataParameterImplementation extends NetObject implements IDbData
         java.lang.Object retObjectValue = null;
         try {
             retObjectValue = classInstance.Get("Value");
-            JCObject val = (JCObject)retObjectValue;
-            return new NetObject(val);
+            return new NetObject(retObjectValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

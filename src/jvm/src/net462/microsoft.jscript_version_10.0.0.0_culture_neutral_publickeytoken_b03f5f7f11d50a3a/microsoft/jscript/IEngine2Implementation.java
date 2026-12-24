@@ -186,10 +186,9 @@ public class IEngine2Implementation extends NetObject implements IEngine2 {
         java.lang.Object retObjectGetGlobalScope = null;
         try {
             retObjectGetGlobalScope = classInstance.Invoke("GetGlobalScope");
-            JCObject objGetGlobalScope = (JCObject)retObjectGetGlobalScope;
-            return new IVsaScriptScopeImplementation(objGetGlobalScope);
+            return new IVsaScriptScopeImplementation(retObjectGetGlobalScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGlobalScope != null ? retObjectGetGlobalScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGlobalScope != null ? retObjectGetGlobalScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -209,10 +208,9 @@ public class IEngine2Implementation extends NetObject implements IEngine2 {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone", domain == null ? null : domain.getJCOInstance());
-            JCObject objClone = (JCObject)retObjectClone;
-            return new IJSVsaEngineImplementation(objClone);
+            return new IJSVsaEngineImplementation(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -231,10 +229,9 @@ public class IEngine2Implementation extends NetObject implements IEngine2 {
         java.lang.Object retObjectGetAssembly = null;
         try {
             retObjectGetAssembly = classInstance.Invoke("GetAssembly");
-            JCObject objGetAssembly = (JCObject)retObjectGetAssembly;
-            return new Assembly(objGetAssembly);
+            return new Assembly(retObjectGetAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAssembly != null ? retObjectGetAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAssembly != null ? retObjectGetAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +250,9 @@ public class IEngine2Implementation extends NetObject implements IEngine2 {
         java.lang.Object retObjectGetModule = null;
         try {
             retObjectGetModule = classInstance.Invoke("GetModule");
-            JCObject objGetModule = (JCObject)retObjectGetModule;
-            return new Module(objGetModule);
+            return new Module(retObjectGetModule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetModule != null ? retObjectGetModule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetModule != null ? retObjectGetModule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

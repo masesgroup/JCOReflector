@@ -577,10 +577,9 @@ public class PeerTransportElement extends system.servicemodel.configuration.Bind
         java.lang.Object retObjectListenIPAddress = null;
         try {
             retObjectListenIPAddress = classInstance.Get("ListenIPAddress");
-            JCObject val = (JCObject)retObjectListenIPAddress;
-            return new IPAddress(val);
+            return new IPAddress(retObjectListenIPAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectListenIPAddress != null ? retObjectListenIPAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectListenIPAddress != null ? retObjectListenIPAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -651,10 +650,9 @@ public class PeerTransportElement extends system.servicemodel.configuration.Bind
         java.lang.Object retObjectSecurity = null;
         try {
             retObjectSecurity = classInstance.Get("Security");
-            JCObject val = (JCObject)retObjectSecurity;
-            return new PeerSecurityElement(val);
+            return new PeerSecurityElement(retObjectSecurity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurity != null ? retObjectSecurity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurity != null ? retObjectSecurity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

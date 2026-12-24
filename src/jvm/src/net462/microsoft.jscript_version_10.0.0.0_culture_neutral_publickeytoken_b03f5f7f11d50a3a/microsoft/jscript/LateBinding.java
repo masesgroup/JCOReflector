@@ -284,10 +284,9 @@ public class LateBinding extends NetObject  {
         java.lang.Object retObjectCall = null;
         try {
             retObjectCall = classInstance.Invoke("Call", toObjectFromArray(arguments), construct, brackets, engine == null ? null : engine.getJCOInstance());
-            JCObject objCall = (JCObject)retObjectCall;
-            return new NetObject(objCall);
+            return new NetObject(retObjectCall);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCall != null ? retObjectCall.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCall != null ? retObjectCall.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -332,10 +331,9 @@ public class LateBinding extends NetObject  {
         java.lang.Object retObjectCallValue = null;
         try {
             retObjectCallValue = classType.Invoke("CallValue", thisob == null ? null : thisob.getJCOInstance(), val == null ? null : val.getJCOInstance(), toObjectFromArray(arguments), construct, brackets, engine == null ? null : engine.getJCOInstance());
-            JCObject objCallValue = (JCObject)retObjectCallValue;
-            return new NetObject(objCallValue);
+            return new NetObject(retObjectCallValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCallValue != null ? retObjectCallValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCallValue != null ? retObjectCallValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -380,10 +378,9 @@ public class LateBinding extends NetObject  {
         java.lang.Object retObjectCallValue2 = null;
         try {
             retObjectCallValue2 = classType.Invoke("CallValue2", val == null ? null : val.getJCOInstance(), thisob == null ? null : thisob.getJCOInstance(), toObjectFromArray(arguments), construct, brackets, engine == null ? null : engine.getJCOInstance());
-            JCObject objCallValue2 = (JCObject)retObjectCallValue2;
-            return new NetObject(objCallValue2);
+            return new NetObject(retObjectCallValue2);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCallValue2 != null ? retObjectCallValue2.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCallValue2 != null ? retObjectCallValue2.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -415,10 +412,9 @@ public class LateBinding extends NetObject  {
         java.lang.Object retObjectGetNonMissingValue = null;
         try {
             retObjectGetNonMissingValue = classInstance.Invoke("GetNonMissingValue");
-            JCObject objGetNonMissingValue = (JCObject)retObjectGetNonMissingValue;
-            return new NetObject(objGetNonMissingValue);
+            return new NetObject(retObjectGetNonMissingValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNonMissingValue != null ? retObjectGetNonMissingValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNonMissingValue != null ? retObjectGetNonMissingValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -451,10 +447,9 @@ public class LateBinding extends NetObject  {
         java.lang.Object retObjectGetValue2 = null;
         try {
             retObjectGetValue2 = classInstance.Invoke("GetValue2");
-            JCObject objGetValue2 = (JCObject)retObjectGetValue2;
-            return new NetObject(objGetValue2);
+            return new NetObject(retObjectGetValue2);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValue2 != null ? retObjectGetValue2.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValue2 != null ? retObjectGetValue2.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

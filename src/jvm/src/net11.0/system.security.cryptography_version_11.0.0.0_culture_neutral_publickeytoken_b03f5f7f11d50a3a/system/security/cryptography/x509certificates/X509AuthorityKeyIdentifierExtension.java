@@ -243,10 +243,9 @@ public class X509AuthorityKeyIdentifierExtension extends system.security.cryptog
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", keyIdentifier, issuerName == null ? null : issuerName.getJCOInstance(), serialNumber);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new X509AuthorityKeyIdentifierExtension(objCreate);
+            return new X509AuthorityKeyIdentifierExtension(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -279,10 +278,9 @@ public class X509AuthorityKeyIdentifierExtension extends system.security.cryptog
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", dupParam0.getJCRefOut(), dupParam1 == null ? null : dupParam1.getJCOInstance(), dupParam2.getJCRefOut());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new X509AuthorityKeyIdentifierExtension(objCreate);
+            return new X509AuthorityKeyIdentifierExtension(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +317,9 @@ public class X509AuthorityKeyIdentifierExtension extends system.security.cryptog
         java.lang.Object retObjectCreateFromCertificate = null;
         try {
             retObjectCreateFromCertificate = classType.Invoke("CreateFromCertificate", certificate == null ? null : certificate.getJCOInstance(), includeKeyIdentifier, includeIssuerAndSerial);
-            JCObject objCreateFromCertificate = (JCObject)retObjectCreateFromCertificate;
-            return new X509AuthorityKeyIdentifierExtension(objCreateFromCertificate);
+            return new X509AuthorityKeyIdentifierExtension(retObjectCreateFromCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromCertificate != null ? retObjectCreateFromCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromCertificate != null ? retObjectCreateFromCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -354,10 +351,9 @@ public class X509AuthorityKeyIdentifierExtension extends system.security.cryptog
         java.lang.Object retObjectCreateFromIssuerNameAndSerialNumber = null;
         try {
             retObjectCreateFromIssuerNameAndSerialNumber = classType.Invoke("CreateFromIssuerNameAndSerialNumber", issuerName == null ? null : issuerName.getJCOInstance(), serialNumber);
-            JCObject objCreateFromIssuerNameAndSerialNumber = (JCObject)retObjectCreateFromIssuerNameAndSerialNumber;
-            return new X509AuthorityKeyIdentifierExtension(objCreateFromIssuerNameAndSerialNumber);
+            return new X509AuthorityKeyIdentifierExtension(retObjectCreateFromIssuerNameAndSerialNumber);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromIssuerNameAndSerialNumber != null ? retObjectCreateFromIssuerNameAndSerialNumber.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromIssuerNameAndSerialNumber != null ? retObjectCreateFromIssuerNameAndSerialNumber.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +385,9 @@ public class X509AuthorityKeyIdentifierExtension extends system.security.cryptog
         java.lang.Object retObjectCreateFromIssuerNameAndSerialNumber = null;
         try {
             retObjectCreateFromIssuerNameAndSerialNumber = classType.Invoke("CreateFromIssuerNameAndSerialNumber", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1.getJCRefOut());
-            JCObject objCreateFromIssuerNameAndSerialNumber = (JCObject)retObjectCreateFromIssuerNameAndSerialNumber;
-            return new X509AuthorityKeyIdentifierExtension(objCreateFromIssuerNameAndSerialNumber);
+            return new X509AuthorityKeyIdentifierExtension(retObjectCreateFromIssuerNameAndSerialNumber);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromIssuerNameAndSerialNumber != null ? retObjectCreateFromIssuerNameAndSerialNumber.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromIssuerNameAndSerialNumber != null ? retObjectCreateFromIssuerNameAndSerialNumber.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -423,10 +418,9 @@ public class X509AuthorityKeyIdentifierExtension extends system.security.cryptog
         java.lang.Object retObjectCreateFromSubjectKeyIdentifier = null;
         try {
             retObjectCreateFromSubjectKeyIdentifier = classType.Invoke("CreateFromSubjectKeyIdentifier", (java.lang.Object)subjectKeyIdentifier);
-            JCObject objCreateFromSubjectKeyIdentifier = (JCObject)retObjectCreateFromSubjectKeyIdentifier;
-            return new X509AuthorityKeyIdentifierExtension(objCreateFromSubjectKeyIdentifier);
+            return new X509AuthorityKeyIdentifierExtension(retObjectCreateFromSubjectKeyIdentifier);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromSubjectKeyIdentifier != null ? retObjectCreateFromSubjectKeyIdentifier.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromSubjectKeyIdentifier != null ? retObjectCreateFromSubjectKeyIdentifier.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -457,10 +451,9 @@ public class X509AuthorityKeyIdentifierExtension extends system.security.cryptog
         java.lang.Object retObjectCreateFromSubjectKeyIdentifier = null;
         try {
             retObjectCreateFromSubjectKeyIdentifier = classType.Invoke("CreateFromSubjectKeyIdentifier", (java.lang.Object)dupParam0.getJCRefOut());
-            JCObject objCreateFromSubjectKeyIdentifier = (JCObject)retObjectCreateFromSubjectKeyIdentifier;
-            return new X509AuthorityKeyIdentifierExtension(objCreateFromSubjectKeyIdentifier);
+            return new X509AuthorityKeyIdentifierExtension(retObjectCreateFromSubjectKeyIdentifier);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromSubjectKeyIdentifier != null ? retObjectCreateFromSubjectKeyIdentifier.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromSubjectKeyIdentifier != null ? retObjectCreateFromSubjectKeyIdentifier.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -490,10 +483,9 @@ public class X509AuthorityKeyIdentifierExtension extends system.security.cryptog
         java.lang.Object retObjectCreateFromSubjectKeyIdentifier = null;
         try {
             retObjectCreateFromSubjectKeyIdentifier = classType.Invoke("CreateFromSubjectKeyIdentifier", subjectKeyIdentifier == null ? null : subjectKeyIdentifier.getJCOInstance());
-            JCObject objCreateFromSubjectKeyIdentifier = (JCObject)retObjectCreateFromSubjectKeyIdentifier;
-            return new X509AuthorityKeyIdentifierExtension(objCreateFromSubjectKeyIdentifier);
+            return new X509AuthorityKeyIdentifierExtension(retObjectCreateFromSubjectKeyIdentifier);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromSubjectKeyIdentifier != null ? retObjectCreateFromSubjectKeyIdentifier.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromSubjectKeyIdentifier != null ? retObjectCreateFromSubjectKeyIdentifier.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -551,10 +543,9 @@ public class X509AuthorityKeyIdentifierExtension extends system.security.cryptog
         java.lang.Object retObjectKeyIdentifier = null;
         try {
             retObjectKeyIdentifier = classInstance.Get("KeyIdentifier");
-            JCObject val = (JCObject)retObjectKeyIdentifier;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectKeyIdentifier);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyIdentifier != null ? retObjectKeyIdentifier.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyIdentifier != null ? retObjectKeyIdentifier.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -585,10 +576,9 @@ public class X509AuthorityKeyIdentifierExtension extends system.security.cryptog
         java.lang.Object retObjectRawIssuer = null;
         try {
             retObjectRawIssuer = classInstance.Get("RawIssuer");
-            JCObject val = (JCObject)retObjectRawIssuer;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectRawIssuer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRawIssuer != null ? retObjectRawIssuer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRawIssuer != null ? retObjectRawIssuer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -619,10 +609,9 @@ public class X509AuthorityKeyIdentifierExtension extends system.security.cryptog
         java.lang.Object retObjectSerialNumber = null;
         try {
             retObjectSerialNumber = classInstance.Get("SerialNumber");
-            JCObject val = (JCObject)retObjectSerialNumber;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectSerialNumber);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSerialNumber != null ? retObjectSerialNumber.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerialNumber != null ? retObjectSerialNumber.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -653,10 +642,9 @@ public class X509AuthorityKeyIdentifierExtension extends system.security.cryptog
         java.lang.Object retObjectNamedIssuer = null;
         try {
             retObjectNamedIssuer = classInstance.Get("NamedIssuer");
-            JCObject val = (JCObject)retObjectNamedIssuer;
-            return new X500DistinguishedName(val);
+            return new X500DistinguishedName(retObjectNamedIssuer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNamedIssuer != null ? retObjectNamedIssuer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNamedIssuer != null ? retObjectNamedIssuer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

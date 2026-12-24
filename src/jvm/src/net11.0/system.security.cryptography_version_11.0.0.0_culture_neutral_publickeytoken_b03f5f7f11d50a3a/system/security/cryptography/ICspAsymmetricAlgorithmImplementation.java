@@ -226,10 +226,9 @@ public class ICspAsymmetricAlgorithmImplementation extends NetObject implements 
         java.lang.Object retObjectCspKeyContainerInfo = null;
         try {
             retObjectCspKeyContainerInfo = classInstance.Get("CspKeyContainerInfo");
-            JCObject val = (JCObject)retObjectCspKeyContainerInfo;
-            return new CspKeyContainerInfo(val);
+            return new CspKeyContainerInfo(retObjectCspKeyContainerInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCspKeyContainerInfo != null ? retObjectCspKeyContainerInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCspKeyContainerInfo != null ? retObjectCspKeyContainerInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

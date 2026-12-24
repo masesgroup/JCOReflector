@@ -162,10 +162,9 @@ public class IRepeatInfoUserImplementation extends NetObject implements IRepeatI
         java.lang.Object retObjectGetItemStyle = null;
         try {
             retObjectGetItemStyle = classInstance.Invoke("GetItemStyle", itemType == null ? null : itemType.getJCOInstance(), repeatIndex);
-            JCObject objGetItemStyle = (JCObject)retObjectGetItemStyle;
-            return new Style(objGetItemStyle);
+            return new Style(retObjectGetItemStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetItemStyle != null ? retObjectGetItemStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetItemStyle != null ? retObjectGetItemStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

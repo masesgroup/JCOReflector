@@ -207,10 +207,9 @@ public class SlhDsaOpenSsl extends system.security.cryptography.SlhDsa  {
         java.lang.Object retObjectDuplicateKeyHandle = null;
         try {
             retObjectDuplicateKeyHandle = classInstance.Invoke("DuplicateKeyHandle");
-            JCObject objDuplicateKeyHandle = (JCObject)retObjectDuplicateKeyHandle;
-            return new SafeEvpPKeyHandle(objDuplicateKeyHandle);
+            return new SafeEvpPKeyHandle(retObjectDuplicateKeyHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDuplicateKeyHandle != null ? retObjectDuplicateKeyHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDuplicateKeyHandle != null ? retObjectDuplicateKeyHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

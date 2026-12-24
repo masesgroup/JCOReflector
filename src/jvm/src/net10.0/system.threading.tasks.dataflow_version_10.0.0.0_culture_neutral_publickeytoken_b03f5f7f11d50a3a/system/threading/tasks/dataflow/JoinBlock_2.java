@@ -317,10 +317,9 @@ public class JoinBlock_2<T1 extends IJCOBridgeReflected, T2 extends IJCOBridgeRe
         java.lang.Object retObjectLinkTo = null;
         try {
             retObjectLinkTo = classInstance.Invoke("LinkTo", target == null ? null : target.getJCOInstance(), linkOptions == null ? null : linkOptions.getJCOInstance());
-            JCObject objLinkTo = (JCObject)retObjectLinkTo;
-            return new IDisposableImplementation(objLinkTo);
+            return new IDisposableImplementation(retObjectLinkTo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLinkTo != null ? retObjectLinkTo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinkTo != null ? retObjectLinkTo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -427,10 +426,9 @@ public class JoinBlock_2<T1 extends IJCOBridgeReflected, T2 extends IJCOBridgeRe
         java.lang.Object retObjectTarget1 = null;
         try {
             retObjectTarget1 = classInstance.Get("Target1");
-            JCObject val = (JCObject)retObjectTarget1;
-            return new ITargetBlock_1Implementation(val);
+            return new ITargetBlock_1Implementation(retObjectTarget1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTarget1 != null ? retObjectTarget1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTarget1 != null ? retObjectTarget1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -449,10 +447,9 @@ public class JoinBlock_2<T1 extends IJCOBridgeReflected, T2 extends IJCOBridgeRe
         java.lang.Object retObjectTarget2 = null;
         try {
             retObjectTarget2 = classInstance.Get("Target2");
-            JCObject val = (JCObject)retObjectTarget2;
-            return new ITargetBlock_1Implementation(val);
+            return new ITargetBlock_1Implementation(retObjectTarget2);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTarget2 != null ? retObjectTarget2.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTarget2 != null ? retObjectTarget2.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -471,10 +468,9 @@ public class JoinBlock_2<T1 extends IJCOBridgeReflected, T2 extends IJCOBridgeRe
         java.lang.Object retObjectCompletion = null;
         try {
             retObjectCompletion = classInstance.Get("Completion");
-            JCObject val = (JCObject)retObjectCompletion;
-            return new Task(val);
+            return new Task(retObjectCompletion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompletion != null ? retObjectCompletion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompletion != null ? retObjectCompletion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

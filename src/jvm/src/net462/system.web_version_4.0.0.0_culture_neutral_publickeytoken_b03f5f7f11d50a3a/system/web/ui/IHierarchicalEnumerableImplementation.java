@@ -159,10 +159,9 @@ public class IHierarchicalEnumerableImplementation extends IEnumerableImplementa
         java.lang.Object retObjectGetHierarchyData = null;
         try {
             retObjectGetHierarchyData = classInstance.Invoke("GetHierarchyData", enumeratedItem == null ? null : enumeratedItem.getJCOInstance());
-            JCObject objGetHierarchyData = (JCObject)retObjectGetHierarchyData;
-            return new IHierarchyDataImplementation(objGetHierarchyData);
+            return new IHierarchyDataImplementation(retObjectGetHierarchyData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHierarchyData != null ? retObjectGetHierarchyData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHierarchyData != null ? retObjectGetHierarchyData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

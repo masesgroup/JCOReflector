@@ -175,10 +175,9 @@ public class MediaClock extends system.windows.media.animation.Clock  {
         java.lang.Object retObjectTimeline = null;
         try {
             retObjectTimeline = classInstance.Get("Timeline");
-            JCObject val = (JCObject)retObjectTimeline;
-            return new MediaTimeline(val);
+            return new MediaTimeline(retObjectTimeline);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimeline != null ? retObjectTimeline.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimeline != null ? retObjectTimeline.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

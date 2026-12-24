@@ -883,10 +883,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectAssemblyFileHandle = null;
         try {
             retObjectAssemblyFileHandle = classType.Invoke("AssemblyFileHandle", rowNumber);
-            JCObject objAssemblyFileHandle = (JCObject)retObjectAssemblyFileHandle;
-            return new AssemblyFileHandle(objAssemblyFileHandle);
+            return new AssemblyFileHandle(retObjectAssemblyFileHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssemblyFileHandle != null ? retObjectAssemblyFileHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssemblyFileHandle != null ? retObjectAssemblyFileHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -906,10 +905,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectAssemblyReferenceHandle = null;
         try {
             retObjectAssemblyReferenceHandle = classType.Invoke("AssemblyReferenceHandle", rowNumber);
-            JCObject objAssemblyReferenceHandle = (JCObject)retObjectAssemblyReferenceHandle;
-            return new AssemblyReferenceHandle(objAssemblyReferenceHandle);
+            return new AssemblyReferenceHandle(retObjectAssemblyReferenceHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssemblyReferenceHandle != null ? retObjectAssemblyReferenceHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssemblyReferenceHandle != null ? retObjectAssemblyReferenceHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -929,10 +927,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectBlobHandle = null;
         try {
             retObjectBlobHandle = classType.Invoke("BlobHandle", offset);
-            JCObject objBlobHandle = (JCObject)retObjectBlobHandle;
-            return new BlobHandle(objBlobHandle);
+            return new BlobHandle(retObjectBlobHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBlobHandle != null ? retObjectBlobHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBlobHandle != null ? retObjectBlobHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -952,10 +949,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectConstantHandle = null;
         try {
             retObjectConstantHandle = classType.Invoke("ConstantHandle", rowNumber);
-            JCObject objConstantHandle = (JCObject)retObjectConstantHandle;
-            return new ConstantHandle(objConstantHandle);
+            return new ConstantHandle(retObjectConstantHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConstantHandle != null ? retObjectConstantHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConstantHandle != null ? retObjectConstantHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -975,10 +971,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectCustomAttributeHandle = null;
         try {
             retObjectCustomAttributeHandle = classType.Invoke("CustomAttributeHandle", rowNumber);
-            JCObject objCustomAttributeHandle = (JCObject)retObjectCustomAttributeHandle;
-            return new CustomAttributeHandle(objCustomAttributeHandle);
+            return new CustomAttributeHandle(retObjectCustomAttributeHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCustomAttributeHandle != null ? retObjectCustomAttributeHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCustomAttributeHandle != null ? retObjectCustomAttributeHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -998,10 +993,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectCustomDebugInformationHandle = null;
         try {
             retObjectCustomDebugInformationHandle = classType.Invoke("CustomDebugInformationHandle", rowNumber);
-            JCObject objCustomDebugInformationHandle = (JCObject)retObjectCustomDebugInformationHandle;
-            return new CustomDebugInformationHandle(objCustomDebugInformationHandle);
+            return new CustomDebugInformationHandle(retObjectCustomDebugInformationHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCustomDebugInformationHandle != null ? retObjectCustomDebugInformationHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCustomDebugInformationHandle != null ? retObjectCustomDebugInformationHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1021,10 +1015,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectDeclarativeSecurityAttributeHandle = null;
         try {
             retObjectDeclarativeSecurityAttributeHandle = classType.Invoke("DeclarativeSecurityAttributeHandle", rowNumber);
-            JCObject objDeclarativeSecurityAttributeHandle = (JCObject)retObjectDeclarativeSecurityAttributeHandle;
-            return new DeclarativeSecurityAttributeHandle(objDeclarativeSecurityAttributeHandle);
+            return new DeclarativeSecurityAttributeHandle(retObjectDeclarativeSecurityAttributeHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeclarativeSecurityAttributeHandle != null ? retObjectDeclarativeSecurityAttributeHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeclarativeSecurityAttributeHandle != null ? retObjectDeclarativeSecurityAttributeHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1044,10 +1037,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectDocumentHandle = null;
         try {
             retObjectDocumentHandle = classType.Invoke("DocumentHandle", rowNumber);
-            JCObject objDocumentHandle = (JCObject)retObjectDocumentHandle;
-            return new DocumentHandle(objDocumentHandle);
+            return new DocumentHandle(retObjectDocumentHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocumentHandle != null ? retObjectDocumentHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocumentHandle != null ? retObjectDocumentHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1067,10 +1059,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectDocumentNameBlobHandle = null;
         try {
             retObjectDocumentNameBlobHandle = classType.Invoke("DocumentNameBlobHandle", offset);
-            JCObject objDocumentNameBlobHandle = (JCObject)retObjectDocumentNameBlobHandle;
-            return new DocumentNameBlobHandle(objDocumentNameBlobHandle);
+            return new DocumentNameBlobHandle(retObjectDocumentNameBlobHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocumentNameBlobHandle != null ? retObjectDocumentNameBlobHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocumentNameBlobHandle != null ? retObjectDocumentNameBlobHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1098,10 +1089,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectEntityHandle = null;
         try {
             retObjectEntityHandle = classType.Invoke("EntityHandle", token);
-            JCObject objEntityHandle = (JCObject)retObjectEntityHandle;
-            return new EntityHandle(objEntityHandle);
+            return new EntityHandle(retObjectEntityHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEntityHandle != null ? retObjectEntityHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEntityHandle != null ? retObjectEntityHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1128,10 +1118,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectEntityHandle = null;
         try {
             retObjectEntityHandle = classType.Invoke("EntityHandle", tableIndex == null ? null : tableIndex.getJCOInstance(), rowNumber);
-            JCObject objEntityHandle = (JCObject)retObjectEntityHandle;
-            return new EntityHandle(objEntityHandle);
+            return new EntityHandle(retObjectEntityHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEntityHandle != null ? retObjectEntityHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEntityHandle != null ? retObjectEntityHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1161,10 +1150,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectHandle = null;
         try {
             retObjectHandle = classType.Invoke("Handle", tableIndex == null ? null : tableIndex.getJCOInstance(), rowNumber);
-            JCObject objHandle = (JCObject)retObjectHandle;
-            return new EntityHandle(objHandle);
+            return new EntityHandle(retObjectHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHandle != null ? retObjectHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHandle != null ? retObjectHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1184,10 +1172,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectEventDefinitionHandle = null;
         try {
             retObjectEventDefinitionHandle = classType.Invoke("EventDefinitionHandle", rowNumber);
-            JCObject objEventDefinitionHandle = (JCObject)retObjectEventDefinitionHandle;
-            return new EventDefinitionHandle(objEventDefinitionHandle);
+            return new EventDefinitionHandle(retObjectEventDefinitionHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEventDefinitionHandle != null ? retObjectEventDefinitionHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEventDefinitionHandle != null ? retObjectEventDefinitionHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1207,10 +1194,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectExportedTypeHandle = null;
         try {
             retObjectExportedTypeHandle = classType.Invoke("ExportedTypeHandle", rowNumber);
-            JCObject objExportedTypeHandle = (JCObject)retObjectExportedTypeHandle;
-            return new ExportedTypeHandle(objExportedTypeHandle);
+            return new ExportedTypeHandle(retObjectExportedTypeHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExportedTypeHandle != null ? retObjectExportedTypeHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExportedTypeHandle != null ? retObjectExportedTypeHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1230,10 +1216,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectFieldDefinitionHandle = null;
         try {
             retObjectFieldDefinitionHandle = classType.Invoke("FieldDefinitionHandle", rowNumber);
-            JCObject objFieldDefinitionHandle = (JCObject)retObjectFieldDefinitionHandle;
-            return new FieldDefinitionHandle(objFieldDefinitionHandle);
+            return new FieldDefinitionHandle(retObjectFieldDefinitionHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFieldDefinitionHandle != null ? retObjectFieldDefinitionHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFieldDefinitionHandle != null ? retObjectFieldDefinitionHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1253,10 +1238,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectGenericParameterConstraintHandle = null;
         try {
             retObjectGenericParameterConstraintHandle = classType.Invoke("GenericParameterConstraintHandle", rowNumber);
-            JCObject objGenericParameterConstraintHandle = (JCObject)retObjectGenericParameterConstraintHandle;
-            return new GenericParameterConstraintHandle(objGenericParameterConstraintHandle);
+            return new GenericParameterConstraintHandle(retObjectGenericParameterConstraintHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGenericParameterConstraintHandle != null ? retObjectGenericParameterConstraintHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGenericParameterConstraintHandle != null ? retObjectGenericParameterConstraintHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1276,10 +1260,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectGenericParameterHandle = null;
         try {
             retObjectGenericParameterHandle = classType.Invoke("GenericParameterHandle", rowNumber);
-            JCObject objGenericParameterHandle = (JCObject)retObjectGenericParameterHandle;
-            return new GenericParameterHandle(objGenericParameterHandle);
+            return new GenericParameterHandle(retObjectGenericParameterHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGenericParameterHandle != null ? retObjectGenericParameterHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGenericParameterHandle != null ? retObjectGenericParameterHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1299,10 +1282,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectGuidHandle = null;
         try {
             retObjectGuidHandle = classType.Invoke("GuidHandle", offset);
-            JCObject objGuidHandle = (JCObject)retObjectGuidHandle;
-            return new GuidHandle(objGuidHandle);
+            return new GuidHandle(retObjectGuidHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGuidHandle != null ? retObjectGuidHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGuidHandle != null ? retObjectGuidHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1330,10 +1312,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectHandle = null;
         try {
             retObjectHandle = classType.Invoke("Handle", token);
-            JCObject objHandle = (JCObject)retObjectHandle;
-            return new Handle(objHandle);
+            return new Handle(retObjectHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHandle != null ? retObjectHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHandle != null ? retObjectHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1353,10 +1334,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectImportScopeHandle = null;
         try {
             retObjectImportScopeHandle = classType.Invoke("ImportScopeHandle", rowNumber);
-            JCObject objImportScopeHandle = (JCObject)retObjectImportScopeHandle;
-            return new ImportScopeHandle(objImportScopeHandle);
+            return new ImportScopeHandle(retObjectImportScopeHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportScopeHandle != null ? retObjectImportScopeHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportScopeHandle != null ? retObjectImportScopeHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1376,10 +1356,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectInterfaceImplementationHandle = null;
         try {
             retObjectInterfaceImplementationHandle = classType.Invoke("InterfaceImplementationHandle", rowNumber);
-            JCObject objInterfaceImplementationHandle = (JCObject)retObjectInterfaceImplementationHandle;
-            return new InterfaceImplementationHandle(objInterfaceImplementationHandle);
+            return new InterfaceImplementationHandle(retObjectInterfaceImplementationHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInterfaceImplementationHandle != null ? retObjectInterfaceImplementationHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInterfaceImplementationHandle != null ? retObjectInterfaceImplementationHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1399,10 +1378,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectLocalConstantHandle = null;
         try {
             retObjectLocalConstantHandle = classType.Invoke("LocalConstantHandle", rowNumber);
-            JCObject objLocalConstantHandle = (JCObject)retObjectLocalConstantHandle;
-            return new LocalConstantHandle(objLocalConstantHandle);
+            return new LocalConstantHandle(retObjectLocalConstantHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalConstantHandle != null ? retObjectLocalConstantHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalConstantHandle != null ? retObjectLocalConstantHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1422,10 +1400,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectLocalScopeHandle = null;
         try {
             retObjectLocalScopeHandle = classType.Invoke("LocalScopeHandle", rowNumber);
-            JCObject objLocalScopeHandle = (JCObject)retObjectLocalScopeHandle;
-            return new LocalScopeHandle(objLocalScopeHandle);
+            return new LocalScopeHandle(retObjectLocalScopeHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalScopeHandle != null ? retObjectLocalScopeHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalScopeHandle != null ? retObjectLocalScopeHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1445,10 +1422,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectLocalVariableHandle = null;
         try {
             retObjectLocalVariableHandle = classType.Invoke("LocalVariableHandle", rowNumber);
-            JCObject objLocalVariableHandle = (JCObject)retObjectLocalVariableHandle;
-            return new LocalVariableHandle(objLocalVariableHandle);
+            return new LocalVariableHandle(retObjectLocalVariableHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalVariableHandle != null ? retObjectLocalVariableHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalVariableHandle != null ? retObjectLocalVariableHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1468,10 +1444,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectManifestResourceHandle = null;
         try {
             retObjectManifestResourceHandle = classType.Invoke("ManifestResourceHandle", rowNumber);
-            JCObject objManifestResourceHandle = (JCObject)retObjectManifestResourceHandle;
-            return new ManifestResourceHandle(objManifestResourceHandle);
+            return new ManifestResourceHandle(retObjectManifestResourceHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectManifestResourceHandle != null ? retObjectManifestResourceHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectManifestResourceHandle != null ? retObjectManifestResourceHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1491,10 +1466,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectMemberReferenceHandle = null;
         try {
             retObjectMemberReferenceHandle = classType.Invoke("MemberReferenceHandle", rowNumber);
-            JCObject objMemberReferenceHandle = (JCObject)retObjectMemberReferenceHandle;
-            return new MemberReferenceHandle(objMemberReferenceHandle);
+            return new MemberReferenceHandle(retObjectMemberReferenceHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMemberReferenceHandle != null ? retObjectMemberReferenceHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMemberReferenceHandle != null ? retObjectMemberReferenceHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1514,10 +1488,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectMethodDebugInformationHandle = null;
         try {
             retObjectMethodDebugInformationHandle = classType.Invoke("MethodDebugInformationHandle", rowNumber);
-            JCObject objMethodDebugInformationHandle = (JCObject)retObjectMethodDebugInformationHandle;
-            return new MethodDebugInformationHandle(objMethodDebugInformationHandle);
+            return new MethodDebugInformationHandle(retObjectMethodDebugInformationHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMethodDebugInformationHandle != null ? retObjectMethodDebugInformationHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMethodDebugInformationHandle != null ? retObjectMethodDebugInformationHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1537,10 +1510,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectMethodDefinitionHandle = null;
         try {
             retObjectMethodDefinitionHandle = classType.Invoke("MethodDefinitionHandle", rowNumber);
-            JCObject objMethodDefinitionHandle = (JCObject)retObjectMethodDefinitionHandle;
-            return new MethodDefinitionHandle(objMethodDefinitionHandle);
+            return new MethodDefinitionHandle(retObjectMethodDefinitionHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMethodDefinitionHandle != null ? retObjectMethodDefinitionHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMethodDefinitionHandle != null ? retObjectMethodDefinitionHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1560,10 +1532,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectMethodImplementationHandle = null;
         try {
             retObjectMethodImplementationHandle = classType.Invoke("MethodImplementationHandle", rowNumber);
-            JCObject objMethodImplementationHandle = (JCObject)retObjectMethodImplementationHandle;
-            return new MethodImplementationHandle(objMethodImplementationHandle);
+            return new MethodImplementationHandle(retObjectMethodImplementationHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMethodImplementationHandle != null ? retObjectMethodImplementationHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMethodImplementationHandle != null ? retObjectMethodImplementationHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1583,10 +1554,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectMethodSpecificationHandle = null;
         try {
             retObjectMethodSpecificationHandle = classType.Invoke("MethodSpecificationHandle", rowNumber);
-            JCObject objMethodSpecificationHandle = (JCObject)retObjectMethodSpecificationHandle;
-            return new MethodSpecificationHandle(objMethodSpecificationHandle);
+            return new MethodSpecificationHandle(retObjectMethodSpecificationHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMethodSpecificationHandle != null ? retObjectMethodSpecificationHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMethodSpecificationHandle != null ? retObjectMethodSpecificationHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1606,10 +1576,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectModuleReferenceHandle = null;
         try {
             retObjectModuleReferenceHandle = classType.Invoke("ModuleReferenceHandle", rowNumber);
-            JCObject objModuleReferenceHandle = (JCObject)retObjectModuleReferenceHandle;
-            return new ModuleReferenceHandle(objModuleReferenceHandle);
+            return new ModuleReferenceHandle(retObjectModuleReferenceHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModuleReferenceHandle != null ? retObjectModuleReferenceHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModuleReferenceHandle != null ? retObjectModuleReferenceHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1629,10 +1598,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectParameterHandle = null;
         try {
             retObjectParameterHandle = classType.Invoke("ParameterHandle", rowNumber);
-            JCObject objParameterHandle = (JCObject)retObjectParameterHandle;
-            return new ParameterHandle(objParameterHandle);
+            return new ParameterHandle(retObjectParameterHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParameterHandle != null ? retObjectParameterHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParameterHandle != null ? retObjectParameterHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1652,10 +1620,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectPropertyDefinitionHandle = null;
         try {
             retObjectPropertyDefinitionHandle = classType.Invoke("PropertyDefinitionHandle", rowNumber);
-            JCObject objPropertyDefinitionHandle = (JCObject)retObjectPropertyDefinitionHandle;
-            return new PropertyDefinitionHandle(objPropertyDefinitionHandle);
+            return new PropertyDefinitionHandle(retObjectPropertyDefinitionHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertyDefinitionHandle != null ? retObjectPropertyDefinitionHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertyDefinitionHandle != null ? retObjectPropertyDefinitionHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1675,10 +1642,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectStandaloneSignatureHandle = null;
         try {
             retObjectStandaloneSignatureHandle = classType.Invoke("StandaloneSignatureHandle", rowNumber);
-            JCObject objStandaloneSignatureHandle = (JCObject)retObjectStandaloneSignatureHandle;
-            return new StandaloneSignatureHandle(objStandaloneSignatureHandle);
+            return new StandaloneSignatureHandle(retObjectStandaloneSignatureHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStandaloneSignatureHandle != null ? retObjectStandaloneSignatureHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStandaloneSignatureHandle != null ? retObjectStandaloneSignatureHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1698,10 +1664,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectStringHandle = null;
         try {
             retObjectStringHandle = classType.Invoke("StringHandle", offset);
-            JCObject objStringHandle = (JCObject)retObjectStringHandle;
-            return new StringHandle(objStringHandle);
+            return new StringHandle(retObjectStringHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStringHandle != null ? retObjectStringHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStringHandle != null ? retObjectStringHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1721,10 +1686,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectTypeDefinitionHandle = null;
         try {
             retObjectTypeDefinitionHandle = classType.Invoke("TypeDefinitionHandle", rowNumber);
-            JCObject objTypeDefinitionHandle = (JCObject)retObjectTypeDefinitionHandle;
-            return new TypeDefinitionHandle(objTypeDefinitionHandle);
+            return new TypeDefinitionHandle(retObjectTypeDefinitionHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeDefinitionHandle != null ? retObjectTypeDefinitionHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeDefinitionHandle != null ? retObjectTypeDefinitionHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1744,10 +1708,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectTypeReferenceHandle = null;
         try {
             retObjectTypeReferenceHandle = classType.Invoke("TypeReferenceHandle", rowNumber);
-            JCObject objTypeReferenceHandle = (JCObject)retObjectTypeReferenceHandle;
-            return new TypeReferenceHandle(objTypeReferenceHandle);
+            return new TypeReferenceHandle(retObjectTypeReferenceHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeReferenceHandle != null ? retObjectTypeReferenceHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeReferenceHandle != null ? retObjectTypeReferenceHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1767,10 +1730,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectTypeSpecificationHandle = null;
         try {
             retObjectTypeSpecificationHandle = classType.Invoke("TypeSpecificationHandle", rowNumber);
-            JCObject objTypeSpecificationHandle = (JCObject)retObjectTypeSpecificationHandle;
-            return new TypeSpecificationHandle(objTypeSpecificationHandle);
+            return new TypeSpecificationHandle(retObjectTypeSpecificationHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeSpecificationHandle != null ? retObjectTypeSpecificationHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeSpecificationHandle != null ? retObjectTypeSpecificationHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1790,10 +1752,9 @@ public class MetadataTokens extends NetObject  {
         java.lang.Object retObjectUserStringHandle = null;
         try {
             retObjectUserStringHandle = classType.Invoke("UserStringHandle", offset);
-            JCObject objUserStringHandle = (JCObject)retObjectUserStringHandle;
-            return new UserStringHandle(objUserStringHandle);
+            return new UserStringHandle(retObjectUserStringHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUserStringHandle != null ? retObjectUserStringHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUserStringHandle != null ? retObjectUserStringHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

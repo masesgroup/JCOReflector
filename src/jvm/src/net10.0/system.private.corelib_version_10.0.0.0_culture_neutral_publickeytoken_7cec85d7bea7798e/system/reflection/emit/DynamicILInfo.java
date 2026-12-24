@@ -811,10 +811,9 @@ public class DynamicILInfo extends NetObject  {
         java.lang.Object retObjectDynamicMethod = null;
         try {
             retObjectDynamicMethod = classInstance.Get("DynamicMethod");
-            JCObject val = (JCObject)retObjectDynamicMethod;
-            return new DynamicMethod(val);
+            return new DynamicMethod(retObjectDynamicMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDynamicMethod != null ? retObjectDynamicMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDynamicMethod != null ? retObjectDynamicMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

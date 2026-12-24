@@ -316,10 +316,9 @@ public class ConsumerConnectionPointCollection extends system.collections.ReadOn
         java.lang.Object retObjectDefault = null;
         try {
             retObjectDefault = classInstance.Get("Default");
-            JCObject val = (JCObject)retObjectDefault;
-            return new ConsumerConnectionPoint(val);
+            return new ConsumerConnectionPoint(retObjectDefault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

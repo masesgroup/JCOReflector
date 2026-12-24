@@ -223,10 +223,9 @@ public class EventTypeFilter extends system.diagnostics.TraceFilter  {
         java.lang.Object retObjectEventType = null;
         try {
             retObjectEventType = classInstance.Get("EventType");
-            JCObject val = (JCObject)retObjectEventType;
-            return new SourceLevels(val);
+            return new SourceLevels(retObjectEventType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEventType != null ? retObjectEventType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEventType != null ? retObjectEventType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

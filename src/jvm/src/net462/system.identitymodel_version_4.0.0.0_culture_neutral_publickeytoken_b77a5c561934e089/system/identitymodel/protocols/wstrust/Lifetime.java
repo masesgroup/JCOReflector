@@ -242,10 +242,9 @@ public class Lifetime extends NetObject  {
         java.lang.Object retObjectCreated = null;
         try {
             retObjectCreated = classInstance.Get("Created");
-            JCObject val = (JCObject)retObjectCreated;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectCreated);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreated != null ? retObjectCreated.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreated != null ? retObjectCreated.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -281,10 +280,9 @@ public class Lifetime extends NetObject  {
         java.lang.Object retObjectExpires = null;
         try {
             retObjectExpires = classInstance.Get("Expires");
-            JCObject val = (JCObject)retObjectExpires;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectExpires);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpires != null ? retObjectExpires.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpires != null ? retObjectExpires.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

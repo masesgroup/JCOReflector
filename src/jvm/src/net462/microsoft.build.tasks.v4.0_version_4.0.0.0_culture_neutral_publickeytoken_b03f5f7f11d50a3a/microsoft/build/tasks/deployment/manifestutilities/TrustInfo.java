@@ -648,10 +648,9 @@ public class TrustInfo extends NetObject  {
         java.lang.Object retObjectPermissionSet = null;
         try {
             retObjectPermissionSet = classInstance.Get("PermissionSet");
-            JCObject val = (JCObject)retObjectPermissionSet;
-            return new PermissionSet(val);
+            return new PermissionSet(retObjectPermissionSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPermissionSet != null ? retObjectPermissionSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPermissionSet != null ? retObjectPermissionSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

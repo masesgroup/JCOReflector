@@ -202,10 +202,9 @@ public class DrawingVisual extends system.windows.media.ContainerVisual  {
         java.lang.Object retObjectRenderOpen = null;
         try {
             retObjectRenderOpen = classInstance.Invoke("RenderOpen");
-            JCObject objRenderOpen = (JCObject)retObjectRenderOpen;
-            return new DrawingContext(objRenderOpen);
+            return new DrawingContext(retObjectRenderOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRenderOpen != null ? retObjectRenderOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRenderOpen != null ? retObjectRenderOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -232,10 +231,9 @@ public class DrawingVisual extends system.windows.media.ContainerVisual  {
         java.lang.Object retObjectDrawing = null;
         try {
             retObjectDrawing = classInstance.Get("Drawing");
-            JCObject val = (JCObject)retObjectDrawing;
-            return new DrawingGroup(val);
+            return new DrawingGroup(retObjectDrawing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDrawing != null ? retObjectDrawing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDrawing != null ? retObjectDrawing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

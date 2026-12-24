@@ -590,10 +590,9 @@ public class SortedSet_1<T extends IJCOBridgeReflected> extends NetObjectEnumera
         java.lang.Object retObjectReverse = null;
         try {
             retObjectReverse = classInstance.Invoke("Reverse");
-            JCObject objReverse = (JCObject)retObjectReverse;
-            return new IEnumerable_1Implementation(objReverse);
+            return new IEnumerable_1Implementation(retObjectReverse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReverse != null ? retObjectReverse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReverse != null ? retObjectReverse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -622,10 +621,9 @@ public class SortedSet_1<T extends IJCOBridgeReflected> extends NetObjectEnumera
         java.lang.Object retObjectGetViewBetween = null;
         try {
             retObjectGetViewBetween = classInstance.Invoke("GetViewBetween", lowerValue == null ? null : ((IJCOBridgeReflected)lowerValue).getJCOInstance(), upperValue == null ? null : ((IJCOBridgeReflected)upperValue).getJCOInstance());
-            JCObject objGetViewBetween = (JCObject)retObjectGetViewBetween;
-            return new SortedSet_1(objGetViewBetween);
+            return new SortedSet_1(retObjectGetViewBetween);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetViewBetween != null ? retObjectGetViewBetween.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetViewBetween != null ? retObjectGetViewBetween.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -930,10 +928,9 @@ public class SortedSet_1<T extends IJCOBridgeReflected> extends NetObjectEnumera
         java.lang.Object retObjectComparer = null;
         try {
             retObjectComparer = classInstance.Get("Comparer");
-            JCObject val = (JCObject)retObjectComparer;
-            return new IComparer_1Implementation(val);
+            return new IComparer_1Implementation(retObjectComparer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComparer != null ? retObjectComparer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComparer != null ? retObjectComparer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

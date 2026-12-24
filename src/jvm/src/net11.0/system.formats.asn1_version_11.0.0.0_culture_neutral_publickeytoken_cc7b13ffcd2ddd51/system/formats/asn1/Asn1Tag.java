@@ -319,10 +319,9 @@ public class Asn1Tag extends system.ValueType  {
         java.lang.Object retObjectAsConstructed = null;
         try {
             retObjectAsConstructed = classInstance.Invoke("AsConstructed");
-            JCObject objAsConstructed = (JCObject)retObjectAsConstructed;
-            return new Asn1Tag(objAsConstructed);
+            return new Asn1Tag(retObjectAsConstructed);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsConstructed != null ? retObjectAsConstructed.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsConstructed != null ? retObjectAsConstructed.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -341,10 +340,9 @@ public class Asn1Tag extends system.ValueType  {
         java.lang.Object retObjectAsPrimitive = null;
         try {
             retObjectAsPrimitive = classInstance.Invoke("AsPrimitive");
-            JCObject objAsPrimitive = (JCObject)retObjectAsPrimitive;
-            return new Asn1Tag(objAsPrimitive);
+            return new Asn1Tag(retObjectAsPrimitive);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsPrimitive != null ? retObjectAsPrimitive.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsPrimitive != null ? retObjectAsPrimitive.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -435,10 +433,9 @@ public class Asn1Tag extends system.ValueType  {
         java.lang.Object retObjectTagClass = null;
         try {
             retObjectTagClass = classInstance.Get("TagClass");
-            JCObject val = (JCObject)retObjectTagClass;
-            return new TagClass(val);
+            return new TagClass(retObjectTagClass);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTagClass != null ? retObjectTagClass.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTagClass != null ? retObjectTagClass.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

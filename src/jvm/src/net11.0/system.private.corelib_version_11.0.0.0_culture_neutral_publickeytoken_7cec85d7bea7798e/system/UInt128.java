@@ -669,10 +669,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectBigMul = null;
         try {
             retObjectBigMul = classType.Invoke("BigMul", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance(), lower.getJCRefOut());
-            JCObject objBigMul = (JCObject)retObjectBigMul;
-            return new UInt128(objBigMul);
+            return new UInt128(retObjectBigMul);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBigMul != null ? retObjectBigMul.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBigMul != null ? retObjectBigMul.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -703,10 +702,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectClamp = null;
         try {
             retObjectClamp = classType.Invoke("Clamp", value == null ? null : value.getJCOInstance(), min == null ? null : min.getJCOInstance(), max == null ? null : max.getJCOInstance());
-            JCObject objClamp = (JCObject)retObjectClamp;
-            return new UInt128(objClamp);
+            return new UInt128(retObjectClamp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClamp != null ? retObjectClamp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClamp != null ? retObjectClamp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -733,10 +731,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectCreateChecked = null;
         try {
             retObjectCreateChecked = classType.Invoke("CreateChecked", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
-            JCObject objCreateChecked = (JCObject)retObjectCreateChecked;
-            return new UInt128(objCreateChecked);
+            return new UInt128(retObjectCreateChecked);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateChecked != null ? retObjectCreateChecked.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateChecked != null ? retObjectCreateChecked.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -763,10 +760,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectCreateSaturating = null;
         try {
             retObjectCreateSaturating = classType.Invoke("CreateSaturating", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
-            JCObject objCreateSaturating = (JCObject)retObjectCreateSaturating;
-            return new UInt128(objCreateSaturating);
+            return new UInt128(retObjectCreateSaturating);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSaturating != null ? retObjectCreateSaturating.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSaturating != null ? retObjectCreateSaturating.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -793,10 +789,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectCreateTruncating = null;
         try {
             retObjectCreateTruncating = classType.Invoke("CreateTruncating", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
-            JCObject objCreateTruncating = (JCObject)retObjectCreateTruncating;
-            return new UInt128(objCreateTruncating);
+            return new UInt128(retObjectCreateTruncating);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTruncating != null ? retObjectCreateTruncating.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTruncating != null ? retObjectCreateTruncating.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -820,10 +815,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectLeadingZeroCount = null;
         try {
             retObjectLeadingZeroCount = classType.Invoke("LeadingZeroCount", value == null ? null : value.getJCOInstance());
-            JCObject objLeadingZeroCount = (JCObject)retObjectLeadingZeroCount;
-            return new UInt128(objLeadingZeroCount);
+            return new UInt128(retObjectLeadingZeroCount);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLeadingZeroCount != null ? retObjectLeadingZeroCount.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLeadingZeroCount != null ? retObjectLeadingZeroCount.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -848,10 +842,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectLog10 = null;
         try {
             retObjectLog10 = classType.Invoke("Log10", value == null ? null : value.getJCOInstance());
-            JCObject objLog10 = (JCObject)retObjectLog10;
-            return new UInt128(objLog10);
+            return new UInt128(retObjectLog10);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLog10 != null ? retObjectLog10.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLog10 != null ? retObjectLog10.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -875,10 +868,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectLog2 = null;
         try {
             retObjectLog2 = classType.Invoke("Log2", value == null ? null : value.getJCOInstance());
-            JCObject objLog2 = (JCObject)retObjectLog2;
-            return new UInt128(objLog2);
+            return new UInt128(retObjectLog2);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLog2 != null ? retObjectLog2.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLog2 != null ? retObjectLog2.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -899,10 +891,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectMax = null;
         try {
             retObjectMax = classType.Invoke("Max", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMax = (JCObject)retObjectMax;
-            return new UInt128(objMax);
+            return new UInt128(retObjectMax);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMax != null ? retObjectMax.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMax != null ? retObjectMax.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -923,10 +914,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectMin = null;
         try {
             retObjectMin = classType.Invoke("Min", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMin = (JCObject)retObjectMin;
-            return new UInt128(objMin);
+            return new UInt128(retObjectMin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMin != null ? retObjectMin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMin != null ? retObjectMin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -961,10 +951,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", s, style == null ? null : style.getJCOInstance(), provider == null ? null : provider.getJCOInstance());
-            JCObject objParse = (JCObject)retObjectParse;
-            return new UInt128(objParse);
+            return new UInt128(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -995,10 +984,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", s, style == null ? null : style.getJCOInstance());
-            JCObject objParse = (JCObject)retObjectParse;
-            return new UInt128(objParse);
+            return new UInt128(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1029,10 +1017,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", s, provider == null ? null : provider.getJCOInstance());
-            JCObject objParse = (JCObject)retObjectParse;
-            return new UInt128(objParse);
+            return new UInt128(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1062,10 +1049,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", s);
-            JCObject objParse = (JCObject)retObjectParse;
-            return new UInt128(objParse);
+            return new UInt128(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1085,10 +1071,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectPopCount = null;
         try {
             retObjectPopCount = classType.Invoke("PopCount", value == null ? null : value.getJCOInstance());
-            JCObject objPopCount = (JCObject)retObjectPopCount;
-            return new UInt128(objPopCount);
+            return new UInt128(retObjectPopCount);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPopCount != null ? retObjectPopCount.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPopCount != null ? retObjectPopCount.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1109,10 +1094,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectRotateLeft = null;
         try {
             retObjectRotateLeft = classType.Invoke("RotateLeft", value == null ? null : value.getJCOInstance(), rotateAmount);
-            JCObject objRotateLeft = (JCObject)retObjectRotateLeft;
-            return new UInt128(objRotateLeft);
+            return new UInt128(retObjectRotateLeft);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRotateLeft != null ? retObjectRotateLeft.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRotateLeft != null ? retObjectRotateLeft.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1133,10 +1117,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectRotateRight = null;
         try {
             retObjectRotateRight = classType.Invoke("RotateRight", value == null ? null : value.getJCOInstance(), rotateAmount);
-            JCObject objRotateRight = (JCObject)retObjectRotateRight;
-            return new UInt128(objRotateRight);
+            return new UInt128(retObjectRotateRight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRotateRight != null ? retObjectRotateRight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRotateRight != null ? retObjectRotateRight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1159,10 +1142,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectTrailingZeroCount = null;
         try {
             retObjectTrailingZeroCount = classType.Invoke("TrailingZeroCount", value == null ? null : value.getJCOInstance());
-            JCObject objTrailingZeroCount = (JCObject)retObjectTrailingZeroCount;
-            return new UInt128(objTrailingZeroCount);
+            return new UInt128(retObjectTrailingZeroCount);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrailingZeroCount != null ? retObjectTrailingZeroCount.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrailingZeroCount != null ? retObjectTrailingZeroCount.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1191,10 +1173,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectDivRem = null;
         try {
             retObjectDivRem = classType.Invoke("DivRem", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objDivRem = (JCObject)retObjectDivRem;
-            return new ValueTuple_2(objDivRem);
+            return new ValueTuple_2(retObjectDivRem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDivRem != null ? retObjectDivRem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDivRem != null ? retObjectDivRem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2062,10 +2043,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectMaxValue = null;
         try {
             retObjectMaxValue = classType.Get("MaxValue");
-            JCObject val = (JCObject)retObjectMaxValue;
-            return new UInt128(val);
+            return new UInt128(retObjectMaxValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxValue != null ? retObjectMaxValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxValue != null ? retObjectMaxValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2084,10 +2064,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectMinValue = null;
         try {
             retObjectMinValue = classType.Get("MinValue");
-            JCObject val = (JCObject)retObjectMinValue;
-            return new UInt128(val);
+            return new UInt128(retObjectMinValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinValue != null ? retObjectMinValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinValue != null ? retObjectMinValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2106,10 +2085,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectOne = null;
         try {
             retObjectOne = classType.Get("One");
-            JCObject val = (JCObject)retObjectOne;
-            return new UInt128(val);
+            return new UInt128(retObjectOne);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOne != null ? retObjectOne.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOne != null ? retObjectOne.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2128,10 +2106,9 @@ public class UInt128 extends system.ValueType  {
         java.lang.Object retObjectZero = null;
         try {
             retObjectZero = classType.Get("Zero");
-            JCObject val = (JCObject)retObjectZero;
-            return new UInt128(val);
+            return new UInt128(retObjectZero);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectZero != null ? retObjectZero.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectZero != null ? retObjectZero.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

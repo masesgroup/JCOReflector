@@ -175,10 +175,9 @@ public class InkCanvasStrokesReplacedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectNewStrokes = null;
         try {
             retObjectNewStrokes = classInstance.Get("NewStrokes");
-            JCObject val = (JCObject)retObjectNewStrokes;
-            return new StrokeCollection(val);
+            return new StrokeCollection(retObjectNewStrokes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewStrokes != null ? retObjectNewStrokes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewStrokes != null ? retObjectNewStrokes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -197,10 +196,9 @@ public class InkCanvasStrokesReplacedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectPreviousStrokes = null;
         try {
             retObjectPreviousStrokes = classInstance.Get("PreviousStrokes");
-            JCObject val = (JCObject)retObjectPreviousStrokes;
-            return new StrokeCollection(val);
+            return new StrokeCollection(retObjectPreviousStrokes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreviousStrokes != null ? retObjectPreviousStrokes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreviousStrokes != null ? retObjectPreviousStrokes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

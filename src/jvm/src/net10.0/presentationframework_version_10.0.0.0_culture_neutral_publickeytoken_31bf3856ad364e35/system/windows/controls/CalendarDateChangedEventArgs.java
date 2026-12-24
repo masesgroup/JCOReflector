@@ -176,10 +176,9 @@ public class CalendarDateChangedEventArgs extends system.windows.RoutedEventArgs
         java.lang.Object retObjectAddedDate = null;
         try {
             retObjectAddedDate = classInstance.Get("AddedDate");
-            JCObject val = (JCObject)retObjectAddedDate;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectAddedDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddedDate != null ? retObjectAddedDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddedDate != null ? retObjectAddedDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -215,10 +214,9 @@ public class CalendarDateChangedEventArgs extends system.windows.RoutedEventArgs
         java.lang.Object retObjectRemovedDate = null;
         try {
             retObjectRemovedDate = classInstance.Get("RemovedDate");
-            JCObject val = (JCObject)retObjectRemovedDate;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectRemovedDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemovedDate != null ? retObjectRemovedDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemovedDate != null ? retObjectRemovedDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

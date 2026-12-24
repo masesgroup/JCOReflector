@@ -339,10 +339,9 @@ public class SlhDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectSlhDsaSha2_128f = null;
         try {
             retObjectSlhDsaSha2_128f = classType.Get("SlhDsaSha2_128f");
-            JCObject val = (JCObject)retObjectSlhDsaSha2_128f;
-            return new SlhDsaAlgorithm(val);
+            return new SlhDsaAlgorithm(retObjectSlhDsaSha2_128f);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSlhDsaSha2_128f != null ? retObjectSlhDsaSha2_128f.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSlhDsaSha2_128f != null ? retObjectSlhDsaSha2_128f.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -361,10 +360,9 @@ public class SlhDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectSlhDsaSha2_128s = null;
         try {
             retObjectSlhDsaSha2_128s = classType.Get("SlhDsaSha2_128s");
-            JCObject val = (JCObject)retObjectSlhDsaSha2_128s;
-            return new SlhDsaAlgorithm(val);
+            return new SlhDsaAlgorithm(retObjectSlhDsaSha2_128s);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSlhDsaSha2_128s != null ? retObjectSlhDsaSha2_128s.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSlhDsaSha2_128s != null ? retObjectSlhDsaSha2_128s.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -383,10 +381,9 @@ public class SlhDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectSlhDsaSha2_192f = null;
         try {
             retObjectSlhDsaSha2_192f = classType.Get("SlhDsaSha2_192f");
-            JCObject val = (JCObject)retObjectSlhDsaSha2_192f;
-            return new SlhDsaAlgorithm(val);
+            return new SlhDsaAlgorithm(retObjectSlhDsaSha2_192f);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSlhDsaSha2_192f != null ? retObjectSlhDsaSha2_192f.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSlhDsaSha2_192f != null ? retObjectSlhDsaSha2_192f.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -405,10 +402,9 @@ public class SlhDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectSlhDsaSha2_192s = null;
         try {
             retObjectSlhDsaSha2_192s = classType.Get("SlhDsaSha2_192s");
-            JCObject val = (JCObject)retObjectSlhDsaSha2_192s;
-            return new SlhDsaAlgorithm(val);
+            return new SlhDsaAlgorithm(retObjectSlhDsaSha2_192s);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSlhDsaSha2_192s != null ? retObjectSlhDsaSha2_192s.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSlhDsaSha2_192s != null ? retObjectSlhDsaSha2_192s.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -427,10 +423,9 @@ public class SlhDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectSlhDsaSha2_256f = null;
         try {
             retObjectSlhDsaSha2_256f = classType.Get("SlhDsaSha2_256f");
-            JCObject val = (JCObject)retObjectSlhDsaSha2_256f;
-            return new SlhDsaAlgorithm(val);
+            return new SlhDsaAlgorithm(retObjectSlhDsaSha2_256f);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSlhDsaSha2_256f != null ? retObjectSlhDsaSha2_256f.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSlhDsaSha2_256f != null ? retObjectSlhDsaSha2_256f.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -449,10 +444,9 @@ public class SlhDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectSlhDsaSha2_256s = null;
         try {
             retObjectSlhDsaSha2_256s = classType.Get("SlhDsaSha2_256s");
-            JCObject val = (JCObject)retObjectSlhDsaSha2_256s;
-            return new SlhDsaAlgorithm(val);
+            return new SlhDsaAlgorithm(retObjectSlhDsaSha2_256s);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSlhDsaSha2_256s != null ? retObjectSlhDsaSha2_256s.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSlhDsaSha2_256s != null ? retObjectSlhDsaSha2_256s.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -471,10 +465,9 @@ public class SlhDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectSlhDsaShake128f = null;
         try {
             retObjectSlhDsaShake128f = classType.Get("SlhDsaShake128f");
-            JCObject val = (JCObject)retObjectSlhDsaShake128f;
-            return new SlhDsaAlgorithm(val);
+            return new SlhDsaAlgorithm(retObjectSlhDsaShake128f);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSlhDsaShake128f != null ? retObjectSlhDsaShake128f.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSlhDsaShake128f != null ? retObjectSlhDsaShake128f.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -493,10 +486,9 @@ public class SlhDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectSlhDsaShake128s = null;
         try {
             retObjectSlhDsaShake128s = classType.Get("SlhDsaShake128s");
-            JCObject val = (JCObject)retObjectSlhDsaShake128s;
-            return new SlhDsaAlgorithm(val);
+            return new SlhDsaAlgorithm(retObjectSlhDsaShake128s);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSlhDsaShake128s != null ? retObjectSlhDsaShake128s.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSlhDsaShake128s != null ? retObjectSlhDsaShake128s.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -515,10 +507,9 @@ public class SlhDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectSlhDsaShake192f = null;
         try {
             retObjectSlhDsaShake192f = classType.Get("SlhDsaShake192f");
-            JCObject val = (JCObject)retObjectSlhDsaShake192f;
-            return new SlhDsaAlgorithm(val);
+            return new SlhDsaAlgorithm(retObjectSlhDsaShake192f);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSlhDsaShake192f != null ? retObjectSlhDsaShake192f.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSlhDsaShake192f != null ? retObjectSlhDsaShake192f.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -537,10 +528,9 @@ public class SlhDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectSlhDsaShake192s = null;
         try {
             retObjectSlhDsaShake192s = classType.Get("SlhDsaShake192s");
-            JCObject val = (JCObject)retObjectSlhDsaShake192s;
-            return new SlhDsaAlgorithm(val);
+            return new SlhDsaAlgorithm(retObjectSlhDsaShake192s);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSlhDsaShake192s != null ? retObjectSlhDsaShake192s.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSlhDsaShake192s != null ? retObjectSlhDsaShake192s.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -559,10 +549,9 @@ public class SlhDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectSlhDsaShake256f = null;
         try {
             retObjectSlhDsaShake256f = classType.Get("SlhDsaShake256f");
-            JCObject val = (JCObject)retObjectSlhDsaShake256f;
-            return new SlhDsaAlgorithm(val);
+            return new SlhDsaAlgorithm(retObjectSlhDsaShake256f);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSlhDsaShake256f != null ? retObjectSlhDsaShake256f.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSlhDsaShake256f != null ? retObjectSlhDsaShake256f.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -581,10 +570,9 @@ public class SlhDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectSlhDsaShake256s = null;
         try {
             retObjectSlhDsaShake256s = classType.Get("SlhDsaShake256s");
-            JCObject val = (JCObject)retObjectSlhDsaShake256s;
-            return new SlhDsaAlgorithm(val);
+            return new SlhDsaAlgorithm(retObjectSlhDsaShake256s);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSlhDsaShake256s != null ? retObjectSlhDsaShake256s.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSlhDsaShake256s != null ? retObjectSlhDsaShake256s.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

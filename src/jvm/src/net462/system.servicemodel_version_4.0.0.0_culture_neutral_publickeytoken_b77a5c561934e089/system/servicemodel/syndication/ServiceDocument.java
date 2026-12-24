@@ -220,10 +220,9 @@ public class ServiceDocument extends NetObject  {
         java.lang.Object retObjectLoad = null;
         try {
             retObjectLoad = classType.Invoke("Load", reader == null ? null : reader.getJCOInstance());
-            JCObject objLoad = (JCObject)retObjectLoad;
-            return new ServiceDocument(objLoad);
+            return new ServiceDocument(retObjectLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +247,9 @@ public class ServiceDocument extends NetObject  {
         java.lang.Object retObjectGetFormatter = null;
         try {
             retObjectGetFormatter = classInstance.Invoke("GetFormatter");
-            JCObject objGetFormatter = (JCObject)retObjectGetFormatter;
-            return new ServiceDocumentFormatter(objGetFormatter);
+            return new ServiceDocumentFormatter(retObjectGetFormatter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFormatter != null ? retObjectGetFormatter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFormatter != null ? retObjectGetFormatter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -299,10 +297,9 @@ public class ServiceDocument extends NetObject  {
         java.lang.Object retObjectAttributeExtensions = null;
         try {
             retObjectAttributeExtensions = classInstance.Get("AttributeExtensions");
-            JCObject val = (JCObject)retObjectAttributeExtensions;
-            return new Dictionary_2(val);
+            return new Dictionary_2(retObjectAttributeExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributeExtensions != null ? retObjectAttributeExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributeExtensions != null ? retObjectAttributeExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -321,10 +318,9 @@ public class ServiceDocument extends NetObject  {
         java.lang.Object retObjectWorkspaces = null;
         try {
             retObjectWorkspaces = classInstance.Get("Workspaces");
-            JCObject val = (JCObject)retObjectWorkspaces;
-            return new Collection_1(val);
+            return new Collection_1(retObjectWorkspaces);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkspaces != null ? retObjectWorkspaces.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkspaces != null ? retObjectWorkspaces.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -351,10 +347,9 @@ public class ServiceDocument extends NetObject  {
         java.lang.Object retObjectElementExtensions = null;
         try {
             retObjectElementExtensions = classInstance.Get("ElementExtensions");
-            JCObject val = (JCObject)retObjectElementExtensions;
-            return new SyndicationElementExtensionCollection(val);
+            return new SyndicationElementExtensionCollection(retObjectElementExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectElementExtensions != null ? retObjectElementExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectElementExtensions != null ? retObjectElementExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -411,10 +406,9 @@ public class ServiceDocument extends NetObject  {
         java.lang.Object retObjectBaseUri = null;
         try {
             retObjectBaseUri = classInstance.Get("BaseUri");
-            JCObject val = (JCObject)retObjectBaseUri;
-            return new Uri(val);
+            return new Uri(retObjectBaseUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaseUri != null ? retObjectBaseUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaseUri != null ? retObjectBaseUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

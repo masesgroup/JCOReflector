@@ -395,10 +395,9 @@ public class SqlWorkflowInstanceStoreBehavior extends NetObject  {
         java.lang.Object retObjectInstanceCompletionAction = null;
         try {
             retObjectInstanceCompletionAction = classInstance.Get("InstanceCompletionAction");
-            JCObject val = (JCObject)retObjectInstanceCompletionAction;
-            return new InstanceCompletionAction(val);
+            return new InstanceCompletionAction(retObjectInstanceCompletionAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstanceCompletionAction != null ? retObjectInstanceCompletionAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstanceCompletionAction != null ? retObjectInstanceCompletionAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -445,10 +444,9 @@ public class SqlWorkflowInstanceStoreBehavior extends NetObject  {
         java.lang.Object retObjectInstanceEncodingOption = null;
         try {
             retObjectInstanceEncodingOption = classInstance.Get("InstanceEncodingOption");
-            JCObject val = (JCObject)retObjectInstanceEncodingOption;
-            return new InstanceEncodingOption(val);
+            return new InstanceEncodingOption(retObjectInstanceEncodingOption);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstanceEncodingOption != null ? retObjectInstanceEncodingOption.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstanceEncodingOption != null ? retObjectInstanceEncodingOption.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -495,10 +493,9 @@ public class SqlWorkflowInstanceStoreBehavior extends NetObject  {
         java.lang.Object retObjectInstanceLockedExceptionAction = null;
         try {
             retObjectInstanceLockedExceptionAction = classInstance.Get("InstanceLockedExceptionAction");
-            JCObject val = (JCObject)retObjectInstanceLockedExceptionAction;
-            return new InstanceLockedExceptionAction(val);
+            return new InstanceLockedExceptionAction(retObjectInstanceLockedExceptionAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstanceLockedExceptionAction != null ? retObjectInstanceLockedExceptionAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstanceLockedExceptionAction != null ? retObjectInstanceLockedExceptionAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -594,10 +591,9 @@ public class SqlWorkflowInstanceStoreBehavior extends NetObject  {
         java.lang.Object retObjectHostLockRenewalPeriod = null;
         try {
             retObjectHostLockRenewalPeriod = classInstance.Get("HostLockRenewalPeriod");
-            JCObject val = (JCObject)retObjectHostLockRenewalPeriod;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectHostLockRenewalPeriod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHostLockRenewalPeriod != null ? retObjectHostLockRenewalPeriod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHostLockRenewalPeriod != null ? retObjectHostLockRenewalPeriod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -642,10 +638,9 @@ public class SqlWorkflowInstanceStoreBehavior extends NetObject  {
         java.lang.Object retObjectRunnableInstancesDetectionPeriod = null;
         try {
             retObjectRunnableInstancesDetectionPeriod = classInstance.Get("RunnableInstancesDetectionPeriod");
-            JCObject val = (JCObject)retObjectRunnableInstancesDetectionPeriod;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectRunnableInstancesDetectionPeriod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRunnableInstancesDetectionPeriod != null ? retObjectRunnableInstancesDetectionPeriod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRunnableInstancesDetectionPeriod != null ? retObjectRunnableInstancesDetectionPeriod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

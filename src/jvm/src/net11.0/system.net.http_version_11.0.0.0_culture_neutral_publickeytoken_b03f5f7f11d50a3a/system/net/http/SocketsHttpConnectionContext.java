@@ -222,10 +222,9 @@ public class SocketsHttpConnectionContext extends NetObject  {
         java.lang.Object retObjectDnsEndPoint = null;
         try {
             retObjectDnsEndPoint = classInstance.Get("DnsEndPoint");
-            JCObject val = (JCObject)retObjectDnsEndPoint;
-            return new DnsEndPoint(val);
+            return new DnsEndPoint(retObjectDnsEndPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDnsEndPoint != null ? retObjectDnsEndPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDnsEndPoint != null ? retObjectDnsEndPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -244,10 +243,9 @@ public class SocketsHttpConnectionContext extends NetObject  {
         java.lang.Object retObjectInitialRequestMessage = null;
         try {
             retObjectInitialRequestMessage = classInstance.Get("InitialRequestMessage");
-            JCObject val = (JCObject)retObjectInitialRequestMessage;
-            return new HttpRequestMessage(val);
+            return new HttpRequestMessage(retObjectInitialRequestMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInitialRequestMessage != null ? retObjectInitialRequestMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInitialRequestMessage != null ? retObjectInitialRequestMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

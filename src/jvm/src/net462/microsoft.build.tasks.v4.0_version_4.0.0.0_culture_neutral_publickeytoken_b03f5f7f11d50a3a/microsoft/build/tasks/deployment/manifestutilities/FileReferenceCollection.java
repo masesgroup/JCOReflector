@@ -172,10 +172,9 @@ public class FileReferenceCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", file == null ? null : file.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new FileReference(objAdd);
+            return new FileReference(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -201,10 +200,9 @@ public class FileReferenceCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", path);
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new FileReference(objAdd);
+            return new FileReference(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -232,10 +230,9 @@ public class FileReferenceCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectFindTargetPath = null;
         try {
             retObjectFindTargetPath = classInstance.Invoke("FindTargetPath", targetPath);
-            JCObject objFindTargetPath = (JCObject)retObjectFindTargetPath;
-            return new FileReference(objFindTargetPath);
+            return new FileReference(retObjectFindTargetPath);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindTargetPath != null ? retObjectFindTargetPath.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindTargetPath != null ? retObjectFindTargetPath.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

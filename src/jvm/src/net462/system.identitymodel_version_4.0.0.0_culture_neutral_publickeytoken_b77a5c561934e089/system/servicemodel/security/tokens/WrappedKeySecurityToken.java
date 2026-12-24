@@ -301,10 +301,9 @@ public class WrappedKeySecurityToken extends system.identitymodel.tokens.Securit
         java.lang.Object retObjectWrappingTokenReference = null;
         try {
             retObjectWrappingTokenReference = classInstance.Get("WrappingTokenReference");
-            JCObject val = (JCObject)retObjectWrappingTokenReference;
-            return new SecurityKeyIdentifier(val);
+            return new SecurityKeyIdentifier(retObjectWrappingTokenReference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWrappingTokenReference != null ? retObjectWrappingTokenReference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWrappingTokenReference != null ? retObjectWrappingTokenReference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +322,9 @@ public class WrappedKeySecurityToken extends system.identitymodel.tokens.Securit
         java.lang.Object retObjectWrappingToken = null;
         try {
             retObjectWrappingToken = classInstance.Get("WrappingToken");
-            JCObject val = (JCObject)retObjectWrappingToken;
-            return new SecurityToken(val);
+            return new SecurityToken(retObjectWrappingToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWrappingToken != null ? retObjectWrappingToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWrappingToken != null ? retObjectWrappingToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -177,10 +177,9 @@ public class DbConnection extends system.componentmodel.Component  {
         java.lang.Object retObjectCreateCommand = null;
         try {
             retObjectCreateCommand = classInstance.Invoke("CreateCommand");
-            JCObject objCreateCommand = (JCObject)retObjectCreateCommand;
-            return new DbCommand(objCreateCommand);
+            return new DbCommand(retObjectCreateCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCommand != null ? retObjectCreateCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCommand != null ? retObjectCreateCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -199,10 +198,9 @@ public class DbConnection extends system.componentmodel.Component  {
         java.lang.Object retObjectBeginTransaction = null;
         try {
             retObjectBeginTransaction = classInstance.Invoke("BeginTransaction");
-            JCObject objBeginTransaction = (JCObject)retObjectBeginTransaction;
-            return new DbTransaction(objBeginTransaction);
+            return new DbTransaction(retObjectBeginTransaction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginTransaction != null ? retObjectBeginTransaction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginTransaction != null ? retObjectBeginTransaction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -222,10 +220,9 @@ public class DbConnection extends system.componentmodel.Component  {
         java.lang.Object retObjectBeginTransaction = null;
         try {
             retObjectBeginTransaction = classInstance.Invoke("BeginTransaction", isolationLevel == null ? null : isolationLevel.getJCOInstance());
-            JCObject objBeginTransaction = (JCObject)retObjectBeginTransaction;
-            return new DbTransaction(objBeginTransaction);
+            return new DbTransaction(retObjectBeginTransaction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginTransaction != null ? retObjectBeginTransaction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginTransaction != null ? retObjectBeginTransaction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +242,9 @@ public class DbConnection extends system.componentmodel.Component  {
         java.lang.Object retObjectGetSchema = null;
         try {
             retObjectGetSchema = classInstance.Invoke("GetSchema");
-            JCObject objGetSchema = (JCObject)retObjectGetSchema;
-            return new DataTable(objGetSchema);
+            return new DataTable(retObjectGetSchema);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSchema != null ? retObjectGetSchema.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSchema != null ? retObjectGetSchema.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +265,9 @@ public class DbConnection extends system.componentmodel.Component  {
         java.lang.Object retObjectGetSchema = null;
         try {
             retObjectGetSchema = classInstance.Invoke("GetSchema", collectionName);
-            JCObject objGetSchema = (JCObject)retObjectGetSchema;
-            return new DataTable(objGetSchema);
+            return new DataTable(retObjectGetSchema);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSchema != null ? retObjectGetSchema.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSchema != null ? retObjectGetSchema.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -294,10 +289,9 @@ public class DbConnection extends system.componentmodel.Component  {
         java.lang.Object retObjectGetSchema = null;
         try {
             retObjectGetSchema = classInstance.Invoke("GetSchema", collectionName, restrictionValues);
-            JCObject objGetSchema = (JCObject)retObjectGetSchema;
-            return new DataTable(objGetSchema);
+            return new DataTable(retObjectGetSchema);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSchema != null ? retObjectGetSchema.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSchema != null ? retObjectGetSchema.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +313,9 @@ public class DbConnection extends system.componentmodel.Component  {
         java.lang.Object retObjectGetSchema = null;
         try {
             retObjectGetSchema = classInstance.Invoke("GetSchema", dupParam0, dupParam1.getJCRefOut());
-            JCObject objGetSchema = (JCObject)retObjectGetSchema;
-            return new DataTable(objGetSchema);
+            return new DataTable(retObjectGetSchema);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSchema != null ? retObjectGetSchema.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSchema != null ? retObjectGetSchema.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -343,10 +336,9 @@ public class DbConnection extends system.componentmodel.Component  {
         java.lang.Object retObjectOpenAsync = null;
         try {
             retObjectOpenAsync = classInstance.Invoke("OpenAsync");
-            JCObject objOpenAsync = (JCObject)retObjectOpenAsync;
-            return new Task(objOpenAsync);
+            return new Task(retObjectOpenAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenAsync != null ? retObjectOpenAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenAsync != null ? retObjectOpenAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -370,10 +362,9 @@ public class DbConnection extends system.componentmodel.Component  {
         java.lang.Object retObjectOpenAsync = null;
         try {
             retObjectOpenAsync = classInstance.Invoke("OpenAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objOpenAsync = (JCObject)retObjectOpenAsync;
-            return new Task(objOpenAsync);
+            return new Task(retObjectOpenAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenAsync != null ? retObjectOpenAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenAsync != null ? retObjectOpenAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -510,10 +501,9 @@ public class DbConnection extends system.componentmodel.Component  {
         java.lang.Object retObjectState = null;
         try {
             retObjectState = classInstance.Get("State");
-            JCObject val = (JCObject)retObjectState;
-            return new ConnectionState(val);
+            return new ConnectionState(retObjectState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectState != null ? retObjectState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectState != null ? retObjectState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

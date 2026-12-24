@@ -206,10 +206,9 @@ public class SoapClientFormatterSink extends NetObject  {
         java.lang.Object retObjectGetRequestStream = null;
         try {
             retObjectGetRequestStream = classInstance.Invoke("GetRequestStream", msg == null ? null : msg.getJCOInstance(), headers == null ? null : headers.getJCOInstance());
-            JCObject objGetRequestStream = (JCObject)retObjectGetRequestStream;
-            return new Stream(objGetRequestStream);
+            return new Stream(retObjectGetRequestStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRequestStream != null ? retObjectGetRequestStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRequestStream != null ? retObjectGetRequestStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +247,9 @@ public class SoapClientFormatterSink extends NetObject  {
         java.lang.Object retObjectSyncProcessMessage = null;
         try {
             retObjectSyncProcessMessage = classInstance.Invoke("SyncProcessMessage", msg == null ? null : msg.getJCOInstance());
-            JCObject objSyncProcessMessage = (JCObject)retObjectSyncProcessMessage;
-            return new IMessageImplementation(objSyncProcessMessage);
+            return new IMessageImplementation(retObjectSyncProcessMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSyncProcessMessage != null ? retObjectSyncProcessMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSyncProcessMessage != null ? retObjectSyncProcessMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +284,9 @@ public class SoapClientFormatterSink extends NetObject  {
         java.lang.Object retObjectAsyncProcessMessage = null;
         try {
             retObjectAsyncProcessMessage = classInstance.Invoke("AsyncProcessMessage", msg == null ? null : msg.getJCOInstance(), replySink == null ? null : replySink.getJCOInstance());
-            JCObject objAsyncProcessMessage = (JCObject)retObjectAsyncProcessMessage;
-            return new IMessageCtrlImplementation(objAsyncProcessMessage);
+            return new IMessageCtrlImplementation(retObjectAsyncProcessMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsyncProcessMessage != null ? retObjectAsyncProcessMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsyncProcessMessage != null ? retObjectAsyncProcessMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -394,10 +391,9 @@ public class SoapClientFormatterSink extends NetObject  {
         java.lang.Object retObjectProperties = null;
         try {
             retObjectProperties = classInstance.Get("Properties");
-            JCObject val = (JCObject)retObjectProperties;
-            return new IDictionaryImplementation(val);
+            return new IDictionaryImplementation(retObjectProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -416,10 +412,9 @@ public class SoapClientFormatterSink extends NetObject  {
         java.lang.Object retObjectNextChannelSink = null;
         try {
             retObjectNextChannelSink = classInstance.Get("NextChannelSink");
-            JCObject val = (JCObject)retObjectNextChannelSink;
-            return new IClientChannelSinkImplementation(val);
+            return new IClientChannelSinkImplementation(retObjectNextChannelSink);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextChannelSink != null ? retObjectNextChannelSink.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNextChannelSink != null ? retObjectNextChannelSink.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -439,10 +434,9 @@ public class SoapClientFormatterSink extends NetObject  {
         java.lang.Object retObjectNextSink = null;
         try {
             retObjectNextSink = classInstance.Get("NextSink");
-            JCObject val = (JCObject)retObjectNextSink;
-            return new IMessageSinkImplementation(val);
+            return new IMessageSinkImplementation(retObjectNextSink);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextSink != null ? retObjectNextSink.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNextSink != null ? retObjectNextSink.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

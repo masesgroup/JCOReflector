@@ -170,10 +170,9 @@ public class ReflectionContext extends NetObject  {
         java.lang.Object retObjectMapAssembly = null;
         try {
             retObjectMapAssembly = classInstance.Invoke("MapAssembly", assembly == null ? null : assembly.getJCOInstance());
-            JCObject objMapAssembly = (JCObject)retObjectMapAssembly;
-            return new Assembly(objMapAssembly);
+            return new Assembly(retObjectMapAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMapAssembly != null ? retObjectMapAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMapAssembly != null ? retObjectMapAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -202,10 +201,9 @@ public class ReflectionContext extends NetObject  {
         java.lang.Object retObjectGetTypeForObject = null;
         try {
             retObjectGetTypeForObject = classInstance.Invoke("GetTypeForObject", value == null ? null : value.getJCOInstance());
-            JCObject objGetTypeForObject = (JCObject)retObjectGetTypeForObject;
-            return new TypeInfo(objGetTypeForObject);
+            return new TypeInfo(retObjectGetTypeForObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTypeForObject != null ? retObjectGetTypeForObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTypeForObject != null ? retObjectGetTypeForObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -225,10 +223,9 @@ public class ReflectionContext extends NetObject  {
         java.lang.Object retObjectMapType = null;
         try {
             retObjectMapType = classInstance.Invoke("MapType", type == null ? null : type.getJCOInstance());
-            JCObject objMapType = (JCObject)retObjectMapType;
-            return new TypeInfo(objMapType);
+            return new TypeInfo(retObjectMapType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMapType != null ? retObjectMapType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMapType != null ? retObjectMapType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -38,7 +38,6 @@ import org.mases.jcobridge.netreflection.*;
 import java.util.ArrayList;
 
 // Import section
-import system.Single;
 import system.drawing.imaging.MetafileType;
 import system.drawing.imaging.MetaHeader;
 import system.drawing.Rectangle;
@@ -582,16 +581,41 @@ public class MetafileHeader extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Imaging.MetafileHeader.DpiX" target="_top">.NET documentation</a>
      */
-    public Single getDpiX() throws Throwable {
+    public float getDpiX() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectDpiX = null;
         try {
             retObjectDpiX = classInstance.Get("DpiX");
-            JCObject val = (JCObject)retObjectDpiX;
-            return new Single(val);
+            return (float)retObjectDpiX;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDpiX != null ? retObjectDpiX.getClass() : "null"), cce);
+            boolean reportDpiXError = true;
+            java.lang.String retObjectDpiX_ToString = retObjectDpiX == null ? "null" : retObjectDpiX.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectDpiX != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectDpiXClass = retObjectDpiX.getClass();
+                    // java.lang.reflect.Method retObjectDpiXMethod = retObjectDpiXClass.getMethod("floatValue");
+                    // return (float)retObjectDpiXMethod.invoke(retObjectDpiX);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectDpiXNumber = java.text.NumberFormat.getInstance().parse(retObjectDpiX_ToString);
+                    return retObjectDpiXNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportDpiXError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectDpiX != null ? retObjectDpiX.getClass() : "null", retObjectDpiX_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportDpiXError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -604,16 +628,41 @@ public class MetafileHeader extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Imaging.MetafileHeader.DpiY" target="_top">.NET documentation</a>
      */
-    public Single getDpiY() throws Throwable {
+    public float getDpiY() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectDpiY = null;
         try {
             retObjectDpiY = classInstance.Get("DpiY");
-            JCObject val = (JCObject)retObjectDpiY;
-            return new Single(val);
+            return (float)retObjectDpiY;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDpiY != null ? retObjectDpiY.getClass() : "null"), cce);
+            boolean reportDpiYError = true;
+            java.lang.String retObjectDpiY_ToString = retObjectDpiY == null ? "null" : retObjectDpiY.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectDpiY != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectDpiYClass = retObjectDpiY.getClass();
+                    // java.lang.reflect.Method retObjectDpiYMethod = retObjectDpiYClass.getMethod("floatValue");
+                    // return (float)retObjectDpiYMethod.invoke(retObjectDpiY);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectDpiYNumber = java.text.NumberFormat.getInstance().parse(retObjectDpiY_ToString);
+                    return retObjectDpiYNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportDpiYError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectDpiY != null ? retObjectDpiY.getClass() : "null", retObjectDpiY_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportDpiYError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -632,10 +681,9 @@ public class MetafileHeader extends NetObject  {
         java.lang.Object retObjectType = null;
         try {
             retObjectType = classInstance.Get("Type");
-            JCObject val = (JCObject)retObjectType;
-            return new MetafileType(val);
+            return new MetafileType(retObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectType != null ? retObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectType != null ? retObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -665,10 +713,9 @@ public class MetafileHeader extends NetObject  {
         java.lang.Object retObjectWmfHeader = null;
         try {
             retObjectWmfHeader = classInstance.Get("WmfHeader");
-            JCObject val = (JCObject)retObjectWmfHeader;
-            return new MetaHeader(val);
+            return new MetaHeader(retObjectWmfHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWmfHeader != null ? retObjectWmfHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWmfHeader != null ? retObjectWmfHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -687,10 +734,9 @@ public class MetafileHeader extends NetObject  {
         java.lang.Object retObjectBounds = null;
         try {
             retObjectBounds = classInstance.Get("Bounds");
-            JCObject val = (JCObject)retObjectBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

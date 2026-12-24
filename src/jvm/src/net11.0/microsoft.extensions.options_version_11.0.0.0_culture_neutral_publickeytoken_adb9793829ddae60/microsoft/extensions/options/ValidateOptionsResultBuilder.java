@@ -194,10 +194,9 @@ public class ValidateOptionsResultBuilder extends NetObject  {
         java.lang.Object retObjectBuild = null;
         try {
             retObjectBuild = classInstance.Invoke("Build");
-            JCObject objBuild = (JCObject)retObjectBuild;
-            return new ValidateOptionsResult(objBuild);
+            return new ValidateOptionsResult(retObjectBuild);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuild != null ? retObjectBuild.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuild != null ? retObjectBuild.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

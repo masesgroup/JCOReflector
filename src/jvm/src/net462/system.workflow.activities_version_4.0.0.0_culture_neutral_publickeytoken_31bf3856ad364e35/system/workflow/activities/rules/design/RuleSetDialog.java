@@ -264,10 +264,9 @@ public class RuleSetDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectRuleSet = null;
         try {
             retObjectRuleSet = classInstance.Get("RuleSet");
-            JCObject val = (JCObject)retObjectRuleSet;
-            return new RuleSet(val);
+            return new RuleSet(retObjectRuleSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRuleSet != null ? retObjectRuleSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRuleSet != null ? retObjectRuleSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

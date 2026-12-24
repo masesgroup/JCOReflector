@@ -218,10 +218,9 @@ public class ControlBodyGlyph extends system.windows.forms.design.behavior.Compo
         java.lang.Object retObjectGetHitTest = null;
         try {
             retObjectGetHitTest = classInstance.Invoke("GetHitTest", p == null ? null : p.getJCOInstance());
-            JCObject objGetHitTest = (JCObject)retObjectGetHitTest;
-            return new Cursor(objGetHitTest);
+            return new Cursor(retObjectGetHitTest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHitTest != null ? retObjectGetHitTest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHitTest != null ? retObjectGetHitTest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

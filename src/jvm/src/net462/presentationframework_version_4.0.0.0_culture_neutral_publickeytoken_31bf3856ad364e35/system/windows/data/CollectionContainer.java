@@ -248,10 +248,9 @@ public class CollectionContainer extends system.windows.DependencyObject  {
         java.lang.Object retObjectCollection = null;
         try {
             retObjectCollection = classInstance.Get("Collection");
-            JCObject val = (JCObject)retObjectCollection;
-            return new IEnumerableImplementation(val);
+            return new IEnumerableImplementation(retObjectCollection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCollection != null ? retObjectCollection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCollection != null ? retObjectCollection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

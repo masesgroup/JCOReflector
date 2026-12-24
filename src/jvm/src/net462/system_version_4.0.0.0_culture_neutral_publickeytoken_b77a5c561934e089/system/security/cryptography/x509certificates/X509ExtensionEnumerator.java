@@ -108,8 +108,8 @@ public class X509ExtensionEnumerator extends NetObject implements Iterator<X509E
      *
      * @param instance the underlying bridge object: it must be a {@code JCObject}
      */
-    public X509ExtensionEnumerator(JCObject instance) {
-        classInstance = instance.iterator();
+    public X509ExtensionEnumerator(java.lang.Object instance) {
+        classInstance = ((JCObject) instance).iterator();
     }
 
     public String getJCOAssemblyName() {

@@ -215,10 +215,9 @@ public class ContainerVisual extends system.windows.media.Visual  {
         java.lang.Object retObjectHitTest = null;
         try {
             retObjectHitTest = classInstance.Invoke("HitTest", point == null ? null : point.getJCOInstance());
-            JCObject objHitTest = (JCObject)retObjectHitTest;
-            return new HitTestResult(objHitTest);
+            return new HitTestResult(retObjectHitTest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -358,10 +357,9 @@ public class ContainerVisual extends system.windows.media.Visual  {
         java.lang.Object retObjectParent = null;
         try {
             retObjectParent = classInstance.Get("Parent");
-            JCObject val = (JCObject)retObjectParent;
-            return new DependencyObject(val);
+            return new DependencyObject(retObjectParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -384,10 +382,9 @@ public class ContainerVisual extends system.windows.media.Visual  {
         java.lang.Object retObjectOpacityMask = null;
         try {
             retObjectOpacityMask = classInstance.Get("OpacityMask");
-            JCObject val = (JCObject)retObjectOpacityMask;
-            return new Brush(val);
+            return new Brush(retObjectOpacityMask);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpacityMask != null ? retObjectOpacityMask.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpacityMask != null ? retObjectOpacityMask.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -440,10 +437,9 @@ public class ContainerVisual extends system.windows.media.Visual  {
         java.lang.Object retObjectCacheMode = null;
         try {
             retObjectCacheMode = classInstance.Get("CacheMode");
-            JCObject val = (JCObject)retObjectCacheMode;
-            return new CacheMode(val);
+            return new CacheMode(retObjectCacheMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCacheMode != null ? retObjectCacheMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCacheMode != null ? retObjectCacheMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -496,10 +492,9 @@ public class ContainerVisual extends system.windows.media.Visual  {
         java.lang.Object retObjectXSnappingGuidelines = null;
         try {
             retObjectXSnappingGuidelines = classInstance.Get("XSnappingGuidelines");
-            JCObject val = (JCObject)retObjectXSnappingGuidelines;
-            return new DoubleCollection(val);
+            return new DoubleCollection(retObjectXSnappingGuidelines);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXSnappingGuidelines != null ? retObjectXSnappingGuidelines.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXSnappingGuidelines != null ? retObjectXSnappingGuidelines.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -552,10 +547,9 @@ public class ContainerVisual extends system.windows.media.Visual  {
         java.lang.Object retObjectYSnappingGuidelines = null;
         try {
             retObjectYSnappingGuidelines = classInstance.Get("YSnappingGuidelines");
-            JCObject val = (JCObject)retObjectYSnappingGuidelines;
-            return new DoubleCollection(val);
+            return new DoubleCollection(retObjectYSnappingGuidelines);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectYSnappingGuidelines != null ? retObjectYSnappingGuidelines.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectYSnappingGuidelines != null ? retObjectYSnappingGuidelines.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -608,10 +602,9 @@ public class ContainerVisual extends system.windows.media.Visual  {
         java.lang.Object retObjectBitmapEffect = null;
         try {
             retObjectBitmapEffect = classInstance.Get("BitmapEffect");
-            JCObject val = (JCObject)retObjectBitmapEffect;
-            return new BitmapEffect(val);
+            return new BitmapEffect(retObjectBitmapEffect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBitmapEffect != null ? retObjectBitmapEffect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBitmapEffect != null ? retObjectBitmapEffect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -665,10 +658,9 @@ public class ContainerVisual extends system.windows.media.Visual  {
         java.lang.Object retObjectBitmapEffectInput = null;
         try {
             retObjectBitmapEffectInput = classInstance.Get("BitmapEffectInput");
-            JCObject val = (JCObject)retObjectBitmapEffectInput;
-            return new BitmapEffectInput(val);
+            return new BitmapEffectInput(retObjectBitmapEffectInput);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBitmapEffectInput != null ? retObjectBitmapEffectInput.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBitmapEffectInput != null ? retObjectBitmapEffectInput.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -722,10 +714,9 @@ public class ContainerVisual extends system.windows.media.Visual  {
         java.lang.Object retObjectEffect = null;
         try {
             retObjectEffect = classInstance.Get("Effect");
-            JCObject val = (JCObject)retObjectEffect;
-            return new Effect(val);
+            return new Effect(retObjectEffect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEffect != null ? retObjectEffect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEffect != null ? retObjectEffect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -778,10 +769,9 @@ public class ContainerVisual extends system.windows.media.Visual  {
         java.lang.Object retObjectClip = null;
         try {
             retObjectClip = classInstance.Get("Clip");
-            JCObject val = (JCObject)retObjectClip;
-            return new Geometry(val);
+            return new Geometry(retObjectClip);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClip != null ? retObjectClip.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClip != null ? retObjectClip.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -830,10 +820,9 @@ public class ContainerVisual extends system.windows.media.Visual  {
         java.lang.Object retObjectTransform = null;
         try {
             retObjectTransform = classInstance.Get("Transform");
-            JCObject val = (JCObject)retObjectTransform;
-            return new Transform(val);
+            return new Transform(retObjectTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -888,10 +877,9 @@ public class ContainerVisual extends system.windows.media.Visual  {
         java.lang.Object retObjectChildren = null;
         try {
             retObjectChildren = classInstance.Get("Children");
-            JCObject val = (JCObject)retObjectChildren;
-            return new VisualCollection(val);
+            return new VisualCollection(retObjectChildren);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChildren != null ? retObjectChildren.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChildren != null ? retObjectChildren.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -923,10 +911,9 @@ public class ContainerVisual extends system.windows.media.Visual  {
         java.lang.Object retObjectContentBounds = null;
         try {
             retObjectContentBounds = classInstance.Get("ContentBounds");
-            JCObject val = (JCObject)retObjectContentBounds;
-            return new Rect(val);
+            return new Rect(retObjectContentBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentBounds != null ? retObjectContentBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentBounds != null ? retObjectContentBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -958,10 +945,9 @@ public class ContainerVisual extends system.windows.media.Visual  {
         java.lang.Object retObjectDescendantBounds = null;
         try {
             retObjectDescendantBounds = classInstance.Get("DescendantBounds");
-            JCObject val = (JCObject)retObjectDescendantBounds;
-            return new Rect(val);
+            return new Rect(retObjectDescendantBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDescendantBounds != null ? retObjectDescendantBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDescendantBounds != null ? retObjectDescendantBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -980,10 +966,9 @@ public class ContainerVisual extends system.windows.media.Visual  {
         java.lang.Object retObjectOffset = null;
         try {
             retObjectOffset = classInstance.Get("Offset");
-            JCObject val = (JCObject)retObjectOffset;
-            return new Vector(val);
+            return new Vector(retObjectOffset);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOffset != null ? retObjectOffset.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOffset != null ? retObjectOffset.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

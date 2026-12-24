@@ -218,10 +218,9 @@ public class MessageHeader extends system.servicemodel.channels.MessageHeaderInf
         java.lang.Object retObjectCreateHeader = null;
         try {
             retObjectCreateHeader = classType.Invoke("CreateHeader", name, ns, value == null ? null : value.getJCOInstance());
-            JCObject objCreateHeader = (JCObject)retObjectCreateHeader;
-            return new MessageHeader(objCreateHeader);
+            return new MessageHeader(retObjectCreateHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateHeader != null ? retObjectCreateHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateHeader != null ? retObjectCreateHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +252,9 @@ public class MessageHeader extends system.servicemodel.channels.MessageHeaderInf
         java.lang.Object retObjectCreateHeader = null;
         try {
             retObjectCreateHeader = classType.Invoke("CreateHeader", name, ns, value == null ? null : value.getJCOInstance(), mustUnderstand);
-            JCObject objCreateHeader = (JCObject)retObjectCreateHeader;
-            return new MessageHeader(objCreateHeader);
+            return new MessageHeader(retObjectCreateHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateHeader != null ? retObjectCreateHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateHeader != null ? retObjectCreateHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -289,10 +287,9 @@ public class MessageHeader extends system.servicemodel.channels.MessageHeaderInf
         java.lang.Object retObjectCreateHeader = null;
         try {
             retObjectCreateHeader = classType.Invoke("CreateHeader", name, ns, value == null ? null : value.getJCOInstance(), mustUnderstand, actor);
-            JCObject objCreateHeader = (JCObject)retObjectCreateHeader;
-            return new MessageHeader(objCreateHeader);
+            return new MessageHeader(retObjectCreateHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateHeader != null ? retObjectCreateHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateHeader != null ? retObjectCreateHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -326,10 +323,9 @@ public class MessageHeader extends system.servicemodel.channels.MessageHeaderInf
         java.lang.Object retObjectCreateHeader = null;
         try {
             retObjectCreateHeader = classType.Invoke("CreateHeader", name, ns, value == null ? null : value.getJCOInstance(), mustUnderstand, actor, relay);
-            JCObject objCreateHeader = (JCObject)retObjectCreateHeader;
-            return new MessageHeader(objCreateHeader);
+            return new MessageHeader(retObjectCreateHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateHeader != null ? retObjectCreateHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateHeader != null ? retObjectCreateHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -367,10 +363,9 @@ public class MessageHeader extends system.servicemodel.channels.MessageHeaderInf
         java.lang.Object retObjectCreateHeader = null;
         try {
             retObjectCreateHeader = classType.Invoke("CreateHeader", name, ns, value == null ? null : value.getJCOInstance(), serializer == null ? null : serializer.getJCOInstance());
-            JCObject objCreateHeader = (JCObject)retObjectCreateHeader;
-            return new MessageHeader(objCreateHeader);
+            return new MessageHeader(retObjectCreateHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateHeader != null ? retObjectCreateHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateHeader != null ? retObjectCreateHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -409,10 +404,9 @@ public class MessageHeader extends system.servicemodel.channels.MessageHeaderInf
         java.lang.Object retObjectCreateHeader = null;
         try {
             retObjectCreateHeader = classType.Invoke("CreateHeader", name, ns, value == null ? null : value.getJCOInstance(), serializer == null ? null : serializer.getJCOInstance(), mustUnderstand);
-            JCObject objCreateHeader = (JCObject)retObjectCreateHeader;
-            return new MessageHeader(objCreateHeader);
+            return new MessageHeader(retObjectCreateHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateHeader != null ? retObjectCreateHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateHeader != null ? retObjectCreateHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -452,10 +446,9 @@ public class MessageHeader extends system.servicemodel.channels.MessageHeaderInf
         java.lang.Object retObjectCreateHeader = null;
         try {
             retObjectCreateHeader = classType.Invoke("CreateHeader", name, ns, value == null ? null : value.getJCOInstance(), serializer == null ? null : serializer.getJCOInstance(), mustUnderstand, actor);
-            JCObject objCreateHeader = (JCObject)retObjectCreateHeader;
-            return new MessageHeader(objCreateHeader);
+            return new MessageHeader(retObjectCreateHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateHeader != null ? retObjectCreateHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateHeader != null ? retObjectCreateHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -494,10 +487,9 @@ public class MessageHeader extends system.servicemodel.channels.MessageHeaderInf
         java.lang.Object retObjectCreateHeader = null;
         try {
             retObjectCreateHeader = classType.Invoke("CreateHeader", name, ns, value == null ? null : value.getJCOInstance(), serializer == null ? null : serializer.getJCOInstance(), mustUnderstand, actor, relay);
-            JCObject objCreateHeader = (JCObject)retObjectCreateHeader;
-            return new MessageHeader(objCreateHeader);
+            return new MessageHeader(retObjectCreateHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateHeader != null ? retObjectCreateHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateHeader != null ? retObjectCreateHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

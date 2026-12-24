@@ -175,10 +175,9 @@ public class CollectionViewRegisteringEventArgs extends system.EventArgs  {
         java.lang.Object retObjectCollectionView = null;
         try {
             retObjectCollectionView = classInstance.Get("CollectionView");
-            JCObject val = (JCObject)retObjectCollectionView;
-            return new CollectionView(val);
+            return new CollectionView(retObjectCollectionView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCollectionView != null ? retObjectCollectionView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCollectionView != null ? retObjectCollectionView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -227,10 +227,9 @@ public class GnuTarEntry extends system.formats.tar.PosixTarEntry  {
         java.lang.Object retObjectAccessTime = null;
         try {
             retObjectAccessTime = classInstance.Get("AccessTime");
-            JCObject val = (JCObject)retObjectAccessTime;
-            return new DateTimeOffset(val);
+            return new DateTimeOffset(retObjectAccessTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccessTime != null ? retObjectAccessTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccessTime != null ? retObjectAccessTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +265,9 @@ public class GnuTarEntry extends system.formats.tar.PosixTarEntry  {
         java.lang.Object retObjectChangeTime = null;
         try {
             retObjectChangeTime = classInstance.Get("ChangeTime");
-            JCObject val = (JCObject)retObjectChangeTime;
-            return new DateTimeOffset(val);
+            return new DateTimeOffset(retObjectChangeTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChangeTime != null ? retObjectChangeTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChangeTime != null ? retObjectChangeTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

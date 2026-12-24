@@ -175,10 +175,9 @@ public class ComposablePart extends NetObject  {
         java.lang.Object retObjectGetExportedValue = null;
         try {
             retObjectGetExportedValue = classInstance.Invoke("GetExportedValue", definition == null ? null : definition.getJCOInstance());
-            JCObject objGetExportedValue = (JCObject)retObjectGetExportedValue;
-            return new NetObject(objGetExportedValue);
+            return new NetObject(retObjectGetExportedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetExportedValue != null ? retObjectGetExportedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetExportedValue != null ? retObjectGetExportedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -235,10 +234,9 @@ public class ComposablePart extends NetObject  {
         java.lang.Object retObjectMetadata = null;
         try {
             retObjectMetadata = classInstance.Get("Metadata");
-            JCObject val = (JCObject)retObjectMetadata;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMetadata != null ? retObjectMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMetadata != null ? retObjectMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -257,10 +255,9 @@ public class ComposablePart extends NetObject  {
         java.lang.Object retObjectExportDefinitions = null;
         try {
             retObjectExportDefinitions = classInstance.Get("ExportDefinitions");
-            JCObject val = (JCObject)retObjectExportDefinitions;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectExportDefinitions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExportDefinitions != null ? retObjectExportDefinitions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExportDefinitions != null ? retObjectExportDefinitions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -279,10 +276,9 @@ public class ComposablePart extends NetObject  {
         java.lang.Object retObjectImportDefinitions = null;
         try {
             retObjectImportDefinitions = classInstance.Get("ImportDefinitions");
-            JCObject val = (JCObject)retObjectImportDefinitions;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectImportDefinitions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportDefinitions != null ? retObjectImportDefinitions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportDefinitions != null ? retObjectImportDefinitions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -367,10 +367,9 @@ public class XmlPreloadedResolver extends system.xml.XmlResolver  {
         java.lang.Object retObjectGetEntity = null;
         try {
             retObjectGetEntity = classInstance.Invoke("GetEntity", absoluteUri == null ? null : absoluteUri.getJCOInstance(), role, ofObjectToReturn == null ? null : ofObjectToReturn.getJCOInstance());
-            JCObject objGetEntity = (JCObject)retObjectGetEntity;
-            return new NetObject(objGetEntity);
+            return new NetObject(retObjectGetEntity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEntity != null ? retObjectGetEntity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEntity != null ? retObjectGetEntity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -405,10 +404,9 @@ public class XmlPreloadedResolver extends system.xml.XmlResolver  {
         java.lang.Object retObjectGetEntityAsync = null;
         try {
             retObjectGetEntityAsync = classInstance.Invoke("GetEntityAsync", absoluteUri == null ? null : absoluteUri.getJCOInstance(), role, ofObjectToReturn == null ? null : ofObjectToReturn.getJCOInstance());
-            JCObject objGetEntityAsync = (JCObject)retObjectGetEntityAsync;
-            return new Task_1(objGetEntityAsync);
+            return new Task_1(retObjectGetEntityAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEntityAsync != null ? retObjectGetEntityAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEntityAsync != null ? retObjectGetEntityAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -441,10 +439,9 @@ public class XmlPreloadedResolver extends system.xml.XmlResolver  {
         java.lang.Object retObjectResolveUri = null;
         try {
             retObjectResolveUri = classInstance.Invoke("ResolveUri", baseUri == null ? null : baseUri.getJCOInstance(), relativeUri);
-            JCObject objResolveUri = (JCObject)retObjectResolveUri;
-            return new Uri(objResolveUri);
+            return new Uri(retObjectResolveUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveUri != null ? retObjectResolveUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveUri != null ? retObjectResolveUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -674,10 +671,9 @@ public class XmlPreloadedResolver extends system.xml.XmlResolver  {
         java.lang.Object retObjectPreloadedUris = null;
         try {
             retObjectPreloadedUris = classInstance.Get("PreloadedUris");
-            JCObject val = (JCObject)retObjectPreloadedUris;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectPreloadedUris);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreloadedUris != null ? retObjectPreloadedUris.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreloadedUris != null ? retObjectPreloadedUris.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

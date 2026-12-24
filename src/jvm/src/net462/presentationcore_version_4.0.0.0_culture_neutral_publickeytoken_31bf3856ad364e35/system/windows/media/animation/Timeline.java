@@ -185,10 +185,9 @@ public class Timeline extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectGetDesiredFrameRate = null;
         try {
             retObjectGetDesiredFrameRate = classType.Invoke("GetDesiredFrameRate", timeline == null ? null : timeline.getJCOInstance());
-            JCObject objGetDesiredFrameRate = (JCObject)retObjectGetDesiredFrameRate;
-            return new Nullable_1(objGetDesiredFrameRate);
+            return new Nullable_1(retObjectGetDesiredFrameRate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDesiredFrameRate != null ? retObjectGetDesiredFrameRate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDesiredFrameRate != null ? retObjectGetDesiredFrameRate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -222,10 +221,9 @@ public class Timeline extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectCreateClock = null;
         try {
             retObjectCreateClock = classInstance.Invoke("CreateClock");
-            JCObject objCreateClock = (JCObject)retObjectCreateClock;
-            return new Clock(objCreateClock);
+            return new Clock(retObjectCreateClock);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateClock != null ? retObjectCreateClock.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateClock != null ? retObjectCreateClock.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +256,9 @@ public class Timeline extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectCreateClock = null;
         try {
             retObjectCreateClock = classInstance.Invoke("CreateClock", hasControllableRoot);
-            JCObject objCreateClock = (JCObject)retObjectCreateClock;
-            return new Clock(objCreateClock);
+            return new Clock(retObjectCreateClock);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateClock != null ? retObjectCreateClock.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateClock != null ? retObjectCreateClock.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -288,10 +285,9 @@ public class Timeline extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new Timeline(objClone);
+            return new Timeline(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -320,10 +316,9 @@ public class Timeline extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectCloneCurrentValue = null;
         try {
             retObjectCloneCurrentValue = classInstance.Invoke("CloneCurrentValue");
-            JCObject objCloneCurrentValue = (JCObject)retObjectCloneCurrentValue;
-            return new Timeline(objCloneCurrentValue);
+            return new Timeline(retObjectCloneCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -673,10 +668,9 @@ public class Timeline extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectBeginTime = null;
         try {
             retObjectBeginTime = classInstance.Get("BeginTime");
-            JCObject val = (JCObject)retObjectBeginTime;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectBeginTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginTime != null ? retObjectBeginTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginTime != null ? retObjectBeginTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -782,10 +776,9 @@ public class Timeline extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectDuration = null;
         try {
             retObjectDuration = classInstance.Get("Duration");
-            JCObject val = (JCObject)retObjectDuration;
-            return new Duration(val);
+            return new Duration(retObjectDuration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDuration != null ? retObjectDuration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDuration != null ? retObjectDuration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -837,10 +830,9 @@ public class Timeline extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectFillBehavior = null;
         try {
             retObjectFillBehavior = classInstance.Get("FillBehavior");
-            JCObject val = (JCObject)retObjectFillBehavior;
-            return new FillBehavior(val);
+            return new FillBehavior(retObjectFillBehavior);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFillBehavior != null ? retObjectFillBehavior.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFillBehavior != null ? retObjectFillBehavior.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -892,10 +884,9 @@ public class Timeline extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectRepeatBehavior = null;
         try {
             retObjectRepeatBehavior = classInstance.Get("RepeatBehavior");
-            JCObject val = (JCObject)retObjectRepeatBehavior;
-            return new RepeatBehavior(val);
+            return new RepeatBehavior(retObjectRepeatBehavior);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRepeatBehavior != null ? retObjectRepeatBehavior.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRepeatBehavior != null ? retObjectRepeatBehavior.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

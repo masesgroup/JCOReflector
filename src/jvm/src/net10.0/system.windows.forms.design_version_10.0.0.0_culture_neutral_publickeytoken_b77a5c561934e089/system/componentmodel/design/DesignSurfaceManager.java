@@ -214,10 +214,9 @@ public class DesignSurfaceManager extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateDesignSurface = null;
         try {
             retObjectCreateDesignSurface = classInstance.Invoke("CreateDesignSurface");
-            JCObject objCreateDesignSurface = (JCObject)retObjectCreateDesignSurface;
-            return new DesignSurface(objCreateDesignSurface);
+            return new DesignSurface(retObjectCreateDesignSurface);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDesignSurface != null ? retObjectCreateDesignSurface.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDesignSurface != null ? retObjectCreateDesignSurface.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +247,9 @@ public class DesignSurfaceManager extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateDesignSurface = null;
         try {
             retObjectCreateDesignSurface = classInstance.Invoke("CreateDesignSurface", parentProvider == null ? null : parentProvider.getJCOInstance());
-            JCObject objCreateDesignSurface = (JCObject)retObjectCreateDesignSurface;
-            return new DesignSurface(objCreateDesignSurface);
+            return new DesignSurface(retObjectCreateDesignSurface);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDesignSurface != null ? retObjectCreateDesignSurface.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDesignSurface != null ? retObjectCreateDesignSurface.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +278,9 @@ public class DesignSurfaceManager extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetService = null;
         try {
             retObjectGetService = classInstance.Invoke("GetService", serviceType == null ? null : serviceType.getJCOInstance());
-            JCObject objGetService = (JCObject)retObjectGetService;
-            return new NetObject(objGetService);
+            return new NetObject(retObjectGetService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetService != null ? retObjectGetService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetService != null ? retObjectGetService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -345,10 +342,9 @@ public class DesignSurfaceManager extends NetObject implements AutoCloseable {
         java.lang.Object retObjectActiveDesignSurface = null;
         try {
             retObjectActiveDesignSurface = classInstance.Get("ActiveDesignSurface");
-            JCObject val = (JCObject)retObjectActiveDesignSurface;
-            return new DesignSurface(val);
+            return new DesignSurface(retObjectActiveDesignSurface);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActiveDesignSurface != null ? retObjectActiveDesignSurface.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActiveDesignSurface != null ? retObjectActiveDesignSurface.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -403,10 +399,9 @@ public class DesignSurfaceManager extends NetObject implements AutoCloseable {
         java.lang.Object retObjectDesignSurfaces = null;
         try {
             retObjectDesignSurfaces = classInstance.Get("DesignSurfaces");
-            JCObject val = (JCObject)retObjectDesignSurfaces;
-            return new DesignSurfaceCollection(val);
+            return new DesignSurfaceCollection(retObjectDesignSurfaces);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignSurfaces != null ? retObjectDesignSurfaces.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignSurfaces != null ? retObjectDesignSurfaces.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -299,10 +299,9 @@ public class PeerName extends NetObject  {
         java.lang.Object retObjectCreateFromPeerHostName = null;
         try {
             retObjectCreateFromPeerHostName = classType.Invoke("CreateFromPeerHostName", peerHostName);
-            JCObject objCreateFromPeerHostName = (JCObject)retObjectCreateFromPeerHostName;
-            return new PeerName(objCreateFromPeerHostName);
+            return new PeerName(retObjectCreateFromPeerHostName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromPeerHostName != null ? retObjectCreateFromPeerHostName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromPeerHostName != null ? retObjectCreateFromPeerHostName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -344,10 +343,9 @@ public class PeerName extends NetObject  {
         java.lang.Object retObjectCreateRelativePeerName = null;
         try {
             retObjectCreateRelativePeerName = classType.Invoke("CreateRelativePeerName", peerName == null ? null : peerName.getJCOInstance(), classifier);
-            JCObject objCreateRelativePeerName = (JCObject)retObjectCreateRelativePeerName;
-            return new PeerName(objCreateRelativePeerName);
+            return new PeerName(retObjectCreateRelativePeerName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateRelativePeerName != null ? retObjectCreateRelativePeerName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRelativePeerName != null ? retObjectCreateRelativePeerName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

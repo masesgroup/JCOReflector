@@ -201,10 +201,9 @@ public class PerformanceCounterPermissionAttribute extends system.security.permi
         java.lang.Object retObjectCreatePermission = null;
         try {
             retObjectCreatePermission = classInstance.Invoke("CreatePermission");
-            JCObject objCreatePermission = (JCObject)retObjectCreatePermission;
-            return new IPermissionImplementation(objCreatePermission);
+            return new IPermissionImplementation(retObjectCreatePermission);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePermission != null ? retObjectCreatePermission.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePermission != null ? retObjectCreatePermission.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -227,10 +226,9 @@ public class PerformanceCounterPermissionAttribute extends system.security.permi
         java.lang.Object retObjectPermissionAccess = null;
         try {
             retObjectPermissionAccess = classInstance.Get("PermissionAccess");
-            JCObject val = (JCObject)retObjectPermissionAccess;
-            return new PerformanceCounterPermissionAccess(val);
+            return new PerformanceCounterPermissionAccess(retObjectPermissionAccess);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPermissionAccess != null ? retObjectPermissionAccess.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPermissionAccess != null ? retObjectPermissionAccess.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -336,10 +336,9 @@ public class IBuildEngine4Implementation extends NetObject implements IBuildEngi
         java.lang.Object retObjectBuildProjectFilesInParallel = null;
         try {
             retObjectBuildProjectFilesInParallel = classInstance.Invoke("BuildProjectFilesInParallel", projectFileNames, targetNames, toObjectFromArray(globalProperties), toObjectFromArray(removeGlobalProperties), toolsVersion, returnTargetOutputs);
-            JCObject objBuildProjectFilesInParallel = (JCObject)retObjectBuildProjectFilesInParallel;
-            return new BuildEngineResult(objBuildProjectFilesInParallel);
+            return new BuildEngineResult(retObjectBuildProjectFilesInParallel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildProjectFilesInParallel != null ? retObjectBuildProjectFilesInParallel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildProjectFilesInParallel != null ? retObjectBuildProjectFilesInParallel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -364,10 +363,9 @@ public class IBuildEngine4Implementation extends NetObject implements IBuildEngi
         java.lang.Object retObjectBuildProjectFilesInParallel = null;
         try {
             retObjectBuildProjectFilesInParallel = classInstance.Invoke("BuildProjectFilesInParallel", dupParam0.getJCRefOut(), dupParam1.getJCRefOut(), toObjectFromArray(dupParam2), toObjectFromArray(dupParam3), dupParam4.getJCRefOut(), dupParam5);
-            JCObject objBuildProjectFilesInParallel = (JCObject)retObjectBuildProjectFilesInParallel;
-            return new BuildEngineResult(objBuildProjectFilesInParallel);
+            return new BuildEngineResult(retObjectBuildProjectFilesInParallel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildProjectFilesInParallel != null ? retObjectBuildProjectFilesInParallel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildProjectFilesInParallel != null ? retObjectBuildProjectFilesInParallel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -388,10 +386,9 @@ public class IBuildEngine4Implementation extends NetObject implements IBuildEngi
         java.lang.Object retObjectGetRegisteredTaskObject = null;
         try {
             retObjectGetRegisteredTaskObject = classInstance.Invoke("GetRegisteredTaskObject", key == null ? null : key.getJCOInstance(), lifetime == null ? null : lifetime.getJCOInstance());
-            JCObject objGetRegisteredTaskObject = (JCObject)retObjectGetRegisteredTaskObject;
-            return new NetObject(objGetRegisteredTaskObject);
+            return new NetObject(retObjectGetRegisteredTaskObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRegisteredTaskObject != null ? retObjectGetRegisteredTaskObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRegisteredTaskObject != null ? retObjectGetRegisteredTaskObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -412,10 +409,9 @@ public class IBuildEngine4Implementation extends NetObject implements IBuildEngi
         java.lang.Object retObjectUnregisterTaskObject = null;
         try {
             retObjectUnregisterTaskObject = classInstance.Invoke("UnregisterTaskObject", key == null ? null : key.getJCOInstance(), lifetime == null ? null : lifetime.getJCOInstance());
-            JCObject objUnregisterTaskObject = (JCObject)retObjectUnregisterTaskObject;
-            return new NetObject(objUnregisterTaskObject);
+            return new NetObject(retObjectUnregisterTaskObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnregisterTaskObject != null ? retObjectUnregisterTaskObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnregisterTaskObject != null ? retObjectUnregisterTaskObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

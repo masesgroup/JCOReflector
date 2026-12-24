@@ -203,10 +203,9 @@ public class ICancelableTaskImplementation extends NetObject implements ICancela
         java.lang.Object retObjectBuildEngine = null;
         try {
             retObjectBuildEngine = classInstance.Get("BuildEngine");
-            JCObject val = (JCObject)retObjectBuildEngine;
-            return new IBuildEngineImplementation(val);
+            return new IBuildEngineImplementation(retObjectBuildEngine);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildEngine != null ? retObjectBuildEngine.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildEngine != null ? retObjectBuildEngine.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -242,10 +241,9 @@ public class ICancelableTaskImplementation extends NetObject implements ICancela
         java.lang.Object retObjectHostObject = null;
         try {
             retObjectHostObject = classInstance.Get("HostObject");
-            JCObject val = (JCObject)retObjectHostObject;
-            return new ITaskHostImplementation(val);
+            return new ITaskHostImplementation(retObjectHostObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHostObject != null ? retObjectHostObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHostObject != null ? retObjectHostObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

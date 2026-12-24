@@ -240,10 +240,9 @@ public class MemberInfo extends NetObject  {
         java.lang.Object retObjectGetCustomAttributesData = null;
         try {
             retObjectGetCustomAttributesData = classInstance.Invoke("GetCustomAttributesData");
-            JCObject objGetCustomAttributesData = (JCObject)retObjectGetCustomAttributesData;
-            return new IList_1Implementation(objGetCustomAttributesData);
+            return new IList_1Implementation(retObjectGetCustomAttributesData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCustomAttributesData != null ? retObjectGetCustomAttributesData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCustomAttributesData != null ? retObjectGetCustomAttributesData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -411,10 +410,9 @@ public class MemberInfo extends NetObject  {
         java.lang.Object retObjectCustomAttributes = null;
         try {
             retObjectCustomAttributes = classInstance.Get("CustomAttributes");
-            JCObject val = (JCObject)retObjectCustomAttributes;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectCustomAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCustomAttributes != null ? retObjectCustomAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCustomAttributes != null ? retObjectCustomAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -433,10 +431,9 @@ public class MemberInfo extends NetObject  {
         java.lang.Object retObjectMemberType = null;
         try {
             retObjectMemberType = classInstance.Get("MemberType");
-            JCObject val = (JCObject)retObjectMemberType;
-            return new MemberTypes(val);
+            return new MemberTypes(retObjectMemberType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMemberType != null ? retObjectMemberType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMemberType != null ? retObjectMemberType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -465,10 +462,9 @@ public class MemberInfo extends NetObject  {
         java.lang.Object retObjectModule = null;
         try {
             retObjectModule = classInstance.Get("Module");
-            JCObject val = (JCObject)retObjectModule;
-            return new Module(val);
+            return new Module(retObjectModule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModule != null ? retObjectModule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModule != null ? retObjectModule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -508,10 +504,9 @@ public class MemberInfo extends NetObject  {
         java.lang.Object retObjectDeclaringType = null;
         try {
             retObjectDeclaringType = classInstance.Get("DeclaringType");
-            JCObject val = (JCObject)retObjectDeclaringType;
-            return new NetType(val);
+            return new NetType(retObjectDeclaringType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeclaringType != null ? retObjectDeclaringType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeclaringType != null ? retObjectDeclaringType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -530,10 +525,9 @@ public class MemberInfo extends NetObject  {
         java.lang.Object retObjectReflectedType = null;
         try {
             retObjectReflectedType = classInstance.Get("ReflectedType");
-            JCObject val = (JCObject)retObjectReflectedType;
-            return new NetType(val);
+            return new NetType(retObjectReflectedType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReflectedType != null ? retObjectReflectedType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReflectedType != null ? retObjectReflectedType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

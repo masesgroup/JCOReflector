@@ -187,10 +187,9 @@ public class XmlSchemaAttributeGroupRef extends system.xml.schema.XmlSchemaAnnot
         java.lang.Object retObjectRefName = null;
         try {
             retObjectRefName = classInstance.Get("RefName");
-            JCObject val = (JCObject)retObjectRefName;
-            return new XmlQualifiedName(val);
+            return new XmlQualifiedName(retObjectRefName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRefName != null ? retObjectRefName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRefName != null ? retObjectRefName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

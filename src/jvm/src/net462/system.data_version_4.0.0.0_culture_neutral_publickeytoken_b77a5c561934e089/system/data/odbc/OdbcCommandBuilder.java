@@ -214,10 +214,9 @@ public class OdbcCommandBuilder extends system.data.common.DbCommandBuilder  {
         java.lang.Object retObjectGetDeleteCommand = null;
         try {
             retObjectGetDeleteCommand = classInstance.Invoke("GetDeleteCommand");
-            JCObject objGetDeleteCommand = (JCObject)retObjectGetDeleteCommand;
-            return new OdbcCommand(objGetDeleteCommand);
+            return new OdbcCommand(retObjectGetDeleteCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDeleteCommand != null ? retObjectGetDeleteCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDeleteCommand != null ? retObjectGetDeleteCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -246,10 +245,9 @@ public class OdbcCommandBuilder extends system.data.common.DbCommandBuilder  {
         java.lang.Object retObjectGetDeleteCommand = null;
         try {
             retObjectGetDeleteCommand = classInstance.Invoke("GetDeleteCommand", useColumnsForParameterNames);
-            JCObject objGetDeleteCommand = (JCObject)retObjectGetDeleteCommand;
-            return new OdbcCommand(objGetDeleteCommand);
+            return new OdbcCommand(retObjectGetDeleteCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDeleteCommand != null ? retObjectGetDeleteCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDeleteCommand != null ? retObjectGetDeleteCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -277,10 +275,9 @@ public class OdbcCommandBuilder extends system.data.common.DbCommandBuilder  {
         java.lang.Object retObjectGetInsertCommand = null;
         try {
             retObjectGetInsertCommand = classInstance.Invoke("GetInsertCommand");
-            JCObject objGetInsertCommand = (JCObject)retObjectGetInsertCommand;
-            return new OdbcCommand(objGetInsertCommand);
+            return new OdbcCommand(retObjectGetInsertCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInsertCommand != null ? retObjectGetInsertCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInsertCommand != null ? retObjectGetInsertCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -309,10 +306,9 @@ public class OdbcCommandBuilder extends system.data.common.DbCommandBuilder  {
         java.lang.Object retObjectGetInsertCommand = null;
         try {
             retObjectGetInsertCommand = classInstance.Invoke("GetInsertCommand", useColumnsForParameterNames);
-            JCObject objGetInsertCommand = (JCObject)retObjectGetInsertCommand;
-            return new OdbcCommand(objGetInsertCommand);
+            return new OdbcCommand(retObjectGetInsertCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInsertCommand != null ? retObjectGetInsertCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInsertCommand != null ? retObjectGetInsertCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -340,10 +336,9 @@ public class OdbcCommandBuilder extends system.data.common.DbCommandBuilder  {
         java.lang.Object retObjectGetUpdateCommand = null;
         try {
             retObjectGetUpdateCommand = classInstance.Invoke("GetUpdateCommand");
-            JCObject objGetUpdateCommand = (JCObject)retObjectGetUpdateCommand;
-            return new OdbcCommand(objGetUpdateCommand);
+            return new OdbcCommand(retObjectGetUpdateCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUpdateCommand != null ? retObjectGetUpdateCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUpdateCommand != null ? retObjectGetUpdateCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -372,10 +367,9 @@ public class OdbcCommandBuilder extends system.data.common.DbCommandBuilder  {
         java.lang.Object retObjectGetUpdateCommand = null;
         try {
             retObjectGetUpdateCommand = classInstance.Invoke("GetUpdateCommand", useColumnsForParameterNames);
-            JCObject objGetUpdateCommand = (JCObject)retObjectGetUpdateCommand;
-            return new OdbcCommand(objGetUpdateCommand);
+            return new OdbcCommand(retObjectGetUpdateCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUpdateCommand != null ? retObjectGetUpdateCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUpdateCommand != null ? retObjectGetUpdateCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -559,10 +553,9 @@ public class OdbcCommandBuilder extends system.data.common.DbCommandBuilder  {
         java.lang.Object retObjectDataAdapter = null;
         try {
             retObjectDataAdapter = classInstance.Get("DataAdapter");
-            JCObject val = (JCObject)retObjectDataAdapter;
-            return new OdbcDataAdapter(val);
+            return new OdbcDataAdapter(retObjectDataAdapter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataAdapter != null ? retObjectDataAdapter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataAdapter != null ? retObjectDataAdapter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

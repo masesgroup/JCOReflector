@@ -172,10 +172,9 @@ public class StreamUpgradeProvider extends system.servicemodel.channels.Communic
         java.lang.Object retObjectCreateUpgradeAcceptor = null;
         try {
             retObjectCreateUpgradeAcceptor = classInstance.Invoke("CreateUpgradeAcceptor");
-            JCObject objCreateUpgradeAcceptor = (JCObject)retObjectCreateUpgradeAcceptor;
-            return new StreamUpgradeAcceptor(objCreateUpgradeAcceptor);
+            return new StreamUpgradeAcceptor(retObjectCreateUpgradeAcceptor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateUpgradeAcceptor != null ? retObjectCreateUpgradeAcceptor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUpgradeAcceptor != null ? retObjectCreateUpgradeAcceptor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -196,10 +195,9 @@ public class StreamUpgradeProvider extends system.servicemodel.channels.Communic
         java.lang.Object retObjectCreateUpgradeInitiator = null;
         try {
             retObjectCreateUpgradeInitiator = classInstance.Invoke("CreateUpgradeInitiator", remoteAddress == null ? null : remoteAddress.getJCOInstance(), via == null ? null : via.getJCOInstance());
-            JCObject objCreateUpgradeInitiator = (JCObject)retObjectCreateUpgradeInitiator;
-            return new StreamUpgradeInitiator(objCreateUpgradeInitiator);
+            return new StreamUpgradeInitiator(retObjectCreateUpgradeInitiator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateUpgradeInitiator != null ? retObjectCreateUpgradeInitiator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUpgradeInitiator != null ? retObjectCreateUpgradeInitiator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

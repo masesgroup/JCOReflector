@@ -262,10 +262,9 @@ public class RuleSet extends NetObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new RuleSet(objClone);
+            return new RuleSet(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -324,10 +323,9 @@ public class RuleSet extends NetObject  {
         java.lang.Object retObjectRules = null;
         try {
             retObjectRules = classInstance.Get("Rules");
-            JCObject val = (JCObject)retObjectRules;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectRules);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRules != null ? retObjectRules.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRules != null ? retObjectRules.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -442,10 +440,9 @@ public class RuleSet extends NetObject  {
         java.lang.Object retObjectChainingBehavior = null;
         try {
             retObjectChainingBehavior = classInstance.Get("ChainingBehavior");
-            JCObject val = (JCObject)retObjectChainingBehavior;
-            return new RuleChainingBehavior(val);
+            return new RuleChainingBehavior(retObjectChainingBehavior);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChainingBehavior != null ? retObjectChainingBehavior.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChainingBehavior != null ? retObjectChainingBehavior.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

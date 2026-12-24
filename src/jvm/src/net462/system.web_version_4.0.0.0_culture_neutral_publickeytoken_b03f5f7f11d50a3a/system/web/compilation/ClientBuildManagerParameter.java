@@ -187,10 +187,9 @@ public class ClientBuildManagerParameter extends NetObject  {
         java.lang.Object retObjectExcludedVirtualPaths = null;
         try {
             retObjectExcludedVirtualPaths = classInstance.Get("ExcludedVirtualPaths");
-            JCObject val = (JCObject)retObjectExcludedVirtualPaths;
-            return new List_1(val);
+            return new List_1(retObjectExcludedVirtualPaths);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExcludedVirtualPaths != null ? retObjectExcludedVirtualPaths.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExcludedVirtualPaths != null ? retObjectExcludedVirtualPaths.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -285,10 +284,9 @@ public class ClientBuildManagerParameter extends NetObject  {
         java.lang.Object retObjectPrecompilationFlags = null;
         try {
             retObjectPrecompilationFlags = classInstance.Get("PrecompilationFlags");
-            JCObject val = (JCObject)retObjectPrecompilationFlags;
-            return new PrecompilationFlags(val);
+            return new PrecompilationFlags(retObjectPrecompilationFlags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrecompilationFlags != null ? retObjectPrecompilationFlags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrecompilationFlags != null ? retObjectPrecompilationFlags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

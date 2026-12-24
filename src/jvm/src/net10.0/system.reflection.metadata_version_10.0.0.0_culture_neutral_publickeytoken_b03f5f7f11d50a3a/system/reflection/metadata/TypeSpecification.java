@@ -174,10 +174,9 @@ public class TypeSpecification extends system.ValueType  {
         java.lang.Object retObjectGetCustomAttributes = null;
         try {
             retObjectGetCustomAttributes = classInstance.Invoke("GetCustomAttributes");
-            JCObject objGetCustomAttributes = (JCObject)retObjectGetCustomAttributes;
-            return new CustomAttributeHandleCollection(objGetCustomAttributes);
+            return new CustomAttributeHandleCollection(retObjectGetCustomAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCustomAttributes != null ? retObjectGetCustomAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCustomAttributes != null ? retObjectGetCustomAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -203,10 +202,9 @@ public class TypeSpecification extends system.ValueType  {
         java.lang.Object retObjectSignature = null;
         try {
             retObjectSignature = classInstance.Get("Signature");
-            JCObject val = (JCObject)retObjectSignature;
-            return new BlobHandle(val);
+            return new BlobHandle(retObjectSignature);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSignature != null ? retObjectSignature.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSignature != null ? retObjectSignature.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

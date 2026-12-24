@@ -173,10 +173,9 @@ public class TcpConnectionInformation extends NetObject  {
         java.lang.Object retObjectLocalEndPoint = null;
         try {
             retObjectLocalEndPoint = classInstance.Get("LocalEndPoint");
-            JCObject val = (JCObject)retObjectLocalEndPoint;
-            return new IPEndPoint(val);
+            return new IPEndPoint(retObjectLocalEndPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalEndPoint != null ? retObjectLocalEndPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalEndPoint != null ? retObjectLocalEndPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -195,10 +194,9 @@ public class TcpConnectionInformation extends NetObject  {
         java.lang.Object retObjectRemoteEndPoint = null;
         try {
             retObjectRemoteEndPoint = classInstance.Get("RemoteEndPoint");
-            JCObject val = (JCObject)retObjectRemoteEndPoint;
-            return new IPEndPoint(val);
+            return new IPEndPoint(retObjectRemoteEndPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoteEndPoint != null ? retObjectRemoteEndPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoteEndPoint != null ? retObjectRemoteEndPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +215,9 @@ public class TcpConnectionInformation extends NetObject  {
         java.lang.Object retObjectState = null;
         try {
             retObjectState = classInstance.Get("State");
-            JCObject val = (JCObject)retObjectState;
-            return new TcpState(val);
+            return new TcpState(retObjectState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectState != null ? retObjectState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectState != null ? retObjectState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

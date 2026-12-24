@@ -219,10 +219,9 @@ public class PopupEventArgs extends system.componentmodel.CancelEventArgs  {
         java.lang.Object retObjectToolTipSize = null;
         try {
             retObjectToolTipSize = classInstance.Get("ToolTipSize");
-            JCObject val = (JCObject)retObjectToolTipSize;
-            return new Size(val);
+            return new Size(retObjectToolTipSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToolTipSize != null ? retObjectToolTipSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToolTipSize != null ? retObjectToolTipSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +257,9 @@ public class PopupEventArgs extends system.componentmodel.CancelEventArgs  {
         java.lang.Object retObjectAssociatedControl = null;
         try {
             retObjectAssociatedControl = classInstance.Get("AssociatedControl");
-            JCObject val = (JCObject)retObjectAssociatedControl;
-            return new Control(val);
+            return new Control(retObjectAssociatedControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssociatedControl != null ? retObjectAssociatedControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssociatedControl != null ? retObjectAssociatedControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +278,9 @@ public class PopupEventArgs extends system.componentmodel.CancelEventArgs  {
         java.lang.Object retObjectAssociatedWindow = null;
         try {
             retObjectAssociatedWindow = classInstance.Get("AssociatedWindow");
-            JCObject val = (JCObject)retObjectAssociatedWindow;
-            return new IWin32WindowImplementation(val);
+            return new IWin32WindowImplementation(retObjectAssociatedWindow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssociatedWindow != null ? retObjectAssociatedWindow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssociatedWindow != null ? retObjectAssociatedWindow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -200,10 +200,9 @@ public class CachingSectionGroup extends system.configuration.ConfigurationSecti
         java.lang.Object retObjectMemoryCaches = null;
         try {
             retObjectMemoryCaches = classInstance.Get("MemoryCaches");
-            JCObject val = (JCObject)retObjectMemoryCaches;
-            return new MemoryCacheSection(val);
+            return new MemoryCacheSection(retObjectMemoryCaches);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMemoryCaches != null ? retObjectMemoryCaches.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMemoryCaches != null ? retObjectMemoryCaches.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

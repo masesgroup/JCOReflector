@@ -192,10 +192,9 @@ public class SingleSignOnDescriptor extends system.identitymodel.metadata.RoleDe
         java.lang.Object retObjectNameIdentifierFormats = null;
         try {
             retObjectNameIdentifierFormats = classInstance.Get("NameIdentifierFormats");
-            JCObject val = (JCObject)retObjectNameIdentifierFormats;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectNameIdentifierFormats);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNameIdentifierFormats != null ? retObjectNameIdentifierFormats.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNameIdentifierFormats != null ? retObjectNameIdentifierFormats.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -214,10 +213,9 @@ public class SingleSignOnDescriptor extends system.identitymodel.metadata.RoleDe
         java.lang.Object retObjectSingleLogoutServices = null;
         try {
             retObjectSingleLogoutServices = classInstance.Get("SingleLogoutServices");
-            JCObject val = (JCObject)retObjectSingleLogoutServices;
-            return new Collection_1(val);
+            return new Collection_1(retObjectSingleLogoutServices);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSingleLogoutServices != null ? retObjectSingleLogoutServices.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSingleLogoutServices != null ? retObjectSingleLogoutServices.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -236,10 +234,9 @@ public class SingleSignOnDescriptor extends system.identitymodel.metadata.RoleDe
         java.lang.Object retObjectArtifactResolutionServices = null;
         try {
             retObjectArtifactResolutionServices = classInstance.Get("ArtifactResolutionServices");
-            JCObject val = (JCObject)retObjectArtifactResolutionServices;
-            return new IndexedProtocolEndpointDictionary(val);
+            return new IndexedProtocolEndpointDictionary(retObjectArtifactResolutionServices);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectArtifactResolutionServices != null ? retObjectArtifactResolutionServices.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectArtifactResolutionServices != null ? retObjectArtifactResolutionServices.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

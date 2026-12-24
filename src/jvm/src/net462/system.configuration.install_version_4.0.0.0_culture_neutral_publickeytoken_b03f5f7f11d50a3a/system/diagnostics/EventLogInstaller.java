@@ -447,10 +447,9 @@ public class EventLogInstaller extends system.configuration.install.ComponentIns
         java.lang.Object retObjectUninstallAction = null;
         try {
             retObjectUninstallAction = classInstance.Get("UninstallAction");
-            JCObject val = (JCObject)retObjectUninstallAction;
-            return new UninstallAction(val);
+            return new UninstallAction(retObjectUninstallAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUninstallAction != null ? retObjectUninstallAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUninstallAction != null ? retObjectUninstallAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

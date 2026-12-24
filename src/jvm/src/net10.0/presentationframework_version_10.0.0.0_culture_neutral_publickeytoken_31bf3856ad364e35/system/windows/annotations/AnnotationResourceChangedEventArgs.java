@@ -208,10 +208,9 @@ public class AnnotationResourceChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectAnnotation = null;
         try {
             retObjectAnnotation = classInstance.Get("Annotation");
-            JCObject val = (JCObject)retObjectAnnotation;
-            return new Annotation(val);
+            return new Annotation(retObjectAnnotation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnnotation != null ? retObjectAnnotation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnnotation != null ? retObjectAnnotation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +229,9 @@ public class AnnotationResourceChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectAction = null;
         try {
             retObjectAction = classInstance.Get("Action");
-            JCObject val = (JCObject)retObjectAction;
-            return new AnnotationAction(val);
+            return new AnnotationAction(retObjectAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -252,10 +250,9 @@ public class AnnotationResourceChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectResource = null;
         try {
             retObjectResource = classInstance.Get("Resource");
-            JCObject val = (JCObject)retObjectResource;
-            return new AnnotationResource(val);
+            return new AnnotationResource(retObjectResource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResource != null ? retObjectResource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResource != null ? retObjectResource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

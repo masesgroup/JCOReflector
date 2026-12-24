@@ -529,10 +529,9 @@ public class Timer extends system.componentmodel.Component  {
         java.lang.Object retObjectSynchronizingObject = null;
         try {
             retObjectSynchronizingObject = classInstance.Get("SynchronizingObject");
-            JCObject val = (JCObject)retObjectSynchronizingObject;
-            return new ISynchronizeInvokeImplementation(val);
+            return new ISynchronizeInvokeImplementation(retObjectSynchronizingObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSynchronizingObject != null ? retObjectSynchronizingObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSynchronizingObject != null ? retObjectSynchronizingObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

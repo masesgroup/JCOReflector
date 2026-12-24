@@ -224,10 +224,9 @@ public class XmlQueryContext extends NetObject  {
         java.lang.Object retObjectInvokeXsltLateBoundFunction = null;
         try {
             retObjectInvokeXsltLateBoundFunction = classInstance.Invoke("InvokeXsltLateBoundFunction", name, namespaceUri, toObjectFromArray(args));
-            JCObject objInvokeXsltLateBoundFunction = (JCObject)retObjectInvokeXsltLateBoundFunction;
-            return new IList_1Implementation(objInvokeXsltLateBoundFunction);
+            return new IList_1Implementation(retObjectInvokeXsltLateBoundFunction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvokeXsltLateBoundFunction != null ? retObjectInvokeXsltLateBoundFunction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvokeXsltLateBoundFunction != null ? retObjectInvokeXsltLateBoundFunction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -252,10 +251,9 @@ public class XmlQueryContext extends NetObject  {
         java.lang.Object retObjectGetLateBoundObject = null;
         try {
             retObjectGetLateBoundObject = classInstance.Invoke("GetLateBoundObject", namespaceUri);
-            JCObject objGetLateBoundObject = (JCObject)retObjectGetLateBoundObject;
-            return new NetObject(objGetLateBoundObject);
+            return new NetObject(retObjectGetLateBoundObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLateBoundObject != null ? retObjectGetLateBoundObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLateBoundObject != null ? retObjectGetLateBoundObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -281,10 +279,9 @@ public class XmlQueryContext extends NetObject  {
         java.lang.Object retObjectGetParameter = null;
         try {
             retObjectGetParameter = classInstance.Invoke("GetParameter", localName, namespaceUri);
-            JCObject objGetParameter = (JCObject)retObjectGetParameter;
-            return new NetObject(objGetParameter);
+            return new NetObject(retObjectGetParameter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetParameter != null ? retObjectGetParameter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetParameter != null ? retObjectGetParameter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +316,9 @@ public class XmlQueryContext extends NetObject  {
         java.lang.Object retObjectGetDataSource = null;
         try {
             retObjectGetDataSource = classInstance.Invoke("GetDataSource", uriRelative, uriBase);
-            JCObject objGetDataSource = (JCObject)retObjectGetDataSource;
-            return new XPathNavigator(objGetDataSource);
+            return new XPathNavigator(retObjectGetDataSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDataSource != null ? retObjectGetDataSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDataSource != null ? retObjectGetDataSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -362,10 +358,9 @@ public class XmlQueryContext extends NetObject  {
         java.lang.Object retObjectDefaultNameTable = null;
         try {
             retObjectDefaultNameTable = classInstance.Get("DefaultNameTable");
-            JCObject val = (JCObject)retObjectDefaultNameTable;
-            return new XmlNameTable(val);
+            return new XmlNameTable(retObjectDefaultNameTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultNameTable != null ? retObjectDefaultNameTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultNameTable != null ? retObjectDefaultNameTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -384,10 +379,9 @@ public class XmlQueryContext extends NetObject  {
         java.lang.Object retObjectQueryNameTable = null;
         try {
             retObjectQueryNameTable = classInstance.Get("QueryNameTable");
-            JCObject val = (JCObject)retObjectQueryNameTable;
-            return new XmlNameTable(val);
+            return new XmlNameTable(retObjectQueryNameTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQueryNameTable != null ? retObjectQueryNameTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQueryNameTable != null ? retObjectQueryNameTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -416,10 +410,9 @@ public class XmlQueryContext extends NetObject  {
         java.lang.Object retObjectDefaultDataSource = null;
         try {
             retObjectDefaultDataSource = classInstance.Get("DefaultDataSource");
-            JCObject val = (JCObject)retObjectDefaultDataSource;
-            return new XPathNavigator(val);
+            return new XPathNavigator(retObjectDefaultDataSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultDataSource != null ? retObjectDefaultDataSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultDataSource != null ? retObjectDefaultDataSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

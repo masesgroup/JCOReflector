@@ -217,10 +217,9 @@ public class SizeChangedEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectNewSize = null;
         try {
             retObjectNewSize = classInstance.Get("NewSize");
-            JCObject val = (JCObject)retObjectNewSize;
-            return new Size(val);
+            return new Size(retObjectNewSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewSize != null ? retObjectNewSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewSize != null ? retObjectNewSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +238,9 @@ public class SizeChangedEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectPreviousSize = null;
         try {
             retObjectPreviousSize = classInstance.Get("PreviousSize");
-            JCObject val = (JCObject)retObjectPreviousSize;
-            return new Size(val);
+            return new Size(retObjectPreviousSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreviousSize != null ? retObjectPreviousSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreviousSize != null ? retObjectPreviousSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

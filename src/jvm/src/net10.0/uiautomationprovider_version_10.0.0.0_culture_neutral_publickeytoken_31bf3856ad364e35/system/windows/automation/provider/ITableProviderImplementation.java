@@ -163,10 +163,9 @@ public class ITableProviderImplementation extends NetObject implements ITablePro
         java.lang.Object retObjectGetItem = null;
         try {
             retObjectGetItem = classInstance.Invoke("GetItem", row, column);
-            JCObject objGetItem = (JCObject)retObjectGetItem;
-            return new IRawElementProviderSimpleImplementation(objGetItem);
+            return new IRawElementProviderSimpleImplementation(retObjectGetItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetItem != null ? retObjectGetItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetItem != null ? retObjectGetItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -339,10 +338,9 @@ public class ITableProviderImplementation extends NetObject implements ITablePro
         java.lang.Object retObjectRowOrColumnMajor = null;
         try {
             retObjectRowOrColumnMajor = classInstance.Get("RowOrColumnMajor");
-            JCObject val = (JCObject)retObjectRowOrColumnMajor;
-            return new RowOrColumnMajor(val);
+            return new RowOrColumnMajor(retObjectRowOrColumnMajor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRowOrColumnMajor != null ? retObjectRowOrColumnMajor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRowOrColumnMajor != null ? retObjectRowOrColumnMajor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -159,10 +159,9 @@ public class IHierarchicalDataSourceImplementation extends NetObject implements 
         java.lang.Object retObjectGetHierarchicalView = null;
         try {
             retObjectGetHierarchicalView = classInstance.Invoke("GetHierarchicalView", viewPath);
-            JCObject objGetHierarchicalView = (JCObject)retObjectGetHierarchicalView;
-            return new HierarchicalDataSourceView(objGetHierarchicalView);
+            return new HierarchicalDataSourceView(retObjectGetHierarchicalView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHierarchicalView != null ? retObjectGetHierarchicalView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHierarchicalView != null ? retObjectGetHierarchicalView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

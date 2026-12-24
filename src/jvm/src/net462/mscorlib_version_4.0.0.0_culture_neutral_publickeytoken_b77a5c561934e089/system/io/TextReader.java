@@ -372,10 +372,9 @@ public class TextReader extends system.MarshalByRefObject implements AutoCloseab
         java.lang.Object retObjectSynchronized = null;
         try {
             retObjectSynchronized = classType.Invoke("Synchronized", reader == null ? null : reader.getJCOInstance());
-            JCObject objSynchronized = (JCObject)retObjectSynchronized;
-            return new TextReader(objSynchronized);
+            return new TextReader(retObjectSynchronized);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSynchronized != null ? retObjectSynchronized.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSynchronized != null ? retObjectSynchronized.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -454,10 +453,9 @@ public class TextReader extends system.MarshalByRefObject implements AutoCloseab
         java.lang.Object retObjectReadAsync = null;
         try {
             retObjectReadAsync = classInstance.Invoke("ReadAsync", buffer, index, count);
-            JCObject objReadAsync = (JCObject)retObjectReadAsync;
-            return new Task_1(objReadAsync);
+            return new Task_1(retObjectReadAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -487,10 +485,9 @@ public class TextReader extends system.MarshalByRefObject implements AutoCloseab
         java.lang.Object retObjectReadAsync = null;
         try {
             retObjectReadAsync = classInstance.Invoke("ReadAsync", dupParam0.getJCRefOut(), dupParam1, dupParam2);
-            JCObject objReadAsync = (JCObject)retObjectReadAsync;
-            return new Task_1(objReadAsync);
+            return new Task_1(retObjectReadAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -518,10 +515,9 @@ public class TextReader extends system.MarshalByRefObject implements AutoCloseab
         java.lang.Object retObjectReadBlockAsync = null;
         try {
             retObjectReadBlockAsync = classInstance.Invoke("ReadBlockAsync", buffer, index, count);
-            JCObject objReadBlockAsync = (JCObject)retObjectReadBlockAsync;
-            return new Task_1(objReadBlockAsync);
+            return new Task_1(retObjectReadBlockAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadBlockAsync != null ? retObjectReadBlockAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadBlockAsync != null ? retObjectReadBlockAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -549,10 +545,9 @@ public class TextReader extends system.MarshalByRefObject implements AutoCloseab
         java.lang.Object retObjectReadBlockAsync = null;
         try {
             retObjectReadBlockAsync = classInstance.Invoke("ReadBlockAsync", dupParam0.getJCRefOut(), dupParam1, dupParam2);
-            JCObject objReadBlockAsync = (JCObject)retObjectReadBlockAsync;
-            return new Task_1(objReadBlockAsync);
+            return new Task_1(retObjectReadBlockAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadBlockAsync != null ? retObjectReadBlockAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadBlockAsync != null ? retObjectReadBlockAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -580,10 +575,9 @@ public class TextReader extends system.MarshalByRefObject implements AutoCloseab
         java.lang.Object retObjectReadLineAsync = null;
         try {
             retObjectReadLineAsync = classInstance.Invoke("ReadLineAsync");
-            JCObject objReadLineAsync = (JCObject)retObjectReadLineAsync;
-            return new Task_1(objReadLineAsync);
+            return new Task_1(retObjectReadLineAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadLineAsync != null ? retObjectReadLineAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadLineAsync != null ? retObjectReadLineAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -608,10 +602,9 @@ public class TextReader extends system.MarshalByRefObject implements AutoCloseab
         java.lang.Object retObjectReadToEndAsync = null;
         try {
             retObjectReadToEndAsync = classInstance.Invoke("ReadToEndAsync");
-            JCObject objReadToEndAsync = (JCObject)retObjectReadToEndAsync;
-            return new Task_1(objReadToEndAsync);
+            return new Task_1(retObjectReadToEndAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadToEndAsync != null ? retObjectReadToEndAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadToEndAsync != null ? retObjectReadToEndAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

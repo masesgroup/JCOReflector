@@ -321,10 +321,9 @@ public class BindingExpressionBase extends system.windows.Expression  {
         java.lang.Object retObjectValidationErrors = null;
         try {
             retObjectValidationErrors = classInstance.Get("ValidationErrors");
-            JCObject val = (JCObject)retObjectValidationErrors;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectValidationErrors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidationErrors != null ? retObjectValidationErrors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidationErrors != null ? retObjectValidationErrors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -343,10 +342,9 @@ public class BindingExpressionBase extends system.windows.Expression  {
         java.lang.Object retObjectValidationError = null;
         try {
             retObjectValidationError = classInstance.Get("ValidationError");
-            JCObject val = (JCObject)retObjectValidationError;
-            return new ValidationError(val);
+            return new ValidationError(retObjectValidationError);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidationError != null ? retObjectValidationError.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidationError != null ? retObjectValidationError.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -365,10 +363,9 @@ public class BindingExpressionBase extends system.windows.Expression  {
         java.lang.Object retObjectParentBindingBase = null;
         try {
             retObjectParentBindingBase = classInstance.Get("ParentBindingBase");
-            JCObject val = (JCObject)retObjectParentBindingBase;
-            return new BindingBase(val);
+            return new BindingBase(retObjectParentBindingBase);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParentBindingBase != null ? retObjectParentBindingBase.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParentBindingBase != null ? retObjectParentBindingBase.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -390,10 +387,9 @@ public class BindingExpressionBase extends system.windows.Expression  {
         java.lang.Object retObjectBindingGroup = null;
         try {
             retObjectBindingGroup = classInstance.Get("BindingGroup");
-            JCObject val = (JCObject)retObjectBindingGroup;
-            return new BindingGroup(val);
+            return new BindingGroup(retObjectBindingGroup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBindingGroup != null ? retObjectBindingGroup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBindingGroup != null ? retObjectBindingGroup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -412,10 +408,9 @@ public class BindingExpressionBase extends system.windows.Expression  {
         java.lang.Object retObjectStatus = null;
         try {
             retObjectStatus = classInstance.Get("Status");
-            JCObject val = (JCObject)retObjectStatus;
-            return new BindingStatus(val);
+            return new BindingStatus(retObjectStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStatus != null ? retObjectStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStatus != null ? retObjectStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -444,10 +439,9 @@ public class BindingExpressionBase extends system.windows.Expression  {
         java.lang.Object retObjectTarget = null;
         try {
             retObjectTarget = classInstance.Get("Target");
-            JCObject val = (JCObject)retObjectTarget;
-            return new DependencyObject(val);
+            return new DependencyObject(retObjectTarget);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTarget != null ? retObjectTarget.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTarget != null ? retObjectTarget.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -466,10 +460,9 @@ public class BindingExpressionBase extends system.windows.Expression  {
         java.lang.Object retObjectTargetProperty = null;
         try {
             retObjectTargetProperty = classInstance.Get("TargetProperty");
-            JCObject val = (JCObject)retObjectTargetProperty;
-            return new DependencyProperty(val);
+            return new DependencyProperty(retObjectTargetProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTargetProperty != null ? retObjectTargetProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTargetProperty != null ? retObjectTargetProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

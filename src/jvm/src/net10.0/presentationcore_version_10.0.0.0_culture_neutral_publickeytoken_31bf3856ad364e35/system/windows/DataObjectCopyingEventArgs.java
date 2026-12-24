@@ -204,10 +204,9 @@ public class DataObjectCopyingEventArgs extends system.windows.DataObjectEventAr
         java.lang.Object retObjectDataObject = null;
         try {
             retObjectDataObject = classInstance.Get("DataObject");
-            JCObject val = (JCObject)retObjectDataObject;
-            return new IDataObjectImplementation(val);
+            return new IDataObjectImplementation(retObjectDataObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataObject != null ? retObjectDataObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataObject != null ? retObjectDataObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

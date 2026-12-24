@@ -236,10 +236,9 @@ public class HttpResponseMessage extends NetObject implements AutoCloseable {
         java.lang.Object retObjectEnsureSuccessStatusCode = null;
         try {
             retObjectEnsureSuccessStatusCode = classInstance.Invoke("EnsureSuccessStatusCode");
-            JCObject objEnsureSuccessStatusCode = (JCObject)retObjectEnsureSuccessStatusCode;
-            return new HttpResponseMessage(objEnsureSuccessStatusCode);
+            return new HttpResponseMessage(retObjectEnsureSuccessStatusCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnsureSuccessStatusCode != null ? retObjectEnsureSuccessStatusCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnsureSuccessStatusCode != null ? retObjectEnsureSuccessStatusCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +318,9 @@ public class HttpResponseMessage extends NetObject implements AutoCloseable {
         java.lang.Object retObjectHeaders = null;
         try {
             retObjectHeaders = classInstance.Get("Headers");
-            JCObject val = (JCObject)retObjectHeaders;
-            return new HttpResponseHeaders(val);
+            return new HttpResponseHeaders(retObjectHeaders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaders != null ? retObjectHeaders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaders != null ? retObjectHeaders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -341,10 +339,9 @@ public class HttpResponseMessage extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContent = null;
         try {
             retObjectContent = classInstance.Get("Content");
-            JCObject val = (JCObject)retObjectContent;
-            return new HttpContent(val);
+            return new HttpContent(retObjectContent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContent != null ? retObjectContent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContent != null ? retObjectContent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +386,9 @@ public class HttpResponseMessage extends NetObject implements AutoCloseable {
         java.lang.Object retObjectRequestMessage = null;
         try {
             retObjectRequestMessage = classInstance.Get("RequestMessage");
-            JCObject val = (JCObject)retObjectRequestMessage;
-            return new HttpRequestMessage(val);
+            return new HttpRequestMessage(retObjectRequestMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRequestMessage != null ? retObjectRequestMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRequestMessage != null ? retObjectRequestMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -437,10 +433,9 @@ public class HttpResponseMessage extends NetObject implements AutoCloseable {
         java.lang.Object retObjectStatusCode = null;
         try {
             retObjectStatusCode = classInstance.Get("StatusCode");
-            JCObject val = (JCObject)retObjectStatusCode;
-            return new HttpStatusCode(val);
+            return new HttpStatusCode(retObjectStatusCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStatusCode != null ? retObjectStatusCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStatusCode != null ? retObjectStatusCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -528,10 +523,9 @@ public class HttpResponseMessage extends NetObject implements AutoCloseable {
         java.lang.Object retObjectVersion = null;
         try {
             retObjectVersion = classInstance.Get("Version");
-            JCObject val = (JCObject)retObjectVersion;
-            return new Version(val);
+            return new Version(retObjectVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVersion != null ? retObjectVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVersion != null ? retObjectVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

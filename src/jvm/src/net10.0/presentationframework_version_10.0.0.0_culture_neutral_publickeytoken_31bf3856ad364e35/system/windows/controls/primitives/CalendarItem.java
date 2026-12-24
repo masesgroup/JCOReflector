@@ -241,10 +241,9 @@ public class CalendarItem extends system.windows.controls.Control  {
         java.lang.Object retObjectDayTitleTemplateResourceKey = null;
         try {
             retObjectDayTitleTemplateResourceKey = classType.Get("DayTitleTemplateResourceKey");
-            JCObject val = (JCObject)retObjectDayTitleTemplateResourceKey;
-            return new ComponentResourceKey(val);
+            return new ComponentResourceKey(retObjectDayTitleTemplateResourceKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDayTitleTemplateResourceKey != null ? retObjectDayTitleTemplateResourceKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDayTitleTemplateResourceKey != null ? retObjectDayTitleTemplateResourceKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

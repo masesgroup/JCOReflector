@@ -108,8 +108,8 @@ public class AceEnumerator extends NetObject implements Iterator<GenericAce> {
      *
      * @param instance the underlying bridge object: it must be a {@code JCObject}
      */
-    public AceEnumerator(JCObject instance) {
-        classInstance = instance.iterator();
+    public AceEnumerator(java.lang.Object instance) {
+        classInstance = ((JCObject) instance).iterator();
     }
 
     public String getJCOAssemblyName() {

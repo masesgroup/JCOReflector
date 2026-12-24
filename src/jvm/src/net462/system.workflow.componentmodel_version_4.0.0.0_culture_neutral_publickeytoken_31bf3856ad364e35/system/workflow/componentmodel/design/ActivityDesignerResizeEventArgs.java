@@ -194,10 +194,9 @@ public class ActivityDesignerResizeEventArgs extends system.EventArgs  {
         java.lang.Object retObjectBounds = null;
         try {
             retObjectBounds = classInstance.Get("Bounds");
-            JCObject val = (JCObject)retObjectBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class ActivityDesignerResizeEventArgs extends system.EventArgs  {
         java.lang.Object retObjectSizingEdge = null;
         try {
             retObjectSizingEdge = classInstance.Get("SizingEdge");
-            JCObject val = (JCObject)retObjectSizingEdge;
-            return new DesignerEdges(val);
+            return new DesignerEdges(retObjectSizingEdge);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizingEdge != null ? retObjectSizingEdge.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSizingEdge != null ? retObjectSizingEdge.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

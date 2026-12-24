@@ -226,10 +226,9 @@ public class ApplicationTrust extends system.security.policy.EvidenceBase  {
         java.lang.Object retObjectToXml = null;
         try {
             retObjectToXml = classInstance.Invoke("ToXml");
-            JCObject objToXml = (JCObject)retObjectToXml;
-            return new SecurityElement(objToXml);
+            return new SecurityElement(retObjectToXml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToXml != null ? retObjectToXml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToXml != null ? retObjectToXml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -345,10 +344,9 @@ public class ApplicationTrust extends system.security.policy.EvidenceBase  {
         java.lang.Object retObjectApplicationIdentity = null;
         try {
             retObjectApplicationIdentity = classInstance.Get("ApplicationIdentity");
-            JCObject val = (JCObject)retObjectApplicationIdentity;
-            return new ApplicationIdentity(val);
+            return new ApplicationIdentity(retObjectApplicationIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplicationIdentity != null ? retObjectApplicationIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplicationIdentity != null ? retObjectApplicationIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -384,10 +382,9 @@ public class ApplicationTrust extends system.security.policy.EvidenceBase  {
         java.lang.Object retObjectFullTrustAssemblies = null;
         try {
             retObjectFullTrustAssemblies = classInstance.Get("FullTrustAssemblies");
-            JCObject val = (JCObject)retObjectFullTrustAssemblies;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectFullTrustAssemblies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFullTrustAssemblies != null ? retObjectFullTrustAssemblies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFullTrustAssemblies != null ? retObjectFullTrustAssemblies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -406,10 +403,9 @@ public class ApplicationTrust extends system.security.policy.EvidenceBase  {
         java.lang.Object retObjectExtraInfo = null;
         try {
             retObjectExtraInfo = classInstance.Get("ExtraInfo");
-            JCObject val = (JCObject)retObjectExtraInfo;
-            return new NetObject(val);
+            return new NetObject(retObjectExtraInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtraInfo != null ? retObjectExtraInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtraInfo != null ? retObjectExtraInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -445,10 +441,9 @@ public class ApplicationTrust extends system.security.policy.EvidenceBase  {
         java.lang.Object retObjectDefaultGrantSet = null;
         try {
             retObjectDefaultGrantSet = classInstance.Get("DefaultGrantSet");
-            JCObject val = (JCObject)retObjectDefaultGrantSet;
-            return new PolicyStatement(val);
+            return new PolicyStatement(retObjectDefaultGrantSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultGrantSet != null ? retObjectDefaultGrantSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultGrantSet != null ? retObjectDefaultGrantSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

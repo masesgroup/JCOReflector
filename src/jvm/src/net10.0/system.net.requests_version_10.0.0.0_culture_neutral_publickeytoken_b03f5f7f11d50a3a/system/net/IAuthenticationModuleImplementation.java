@@ -163,10 +163,9 @@ public class IAuthenticationModuleImplementation extends NetObject implements IA
         java.lang.Object retObjectAuthenticate = null;
         try {
             retObjectAuthenticate = classInstance.Invoke("Authenticate", challenge, request == null ? null : request.getJCOInstance(), credentials == null ? null : credentials.getJCOInstance());
-            JCObject objAuthenticate = (JCObject)retObjectAuthenticate;
-            return new Authorization(objAuthenticate);
+            return new Authorization(retObjectAuthenticate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticate != null ? retObjectAuthenticate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticate != null ? retObjectAuthenticate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -187,10 +186,9 @@ public class IAuthenticationModuleImplementation extends NetObject implements IA
         java.lang.Object retObjectPreAuthenticate = null;
         try {
             retObjectPreAuthenticate = classInstance.Invoke("PreAuthenticate", request == null ? null : request.getJCOInstance(), credentials == null ? null : credentials.getJCOInstance());
-            JCObject objPreAuthenticate = (JCObject)retObjectPreAuthenticate;
-            return new Authorization(objPreAuthenticate);
+            return new Authorization(retObjectPreAuthenticate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreAuthenticate != null ? retObjectPreAuthenticate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreAuthenticate != null ? retObjectPreAuthenticate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

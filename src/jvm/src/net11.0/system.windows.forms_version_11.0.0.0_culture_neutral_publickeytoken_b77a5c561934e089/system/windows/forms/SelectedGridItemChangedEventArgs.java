@@ -193,10 +193,9 @@ public class SelectedGridItemChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectNewSelection = null;
         try {
             retObjectNewSelection = classInstance.Get("NewSelection");
-            JCObject val = (JCObject)retObjectNewSelection;
-            return new GridItem(val);
+            return new GridItem(retObjectNewSelection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewSelection != null ? retObjectNewSelection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewSelection != null ? retObjectNewSelection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -215,10 +214,9 @@ public class SelectedGridItemChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectOldSelection = null;
         try {
             retObjectOldSelection = classInstance.Get("OldSelection");
-            JCObject val = (JCObject)retObjectOldSelection;
-            return new GridItem(val);
+            return new GridItem(retObjectOldSelection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOldSelection != null ? retObjectOldSelection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOldSelection != null ? retObjectOldSelection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

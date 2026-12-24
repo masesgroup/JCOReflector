@@ -173,10 +173,9 @@ public class ExecutionScope extends NetObject  {
         java.lang.Object retObjectIsolateExpression = null;
         try {
             retObjectIsolateExpression = classInstance.Invoke("IsolateExpression", expression == null ? null : expression.getJCOInstance(), toObjectFromArray(locals));
-            JCObject objIsolateExpression = (JCObject)retObjectIsolateExpression;
-            return new Expression(objIsolateExpression);
+            return new Expression(retObjectIsolateExpression);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsolateExpression != null ? retObjectIsolateExpression.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsolateExpression != null ? retObjectIsolateExpression.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

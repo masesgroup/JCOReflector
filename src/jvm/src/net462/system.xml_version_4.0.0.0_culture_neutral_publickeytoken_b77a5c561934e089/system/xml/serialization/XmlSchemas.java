@@ -424,10 +424,9 @@ public class XmlSchemas extends system.collections.CollectionBase  {
         java.lang.Object retObjectGetSchemas = null;
         try {
             retObjectGetSchemas = classInstance.Invoke("GetSchemas", ns);
-            JCObject objGetSchemas = (JCObject)retObjectGetSchemas;
-            return new IListImplementation(objGetSchemas);
+            return new IListImplementation(retObjectGetSchemas);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSchemas != null ? retObjectGetSchemas.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSchemas != null ? retObjectGetSchemas.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -462,10 +461,9 @@ public class XmlSchemas extends system.collections.CollectionBase  {
         java.lang.Object retObjectFind = null;
         try {
             retObjectFind = classInstance.Invoke("Find", name == null ? null : name.getJCOInstance(), type == null ? null : type.getJCOInstance());
-            JCObject objFind = (JCObject)retObjectFind;
-            return new NetObject(objFind);
+            return new NetObject(retObjectFind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

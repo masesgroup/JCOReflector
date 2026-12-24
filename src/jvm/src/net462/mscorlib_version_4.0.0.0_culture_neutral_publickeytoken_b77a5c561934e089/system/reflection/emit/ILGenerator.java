@@ -42,7 +42,6 @@ import system.reflection.emit.Label;
 import system.reflection.emit.LocalBuilder;
 import system.reflection.emit.OpCode;
 import system.SByte;
-import system.Single;
 import system.reflection.ConstructorInfo;
 import system.reflection.emit.SignatureHelper;
 import system.reflection.FieldInfo;
@@ -185,10 +184,9 @@ public class ILGenerator extends NetObject  {
         java.lang.Object retObjectBeginExceptionBlock = null;
         try {
             retObjectBeginExceptionBlock = classInstance.Invoke("BeginExceptionBlock");
-            JCObject objBeginExceptionBlock = (JCObject)retObjectBeginExceptionBlock;
-            return new Label(objBeginExceptionBlock);
+            return new Label(retObjectBeginExceptionBlock);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginExceptionBlock != null ? retObjectBeginExceptionBlock.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginExceptionBlock != null ? retObjectBeginExceptionBlock.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -208,10 +206,9 @@ public class ILGenerator extends NetObject  {
         java.lang.Object retObjectDefineLabel = null;
         try {
             retObjectDefineLabel = classInstance.Invoke("DefineLabel");
-            JCObject objDefineLabel = (JCObject)retObjectDefineLabel;
-            return new Label(objDefineLabel);
+            return new Label(retObjectDefineLabel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineLabel != null ? retObjectDefineLabel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineLabel != null ? retObjectDefineLabel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -236,10 +233,9 @@ public class ILGenerator extends NetObject  {
         java.lang.Object retObjectDeclareLocal = null;
         try {
             retObjectDeclareLocal = classInstance.Invoke("DeclareLocal", localType == null ? null : localType.getJCOInstance());
-            JCObject objDeclareLocal = (JCObject)retObjectDeclareLocal;
-            return new LocalBuilder(objDeclareLocal);
+            return new LocalBuilder(retObjectDeclareLocal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeclareLocal != null ? retObjectDeclareLocal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeclareLocal != null ? retObjectDeclareLocal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -264,10 +260,9 @@ public class ILGenerator extends NetObject  {
         java.lang.Object retObjectDeclareLocal = null;
         try {
             retObjectDeclareLocal = classInstance.Invoke("DeclareLocal", localType == null ? null : localType.getJCOInstance(), pinned);
-            JCObject objDeclareLocal = (JCObject)retObjectDeclareLocal;
-            return new LocalBuilder(objDeclareLocal);
+            return new LocalBuilder(retObjectDeclareLocal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeclareLocal != null ? retObjectDeclareLocal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeclareLocal != null ? retObjectDeclareLocal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -502,16 +497,16 @@ public class ILGenerator extends NetObject  {
      * Invokes the .NET member Emit.
      *
      * @param opcode the argument of type {@code OpCode}
-     * @param arg the argument of type {@code Single}
+     * @param arg the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Reflection.Emit.ILGenerator.Emit" target="_top">.NET documentation</a>
      */
-    public void Emit(OpCode opcode, Single arg) throws Throwable, system.ArgumentNullException {
+    public void Emit(OpCode opcode, float arg) throws Throwable, system.ArgumentNullException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("Emit", opcode == null ? null : opcode.getJCOInstance(), arg == null ? null : arg.getJCOInstance());
+            classInstance.Invoke("Emit", opcode == null ? null : opcode.getJCOInstance(), arg);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

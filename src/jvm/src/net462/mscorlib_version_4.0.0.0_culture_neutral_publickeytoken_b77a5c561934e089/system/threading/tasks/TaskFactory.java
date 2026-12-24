@@ -290,10 +290,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAll = null;
         try {
             retObjectContinueWhenAll = classInstance.Invoke("ContinueWhenAll", toObjectFromArray(tasks), continuationAction);
-            JCObject objContinueWhenAll = (JCObject)retObjectContinueWhenAll;
-            return new Task(objContinueWhenAll);
+            return new Task(retObjectContinueWhenAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -327,10 +326,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAll = null;
         try {
             retObjectContinueWhenAll = classInstance.Invoke("ContinueWhenAll", toObjectFromArray(tasks), continuationAction, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objContinueWhenAll = (JCObject)retObjectContinueWhenAll;
-            return new Task(objContinueWhenAll);
+            return new Task(retObjectContinueWhenAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -366,10 +364,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAll = null;
         try {
             retObjectContinueWhenAll = classInstance.Invoke("ContinueWhenAll", toObjectFromArray(tasks), continuationAction, cancellationToken == null ? null : cancellationToken.getJCOInstance(), continuationOptions == null ? null : continuationOptions.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWhenAll = (JCObject)retObjectContinueWhenAll;
-            return new Task(objContinueWhenAll);
+            return new Task(retObjectContinueWhenAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -403,10 +400,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAll = null;
         try {
             retObjectContinueWhenAll = classInstance.Invoke("ContinueWhenAll", toObjectFromArray(tasks), continuationAction, continuationOptions == null ? null : continuationOptions.getJCOInstance());
-            JCObject objContinueWhenAll = (JCObject)retObjectContinueWhenAll;
-            return new Task(objContinueWhenAll);
+            return new Task(retObjectContinueWhenAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -437,10 +433,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAll = null;
         try {
             retObjectContinueWhenAll = classInstance.Invoke("ContinueWhenAll", toObjectFromArray(tasks), continuationAction);
-            JCObject objContinueWhenAll = (JCObject)retObjectContinueWhenAll;
-            return new Task(objContinueWhenAll);
+            return new Task(retObjectContinueWhenAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -472,10 +467,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAll = null;
         try {
             retObjectContinueWhenAll = classInstance.Invoke("ContinueWhenAll", toObjectFromArray(tasks), continuationAction, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objContinueWhenAll = (JCObject)retObjectContinueWhenAll;
-            return new Task(objContinueWhenAll);
+            return new Task(retObjectContinueWhenAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -509,10 +503,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAll = null;
         try {
             retObjectContinueWhenAll = classInstance.Invoke("ContinueWhenAll", toObjectFromArray(tasks), continuationAction, cancellationToken == null ? null : cancellationToken.getJCOInstance(), continuationOptions == null ? null : continuationOptions.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWhenAll = (JCObject)retObjectContinueWhenAll;
-            return new Task(objContinueWhenAll);
+            return new Task(retObjectContinueWhenAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -544,10 +537,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAll = null;
         try {
             retObjectContinueWhenAll = classInstance.Invoke("ContinueWhenAll", toObjectFromArray(tasks), continuationAction, continuationOptions == null ? null : continuationOptions.getJCOInstance());
-            JCObject objContinueWhenAll = (JCObject)retObjectContinueWhenAll;
-            return new Task(objContinueWhenAll);
+            return new Task(retObjectContinueWhenAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -580,10 +572,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAny = null;
         try {
             retObjectContinueWhenAny = classInstance.Invoke("ContinueWhenAny", toObjectFromArray(tasks), continuationAction);
-            JCObject objContinueWhenAny = (JCObject)retObjectContinueWhenAny;
-            return new Task(objContinueWhenAny);
+            return new Task(retObjectContinueWhenAny);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -617,10 +608,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAny = null;
         try {
             retObjectContinueWhenAny = classInstance.Invoke("ContinueWhenAny", toObjectFromArray(tasks), continuationAction, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objContinueWhenAny = (JCObject)retObjectContinueWhenAny;
-            return new Task(objContinueWhenAny);
+            return new Task(retObjectContinueWhenAny);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -656,10 +646,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAny = null;
         try {
             retObjectContinueWhenAny = classInstance.Invoke("ContinueWhenAny", toObjectFromArray(tasks), continuationAction, cancellationToken == null ? null : cancellationToken.getJCOInstance(), continuationOptions == null ? null : continuationOptions.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWhenAny = (JCObject)retObjectContinueWhenAny;
-            return new Task(objContinueWhenAny);
+            return new Task(retObjectContinueWhenAny);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -693,10 +682,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAny = null;
         try {
             retObjectContinueWhenAny = classInstance.Invoke("ContinueWhenAny", toObjectFromArray(tasks), continuationAction, continuationOptions == null ? null : continuationOptions.getJCOInstance());
-            JCObject objContinueWhenAny = (JCObject)retObjectContinueWhenAny;
-            return new Task(objContinueWhenAny);
+            return new Task(retObjectContinueWhenAny);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -727,10 +715,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAny = null;
         try {
             retObjectContinueWhenAny = classInstance.Invoke("ContinueWhenAny", toObjectFromArray(tasks), continuationAction);
-            JCObject objContinueWhenAny = (JCObject)retObjectContinueWhenAny;
-            return new Task(objContinueWhenAny);
+            return new Task(retObjectContinueWhenAny);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -762,10 +749,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAny = null;
         try {
             retObjectContinueWhenAny = classInstance.Invoke("ContinueWhenAny", toObjectFromArray(tasks), continuationAction, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objContinueWhenAny = (JCObject)retObjectContinueWhenAny;
-            return new Task(objContinueWhenAny);
+            return new Task(retObjectContinueWhenAny);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -799,10 +785,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAny = null;
         try {
             retObjectContinueWhenAny = classInstance.Invoke("ContinueWhenAny", toObjectFromArray(tasks), continuationAction, cancellationToken == null ? null : cancellationToken.getJCOInstance(), continuationOptions == null ? null : continuationOptions.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWhenAny = (JCObject)retObjectContinueWhenAny;
-            return new Task(objContinueWhenAny);
+            return new Task(retObjectContinueWhenAny);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -834,10 +819,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAny = null;
         try {
             retObjectContinueWhenAny = classInstance.Invoke("ContinueWhenAny", toObjectFromArray(tasks), continuationAction, continuationOptions == null ? null : continuationOptions.getJCOInstance());
-            JCObject objContinueWhenAny = (JCObject)retObjectContinueWhenAny;
-            return new Task(objContinueWhenAny);
+            return new Task(retObjectContinueWhenAny);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -870,10 +854,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectFromAsync = null;
         try {
             retObjectFromAsync = classInstance.Invoke("FromAsync", beginMethod, endMethod, state == null ? null : state.getJCOInstance());
-            JCObject objFromAsync = (JCObject)retObjectFromAsync;
-            return new Task(objFromAsync);
+            return new Task(retObjectFromAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -906,10 +889,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectFromAsync = null;
         try {
             retObjectFromAsync = classInstance.Invoke("FromAsync", beginMethod, endMethod, state == null ? null : state.getJCOInstance(), creationOptions == null ? null : creationOptions.getJCOInstance());
-            JCObject objFromAsync = (JCObject)retObjectFromAsync;
-            return new Task(objFromAsync);
+            return new Task(retObjectFromAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -940,10 +922,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectFromAsync = null;
         try {
             retObjectFromAsync = classInstance.Invoke("FromAsync", asyncResult == null ? null : asyncResult.getJCOInstance(), endMethod);
-            JCObject objFromAsync = (JCObject)retObjectFromAsync;
-            return new Task(objFromAsync);
+            return new Task(retObjectFromAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -975,10 +956,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectFromAsync = null;
         try {
             retObjectFromAsync = classInstance.Invoke("FromAsync", asyncResult == null ? null : asyncResult.getJCOInstance(), endMethod, creationOptions == null ? null : creationOptions.getJCOInstance());
-            JCObject objFromAsync = (JCObject)retObjectFromAsync;
-            return new Task(objFromAsync);
+            return new Task(retObjectFromAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1011,10 +991,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectFromAsync = null;
         try {
             retObjectFromAsync = classInstance.Invoke("FromAsync", asyncResult == null ? null : asyncResult.getJCOInstance(), endMethod, creationOptions == null ? null : creationOptions.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objFromAsync = (JCObject)retObjectFromAsync;
-            return new Task(objFromAsync);
+            return new Task(retObjectFromAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1053,10 +1032,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectFromAsync = null;
         try {
             retObjectFromAsync = classInstance.Invoke("FromAsync", beginMethod, endMethod, arg1 == null ? null : ((IJCOBridgeReflected)arg1).getJCOInstance(), arg2 == null ? null : ((IJCOBridgeReflected)arg2).getJCOInstance(), arg3 == null ? null : ((IJCOBridgeReflected)arg3).getJCOInstance(), state == null ? null : state.getJCOInstance());
-            JCObject objFromAsync = (JCObject)retObjectFromAsync;
-            return new Task(objFromAsync);
+            return new Task(retObjectFromAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1095,10 +1073,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectFromAsync = null;
         try {
             retObjectFromAsync = classInstance.Invoke("FromAsync", beginMethod, endMethod, arg1 == null ? null : ((IJCOBridgeReflected)arg1).getJCOInstance(), arg2 == null ? null : ((IJCOBridgeReflected)arg2).getJCOInstance(), arg3 == null ? null : ((IJCOBridgeReflected)arg3).getJCOInstance(), state == null ? null : state.getJCOInstance(), creationOptions == null ? null : creationOptions.getJCOInstance());
-            JCObject objFromAsync = (JCObject)retObjectFromAsync;
-            return new Task(objFromAsync);
+            return new Task(retObjectFromAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1135,10 +1112,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectFromAsync = null;
         try {
             retObjectFromAsync = classInstance.Invoke("FromAsync", beginMethod, endMethod, arg1 == null ? null : ((IJCOBridgeReflected)arg1).getJCOInstance(), arg2 == null ? null : ((IJCOBridgeReflected)arg2).getJCOInstance(), state == null ? null : state.getJCOInstance());
-            JCObject objFromAsync = (JCObject)retObjectFromAsync;
-            return new Task(objFromAsync);
+            return new Task(retObjectFromAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1175,10 +1151,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectFromAsync = null;
         try {
             retObjectFromAsync = classInstance.Invoke("FromAsync", beginMethod, endMethod, arg1 == null ? null : ((IJCOBridgeReflected)arg1).getJCOInstance(), arg2 == null ? null : ((IJCOBridgeReflected)arg2).getJCOInstance(), state == null ? null : state.getJCOInstance(), creationOptions == null ? null : creationOptions.getJCOInstance());
-            JCObject objFromAsync = (JCObject)retObjectFromAsync;
-            return new Task(objFromAsync);
+            return new Task(retObjectFromAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1213,10 +1188,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectFromAsync = null;
         try {
             retObjectFromAsync = classInstance.Invoke("FromAsync", beginMethod, endMethod, arg1 == null ? null : ((IJCOBridgeReflected)arg1).getJCOInstance(), state == null ? null : state.getJCOInstance());
-            JCObject objFromAsync = (JCObject)retObjectFromAsync;
-            return new Task(objFromAsync);
+            return new Task(retObjectFromAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1251,10 +1225,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectFromAsync = null;
         try {
             retObjectFromAsync = classInstance.Invoke("FromAsync", beginMethod, endMethod, arg1 == null ? null : ((IJCOBridgeReflected)arg1).getJCOInstance(), state == null ? null : state.getJCOInstance(), creationOptions == null ? null : creationOptions.getJCOInstance());
-            JCObject objFromAsync = (JCObject)retObjectFromAsync;
-            return new Task(objFromAsync);
+            return new Task(retObjectFromAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1286,10 +1259,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectStartNew = null;
         try {
             retObjectStartNew = classInstance.Invoke("StartNew", action);
-            JCObject objStartNew = (JCObject)retObjectStartNew;
-            return new Task(objStartNew);
+            return new Task(retObjectStartNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1322,10 +1294,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectStartNew = null;
         try {
             retObjectStartNew = classInstance.Invoke("StartNew", action, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objStartNew = (JCObject)retObjectStartNew;
-            return new Task(objStartNew);
+            return new Task(retObjectStartNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1360,10 +1331,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectStartNew = null;
         try {
             retObjectStartNew = classInstance.Invoke("StartNew", action, cancellationToken == null ? null : cancellationToken.getJCOInstance(), creationOptions == null ? null : creationOptions.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objStartNew = (JCObject)retObjectStartNew;
-            return new Task(objStartNew);
+            return new Task(retObjectStartNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1396,10 +1366,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectStartNew = null;
         try {
             retObjectStartNew = classInstance.Invoke("StartNew", action, creationOptions == null ? null : creationOptions.getJCOInstance());
-            JCObject objStartNew = (JCObject)retObjectStartNew;
-            return new Task(objStartNew);
+            return new Task(retObjectStartNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1432,10 +1401,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectStartNew = null;
         try {
             retObjectStartNew = classInstance.Invoke("StartNew", action, state == null ? null : state.getJCOInstance());
-            JCObject objStartNew = (JCObject)retObjectStartNew;
-            return new Task(objStartNew);
+            return new Task(retObjectStartNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1469,10 +1437,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectStartNew = null;
         try {
             retObjectStartNew = classInstance.Invoke("StartNew", action, state == null ? null : state.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objStartNew = (JCObject)retObjectStartNew;
-            return new Task(objStartNew);
+            return new Task(retObjectStartNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1508,10 +1475,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectStartNew = null;
         try {
             retObjectStartNew = classInstance.Invoke("StartNew", action, state == null ? null : state.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance(), creationOptions == null ? null : creationOptions.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objStartNew = (JCObject)retObjectStartNew;
-            return new Task(objStartNew);
+            return new Task(retObjectStartNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1545,10 +1511,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectStartNew = null;
         try {
             retObjectStartNew = classInstance.Invoke("StartNew", action, state == null ? null : state.getJCOInstance(), creationOptions == null ? null : creationOptions.getJCOInstance());
-            JCObject objStartNew = (JCObject)retObjectStartNew;
-            return new Task(objStartNew);
+            return new Task(retObjectStartNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1580,10 +1545,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAll = null;
         try {
             retObjectContinueWhenAll = classInstance.Invoke("ContinueWhenAll", toObjectFromArray(tasks), continuationFunction);
-            JCObject objContinueWhenAll = (JCObject)retObjectContinueWhenAll;
-            return new Task_1(objContinueWhenAll);
+            return new Task_1(retObjectContinueWhenAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1616,10 +1580,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAll = null;
         try {
             retObjectContinueWhenAll = classInstance.Invoke("ContinueWhenAll", toObjectFromArray(tasks), continuationFunction, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objContinueWhenAll = (JCObject)retObjectContinueWhenAll;
-            return new Task_1(objContinueWhenAll);
+            return new Task_1(retObjectContinueWhenAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1654,10 +1617,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAll = null;
         try {
             retObjectContinueWhenAll = classInstance.Invoke("ContinueWhenAll", toObjectFromArray(tasks), continuationFunction, cancellationToken == null ? null : cancellationToken.getJCOInstance(), continuationOptions == null ? null : continuationOptions.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWhenAll = (JCObject)retObjectContinueWhenAll;
-            return new Task_1(objContinueWhenAll);
+            return new Task_1(retObjectContinueWhenAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1690,10 +1652,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAll = null;
         try {
             retObjectContinueWhenAll = classInstance.Invoke("ContinueWhenAll", toObjectFromArray(tasks), continuationFunction, continuationOptions == null ? null : continuationOptions.getJCOInstance());
-            JCObject objContinueWhenAll = (JCObject)retObjectContinueWhenAll;
-            return new Task_1(objContinueWhenAll);
+            return new Task_1(retObjectContinueWhenAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1727,10 +1688,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAll = null;
         try {
             retObjectContinueWhenAll = classInstance.Invoke("ContinueWhenAll", toObjectFromArray(tasks), continuationFunction);
-            JCObject objContinueWhenAll = (JCObject)retObjectContinueWhenAll;
-            return new Task_1(objContinueWhenAll);
+            return new Task_1(retObjectContinueWhenAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1765,10 +1725,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAll = null;
         try {
             retObjectContinueWhenAll = classInstance.Invoke("ContinueWhenAll", toObjectFromArray(tasks), continuationFunction, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objContinueWhenAll = (JCObject)retObjectContinueWhenAll;
-            return new Task_1(objContinueWhenAll);
+            return new Task_1(retObjectContinueWhenAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1805,10 +1764,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAll = null;
         try {
             retObjectContinueWhenAll = classInstance.Invoke("ContinueWhenAll", toObjectFromArray(tasks), continuationFunction, cancellationToken == null ? null : cancellationToken.getJCOInstance(), continuationOptions == null ? null : continuationOptions.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWhenAll = (JCObject)retObjectContinueWhenAll;
-            return new Task_1(objContinueWhenAll);
+            return new Task_1(retObjectContinueWhenAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1843,10 +1801,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAll = null;
         try {
             retObjectContinueWhenAll = classInstance.Invoke("ContinueWhenAll", toObjectFromArray(tasks), continuationFunction, continuationOptions == null ? null : continuationOptions.getJCOInstance());
-            JCObject objContinueWhenAll = (JCObject)retObjectContinueWhenAll;
-            return new Task_1(objContinueWhenAll);
+            return new Task_1(retObjectContinueWhenAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAll != null ? retObjectContinueWhenAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1878,10 +1835,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAny = null;
         try {
             retObjectContinueWhenAny = classInstance.Invoke("ContinueWhenAny", toObjectFromArray(tasks), continuationFunction);
-            JCObject objContinueWhenAny = (JCObject)retObjectContinueWhenAny;
-            return new Task_1(objContinueWhenAny);
+            return new Task_1(retObjectContinueWhenAny);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1914,10 +1870,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAny = null;
         try {
             retObjectContinueWhenAny = classInstance.Invoke("ContinueWhenAny", toObjectFromArray(tasks), continuationFunction, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objContinueWhenAny = (JCObject)retObjectContinueWhenAny;
-            return new Task_1(objContinueWhenAny);
+            return new Task_1(retObjectContinueWhenAny);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1952,10 +1907,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAny = null;
         try {
             retObjectContinueWhenAny = classInstance.Invoke("ContinueWhenAny", toObjectFromArray(tasks), continuationFunction, cancellationToken == null ? null : cancellationToken.getJCOInstance(), continuationOptions == null ? null : continuationOptions.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWhenAny = (JCObject)retObjectContinueWhenAny;
-            return new Task_1(objContinueWhenAny);
+            return new Task_1(retObjectContinueWhenAny);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1988,10 +1942,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAny = null;
         try {
             retObjectContinueWhenAny = classInstance.Invoke("ContinueWhenAny", toObjectFromArray(tasks), continuationFunction, continuationOptions == null ? null : continuationOptions.getJCOInstance());
-            JCObject objContinueWhenAny = (JCObject)retObjectContinueWhenAny;
-            return new Task_1(objContinueWhenAny);
+            return new Task_1(retObjectContinueWhenAny);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2025,10 +1978,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAny = null;
         try {
             retObjectContinueWhenAny = classInstance.Invoke("ContinueWhenAny", toObjectFromArray(tasks), continuationFunction);
-            JCObject objContinueWhenAny = (JCObject)retObjectContinueWhenAny;
-            return new Task_1(objContinueWhenAny);
+            return new Task_1(retObjectContinueWhenAny);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2063,10 +2015,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAny = null;
         try {
             retObjectContinueWhenAny = classInstance.Invoke("ContinueWhenAny", toObjectFromArray(tasks), continuationFunction, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objContinueWhenAny = (JCObject)retObjectContinueWhenAny;
-            return new Task_1(objContinueWhenAny);
+            return new Task_1(retObjectContinueWhenAny);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2103,10 +2054,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAny = null;
         try {
             retObjectContinueWhenAny = classInstance.Invoke("ContinueWhenAny", toObjectFromArray(tasks), continuationFunction, cancellationToken == null ? null : cancellationToken.getJCOInstance(), continuationOptions == null ? null : continuationOptions.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objContinueWhenAny = (JCObject)retObjectContinueWhenAny;
-            return new Task_1(objContinueWhenAny);
+            return new Task_1(retObjectContinueWhenAny);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2141,10 +2091,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinueWhenAny = null;
         try {
             retObjectContinueWhenAny = classInstance.Invoke("ContinueWhenAny", toObjectFromArray(tasks), continuationFunction, continuationOptions == null ? null : continuationOptions.getJCOInstance());
-            JCObject objContinueWhenAny = (JCObject)retObjectContinueWhenAny;
-            return new Task_1(objContinueWhenAny);
+            return new Task_1(retObjectContinueWhenAny);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueWhenAny != null ? retObjectContinueWhenAny.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2183,10 +2132,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectFromAsync = null;
         try {
             retObjectFromAsync = classInstance.Invoke("FromAsync", beginMethod, endMethod, arg1 == null ? null : ((IJCOBridgeReflected)arg1).getJCOInstance(), arg2 == null ? null : ((IJCOBridgeReflected)arg2).getJCOInstance(), arg3 == null ? null : ((IJCOBridgeReflected)arg3).getJCOInstance(), state == null ? null : state.getJCOInstance());
-            JCObject objFromAsync = (JCObject)retObjectFromAsync;
-            return new Task_1(objFromAsync);
+            return new Task_1(retObjectFromAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2226,10 +2174,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectFromAsync = null;
         try {
             retObjectFromAsync = classInstance.Invoke("FromAsync", beginMethod, endMethod, arg1 == null ? null : ((IJCOBridgeReflected)arg1).getJCOInstance(), arg2 == null ? null : ((IJCOBridgeReflected)arg2).getJCOInstance(), arg3 == null ? null : ((IJCOBridgeReflected)arg3).getJCOInstance(), state == null ? null : state.getJCOInstance(), creationOptions == null ? null : creationOptions.getJCOInstance());
-            JCObject objFromAsync = (JCObject)retObjectFromAsync;
-            return new Task_1(objFromAsync);
+            return new Task_1(retObjectFromAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2266,10 +2213,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectFromAsync = null;
         try {
             retObjectFromAsync = classInstance.Invoke("FromAsync", beginMethod, endMethod, arg1 == null ? null : ((IJCOBridgeReflected)arg1).getJCOInstance(), arg2 == null ? null : ((IJCOBridgeReflected)arg2).getJCOInstance(), state == null ? null : state.getJCOInstance());
-            JCObject objFromAsync = (JCObject)retObjectFromAsync;
-            return new Task_1(objFromAsync);
+            return new Task_1(retObjectFromAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2307,10 +2253,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectFromAsync = null;
         try {
             retObjectFromAsync = classInstance.Invoke("FromAsync", beginMethod, endMethod, arg1 == null ? null : ((IJCOBridgeReflected)arg1).getJCOInstance(), arg2 == null ? null : ((IJCOBridgeReflected)arg2).getJCOInstance(), state == null ? null : state.getJCOInstance(), creationOptions == null ? null : creationOptions.getJCOInstance());
-            JCObject objFromAsync = (JCObject)retObjectFromAsync;
-            return new Task_1(objFromAsync);
+            return new Task_1(retObjectFromAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2345,10 +2290,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectFromAsync = null;
         try {
             retObjectFromAsync = classInstance.Invoke("FromAsync", beginMethod, endMethod, arg1 == null ? null : ((IJCOBridgeReflected)arg1).getJCOInstance(), state == null ? null : state.getJCOInstance());
-            JCObject objFromAsync = (JCObject)retObjectFromAsync;
-            return new Task_1(objFromAsync);
+            return new Task_1(retObjectFromAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2384,10 +2328,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectFromAsync = null;
         try {
             retObjectFromAsync = classInstance.Invoke("FromAsync", beginMethod, endMethod, arg1 == null ? null : ((IJCOBridgeReflected)arg1).getJCOInstance(), state == null ? null : state.getJCOInstance(), creationOptions == null ? null : creationOptions.getJCOInstance());
-            JCObject objFromAsync = (JCObject)retObjectFromAsync;
-            return new Task_1(objFromAsync);
+            return new Task_1(retObjectFromAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2420,10 +2363,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectFromAsync = null;
         try {
             retObjectFromAsync = classInstance.Invoke("FromAsync", beginMethod, endMethod, state == null ? null : state.getJCOInstance());
-            JCObject objFromAsync = (JCObject)retObjectFromAsync;
-            return new Task_1(objFromAsync);
+            return new Task_1(retObjectFromAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2457,10 +2399,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectFromAsync = null;
         try {
             retObjectFromAsync = classInstance.Invoke("FromAsync", beginMethod, endMethod, state == null ? null : state.getJCOInstance(), creationOptions == null ? null : creationOptions.getJCOInstance());
-            JCObject objFromAsync = (JCObject)retObjectFromAsync;
-            return new Task_1(objFromAsync);
+            return new Task_1(retObjectFromAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2493,10 +2434,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectFromAsync = null;
         try {
             retObjectFromAsync = classInstance.Invoke("FromAsync", asyncResult == null ? null : asyncResult.getJCOInstance(), endMethod);
-            JCObject objFromAsync = (JCObject)retObjectFromAsync;
-            return new Task_1(objFromAsync);
+            return new Task_1(retObjectFromAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2530,10 +2470,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectFromAsync = null;
         try {
             retObjectFromAsync = classInstance.Invoke("FromAsync", asyncResult == null ? null : asyncResult.getJCOInstance(), endMethod, creationOptions == null ? null : creationOptions.getJCOInstance());
-            JCObject objFromAsync = (JCObject)retObjectFromAsync;
-            return new Task_1(objFromAsync);
+            return new Task_1(retObjectFromAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2568,10 +2507,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectFromAsync = null;
         try {
             retObjectFromAsync = classInstance.Invoke("FromAsync", asyncResult == null ? null : asyncResult.getJCOInstance(), endMethod, creationOptions == null ? null : creationOptions.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objFromAsync = (JCObject)retObjectFromAsync;
-            return new Task_1(objFromAsync);
+            return new Task_1(retObjectFromAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromAsync != null ? retObjectFromAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2604,10 +2542,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectStartNew = null;
         try {
             retObjectStartNew = classInstance.Invoke("StartNew", function);
-            JCObject objStartNew = (JCObject)retObjectStartNew;
-            return new Task_1(objStartNew);
+            return new Task_1(retObjectStartNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2641,10 +2578,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectStartNew = null;
         try {
             retObjectStartNew = classInstance.Invoke("StartNew", function, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objStartNew = (JCObject)retObjectStartNew;
-            return new Task_1(objStartNew);
+            return new Task_1(retObjectStartNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2680,10 +2616,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectStartNew = null;
         try {
             retObjectStartNew = classInstance.Invoke("StartNew", function, cancellationToken == null ? null : cancellationToken.getJCOInstance(), creationOptions == null ? null : creationOptions.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objStartNew = (JCObject)retObjectStartNew;
-            return new Task_1(objStartNew);
+            return new Task_1(retObjectStartNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2717,10 +2652,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectStartNew = null;
         try {
             retObjectStartNew = classInstance.Invoke("StartNew", function, creationOptions == null ? null : creationOptions.getJCOInstance());
-            JCObject objStartNew = (JCObject)retObjectStartNew;
-            return new Task_1(objStartNew);
+            return new Task_1(retObjectStartNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2754,10 +2688,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectStartNew = null;
         try {
             retObjectStartNew = classInstance.Invoke("StartNew", function, state == null ? null : state.getJCOInstance());
-            JCObject objStartNew = (JCObject)retObjectStartNew;
-            return new Task_1(objStartNew);
+            return new Task_1(retObjectStartNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2792,10 +2725,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectStartNew = null;
         try {
             retObjectStartNew = classInstance.Invoke("StartNew", function, state == null ? null : state.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objStartNew = (JCObject)retObjectStartNew;
-            return new Task_1(objStartNew);
+            return new Task_1(retObjectStartNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2832,10 +2764,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectStartNew = null;
         try {
             retObjectStartNew = classInstance.Invoke("StartNew", function, state == null ? null : state.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance(), creationOptions == null ? null : creationOptions.getJCOInstance(), scheduler == null ? null : scheduler.getJCOInstance());
-            JCObject objStartNew = (JCObject)retObjectStartNew;
-            return new Task_1(objStartNew);
+            return new Task_1(retObjectStartNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2870,10 +2801,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectStartNew = null;
         try {
             retObjectStartNew = classInstance.Invoke("StartNew", function, state == null ? null : state.getJCOInstance(), creationOptions == null ? null : creationOptions.getJCOInstance());
-            JCObject objStartNew = (JCObject)retObjectStartNew;
-            return new Task_1(objStartNew);
+            return new Task_1(retObjectStartNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2896,10 +2826,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectCancellationToken = null;
         try {
             retObjectCancellationToken = classInstance.Get("CancellationToken");
-            JCObject val = (JCObject)retObjectCancellationToken;
-            return new CancellationToken(val);
+            return new CancellationToken(retObjectCancellationToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCancellationToken != null ? retObjectCancellationToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCancellationToken != null ? retObjectCancellationToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2918,10 +2847,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectContinuationOptions = null;
         try {
             retObjectContinuationOptions = classInstance.Get("ContinuationOptions");
-            JCObject val = (JCObject)retObjectContinuationOptions;
-            return new TaskContinuationOptions(val);
+            return new TaskContinuationOptions(retObjectContinuationOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinuationOptions != null ? retObjectContinuationOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinuationOptions != null ? retObjectContinuationOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2940,10 +2868,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectCreationOptions = null;
         try {
             retObjectCreationOptions = classInstance.Get("CreationOptions");
-            JCObject val = (JCObject)retObjectCreationOptions;
-            return new TaskCreationOptions(val);
+            return new TaskCreationOptions(retObjectCreationOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreationOptions != null ? retObjectCreationOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreationOptions != null ? retObjectCreationOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2962,10 +2889,9 @@ public class TaskFactory extends NetObject  {
         java.lang.Object retObjectScheduler = null;
         try {
             retObjectScheduler = classInstance.Get("Scheduler");
-            JCObject val = (JCObject)retObjectScheduler;
-            return new TaskScheduler(val);
+            return new TaskScheduler(retObjectScheduler);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduler != null ? retObjectScheduler.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduler != null ? retObjectScheduler.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -276,10 +276,9 @@ public class TargetFinishedEventArgs extends microsoft.build.framework.BuildStat
         java.lang.Object retObjectTargetOutputs = null;
         try {
             retObjectTargetOutputs = classInstance.Get("TargetOutputs");
-            JCObject val = (JCObject)retObjectTargetOutputs;
-            return new IEnumerableImplementation(val);
+            return new IEnumerableImplementation(retObjectTargetOutputs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTargetOutputs != null ? retObjectTargetOutputs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTargetOutputs != null ? retObjectTargetOutputs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

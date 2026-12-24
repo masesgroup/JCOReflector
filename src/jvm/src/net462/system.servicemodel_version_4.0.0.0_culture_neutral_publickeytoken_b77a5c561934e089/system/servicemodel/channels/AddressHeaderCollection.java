@@ -232,10 +232,9 @@ public class AddressHeaderCollection extends system.collections.objectmodel.Read
         java.lang.Object retObjectFindHeader = null;
         try {
             retObjectFindHeader = classInstance.Invoke("FindHeader", name, ns);
-            JCObject objFindHeader = (JCObject)retObjectFindHeader;
-            return new AddressHeader(objFindHeader);
+            return new AddressHeader(retObjectFindHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindHeader != null ? retObjectFindHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindHeader != null ? retObjectFindHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

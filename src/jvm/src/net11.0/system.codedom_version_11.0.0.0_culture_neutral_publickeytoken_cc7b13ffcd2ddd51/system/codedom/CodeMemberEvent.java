@@ -188,10 +188,9 @@ public class CodeMemberEvent extends system.codedom.CodeTypeMember  {
         java.lang.Object retObjectPrivateImplementationType = null;
         try {
             retObjectPrivateImplementationType = classInstance.Get("PrivateImplementationType");
-            JCObject val = (JCObject)retObjectPrivateImplementationType;
-            return new CodeTypeReference(val);
+            return new CodeTypeReference(retObjectPrivateImplementationType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrivateImplementationType != null ? retObjectPrivateImplementationType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrivateImplementationType != null ? retObjectPrivateImplementationType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -235,10 +234,9 @@ public class CodeMemberEvent extends system.codedom.CodeTypeMember  {
         java.lang.Object retObjectType = null;
         try {
             retObjectType = classInstance.Get("Type");
-            JCObject val = (JCObject)retObjectType;
-            return new CodeTypeReference(val);
+            return new CodeTypeReference(retObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectType != null ? retObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectType != null ? retObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +272,9 @@ public class CodeMemberEvent extends system.codedom.CodeTypeMember  {
         java.lang.Object retObjectImplementationTypes = null;
         try {
             retObjectImplementationTypes = classInstance.Get("ImplementationTypes");
-            JCObject val = (JCObject)retObjectImplementationTypes;
-            return new CodeTypeReferenceCollection(val);
+            return new CodeTypeReferenceCollection(retObjectImplementationTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImplementationTypes != null ? retObjectImplementationTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImplementationTypes != null ? retObjectImplementationTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

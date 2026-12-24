@@ -255,10 +255,9 @@ public class ITokenColorInfoImplementation extends NetObject implements ITokenCo
         java.lang.Object retObjectColor = null;
         try {
             retObjectColor = classInstance.Get("Color");
-            JCObject val = (JCObject)retObjectColor;
-            return new TokenColor(val);
+            return new TokenColor(retObjectColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColor != null ? retObjectColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColor != null ? retObjectColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

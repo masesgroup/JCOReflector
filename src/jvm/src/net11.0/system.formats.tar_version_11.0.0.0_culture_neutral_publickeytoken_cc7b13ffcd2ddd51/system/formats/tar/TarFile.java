@@ -193,10 +193,9 @@ public class TarFile extends NetObject  {
         java.lang.Object retObjectCreateFromDirectoryAsync = null;
         try {
             retObjectCreateFromDirectoryAsync = classType.Invoke("CreateFromDirectoryAsync", sourceDirectoryName, destination == null ? null : destination.getJCOInstance(), includeBaseDirectory, format == null ? null : format.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objCreateFromDirectoryAsync = (JCObject)retObjectCreateFromDirectoryAsync;
-            return new Task(objCreateFromDirectoryAsync);
+            return new Task(retObjectCreateFromDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -237,10 +236,9 @@ public class TarFile extends NetObject  {
         java.lang.Object retObjectCreateFromDirectoryAsync = null;
         try {
             retObjectCreateFromDirectoryAsync = classType.Invoke("CreateFromDirectoryAsync", sourceDirectoryName, destination == null ? null : destination.getJCOInstance(), includeBaseDirectory, options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objCreateFromDirectoryAsync = (JCObject)retObjectCreateFromDirectoryAsync;
-            return new Task(objCreateFromDirectoryAsync);
+            return new Task(retObjectCreateFromDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -277,10 +275,9 @@ public class TarFile extends NetObject  {
         java.lang.Object retObjectCreateFromDirectoryAsync = null;
         try {
             retObjectCreateFromDirectoryAsync = classType.Invoke("CreateFromDirectoryAsync", sourceDirectoryName, destination == null ? null : destination.getJCOInstance(), includeBaseDirectory, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objCreateFromDirectoryAsync = (JCObject)retObjectCreateFromDirectoryAsync;
-            return new Task(objCreateFromDirectoryAsync);
+            return new Task(retObjectCreateFromDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -321,10 +318,9 @@ public class TarFile extends NetObject  {
         java.lang.Object retObjectCreateFromDirectoryAsync = null;
         try {
             retObjectCreateFromDirectoryAsync = classType.Invoke("CreateFromDirectoryAsync", sourceDirectoryName, destinationFileName, includeBaseDirectory, format == null ? null : format.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objCreateFromDirectoryAsync = (JCObject)retObjectCreateFromDirectoryAsync;
-            return new Task(objCreateFromDirectoryAsync);
+            return new Task(retObjectCreateFromDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -367,10 +363,9 @@ public class TarFile extends NetObject  {
         java.lang.Object retObjectCreateFromDirectoryAsync = null;
         try {
             retObjectCreateFromDirectoryAsync = classType.Invoke("CreateFromDirectoryAsync", sourceDirectoryName, destinationFileName, includeBaseDirectory, options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objCreateFromDirectoryAsync = (JCObject)retObjectCreateFromDirectoryAsync;
-            return new Task(objCreateFromDirectoryAsync);
+            return new Task(retObjectCreateFromDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -408,10 +403,9 @@ public class TarFile extends NetObject  {
         java.lang.Object retObjectCreateFromDirectoryAsync = null;
         try {
             retObjectCreateFromDirectoryAsync = classType.Invoke("CreateFromDirectoryAsync", sourceDirectoryName, destinationFileName, includeBaseDirectory, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objCreateFromDirectoryAsync = (JCObject)retObjectCreateFromDirectoryAsync;
-            return new Task(objCreateFromDirectoryAsync);
+            return new Task(retObjectCreateFromDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -450,10 +444,9 @@ public class TarFile extends NetObject  {
         java.lang.Object retObjectExtractToDirectoryAsync = null;
         try {
             retObjectExtractToDirectoryAsync = classType.Invoke("ExtractToDirectoryAsync", source == null ? null : source.getJCOInstance(), destinationDirectoryName, overwriteFiles, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objExtractToDirectoryAsync = (JCObject)retObjectExtractToDirectoryAsync;
-            return new Task(objExtractToDirectoryAsync);
+            return new Task(retObjectExtractToDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -495,10 +488,9 @@ public class TarFile extends NetObject  {
         java.lang.Object retObjectExtractToDirectoryAsync = null;
         try {
             retObjectExtractToDirectoryAsync = classType.Invoke("ExtractToDirectoryAsync", source == null ? null : source.getJCOInstance(), destinationDirectoryName, options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objExtractToDirectoryAsync = (JCObject)retObjectExtractToDirectoryAsync;
-            return new Task(objExtractToDirectoryAsync);
+            return new Task(retObjectExtractToDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -538,10 +530,9 @@ public class TarFile extends NetObject  {
         java.lang.Object retObjectExtractToDirectoryAsync = null;
         try {
             retObjectExtractToDirectoryAsync = classType.Invoke("ExtractToDirectoryAsync", sourceFileName, destinationDirectoryName, overwriteFiles, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objExtractToDirectoryAsync = (JCObject)retObjectExtractToDirectoryAsync;
-            return new Task(objExtractToDirectoryAsync);
+            return new Task(retObjectExtractToDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -584,10 +575,9 @@ public class TarFile extends NetObject  {
         java.lang.Object retObjectExtractToDirectoryAsync = null;
         try {
             retObjectExtractToDirectoryAsync = classType.Invoke("ExtractToDirectoryAsync", sourceFileName, destinationDirectoryName, options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objExtractToDirectoryAsync = (JCObject)retObjectExtractToDirectoryAsync;
-            return new Task(objExtractToDirectoryAsync);
+            return new Task(retObjectExtractToDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

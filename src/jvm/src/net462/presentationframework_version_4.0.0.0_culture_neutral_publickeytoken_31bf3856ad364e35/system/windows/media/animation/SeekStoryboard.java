@@ -215,10 +215,9 @@ public class SeekStoryboard extends system.windows.media.animation.ControllableS
         java.lang.Object retObjectOffset = null;
         try {
             retObjectOffset = classInstance.Get("Offset");
-            JCObject val = (JCObject)retObjectOffset;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectOffset);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOffset != null ? retObjectOffset.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOffset != null ? retObjectOffset.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -265,10 +264,9 @@ public class SeekStoryboard extends system.windows.media.animation.ControllableS
         java.lang.Object retObjectOrigin = null;
         try {
             retObjectOrigin = classInstance.Get("Origin");
-            JCObject val = (JCObject)retObjectOrigin;
-            return new TimeSeekOrigin(val);
+            return new TimeSeekOrigin(retObjectOrigin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrigin != null ? retObjectOrigin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrigin != null ? retObjectOrigin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

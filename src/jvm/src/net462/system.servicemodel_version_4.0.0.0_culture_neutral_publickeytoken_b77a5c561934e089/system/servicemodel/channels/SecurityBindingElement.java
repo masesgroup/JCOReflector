@@ -267,10 +267,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateCertificateSignatureBindingElement = null;
         try {
             retObjectCreateCertificateSignatureBindingElement = classType.Invoke("CreateCertificateSignatureBindingElement");
-            JCObject objCreateCertificateSignatureBindingElement = (JCObject)retObjectCreateCertificateSignatureBindingElement;
-            return new AsymmetricSecurityBindingElement(objCreateCertificateSignatureBindingElement);
+            return new AsymmetricSecurityBindingElement(retObjectCreateCertificateSignatureBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCertificateSignatureBindingElement != null ? retObjectCreateCertificateSignatureBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCertificateSignatureBindingElement != null ? retObjectCreateCertificateSignatureBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -301,10 +300,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateMutualCertificateDuplexBindingElement = null;
         try {
             retObjectCreateMutualCertificateDuplexBindingElement = classType.Invoke("CreateMutualCertificateDuplexBindingElement");
-            JCObject objCreateMutualCertificateDuplexBindingElement = (JCObject)retObjectCreateMutualCertificateDuplexBindingElement;
-            return new AsymmetricSecurityBindingElement(objCreateMutualCertificateDuplexBindingElement);
+            return new AsymmetricSecurityBindingElement(retObjectCreateMutualCertificateDuplexBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMutualCertificateDuplexBindingElement != null ? retObjectCreateMutualCertificateDuplexBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMutualCertificateDuplexBindingElement != null ? retObjectCreateMutualCertificateDuplexBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -335,10 +333,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateMutualCertificateDuplexBindingElement = null;
         try {
             retObjectCreateMutualCertificateDuplexBindingElement = classType.Invoke("CreateMutualCertificateDuplexBindingElement", version == null ? null : version.getJCOInstance());
-            JCObject objCreateMutualCertificateDuplexBindingElement = (JCObject)retObjectCreateMutualCertificateDuplexBindingElement;
-            return new AsymmetricSecurityBindingElement(objCreateMutualCertificateDuplexBindingElement);
+            return new AsymmetricSecurityBindingElement(retObjectCreateMutualCertificateDuplexBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMutualCertificateDuplexBindingElement != null ? retObjectCreateMutualCertificateDuplexBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMutualCertificateDuplexBindingElement != null ? retObjectCreateMutualCertificateDuplexBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -372,10 +369,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectBuildChannelFactory = null;
         try {
             retObjectBuildChannelFactory = classInstance.Invoke("BuildChannelFactory", context == null ? null : context.getJCOInstance());
-            JCObject objBuildChannelFactory = (JCObject)retObjectBuildChannelFactory;
-            return new IChannelFactory_1Implementation(objBuildChannelFactory);
+            return new IChannelFactory_1Implementation(retObjectBuildChannelFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildChannelFactory != null ? retObjectBuildChannelFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildChannelFactory != null ? retObjectBuildChannelFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -408,10 +404,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectBuildChannelListener = null;
         try {
             retObjectBuildChannelListener = classInstance.Invoke("BuildChannelListener", context == null ? null : context.getJCOInstance());
-            JCObject objBuildChannelListener = (JCObject)retObjectBuildChannelListener;
-            return new IChannelListener_1Implementation(objBuildChannelListener);
+            return new IChannelListener_1Implementation(retObjectBuildChannelListener);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildChannelListener != null ? retObjectBuildChannelListener.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildChannelListener != null ? retObjectBuildChannelListener.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -438,10 +433,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateMutualCertificateBindingElement = null;
         try {
             retObjectCreateMutualCertificateBindingElement = classType.Invoke("CreateMutualCertificateBindingElement");
-            JCObject objCreateMutualCertificateBindingElement = (JCObject)retObjectCreateMutualCertificateBindingElement;
-            return new SecurityBindingElement(objCreateMutualCertificateBindingElement);
+            return new SecurityBindingElement(retObjectCreateMutualCertificateBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMutualCertificateBindingElement != null ? retObjectCreateMutualCertificateBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMutualCertificateBindingElement != null ? retObjectCreateMutualCertificateBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -474,10 +468,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateMutualCertificateBindingElement = null;
         try {
             retObjectCreateMutualCertificateBindingElement = classType.Invoke("CreateMutualCertificateBindingElement", version == null ? null : version.getJCOInstance());
-            JCObject objCreateMutualCertificateBindingElement = (JCObject)retObjectCreateMutualCertificateBindingElement;
-            return new SecurityBindingElement(objCreateMutualCertificateBindingElement);
+            return new SecurityBindingElement(retObjectCreateMutualCertificateBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMutualCertificateBindingElement != null ? retObjectCreateMutualCertificateBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMutualCertificateBindingElement != null ? retObjectCreateMutualCertificateBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -510,10 +503,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateMutualCertificateBindingElement = null;
         try {
             retObjectCreateMutualCertificateBindingElement = classType.Invoke("CreateMutualCertificateBindingElement", version == null ? null : version.getJCOInstance(), allowSerializedSigningTokenOnReply);
-            JCObject objCreateMutualCertificateBindingElement = (JCObject)retObjectCreateMutualCertificateBindingElement;
-            return new SecurityBindingElement(objCreateMutualCertificateBindingElement);
+            return new SecurityBindingElement(retObjectCreateMutualCertificateBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMutualCertificateBindingElement != null ? retObjectCreateMutualCertificateBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMutualCertificateBindingElement != null ? retObjectCreateMutualCertificateBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -547,10 +539,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateSecureConversationBindingElement = null;
         try {
             retObjectCreateSecureConversationBindingElement = classType.Invoke("CreateSecureConversationBindingElement", bootstrapSecurity == null ? null : bootstrapSecurity.getJCOInstance());
-            JCObject objCreateSecureConversationBindingElement = (JCObject)retObjectCreateSecureConversationBindingElement;
-            return new SecurityBindingElement(objCreateSecureConversationBindingElement);
+            return new SecurityBindingElement(retObjectCreateSecureConversationBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSecureConversationBindingElement != null ? retObjectCreateSecureConversationBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSecureConversationBindingElement != null ? retObjectCreateSecureConversationBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -585,10 +576,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateSecureConversationBindingElement = null;
         try {
             retObjectCreateSecureConversationBindingElement = classType.Invoke("CreateSecureConversationBindingElement", bootstrapSecurity == null ? null : bootstrapSecurity.getJCOInstance(), requireCancellation);
-            JCObject objCreateSecureConversationBindingElement = (JCObject)retObjectCreateSecureConversationBindingElement;
-            return new SecurityBindingElement(objCreateSecureConversationBindingElement);
+            return new SecurityBindingElement(retObjectCreateSecureConversationBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSecureConversationBindingElement != null ? retObjectCreateSecureConversationBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSecureConversationBindingElement != null ? retObjectCreateSecureConversationBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -623,10 +613,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateSecureConversationBindingElement = null;
         try {
             retObjectCreateSecureConversationBindingElement = classType.Invoke("CreateSecureConversationBindingElement", bootstrapSecurity == null ? null : bootstrapSecurity.getJCOInstance(), requireCancellation, bootstrapProtectionRequirements == null ? null : bootstrapProtectionRequirements.getJCOInstance());
-            JCObject objCreateSecureConversationBindingElement = (JCObject)retObjectCreateSecureConversationBindingElement;
-            return new SecurityBindingElement(objCreateSecureConversationBindingElement);
+            return new SecurityBindingElement(retObjectCreateSecureConversationBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSecureConversationBindingElement != null ? retObjectCreateSecureConversationBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSecureConversationBindingElement != null ? retObjectCreateSecureConversationBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -652,10 +641,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateAnonymousForCertificateBindingElement = null;
         try {
             retObjectCreateAnonymousForCertificateBindingElement = classType.Invoke("CreateAnonymousForCertificateBindingElement");
-            JCObject objCreateAnonymousForCertificateBindingElement = (JCObject)retObjectCreateAnonymousForCertificateBindingElement;
-            return new SymmetricSecurityBindingElement(objCreateAnonymousForCertificateBindingElement);
+            return new SymmetricSecurityBindingElement(retObjectCreateAnonymousForCertificateBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateAnonymousForCertificateBindingElement != null ? retObjectCreateAnonymousForCertificateBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAnonymousForCertificateBindingElement != null ? retObjectCreateAnonymousForCertificateBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -686,10 +674,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateIssuedTokenBindingElement = null;
         try {
             retObjectCreateIssuedTokenBindingElement = classType.Invoke("CreateIssuedTokenBindingElement", issuedTokenParameters == null ? null : issuedTokenParameters.getJCOInstance());
-            JCObject objCreateIssuedTokenBindingElement = (JCObject)retObjectCreateIssuedTokenBindingElement;
-            return new SymmetricSecurityBindingElement(objCreateIssuedTokenBindingElement);
+            return new SymmetricSecurityBindingElement(retObjectCreateIssuedTokenBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateIssuedTokenBindingElement != null ? retObjectCreateIssuedTokenBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateIssuedTokenBindingElement != null ? retObjectCreateIssuedTokenBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -721,10 +708,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateIssuedTokenForCertificateBindingElement = null;
         try {
             retObjectCreateIssuedTokenForCertificateBindingElement = classType.Invoke("CreateIssuedTokenForCertificateBindingElement", issuedTokenParameters == null ? null : issuedTokenParameters.getJCOInstance());
-            JCObject objCreateIssuedTokenForCertificateBindingElement = (JCObject)retObjectCreateIssuedTokenForCertificateBindingElement;
-            return new SymmetricSecurityBindingElement(objCreateIssuedTokenForCertificateBindingElement);
+            return new SymmetricSecurityBindingElement(retObjectCreateIssuedTokenForCertificateBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateIssuedTokenForCertificateBindingElement != null ? retObjectCreateIssuedTokenForCertificateBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateIssuedTokenForCertificateBindingElement != null ? retObjectCreateIssuedTokenForCertificateBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -757,10 +743,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateIssuedTokenForSslBindingElement = null;
         try {
             retObjectCreateIssuedTokenForSslBindingElement = classType.Invoke("CreateIssuedTokenForSslBindingElement", issuedTokenParameters == null ? null : issuedTokenParameters.getJCOInstance());
-            JCObject objCreateIssuedTokenForSslBindingElement = (JCObject)retObjectCreateIssuedTokenForSslBindingElement;
-            return new SymmetricSecurityBindingElement(objCreateIssuedTokenForSslBindingElement);
+            return new SymmetricSecurityBindingElement(retObjectCreateIssuedTokenForSslBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateIssuedTokenForSslBindingElement != null ? retObjectCreateIssuedTokenForSslBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateIssuedTokenForSslBindingElement != null ? retObjectCreateIssuedTokenForSslBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -793,10 +778,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateIssuedTokenForSslBindingElement = null;
         try {
             retObjectCreateIssuedTokenForSslBindingElement = classType.Invoke("CreateIssuedTokenForSslBindingElement", issuedTokenParameters == null ? null : issuedTokenParameters.getJCOInstance(), requireCancellation);
-            JCObject objCreateIssuedTokenForSslBindingElement = (JCObject)retObjectCreateIssuedTokenForSslBindingElement;
-            return new SymmetricSecurityBindingElement(objCreateIssuedTokenForSslBindingElement);
+            return new SymmetricSecurityBindingElement(retObjectCreateIssuedTokenForSslBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateIssuedTokenForSslBindingElement != null ? retObjectCreateIssuedTokenForSslBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateIssuedTokenForSslBindingElement != null ? retObjectCreateIssuedTokenForSslBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -824,10 +808,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateKerberosBindingElement = null;
         try {
             retObjectCreateKerberosBindingElement = classType.Invoke("CreateKerberosBindingElement");
-            JCObject objCreateKerberosBindingElement = (JCObject)retObjectCreateKerberosBindingElement;
-            return new SymmetricSecurityBindingElement(objCreateKerberosBindingElement);
+            return new SymmetricSecurityBindingElement(retObjectCreateKerberosBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateKerberosBindingElement != null ? retObjectCreateKerberosBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateKerberosBindingElement != null ? retObjectCreateKerberosBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -855,10 +838,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateSslNegotiationBindingElement = null;
         try {
             retObjectCreateSslNegotiationBindingElement = classType.Invoke("CreateSslNegotiationBindingElement", requireClientCertificate);
-            JCObject objCreateSslNegotiationBindingElement = (JCObject)retObjectCreateSslNegotiationBindingElement;
-            return new SymmetricSecurityBindingElement(objCreateSslNegotiationBindingElement);
+            return new SymmetricSecurityBindingElement(retObjectCreateSslNegotiationBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSslNegotiationBindingElement != null ? retObjectCreateSslNegotiationBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSslNegotiationBindingElement != null ? retObjectCreateSslNegotiationBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -887,10 +869,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateSslNegotiationBindingElement = null;
         try {
             retObjectCreateSslNegotiationBindingElement = classType.Invoke("CreateSslNegotiationBindingElement", requireClientCertificate, requireCancellation);
-            JCObject objCreateSslNegotiationBindingElement = (JCObject)retObjectCreateSslNegotiationBindingElement;
-            return new SymmetricSecurityBindingElement(objCreateSslNegotiationBindingElement);
+            return new SymmetricSecurityBindingElement(retObjectCreateSslNegotiationBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSslNegotiationBindingElement != null ? retObjectCreateSslNegotiationBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSslNegotiationBindingElement != null ? retObjectCreateSslNegotiationBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -917,10 +898,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateSspiNegotiationBindingElement = null;
         try {
             retObjectCreateSspiNegotiationBindingElement = classType.Invoke("CreateSspiNegotiationBindingElement");
-            JCObject objCreateSspiNegotiationBindingElement = (JCObject)retObjectCreateSspiNegotiationBindingElement;
-            return new SymmetricSecurityBindingElement(objCreateSspiNegotiationBindingElement);
+            return new SymmetricSecurityBindingElement(retObjectCreateSspiNegotiationBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSspiNegotiationBindingElement != null ? retObjectCreateSspiNegotiationBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSspiNegotiationBindingElement != null ? retObjectCreateSspiNegotiationBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -948,10 +928,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateSspiNegotiationBindingElement = null;
         try {
             retObjectCreateSspiNegotiationBindingElement = classType.Invoke("CreateSspiNegotiationBindingElement", requireCancellation);
-            JCObject objCreateSspiNegotiationBindingElement = (JCObject)retObjectCreateSspiNegotiationBindingElement;
-            return new SymmetricSecurityBindingElement(objCreateSspiNegotiationBindingElement);
+            return new SymmetricSecurityBindingElement(retObjectCreateSspiNegotiationBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSspiNegotiationBindingElement != null ? retObjectCreateSspiNegotiationBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSspiNegotiationBindingElement != null ? retObjectCreateSspiNegotiationBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -978,10 +957,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateUserNameForCertificateBindingElement = null;
         try {
             retObjectCreateUserNameForCertificateBindingElement = classType.Invoke("CreateUserNameForCertificateBindingElement");
-            JCObject objCreateUserNameForCertificateBindingElement = (JCObject)retObjectCreateUserNameForCertificateBindingElement;
-            return new SymmetricSecurityBindingElement(objCreateUserNameForCertificateBindingElement);
+            return new SymmetricSecurityBindingElement(retObjectCreateUserNameForCertificateBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateUserNameForCertificateBindingElement != null ? retObjectCreateUserNameForCertificateBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUserNameForCertificateBindingElement != null ? retObjectCreateUserNameForCertificateBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1009,10 +987,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateUserNameForSslBindingElement = null;
         try {
             retObjectCreateUserNameForSslBindingElement = classType.Invoke("CreateUserNameForSslBindingElement");
-            JCObject objCreateUserNameForSslBindingElement = (JCObject)retObjectCreateUserNameForSslBindingElement;
-            return new SymmetricSecurityBindingElement(objCreateUserNameForSslBindingElement);
+            return new SymmetricSecurityBindingElement(retObjectCreateUserNameForSslBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateUserNameForSslBindingElement != null ? retObjectCreateUserNameForSslBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUserNameForSslBindingElement != null ? retObjectCreateUserNameForSslBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1041,10 +1018,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateUserNameForSslBindingElement = null;
         try {
             retObjectCreateUserNameForSslBindingElement = classType.Invoke("CreateUserNameForSslBindingElement", requireCancellation);
-            JCObject objCreateUserNameForSslBindingElement = (JCObject)retObjectCreateUserNameForSslBindingElement;
-            return new SymmetricSecurityBindingElement(objCreateUserNameForSslBindingElement);
+            return new SymmetricSecurityBindingElement(retObjectCreateUserNameForSslBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateUserNameForSslBindingElement != null ? retObjectCreateUserNameForSslBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUserNameForSslBindingElement != null ? retObjectCreateUserNameForSslBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1076,10 +1052,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateCertificateOverTransportBindingElement = null;
         try {
             retObjectCreateCertificateOverTransportBindingElement = classType.Invoke("CreateCertificateOverTransportBindingElement");
-            JCObject objCreateCertificateOverTransportBindingElement = (JCObject)retObjectCreateCertificateOverTransportBindingElement;
-            return new TransportSecurityBindingElement(objCreateCertificateOverTransportBindingElement);
+            return new TransportSecurityBindingElement(retObjectCreateCertificateOverTransportBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCertificateOverTransportBindingElement != null ? retObjectCreateCertificateOverTransportBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCertificateOverTransportBindingElement != null ? retObjectCreateCertificateOverTransportBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1111,10 +1086,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateCertificateOverTransportBindingElement = null;
         try {
             retObjectCreateCertificateOverTransportBindingElement = classType.Invoke("CreateCertificateOverTransportBindingElement", version == null ? null : version.getJCOInstance());
-            JCObject objCreateCertificateOverTransportBindingElement = (JCObject)retObjectCreateCertificateOverTransportBindingElement;
-            return new TransportSecurityBindingElement(objCreateCertificateOverTransportBindingElement);
+            return new TransportSecurityBindingElement(retObjectCreateCertificateOverTransportBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCertificateOverTransportBindingElement != null ? retObjectCreateCertificateOverTransportBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCertificateOverTransportBindingElement != null ? retObjectCreateCertificateOverTransportBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1146,10 +1120,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateIssuedTokenOverTransportBindingElement = null;
         try {
             retObjectCreateIssuedTokenOverTransportBindingElement = classType.Invoke("CreateIssuedTokenOverTransportBindingElement", issuedTokenParameters == null ? null : issuedTokenParameters.getJCOInstance());
-            JCObject objCreateIssuedTokenOverTransportBindingElement = (JCObject)retObjectCreateIssuedTokenOverTransportBindingElement;
-            return new TransportSecurityBindingElement(objCreateIssuedTokenOverTransportBindingElement);
+            return new TransportSecurityBindingElement(retObjectCreateIssuedTokenOverTransportBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateIssuedTokenOverTransportBindingElement != null ? retObjectCreateIssuedTokenOverTransportBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateIssuedTokenOverTransportBindingElement != null ? retObjectCreateIssuedTokenOverTransportBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1177,10 +1150,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateKerberosOverTransportBindingElement = null;
         try {
             retObjectCreateKerberosOverTransportBindingElement = classType.Invoke("CreateKerberosOverTransportBindingElement");
-            JCObject objCreateKerberosOverTransportBindingElement = (JCObject)retObjectCreateKerberosOverTransportBindingElement;
-            return new TransportSecurityBindingElement(objCreateKerberosOverTransportBindingElement);
+            return new TransportSecurityBindingElement(retObjectCreateKerberosOverTransportBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateKerberosOverTransportBindingElement != null ? retObjectCreateKerberosOverTransportBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateKerberosOverTransportBindingElement != null ? retObjectCreateKerberosOverTransportBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1208,10 +1180,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateSspiNegotiationOverTransportBindingElement = null;
         try {
             retObjectCreateSspiNegotiationOverTransportBindingElement = classType.Invoke("CreateSspiNegotiationOverTransportBindingElement");
-            JCObject objCreateSspiNegotiationOverTransportBindingElement = (JCObject)retObjectCreateSspiNegotiationOverTransportBindingElement;
-            return new TransportSecurityBindingElement(objCreateSspiNegotiationOverTransportBindingElement);
+            return new TransportSecurityBindingElement(retObjectCreateSspiNegotiationOverTransportBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSspiNegotiationOverTransportBindingElement != null ? retObjectCreateSspiNegotiationOverTransportBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSspiNegotiationOverTransportBindingElement != null ? retObjectCreateSspiNegotiationOverTransportBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1240,10 +1211,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateSspiNegotiationOverTransportBindingElement = null;
         try {
             retObjectCreateSspiNegotiationOverTransportBindingElement = classType.Invoke("CreateSspiNegotiationOverTransportBindingElement", requireCancellation);
-            JCObject objCreateSspiNegotiationOverTransportBindingElement = (JCObject)retObjectCreateSspiNegotiationOverTransportBindingElement;
-            return new TransportSecurityBindingElement(objCreateSspiNegotiationOverTransportBindingElement);
+            return new TransportSecurityBindingElement(retObjectCreateSspiNegotiationOverTransportBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSspiNegotiationOverTransportBindingElement != null ? retObjectCreateSspiNegotiationOverTransportBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSspiNegotiationOverTransportBindingElement != null ? retObjectCreateSspiNegotiationOverTransportBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1271,10 +1241,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectCreateUserNameOverTransportBindingElement = null;
         try {
             retObjectCreateUserNameOverTransportBindingElement = classType.Invoke("CreateUserNameOverTransportBindingElement");
-            JCObject objCreateUserNameOverTransportBindingElement = (JCObject)retObjectCreateUserNameOverTransportBindingElement;
-            return new TransportSecurityBindingElement(objCreateUserNameOverTransportBindingElement);
+            return new TransportSecurityBindingElement(retObjectCreateUserNameOverTransportBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateUserNameOverTransportBindingElement != null ? retObjectCreateUserNameOverTransportBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUserNameOverTransportBindingElement != null ? retObjectCreateUserNameOverTransportBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1466,10 +1435,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectOperationSupportingTokenParameters = null;
         try {
             retObjectOperationSupportingTokenParameters = classInstance.Get("OperationSupportingTokenParameters");
-            JCObject val = (JCObject)retObjectOperationSupportingTokenParameters;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectOperationSupportingTokenParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOperationSupportingTokenParameters != null ? retObjectOperationSupportingTokenParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOperationSupportingTokenParameters != null ? retObjectOperationSupportingTokenParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1488,10 +1456,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectOptionalOperationSupportingTokenParameters = null;
         try {
             retObjectOptionalOperationSupportingTokenParameters = classInstance.Get("OptionalOperationSupportingTokenParameters");
-            JCObject val = (JCObject)retObjectOptionalOperationSupportingTokenParameters;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectOptionalOperationSupportingTokenParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOptionalOperationSupportingTokenParameters != null ? retObjectOptionalOperationSupportingTokenParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOptionalOperationSupportingTokenParameters != null ? retObjectOptionalOperationSupportingTokenParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1510,10 +1477,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectLocalClientSettings = null;
         try {
             retObjectLocalClientSettings = classInstance.Get("LocalClientSettings");
-            JCObject val = (JCObject)retObjectLocalClientSettings;
-            return new LocalClientSecuritySettings(val);
+            return new LocalClientSecuritySettings(retObjectLocalClientSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalClientSettings != null ? retObjectLocalClientSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalClientSettings != null ? retObjectLocalClientSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1532,10 +1498,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectLocalServiceSettings = null;
         try {
             retObjectLocalServiceSettings = classInstance.Get("LocalServiceSettings");
-            JCObject val = (JCObject)retObjectLocalServiceSettings;
-            return new LocalServiceSecuritySettings(val);
+            return new LocalServiceSecuritySettings(retObjectLocalServiceSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalServiceSettings != null ? retObjectLocalServiceSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalServiceSettings != null ? retObjectLocalServiceSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1554,10 +1519,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectSecurityHeaderLayout = null;
         try {
             retObjectSecurityHeaderLayout = classInstance.Get("SecurityHeaderLayout");
-            JCObject val = (JCObject)retObjectSecurityHeaderLayout;
-            return new SecurityHeaderLayout(val);
+            return new SecurityHeaderLayout(retObjectSecurityHeaderLayout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityHeaderLayout != null ? retObjectSecurityHeaderLayout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityHeaderLayout != null ? retObjectSecurityHeaderLayout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1604,10 +1568,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectMessageSecurityVersion = null;
         try {
             retObjectMessageSecurityVersion = classInstance.Get("MessageSecurityVersion");
-            JCObject val = (JCObject)retObjectMessageSecurityVersion;
-            return new MessageSecurityVersion(val);
+            return new MessageSecurityVersion(retObjectMessageSecurityVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessageSecurityVersion != null ? retObjectMessageSecurityVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessageSecurityVersion != null ? retObjectMessageSecurityVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1654,10 +1617,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectDefaultAlgorithmSuite = null;
         try {
             retObjectDefaultAlgorithmSuite = classInstance.Get("DefaultAlgorithmSuite");
-            JCObject val = (JCObject)retObjectDefaultAlgorithmSuite;
-            return new SecurityAlgorithmSuite(val);
+            return new SecurityAlgorithmSuite(retObjectDefaultAlgorithmSuite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultAlgorithmSuite != null ? retObjectDefaultAlgorithmSuite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultAlgorithmSuite != null ? retObjectDefaultAlgorithmSuite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1704,10 +1666,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectKeyEntropyMode = null;
         try {
             retObjectKeyEntropyMode = classInstance.Get("KeyEntropyMode");
-            JCObject val = (JCObject)retObjectKeyEntropyMode;
-            return new SecurityKeyEntropyMode(val);
+            return new SecurityKeyEntropyMode(retObjectKeyEntropyMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyEntropyMode != null ? retObjectKeyEntropyMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyEntropyMode != null ? retObjectKeyEntropyMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1754,10 +1715,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectEndpointSupportingTokenParameters = null;
         try {
             retObjectEndpointSupportingTokenParameters = classInstance.Get("EndpointSupportingTokenParameters");
-            JCObject val = (JCObject)retObjectEndpointSupportingTokenParameters;
-            return new SupportingTokenParameters(val);
+            return new SupportingTokenParameters(retObjectEndpointSupportingTokenParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndpointSupportingTokenParameters != null ? retObjectEndpointSupportingTokenParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndpointSupportingTokenParameters != null ? retObjectEndpointSupportingTokenParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1776,10 +1736,9 @@ public class SecurityBindingElement extends system.servicemodel.channels.Binding
         java.lang.Object retObjectOptionalEndpointSupportingTokenParameters = null;
         try {
             retObjectOptionalEndpointSupportingTokenParameters = classInstance.Get("OptionalEndpointSupportingTokenParameters");
-            JCObject val = (JCObject)retObjectOptionalEndpointSupportingTokenParameters;
-            return new SupportingTokenParameters(val);
+            return new SupportingTokenParameters(retObjectOptionalEndpointSupportingTokenParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOptionalEndpointSupportingTokenParameters != null ? retObjectOptionalEndpointSupportingTokenParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOptionalEndpointSupportingTokenParameters != null ? retObjectOptionalEndpointSupportingTokenParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

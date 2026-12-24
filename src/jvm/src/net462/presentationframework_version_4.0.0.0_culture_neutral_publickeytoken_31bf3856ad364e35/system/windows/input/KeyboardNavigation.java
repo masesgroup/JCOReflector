@@ -295,10 +295,9 @@ public class KeyboardNavigation extends NetObject  {
         java.lang.Object retObjectGetControlTabNavigation = null;
         try {
             retObjectGetControlTabNavigation = classType.Invoke("GetControlTabNavigation", element == null ? null : element.getJCOInstance());
-            JCObject objGetControlTabNavigation = (JCObject)retObjectGetControlTabNavigation;
-            return new KeyboardNavigationMode(objGetControlTabNavigation);
+            return new KeyboardNavigationMode(retObjectGetControlTabNavigation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetControlTabNavigation != null ? retObjectGetControlTabNavigation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetControlTabNavigation != null ? retObjectGetControlTabNavigation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -326,10 +325,9 @@ public class KeyboardNavigation extends NetObject  {
         java.lang.Object retObjectGetDirectionalNavigation = null;
         try {
             retObjectGetDirectionalNavigation = classType.Invoke("GetDirectionalNavigation", element == null ? null : element.getJCOInstance());
-            JCObject objGetDirectionalNavigation = (JCObject)retObjectGetDirectionalNavigation;
-            return new KeyboardNavigationMode(objGetDirectionalNavigation);
+            return new KeyboardNavigationMode(retObjectGetDirectionalNavigation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDirectionalNavigation != null ? retObjectGetDirectionalNavigation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDirectionalNavigation != null ? retObjectGetDirectionalNavigation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -357,10 +355,9 @@ public class KeyboardNavigation extends NetObject  {
         java.lang.Object retObjectGetTabNavigation = null;
         try {
             retObjectGetTabNavigation = classType.Invoke("GetTabNavigation", element == null ? null : element.getJCOInstance());
-            JCObject objGetTabNavigation = (JCObject)retObjectGetTabNavigation;
-            return new KeyboardNavigationMode(objGetTabNavigation);
+            return new KeyboardNavigationMode(retObjectGetTabNavigation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTabNavigation != null ? retObjectGetTabNavigation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTabNavigation != null ? retObjectGetTabNavigation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

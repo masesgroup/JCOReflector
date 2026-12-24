@@ -183,10 +183,9 @@ public class FileDialogCustomPlaces extends NetObject  {
         java.lang.Object retObjectContacts = null;
         try {
             retObjectContacts = classType.Get("Contacts");
-            JCObject val = (JCObject)retObjectContacts;
-            return new FileDialogCustomPlace(val);
+            return new FileDialogCustomPlace(retObjectContacts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContacts != null ? retObjectContacts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContacts != null ? retObjectContacts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class FileDialogCustomPlaces extends NetObject  {
         java.lang.Object retObjectCookies = null;
         try {
             retObjectCookies = classType.Get("Cookies");
-            JCObject val = (JCObject)retObjectCookies;
-            return new FileDialogCustomPlace(val);
+            return new FileDialogCustomPlace(retObjectCookies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCookies != null ? retObjectCookies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCookies != null ? retObjectCookies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -249,10 +247,9 @@ public class FileDialogCustomPlaces extends NetObject  {
         java.lang.Object retObjectDesktop = null;
         try {
             retObjectDesktop = classType.Get("Desktop");
-            JCObject val = (JCObject)retObjectDesktop;
-            return new FileDialogCustomPlace(val);
+            return new FileDialogCustomPlace(retObjectDesktop);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesktop != null ? retObjectDesktop.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesktop != null ? retObjectDesktop.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -282,10 +279,9 @@ public class FileDialogCustomPlaces extends NetObject  {
         java.lang.Object retObjectDocuments = null;
         try {
             retObjectDocuments = classType.Get("Documents");
-            JCObject val = (JCObject)retObjectDocuments;
-            return new FileDialogCustomPlace(val);
+            return new FileDialogCustomPlace(retObjectDocuments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocuments != null ? retObjectDocuments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocuments != null ? retObjectDocuments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -315,10 +311,9 @@ public class FileDialogCustomPlaces extends NetObject  {
         java.lang.Object retObjectFavorites = null;
         try {
             retObjectFavorites = classType.Get("Favorites");
-            JCObject val = (JCObject)retObjectFavorites;
-            return new FileDialogCustomPlace(val);
+            return new FileDialogCustomPlace(retObjectFavorites);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFavorites != null ? retObjectFavorites.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFavorites != null ? retObjectFavorites.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -348,10 +343,9 @@ public class FileDialogCustomPlaces extends NetObject  {
         java.lang.Object retObjectLocalApplicationData = null;
         try {
             retObjectLocalApplicationData = classType.Get("LocalApplicationData");
-            JCObject val = (JCObject)retObjectLocalApplicationData;
-            return new FileDialogCustomPlace(val);
+            return new FileDialogCustomPlace(retObjectLocalApplicationData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalApplicationData != null ? retObjectLocalApplicationData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalApplicationData != null ? retObjectLocalApplicationData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -381,10 +375,9 @@ public class FileDialogCustomPlaces extends NetObject  {
         java.lang.Object retObjectMusic = null;
         try {
             retObjectMusic = classType.Get("Music");
-            JCObject val = (JCObject)retObjectMusic;
-            return new FileDialogCustomPlace(val);
+            return new FileDialogCustomPlace(retObjectMusic);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMusic != null ? retObjectMusic.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMusic != null ? retObjectMusic.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -414,10 +407,9 @@ public class FileDialogCustomPlaces extends NetObject  {
         java.lang.Object retObjectPictures = null;
         try {
             retObjectPictures = classType.Get("Pictures");
-            JCObject val = (JCObject)retObjectPictures;
-            return new FileDialogCustomPlace(val);
+            return new FileDialogCustomPlace(retObjectPictures);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPictures != null ? retObjectPictures.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPictures != null ? retObjectPictures.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -447,10 +439,9 @@ public class FileDialogCustomPlaces extends NetObject  {
         java.lang.Object retObjectProgramFiles = null;
         try {
             retObjectProgramFiles = classType.Get("ProgramFiles");
-            JCObject val = (JCObject)retObjectProgramFiles;
-            return new FileDialogCustomPlace(val);
+            return new FileDialogCustomPlace(retObjectProgramFiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProgramFiles != null ? retObjectProgramFiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProgramFiles != null ? retObjectProgramFiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -480,10 +471,9 @@ public class FileDialogCustomPlaces extends NetObject  {
         java.lang.Object retObjectProgramFilesCommon = null;
         try {
             retObjectProgramFilesCommon = classType.Get("ProgramFilesCommon");
-            JCObject val = (JCObject)retObjectProgramFilesCommon;
-            return new FileDialogCustomPlace(val);
+            return new FileDialogCustomPlace(retObjectProgramFilesCommon);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProgramFilesCommon != null ? retObjectProgramFilesCommon.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProgramFilesCommon != null ? retObjectProgramFilesCommon.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -513,10 +503,9 @@ public class FileDialogCustomPlaces extends NetObject  {
         java.lang.Object retObjectPrograms = null;
         try {
             retObjectPrograms = classType.Get("Programs");
-            JCObject val = (JCObject)retObjectPrograms;
-            return new FileDialogCustomPlace(val);
+            return new FileDialogCustomPlace(retObjectPrograms);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrograms != null ? retObjectPrograms.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrograms != null ? retObjectPrograms.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -546,10 +535,9 @@ public class FileDialogCustomPlaces extends NetObject  {
         java.lang.Object retObjectRoamingApplicationData = null;
         try {
             retObjectRoamingApplicationData = classType.Get("RoamingApplicationData");
-            JCObject val = (JCObject)retObjectRoamingApplicationData;
-            return new FileDialogCustomPlace(val);
+            return new FileDialogCustomPlace(retObjectRoamingApplicationData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRoamingApplicationData != null ? retObjectRoamingApplicationData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRoamingApplicationData != null ? retObjectRoamingApplicationData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -579,10 +567,9 @@ public class FileDialogCustomPlaces extends NetObject  {
         java.lang.Object retObjectSendTo = null;
         try {
             retObjectSendTo = classType.Get("SendTo");
-            JCObject val = (JCObject)retObjectSendTo;
-            return new FileDialogCustomPlace(val);
+            return new FileDialogCustomPlace(retObjectSendTo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendTo != null ? retObjectSendTo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendTo != null ? retObjectSendTo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -612,10 +599,9 @@ public class FileDialogCustomPlaces extends NetObject  {
         java.lang.Object retObjectStartMenu = null;
         try {
             retObjectStartMenu = classType.Get("StartMenu");
-            JCObject val = (JCObject)retObjectStartMenu;
-            return new FileDialogCustomPlace(val);
+            return new FileDialogCustomPlace(retObjectStartMenu);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartMenu != null ? retObjectStartMenu.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartMenu != null ? retObjectStartMenu.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -645,10 +631,9 @@ public class FileDialogCustomPlaces extends NetObject  {
         java.lang.Object retObjectStartup = null;
         try {
             retObjectStartup = classType.Get("Startup");
-            JCObject val = (JCObject)retObjectStartup;
-            return new FileDialogCustomPlace(val);
+            return new FileDialogCustomPlace(retObjectStartup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartup != null ? retObjectStartup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartup != null ? retObjectStartup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -678,10 +663,9 @@ public class FileDialogCustomPlaces extends NetObject  {
         java.lang.Object retObjectSystem = null;
         try {
             retObjectSystem = classType.Get("System");
-            JCObject val = (JCObject)retObjectSystem;
-            return new FileDialogCustomPlace(val);
+            return new FileDialogCustomPlace(retObjectSystem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSystem != null ? retObjectSystem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSystem != null ? retObjectSystem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -711,10 +695,9 @@ public class FileDialogCustomPlaces extends NetObject  {
         java.lang.Object retObjectTemplates = null;
         try {
             retObjectTemplates = classType.Get("Templates");
-            JCObject val = (JCObject)retObjectTemplates;
-            return new FileDialogCustomPlace(val);
+            return new FileDialogCustomPlace(retObjectTemplates);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTemplates != null ? retObjectTemplates.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTemplates != null ? retObjectTemplates.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

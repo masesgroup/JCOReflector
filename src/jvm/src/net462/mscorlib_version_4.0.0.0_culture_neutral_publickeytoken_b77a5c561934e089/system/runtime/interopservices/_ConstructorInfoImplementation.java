@@ -195,10 +195,9 @@ public class _ConstructorInfoImplementation extends NetObject implements _Constr
         java.lang.Object retObjectInvoke_2 = null;
         try {
             retObjectInvoke_2 = classInstance.Invoke("Invoke_2", obj == null ? null : obj.getJCOInstance(), invokeAttr == null ? null : invokeAttr.getJCOInstance(), binder == null ? null : binder.getJCOInstance(), toObjectFromArray(parameters), culture == null ? null : culture.getJCOInstance());
-            JCObject objInvoke_2 = (JCObject)retObjectInvoke_2;
-            return new NetObject(objInvoke_2);
+            return new NetObject(retObjectInvoke_2);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvoke_2 != null ? retObjectInvoke_2.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvoke_2 != null ? retObjectInvoke_2.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +218,9 @@ public class _ConstructorInfoImplementation extends NetObject implements _Constr
         java.lang.Object retObjectInvoke_3 = null;
         try {
             retObjectInvoke_3 = classInstance.Invoke("Invoke_3", obj == null ? null : obj.getJCOInstance(), toObjectFromArray(parameters));
-            JCObject objInvoke_3 = (JCObject)retObjectInvoke_3;
-            return new NetObject(objInvoke_3);
+            return new NetObject(retObjectInvoke_3);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvoke_3 != null ? retObjectInvoke_3.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvoke_3 != null ? retObjectInvoke_3.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +243,9 @@ public class _ConstructorInfoImplementation extends NetObject implements _Constr
         java.lang.Object retObjectInvoke_4 = null;
         try {
             retObjectInvoke_4 = classInstance.Invoke("Invoke_4", invokeAttr == null ? null : invokeAttr.getJCOInstance(), binder == null ? null : binder.getJCOInstance(), toObjectFromArray(parameters), culture == null ? null : culture.getJCOInstance());
-            JCObject objInvoke_4 = (JCObject)retObjectInvoke_4;
-            return new NetObject(objInvoke_4);
+            return new NetObject(retObjectInvoke_4);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvoke_4 != null ? retObjectInvoke_4.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvoke_4 != null ? retObjectInvoke_4.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -268,10 +265,9 @@ public class _ConstructorInfoImplementation extends NetObject implements _Constr
         java.lang.Object retObjectInvoke_5 = null;
         try {
             retObjectInvoke_5 = classInstance.Invoke("Invoke_5", (java.lang.Object)toObjectFromArray(parameters));
-            JCObject objInvoke_5 = (JCObject)retObjectInvoke_5;
-            return new NetObject(objInvoke_5);
+            return new NetObject(retObjectInvoke_5);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvoke_5 != null ? retObjectInvoke_5.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvoke_5 != null ? retObjectInvoke_5.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -349,10 +345,9 @@ public class _ConstructorInfoImplementation extends NetObject implements _Constr
         java.lang.Object retObjectGetMethodImplementationFlags = null;
         try {
             retObjectGetMethodImplementationFlags = classInstance.Invoke("GetMethodImplementationFlags");
-            JCObject objGetMethodImplementationFlags = (JCObject)retObjectGetMethodImplementationFlags;
-            return new MethodImplAttributes(objGetMethodImplementationFlags);
+            return new MethodImplAttributes(retObjectGetMethodImplementationFlags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMethodImplementationFlags != null ? retObjectGetMethodImplementationFlags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMethodImplementationFlags != null ? retObjectGetMethodImplementationFlags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -693,10 +688,9 @@ public class _ConstructorInfoImplementation extends NetObject implements _Constr
         java.lang.Object retObjectCallingConvention = null;
         try {
             retObjectCallingConvention = classInstance.Get("CallingConvention");
-            JCObject val = (JCObject)retObjectCallingConvention;
-            return new CallingConventions(val);
+            return new CallingConventions(retObjectCallingConvention);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCallingConvention != null ? retObjectCallingConvention.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCallingConvention != null ? retObjectCallingConvention.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -715,10 +709,9 @@ public class _ConstructorInfoImplementation extends NetObject implements _Constr
         java.lang.Object retObjectMemberType = null;
         try {
             retObjectMemberType = classInstance.Get("MemberType");
-            JCObject val = (JCObject)retObjectMemberType;
-            return new MemberTypes(val);
+            return new MemberTypes(retObjectMemberType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMemberType != null ? retObjectMemberType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMemberType != null ? retObjectMemberType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -737,10 +730,9 @@ public class _ConstructorInfoImplementation extends NetObject implements _Constr
         java.lang.Object retObjectAttributes = null;
         try {
             retObjectAttributes = classInstance.Get("Attributes");
-            JCObject val = (JCObject)retObjectAttributes;
-            return new MethodAttributes(val);
+            return new MethodAttributes(retObjectAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -759,10 +751,9 @@ public class _ConstructorInfoImplementation extends NetObject implements _Constr
         java.lang.Object retObjectMethodHandle = null;
         try {
             retObjectMethodHandle = classInstance.Get("MethodHandle");
-            JCObject val = (JCObject)retObjectMethodHandle;
-            return new RuntimeMethodHandle(val);
+            return new RuntimeMethodHandle(retObjectMethodHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMethodHandle != null ? retObjectMethodHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMethodHandle != null ? retObjectMethodHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -802,10 +793,9 @@ public class _ConstructorInfoImplementation extends NetObject implements _Constr
         java.lang.Object retObjectDeclaringType = null;
         try {
             retObjectDeclaringType = classInstance.Get("DeclaringType");
-            JCObject val = (JCObject)retObjectDeclaringType;
-            return new NetType(val);
+            return new NetType(retObjectDeclaringType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeclaringType != null ? retObjectDeclaringType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeclaringType != null ? retObjectDeclaringType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -824,10 +814,9 @@ public class _ConstructorInfoImplementation extends NetObject implements _Constr
         java.lang.Object retObjectReflectedType = null;
         try {
             retObjectReflectedType = classInstance.Get("ReflectedType");
-            JCObject val = (JCObject)retObjectReflectedType;
-            return new NetType(val);
+            return new NetType(retObjectReflectedType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReflectedType != null ? retObjectReflectedType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReflectedType != null ? retObjectReflectedType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

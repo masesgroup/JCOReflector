@@ -223,10 +223,9 @@ public class TextEncoderSettings extends NetObject  {
         java.lang.Object retObjectGetAllowedCodePoints = null;
         try {
             retObjectGetAllowedCodePoints = classInstance.Invoke("GetAllowedCodePoints");
-            JCObject objGetAllowedCodePoints = (JCObject)retObjectGetAllowedCodePoints;
-            return new IEnumerable_1Implementation(objGetAllowedCodePoints);
+            return new IEnumerable_1Implementation(retObjectGetAllowedCodePoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAllowedCodePoints != null ? retObjectGetAllowedCodePoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAllowedCodePoints != null ? retObjectGetAllowedCodePoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

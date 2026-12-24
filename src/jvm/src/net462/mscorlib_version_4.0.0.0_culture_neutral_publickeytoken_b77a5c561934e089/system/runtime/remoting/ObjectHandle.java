@@ -200,10 +200,9 @@ public class ObjectHandle extends system.MarshalByRefObject  {
         java.lang.Object retObjectInitializeLifetimeService = null;
         try {
             retObjectInitializeLifetimeService = classInstance.Invoke("InitializeLifetimeService");
-            JCObject objInitializeLifetimeService = (JCObject)retObjectInitializeLifetimeService;
-            return new NetObject(objInitializeLifetimeService);
+            return new NetObject(retObjectInitializeLifetimeService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInitializeLifetimeService != null ? retObjectInitializeLifetimeService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInitializeLifetimeService != null ? retObjectInitializeLifetimeService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -222,10 +221,9 @@ public class ObjectHandle extends system.MarshalByRefObject  {
         java.lang.Object retObjectUnwrap = null;
         try {
             retObjectUnwrap = classInstance.Invoke("Unwrap");
-            JCObject objUnwrap = (JCObject)retObjectUnwrap;
-            return new NetObject(objUnwrap);
+            return new NetObject(retObjectUnwrap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnwrap != null ? retObjectUnwrap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnwrap != null ? retObjectUnwrap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

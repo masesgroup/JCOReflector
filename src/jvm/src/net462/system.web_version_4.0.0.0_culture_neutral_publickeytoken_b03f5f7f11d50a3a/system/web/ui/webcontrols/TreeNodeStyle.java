@@ -345,10 +345,9 @@ public class TreeNodeStyle extends system.web.ui.webcontrols.Style  {
         java.lang.Object retObjectChildNodesPadding = null;
         try {
             retObjectChildNodesPadding = classInstance.Get("ChildNodesPadding");
-            JCObject val = (JCObject)retObjectChildNodesPadding;
-            return new Unit(val);
+            return new Unit(retObjectChildNodesPadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChildNodesPadding != null ? retObjectChildNodesPadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChildNodesPadding != null ? retObjectChildNodesPadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -401,10 +400,9 @@ public class TreeNodeStyle extends system.web.ui.webcontrols.Style  {
         java.lang.Object retObjectHorizontalPadding = null;
         try {
             retObjectHorizontalPadding = classInstance.Get("HorizontalPadding");
-            JCObject val = (JCObject)retObjectHorizontalPadding;
-            return new Unit(val);
+            return new Unit(retObjectHorizontalPadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHorizontalPadding != null ? retObjectHorizontalPadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHorizontalPadding != null ? retObjectHorizontalPadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -457,10 +455,9 @@ public class TreeNodeStyle extends system.web.ui.webcontrols.Style  {
         java.lang.Object retObjectNodeSpacing = null;
         try {
             retObjectNodeSpacing = classInstance.Get("NodeSpacing");
-            JCObject val = (JCObject)retObjectNodeSpacing;
-            return new Unit(val);
+            return new Unit(retObjectNodeSpacing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNodeSpacing != null ? retObjectNodeSpacing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNodeSpacing != null ? retObjectNodeSpacing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -513,10 +510,9 @@ public class TreeNodeStyle extends system.web.ui.webcontrols.Style  {
         java.lang.Object retObjectVerticalPadding = null;
         try {
             retObjectVerticalPadding = classInstance.Get("VerticalPadding");
-            JCObject val = (JCObject)retObjectVerticalPadding;
-            return new Unit(val);
+            return new Unit(retObjectVerticalPadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerticalPadding != null ? retObjectVerticalPadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerticalPadding != null ? retObjectVerticalPadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

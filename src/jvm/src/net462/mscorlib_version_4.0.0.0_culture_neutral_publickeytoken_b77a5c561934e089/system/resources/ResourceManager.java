@@ -278,10 +278,9 @@ public class ResourceManager extends NetObject  {
         java.lang.Object retObjectGetStream = null;
         try {
             retObjectGetStream = classInstance.Invoke("GetStream", name);
-            JCObject objGetStream = (JCObject)retObjectGetStream;
-            return new UnmanagedMemoryStream(objGetStream);
+            return new UnmanagedMemoryStream(retObjectGetStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStream != null ? retObjectGetStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStream != null ? retObjectGetStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -315,10 +314,9 @@ public class ResourceManager extends NetObject  {
         java.lang.Object retObjectGetStream = null;
         try {
             retObjectGetStream = classInstance.Invoke("GetStream", name, culture == null ? null : culture.getJCOInstance());
-            JCObject objGetStream = (JCObject)retObjectGetStream;
-            return new UnmanagedMemoryStream(objGetStream);
+            return new UnmanagedMemoryStream(retObjectGetStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStream != null ? retObjectGetStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStream != null ? retObjectGetStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -351,10 +349,9 @@ public class ResourceManager extends NetObject  {
         java.lang.Object retObjectGetObject = null;
         try {
             retObjectGetObject = classInstance.Invoke("GetObject", name);
-            JCObject objGetObject = (JCObject)retObjectGetObject;
-            return new NetObject(objGetObject);
+            return new NetObject(retObjectGetObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetObject != null ? retObjectGetObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetObject != null ? retObjectGetObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -388,10 +385,9 @@ public class ResourceManager extends NetObject  {
         java.lang.Object retObjectGetObject = null;
         try {
             retObjectGetObject = classInstance.Invoke("GetObject", name, culture == null ? null : culture.getJCOInstance());
-            JCObject objGetObject = (JCObject)retObjectGetObject;
-            return new NetObject(objGetObject);
+            return new NetObject(retObjectGetObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetObject != null ? retObjectGetObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetObject != null ? retObjectGetObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -420,10 +416,9 @@ public class ResourceManager extends NetObject  {
         java.lang.Object retObjectCreateFileBasedResourceManager = null;
         try {
             retObjectCreateFileBasedResourceManager = classType.Invoke("CreateFileBasedResourceManager", baseName, resourceDir, usingResourceSet == null ? null : usingResourceSet.getJCOInstance());
-            JCObject objCreateFileBasedResourceManager = (JCObject)retObjectCreateFileBasedResourceManager;
-            return new ResourceManager(objCreateFileBasedResourceManager);
+            return new ResourceManager(retObjectCreateFileBasedResourceManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFileBasedResourceManager != null ? retObjectCreateFileBasedResourceManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFileBasedResourceManager != null ? retObjectCreateFileBasedResourceManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -464,10 +459,9 @@ public class ResourceManager extends NetObject  {
         java.lang.Object retObjectGetResourceSet = null;
         try {
             retObjectGetResourceSet = classInstance.Invoke("GetResourceSet", culture == null ? null : culture.getJCOInstance(), createIfNotExists, tryParents);
-            JCObject objGetResourceSet = (JCObject)retObjectGetResourceSet;
-            return new ResourceSet(objGetResourceSet);
+            return new ResourceSet(retObjectGetResourceSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetResourceSet != null ? retObjectGetResourceSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetResourceSet != null ? retObjectGetResourceSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -649,10 +643,9 @@ public class ResourceManager extends NetObject  {
         java.lang.Object retObjectResourceSetType = null;
         try {
             retObjectResourceSetType = classInstance.Get("ResourceSetType");
-            JCObject val = (JCObject)retObjectResourceSetType;
-            return new NetType(val);
+            return new NetType(retObjectResourceSetType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResourceSetType != null ? retObjectResourceSetType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResourceSetType != null ? retObjectResourceSetType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

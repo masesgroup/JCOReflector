@@ -202,10 +202,9 @@ public class ActivityCodeDomSerializer extends system.workflow.componentmodel.se
         java.lang.Object retObjectSerialize = null;
         try {
             retObjectSerialize = classInstance.Invoke("Serialize", manager == null ? null : manager.getJCOInstance(), obj == null ? null : obj.getJCOInstance());
-            JCObject objSerialize = (JCObject)retObjectSerialize;
-            return new NetObject(objSerialize);
+            return new NetObject(retObjectSerialize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSerialize != null ? retObjectSerialize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerialize != null ? retObjectSerialize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -162,10 +162,9 @@ public class IComponentDiscoveryServiceImplementation extends NetObject implemen
         java.lang.Object retObjectGetComponentTypes = null;
         try {
             retObjectGetComponentTypes = classInstance.Invoke("GetComponentTypes", designerHost == null ? null : designerHost.getJCOInstance(), baseType == null ? null : baseType.getJCOInstance());
-            JCObject objGetComponentTypes = (JCObject)retObjectGetComponentTypes;
-            return new ICollectionImplementation(objGetComponentTypes);
+            return new ICollectionImplementation(retObjectGetComponentTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetComponentTypes != null ? retObjectGetComponentTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetComponentTypes != null ? retObjectGetComponentTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -365,10 +365,9 @@ public class DataRow extends NetObject  {
         java.lang.Object retObjectGetParentRow = null;
         try {
             retObjectGetParentRow = classInstance.Invoke("GetParentRow", relation == null ? null : relation.getJCOInstance(), version == null ? null : version.getJCOInstance());
-            JCObject objGetParentRow = (JCObject)retObjectGetParentRow;
-            return new DataRow(objGetParentRow);
+            return new DataRow(retObjectGetParentRow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetParentRow != null ? retObjectGetParentRow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetParentRow != null ? retObjectGetParentRow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -397,10 +396,9 @@ public class DataRow extends NetObject  {
         java.lang.Object retObjectGetParentRow = null;
         try {
             retObjectGetParentRow = classInstance.Invoke("GetParentRow", relation == null ? null : relation.getJCOInstance());
-            JCObject objGetParentRow = (JCObject)retObjectGetParentRow;
-            return new DataRow(objGetParentRow);
+            return new DataRow(retObjectGetParentRow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetParentRow != null ? retObjectGetParentRow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetParentRow != null ? retObjectGetParentRow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -430,10 +428,9 @@ public class DataRow extends NetObject  {
         java.lang.Object retObjectGetParentRow = null;
         try {
             retObjectGetParentRow = classInstance.Invoke("GetParentRow", relationName, version == null ? null : version.getJCOInstance());
-            JCObject objGetParentRow = (JCObject)retObjectGetParentRow;
-            return new DataRow(objGetParentRow);
+            return new DataRow(retObjectGetParentRow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetParentRow != null ? retObjectGetParentRow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetParentRow != null ? retObjectGetParentRow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -462,10 +459,9 @@ public class DataRow extends NetObject  {
         java.lang.Object retObjectGetParentRow = null;
         try {
             retObjectGetParentRow = classInstance.Invoke("GetParentRow", relationName);
-            JCObject objGetParentRow = (JCObject)retObjectGetParentRow;
-            return new DataRow(objGetParentRow);
+            return new DataRow(retObjectGetParentRow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetParentRow != null ? retObjectGetParentRow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetParentRow != null ? retObjectGetParentRow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1292,10 +1288,9 @@ public class DataRow extends NetObject  {
         java.lang.Object retObjectRowState = null;
         try {
             retObjectRowState = classInstance.Get("RowState");
-            JCObject val = (JCObject)retObjectRowState;
-            return new DataRowState(val);
+            return new DataRowState(retObjectRowState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRowState != null ? retObjectRowState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRowState != null ? retObjectRowState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1314,10 +1309,9 @@ public class DataRow extends NetObject  {
         java.lang.Object retObjectTable = null;
         try {
             retObjectTable = classInstance.Get("Table");
-            JCObject val = (JCObject)retObjectTable;
-            return new DataTable(val);
+            return new DataTable(retObjectTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTable != null ? retObjectTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTable != null ? retObjectTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

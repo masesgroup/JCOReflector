@@ -211,10 +211,9 @@ public class CorrelationScope extends system.activities.NativeActivity  {
         java.lang.Object retObjectBody = null;
         try {
             retObjectBody = classInstance.Get("Body");
-            JCObject val = (JCObject)retObjectBody;
-            return new Activity(val);
+            return new Activity(retObjectBody);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBody != null ? retObjectBody.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBody != null ? retObjectBody.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -250,10 +249,9 @@ public class CorrelationScope extends system.activities.NativeActivity  {
         java.lang.Object retObjectCorrelatesWith = null;
         try {
             retObjectCorrelatesWith = classInstance.Get("CorrelatesWith");
-            JCObject val = (JCObject)retObjectCorrelatesWith;
-            return new InArgument_1(val);
+            return new InArgument_1(retObjectCorrelatesWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCorrelatesWith != null ? retObjectCorrelatesWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCorrelatesWith != null ? retObjectCorrelatesWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

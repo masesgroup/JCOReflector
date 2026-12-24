@@ -240,10 +240,9 @@ public class IHierarchicalVirtualizationAndScrollInfoImplementation extends NetO
         java.lang.Object retObjectConstraints = null;
         try {
             retObjectConstraints = classInstance.Get("Constraints");
-            JCObject val = (JCObject)retObjectConstraints;
-            return new HierarchicalVirtualizationConstraints(val);
+            return new HierarchicalVirtualizationConstraints(retObjectConstraints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConstraints != null ? retObjectConstraints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConstraints != null ? retObjectConstraints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -279,10 +278,9 @@ public class IHierarchicalVirtualizationAndScrollInfoImplementation extends NetO
         java.lang.Object retObjectHeaderDesiredSizes = null;
         try {
             retObjectHeaderDesiredSizes = classInstance.Get("HeaderDesiredSizes");
-            JCObject val = (JCObject)retObjectHeaderDesiredSizes;
-            return new HierarchicalVirtualizationHeaderDesiredSizes(val);
+            return new HierarchicalVirtualizationHeaderDesiredSizes(retObjectHeaderDesiredSizes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderDesiredSizes != null ? retObjectHeaderDesiredSizes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderDesiredSizes != null ? retObjectHeaderDesiredSizes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -301,10 +299,9 @@ public class IHierarchicalVirtualizationAndScrollInfoImplementation extends NetO
         java.lang.Object retObjectItemDesiredSizes = null;
         try {
             retObjectItemDesiredSizes = classInstance.Get("ItemDesiredSizes");
-            JCObject val = (JCObject)retObjectItemDesiredSizes;
-            return new HierarchicalVirtualizationItemDesiredSizes(val);
+            return new HierarchicalVirtualizationItemDesiredSizes(retObjectItemDesiredSizes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemDesiredSizes != null ? retObjectItemDesiredSizes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemDesiredSizes != null ? retObjectItemDesiredSizes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -340,10 +337,9 @@ public class IHierarchicalVirtualizationAndScrollInfoImplementation extends NetO
         java.lang.Object retObjectItemsHost = null;
         try {
             retObjectItemsHost = classInstance.Get("ItemsHost");
-            JCObject val = (JCObject)retObjectItemsHost;
-            return new Panel(val);
+            return new Panel(retObjectItemsHost);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemsHost != null ? retObjectItemsHost.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemsHost != null ? retObjectItemsHost.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

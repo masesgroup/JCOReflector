@@ -242,10 +242,9 @@ public class MultiBindingExpression extends system.windows.data.BindingExpressio
         java.lang.Object retObjectBindingExpressions = null;
         try {
             retObjectBindingExpressions = classInstance.Get("BindingExpressions");
-            JCObject val = (JCObject)retObjectBindingExpressions;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectBindingExpressions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBindingExpressions != null ? retObjectBindingExpressions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBindingExpressions != null ? retObjectBindingExpressions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -264,10 +263,9 @@ public class MultiBindingExpression extends system.windows.data.BindingExpressio
         java.lang.Object retObjectParentMultiBinding = null;
         try {
             retObjectParentMultiBinding = classInstance.Get("ParentMultiBinding");
-            JCObject val = (JCObject)retObjectParentMultiBinding;
-            return new MultiBinding(val);
+            return new MultiBinding(retObjectParentMultiBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParentMultiBinding != null ? retObjectParentMultiBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParentMultiBinding != null ? retObjectParentMultiBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

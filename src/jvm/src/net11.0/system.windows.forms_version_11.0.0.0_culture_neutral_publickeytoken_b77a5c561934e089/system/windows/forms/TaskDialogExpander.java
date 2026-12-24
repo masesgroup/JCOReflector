@@ -383,10 +383,9 @@ public class TaskDialogExpander extends system.windows.forms.TaskDialogControl  
         java.lang.Object retObjectPosition = null;
         try {
             retObjectPosition = classInstance.Get("Position");
-            JCObject val = (JCObject)retObjectPosition;
-            return new TaskDialogExpanderPosition(val);
+            return new TaskDialogExpanderPosition(retObjectPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPosition != null ? retObjectPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPosition != null ? retObjectPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

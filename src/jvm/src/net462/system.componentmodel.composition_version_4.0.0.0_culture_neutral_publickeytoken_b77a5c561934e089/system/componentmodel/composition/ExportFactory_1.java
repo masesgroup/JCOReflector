@@ -193,10 +193,9 @@ public class ExportFactory_1<T extends IJCOBridgeReflected> extends NetObject  {
         java.lang.Object retObjectCreateExport = null;
         try {
             retObjectCreateExport = classInstance.Invoke("CreateExport");
-            JCObject objCreateExport = (JCObject)retObjectCreateExport;
-            return new ExportLifetimeContext_1(objCreateExport);
+            return new ExportLifetimeContext_1(retObjectCreateExport);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateExport != null ? retObjectCreateExport.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateExport != null ? retObjectCreateExport.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

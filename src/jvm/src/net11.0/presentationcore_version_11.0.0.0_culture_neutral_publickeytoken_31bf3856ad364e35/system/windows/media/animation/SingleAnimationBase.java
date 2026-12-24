@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.windows.media.animation.AnimationTimeline;
-import system.Single;
 import system.windows.media.animation.AnimationClock;
 import system.windows.media.animation.SingleAnimationBase;
 
@@ -161,8 +160,8 @@ public class SingleAnimationBase extends system.windows.media.animation.Animatio
     /**
      * Invokes the .NET member GetCurrentValue.
      *
-     * @param defaultOriginValue the argument of type {@code Single}
-     * @param defaultDestinationValue the argument of type {@code Single}
+     * @param defaultOriginValue the argument of type {@code float}
+     * @param defaultDestinationValue the argument of type {@code float}
      * @param animationClock the argument of type {@code AnimationClock}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -171,16 +170,41 @@ public class SingleAnimationBase extends system.windows.media.animation.Animatio
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Media.Animation.SingleAnimationBase.GetCurrentValue" target="_top">.NET documentation</a>
      */
-    public Single GetCurrentValue(Single defaultOriginValue, Single defaultDestinationValue, AnimationClock animationClock) throws Throwable, system.PlatformNotSupportedException, system.ArgumentException, system.InvalidOperationException {
+    public float GetCurrentValue(float defaultOriginValue, float defaultDestinationValue, AnimationClock animationClock) throws Throwable, system.PlatformNotSupportedException, system.ArgumentException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectGetCurrentValue = null;
         try {
-            retObjectGetCurrentValue = classInstance.Invoke("GetCurrentValue", defaultOriginValue == null ? null : defaultOriginValue.getJCOInstance(), defaultDestinationValue == null ? null : defaultDestinationValue.getJCOInstance(), animationClock == null ? null : animationClock.getJCOInstance());
-            JCObject objGetCurrentValue = (JCObject)retObjectGetCurrentValue;
-            return new Single(objGetCurrentValue);
+            retObjectGetCurrentValue = classInstance.Invoke("GetCurrentValue", defaultOriginValue, defaultDestinationValue, animationClock == null ? null : animationClock.getJCOInstance());
+            return (float)retObjectGetCurrentValue;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCurrentValue != null ? retObjectGetCurrentValue.getClass() : "null"), cce);
+            boolean reportGetCurrentValueError = true;
+            java.lang.String retObjectGetCurrentValue_ToString = retObjectGetCurrentValue == null ? "null" : retObjectGetCurrentValue.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectGetCurrentValue != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectGetCurrentValueClass = retObjectGetCurrentValue.getClass();
+                    // java.lang.reflect.Method retObjectGetCurrentValueMethod = retObjectGetCurrentValueClass.getMethod("floatValue");
+                    // return (float)retObjectGetCurrentValueMethod.invoke(retObjectGetCurrentValue);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectGetCurrentValueNumber = java.text.NumberFormat.getInstance().parse(retObjectGetCurrentValue_ToString);
+                    return retObjectGetCurrentValueNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportGetCurrentValueError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectGetCurrentValue != null ? retObjectGetCurrentValue.getClass() : "null", retObjectGetCurrentValue_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportGetCurrentValueError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -209,10 +233,9 @@ public class SingleAnimationBase extends system.windows.media.animation.Animatio
         java.lang.Object retObjectGetCurrentValue = null;
         try {
             retObjectGetCurrentValue = classInstance.Invoke("GetCurrentValue", defaultOriginValue == null ? null : defaultOriginValue.getJCOInstance(), defaultDestinationValue == null ? null : defaultDestinationValue.getJCOInstance(), animationClock == null ? null : animationClock.getJCOInstance());
-            JCObject objGetCurrentValue = (JCObject)retObjectGetCurrentValue;
-            return new NetObject(objGetCurrentValue);
+            return new NetObject(retObjectGetCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCurrentValue != null ? retObjectGetCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCurrentValue != null ? retObjectGetCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -235,10 +258,9 @@ public class SingleAnimationBase extends system.windows.media.animation.Animatio
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new SingleAnimationBase(objClone);
+            return new SingleAnimationBase(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

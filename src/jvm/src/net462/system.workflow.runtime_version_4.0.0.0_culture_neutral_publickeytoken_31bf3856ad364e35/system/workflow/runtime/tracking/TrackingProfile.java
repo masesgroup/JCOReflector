@@ -189,10 +189,9 @@ public class TrackingProfile extends NetObject  {
         java.lang.Object retObjectVersion = null;
         try {
             retObjectVersion = classInstance.Get("Version");
-            JCObject val = (JCObject)retObjectVersion;
-            return new Version(val);
+            return new Version(retObjectVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVersion != null ? retObjectVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVersion != null ? retObjectVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -228,10 +227,9 @@ public class TrackingProfile extends NetObject  {
         java.lang.Object retObjectActivityTrackPoints = null;
         try {
             retObjectActivityTrackPoints = classInstance.Get("ActivityTrackPoints");
-            JCObject val = (JCObject)retObjectActivityTrackPoints;
-            return new ActivityTrackPointCollection(val);
+            return new ActivityTrackPointCollection(retObjectActivityTrackPoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivityTrackPoints != null ? retObjectActivityTrackPoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivityTrackPoints != null ? retObjectActivityTrackPoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -250,10 +248,9 @@ public class TrackingProfile extends NetObject  {
         java.lang.Object retObjectUserTrackPoints = null;
         try {
             retObjectUserTrackPoints = classInstance.Get("UserTrackPoints");
-            JCObject val = (JCObject)retObjectUserTrackPoints;
-            return new UserTrackPointCollection(val);
+            return new UserTrackPointCollection(retObjectUserTrackPoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUserTrackPoints != null ? retObjectUserTrackPoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUserTrackPoints != null ? retObjectUserTrackPoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -272,10 +269,9 @@ public class TrackingProfile extends NetObject  {
         java.lang.Object retObjectWorkflowTrackPoints = null;
         try {
             retObjectWorkflowTrackPoints = classInstance.Get("WorkflowTrackPoints");
-            JCObject val = (JCObject)retObjectWorkflowTrackPoints;
-            return new WorkflowTrackPointCollection(val);
+            return new WorkflowTrackPointCollection(retObjectWorkflowTrackPoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkflowTrackPoints != null ? retObjectWorkflowTrackPoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkflowTrackPoints != null ? retObjectWorkflowTrackPoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

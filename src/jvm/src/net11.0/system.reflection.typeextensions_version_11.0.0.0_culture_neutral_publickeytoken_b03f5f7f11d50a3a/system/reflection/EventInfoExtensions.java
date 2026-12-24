@@ -178,10 +178,9 @@ public class EventInfoExtensions extends NetObject  {
         java.lang.Object retObjectGetAddMethod = null;
         try {
             retObjectGetAddMethod = classType.Invoke("GetAddMethod", eventInfo == null ? null : eventInfo.getJCOInstance(), nonPublic);
-            JCObject objGetAddMethod = (JCObject)retObjectGetAddMethod;
-            return new MethodInfo(objGetAddMethod);
+            return new MethodInfo(retObjectGetAddMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAddMethod != null ? retObjectGetAddMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAddMethod != null ? retObjectGetAddMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -208,10 +207,9 @@ public class EventInfoExtensions extends NetObject  {
         java.lang.Object retObjectGetAddMethod = null;
         try {
             retObjectGetAddMethod = classType.Invoke("GetAddMethod", eventInfo == null ? null : eventInfo.getJCOInstance());
-            JCObject objGetAddMethod = (JCObject)retObjectGetAddMethod;
-            return new MethodInfo(objGetAddMethod);
+            return new MethodInfo(retObjectGetAddMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAddMethod != null ? retObjectGetAddMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAddMethod != null ? retObjectGetAddMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +237,9 @@ public class EventInfoExtensions extends NetObject  {
         java.lang.Object retObjectGetRaiseMethod = null;
         try {
             retObjectGetRaiseMethod = classType.Invoke("GetRaiseMethod", eventInfo == null ? null : eventInfo.getJCOInstance(), nonPublic);
-            JCObject objGetRaiseMethod = (JCObject)retObjectGetRaiseMethod;
-            return new MethodInfo(objGetRaiseMethod);
+            return new MethodInfo(retObjectGetRaiseMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRaiseMethod != null ? retObjectGetRaiseMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRaiseMethod != null ? retObjectGetRaiseMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +266,9 @@ public class EventInfoExtensions extends NetObject  {
         java.lang.Object retObjectGetRaiseMethod = null;
         try {
             retObjectGetRaiseMethod = classType.Invoke("GetRaiseMethod", eventInfo == null ? null : eventInfo.getJCOInstance());
-            JCObject objGetRaiseMethod = (JCObject)retObjectGetRaiseMethod;
-            return new MethodInfo(objGetRaiseMethod);
+            return new MethodInfo(retObjectGetRaiseMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRaiseMethod != null ? retObjectGetRaiseMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRaiseMethod != null ? retObjectGetRaiseMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -300,10 +296,9 @@ public class EventInfoExtensions extends NetObject  {
         java.lang.Object retObjectGetRemoveMethod = null;
         try {
             retObjectGetRemoveMethod = classType.Invoke("GetRemoveMethod", eventInfo == null ? null : eventInfo.getJCOInstance(), nonPublic);
-            JCObject objGetRemoveMethod = (JCObject)retObjectGetRemoveMethod;
-            return new MethodInfo(objGetRemoveMethod);
+            return new MethodInfo(retObjectGetRemoveMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRemoveMethod != null ? retObjectGetRemoveMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRemoveMethod != null ? retObjectGetRemoveMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -330,10 +325,9 @@ public class EventInfoExtensions extends NetObject  {
         java.lang.Object retObjectGetRemoveMethod = null;
         try {
             retObjectGetRemoveMethod = classType.Invoke("GetRemoveMethod", eventInfo == null ? null : eventInfo.getJCOInstance());
-            JCObject objGetRemoveMethod = (JCObject)retObjectGetRemoveMethod;
-            return new MethodInfo(objGetRemoveMethod);
+            return new MethodInfo(retObjectGetRemoveMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRemoveMethod != null ? retObjectGetRemoveMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRemoveMethod != null ? retObjectGetRemoveMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

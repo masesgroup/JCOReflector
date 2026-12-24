@@ -298,10 +298,9 @@ public class XmlAttributes extends NetObject  {
         java.lang.Object retObjectXmlDefaultValue = null;
         try {
             retObjectXmlDefaultValue = classInstance.Get("XmlDefaultValue");
-            JCObject val = (JCObject)retObjectXmlDefaultValue;
-            return new NetObject(val);
+            return new NetObject(retObjectXmlDefaultValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlDefaultValue != null ? retObjectXmlDefaultValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlDefaultValue != null ? retObjectXmlDefaultValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -337,10 +336,9 @@ public class XmlAttributes extends NetObject  {
         java.lang.Object retObjectXmlAnyAttribute = null;
         try {
             retObjectXmlAnyAttribute = classInstance.Get("XmlAnyAttribute");
-            JCObject val = (JCObject)retObjectXmlAnyAttribute;
-            return new XmlAnyAttributeAttribute(val);
+            return new XmlAnyAttributeAttribute(retObjectXmlAnyAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlAnyAttribute != null ? retObjectXmlAnyAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlAnyAttribute != null ? retObjectXmlAnyAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -376,10 +374,9 @@ public class XmlAttributes extends NetObject  {
         java.lang.Object retObjectXmlAnyElements = null;
         try {
             retObjectXmlAnyElements = classInstance.Get("XmlAnyElements");
-            JCObject val = (JCObject)retObjectXmlAnyElements;
-            return new XmlAnyElementAttributes(val);
+            return new XmlAnyElementAttributes(retObjectXmlAnyElements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlAnyElements != null ? retObjectXmlAnyElements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlAnyElements != null ? retObjectXmlAnyElements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -398,10 +395,9 @@ public class XmlAttributes extends NetObject  {
         java.lang.Object retObjectXmlArray = null;
         try {
             retObjectXmlArray = classInstance.Get("XmlArray");
-            JCObject val = (JCObject)retObjectXmlArray;
-            return new XmlArrayAttribute(val);
+            return new XmlArrayAttribute(retObjectXmlArray);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlArray != null ? retObjectXmlArray.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlArray != null ? retObjectXmlArray.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -437,10 +433,9 @@ public class XmlAttributes extends NetObject  {
         java.lang.Object retObjectXmlArrayItems = null;
         try {
             retObjectXmlArrayItems = classInstance.Get("XmlArrayItems");
-            JCObject val = (JCObject)retObjectXmlArrayItems;
-            return new XmlArrayItemAttributes(val);
+            return new XmlArrayItemAttributes(retObjectXmlArrayItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlArrayItems != null ? retObjectXmlArrayItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlArrayItems != null ? retObjectXmlArrayItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -459,10 +454,9 @@ public class XmlAttributes extends NetObject  {
         java.lang.Object retObjectXmlAttribute = null;
         try {
             retObjectXmlAttribute = classInstance.Get("XmlAttribute");
-            JCObject val = (JCObject)retObjectXmlAttribute;
-            return new XmlAttributeAttribute(val);
+            return new XmlAttributeAttribute(retObjectXmlAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlAttribute != null ? retObjectXmlAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlAttribute != null ? retObjectXmlAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -498,10 +492,9 @@ public class XmlAttributes extends NetObject  {
         java.lang.Object retObjectXmlChoiceIdentifier = null;
         try {
             retObjectXmlChoiceIdentifier = classInstance.Get("XmlChoiceIdentifier");
-            JCObject val = (JCObject)retObjectXmlChoiceIdentifier;
-            return new XmlChoiceIdentifierAttribute(val);
+            return new XmlChoiceIdentifierAttribute(retObjectXmlChoiceIdentifier);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlChoiceIdentifier != null ? retObjectXmlChoiceIdentifier.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlChoiceIdentifier != null ? retObjectXmlChoiceIdentifier.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -520,10 +513,9 @@ public class XmlAttributes extends NetObject  {
         java.lang.Object retObjectXmlElements = null;
         try {
             retObjectXmlElements = classInstance.Get("XmlElements");
-            JCObject val = (JCObject)retObjectXmlElements;
-            return new XmlElementAttributes(val);
+            return new XmlElementAttributes(retObjectXmlElements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlElements != null ? retObjectXmlElements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlElements != null ? retObjectXmlElements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -542,10 +534,9 @@ public class XmlAttributes extends NetObject  {
         java.lang.Object retObjectXmlEnum = null;
         try {
             retObjectXmlEnum = classInstance.Get("XmlEnum");
-            JCObject val = (JCObject)retObjectXmlEnum;
-            return new XmlEnumAttribute(val);
+            return new XmlEnumAttribute(retObjectXmlEnum);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlEnum != null ? retObjectXmlEnum.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlEnum != null ? retObjectXmlEnum.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -581,10 +572,9 @@ public class XmlAttributes extends NetObject  {
         java.lang.Object retObjectXmlRoot = null;
         try {
             retObjectXmlRoot = classInstance.Get("XmlRoot");
-            JCObject val = (JCObject)retObjectXmlRoot;
-            return new XmlRootAttribute(val);
+            return new XmlRootAttribute(retObjectXmlRoot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlRoot != null ? retObjectXmlRoot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlRoot != null ? retObjectXmlRoot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -620,10 +610,9 @@ public class XmlAttributes extends NetObject  {
         java.lang.Object retObjectXmlText = null;
         try {
             retObjectXmlText = classInstance.Get("XmlText");
-            JCObject val = (JCObject)retObjectXmlText;
-            return new XmlTextAttribute(val);
+            return new XmlTextAttribute(retObjectXmlText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlText != null ? retObjectXmlText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlText != null ? retObjectXmlText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -659,10 +648,9 @@ public class XmlAttributes extends NetObject  {
         java.lang.Object retObjectXmlType = null;
         try {
             retObjectXmlType = classInstance.Get("XmlType");
-            JCObject val = (JCObject)retObjectXmlType;
-            return new XmlTypeAttribute(val);
+            return new XmlTypeAttribute(retObjectXmlType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlType != null ? retObjectXmlType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlType != null ? retObjectXmlType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

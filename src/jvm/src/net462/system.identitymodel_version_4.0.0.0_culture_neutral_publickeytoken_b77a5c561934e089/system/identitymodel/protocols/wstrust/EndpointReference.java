@@ -228,10 +228,9 @@ public class EndpointReference extends NetObject  {
         java.lang.Object retObjectReadFrom = null;
         try {
             retObjectReadFrom = classType.Invoke("ReadFrom", reader == null ? null : reader.getJCOInstance());
-            JCObject objReadFrom = (JCObject)retObjectReadFrom;
-            return new EndpointReference(objReadFrom);
+            return new EndpointReference(retObjectReadFrom);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadFrom != null ? retObjectReadFrom.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadFrom != null ? retObjectReadFrom.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -268,10 +267,9 @@ public class EndpointReference extends NetObject  {
         java.lang.Object retObjectReadFrom = null;
         try {
             retObjectReadFrom = classType.Invoke("ReadFrom", reader == null ? null : reader.getJCOInstance());
-            JCObject objReadFrom = (JCObject)retObjectReadFrom;
-            return new EndpointReference(objReadFrom);
+            return new EndpointReference(retObjectReadFrom);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadFrom != null ? retObjectReadFrom.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadFrom != null ? retObjectReadFrom.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +321,9 @@ public class EndpointReference extends NetObject  {
         java.lang.Object retObjectDetails = null;
         try {
             retObjectDetails = classInstance.Get("Details");
-            JCObject val = (JCObject)retObjectDetails;
-            return new Collection_1(val);
+            return new Collection_1(retObjectDetails);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDetails != null ? retObjectDetails.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDetails != null ? retObjectDetails.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -345,10 +342,9 @@ public class EndpointReference extends NetObject  {
         java.lang.Object retObjectUri = null;
         try {
             retObjectUri = classInstance.Get("Uri");
-            JCObject val = (JCObject)retObjectUri;
-            return new Uri(val);
+            return new Uri(retObjectUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUri != null ? retObjectUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUri != null ? retObjectUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

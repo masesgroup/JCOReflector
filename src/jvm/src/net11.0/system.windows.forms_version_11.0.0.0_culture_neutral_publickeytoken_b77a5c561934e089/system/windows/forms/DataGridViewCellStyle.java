@@ -232,10 +232,9 @@ public class DataGridViewCellStyle extends NetObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new DataGridViewCellStyle(objClone);
+            return new DataGridViewCellStyle(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -377,10 +376,9 @@ public class DataGridViewCellStyle extends NetObject  {
         java.lang.Object retObjectBackColor = null;
         try {
             retObjectBackColor = classInstance.Get("BackColor");
-            JCObject val = (JCObject)retObjectBackColor;
-            return new Color(val);
+            return new Color(retObjectBackColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBackColor != null ? retObjectBackColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBackColor != null ? retObjectBackColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -436,10 +434,9 @@ public class DataGridViewCellStyle extends NetObject  {
         java.lang.Object retObjectForeColor = null;
         try {
             retObjectForeColor = classInstance.Get("ForeColor");
-            JCObject val = (JCObject)retObjectForeColor;
-            return new Color(val);
+            return new Color(retObjectForeColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForeColor != null ? retObjectForeColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForeColor != null ? retObjectForeColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -495,10 +492,9 @@ public class DataGridViewCellStyle extends NetObject  {
         java.lang.Object retObjectSelectionBackColor = null;
         try {
             retObjectSelectionBackColor = classInstance.Get("SelectionBackColor");
-            JCObject val = (JCObject)retObjectSelectionBackColor;
-            return new Color(val);
+            return new Color(retObjectSelectionBackColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionBackColor != null ? retObjectSelectionBackColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionBackColor != null ? retObjectSelectionBackColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -554,10 +550,9 @@ public class DataGridViewCellStyle extends NetObject  {
         java.lang.Object retObjectSelectionForeColor = null;
         try {
             retObjectSelectionForeColor = classInstance.Get("SelectionForeColor");
-            JCObject val = (JCObject)retObjectSelectionForeColor;
-            return new Color(val);
+            return new Color(retObjectSelectionForeColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionForeColor != null ? retObjectSelectionForeColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionForeColor != null ? retObjectSelectionForeColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -613,10 +608,9 @@ public class DataGridViewCellStyle extends NetObject  {
         java.lang.Object retObjectFont = null;
         try {
             retObjectFont = classInstance.Get("Font");
-            JCObject val = (JCObject)retObjectFont;
-            return new Font(val);
+            return new Font(retObjectFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFont != null ? retObjectFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFont != null ? retObjectFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -673,10 +667,9 @@ public class DataGridViewCellStyle extends NetObject  {
         java.lang.Object retObjectFormatProvider = null;
         try {
             retObjectFormatProvider = classInstance.Get("FormatProvider");
-            JCObject val = (JCObject)retObjectFormatProvider;
-            return new IFormatProviderImplementation(val);
+            return new IFormatProviderImplementation(retObjectFormatProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFormatProvider != null ? retObjectFormatProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFormatProvider != null ? retObjectFormatProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -732,10 +725,9 @@ public class DataGridViewCellStyle extends NetObject  {
         java.lang.Object retObjectDataSourceNullValue = null;
         try {
             retObjectDataSourceNullValue = classInstance.Get("DataSourceNullValue");
-            JCObject val = (JCObject)retObjectDataSourceNullValue;
-            return new NetObject(val);
+            return new NetObject(retObjectDataSourceNullValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataSourceNullValue != null ? retObjectDataSourceNullValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataSourceNullValue != null ? retObjectDataSourceNullValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -791,10 +783,9 @@ public class DataGridViewCellStyle extends NetObject  {
         java.lang.Object retObjectNullValue = null;
         try {
             retObjectNullValue = classInstance.Get("NullValue");
-            JCObject val = (JCObject)retObjectNullValue;
-            return new NetObject(val);
+            return new NetObject(retObjectNullValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNullValue != null ? retObjectNullValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNullValue != null ? retObjectNullValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -850,10 +841,9 @@ public class DataGridViewCellStyle extends NetObject  {
         java.lang.Object retObjectTag = null;
         try {
             retObjectTag = classInstance.Get("Tag");
-            JCObject val = (JCObject)retObjectTag;
-            return new NetObject(val);
+            return new NetObject(retObjectTag);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -966,10 +956,9 @@ public class DataGridViewCellStyle extends NetObject  {
         java.lang.Object retObjectAlignment = null;
         try {
             retObjectAlignment = classInstance.Get("Alignment");
-            JCObject val = (JCObject)retObjectAlignment;
-            return new DataGridViewContentAlignment(val);
+            return new DataGridViewContentAlignment(retObjectAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlignment != null ? retObjectAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlignment != null ? retObjectAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1026,10 +1015,9 @@ public class DataGridViewCellStyle extends NetObject  {
         java.lang.Object retObjectWrapMode = null;
         try {
             retObjectWrapMode = classInstance.Get("WrapMode");
-            JCObject val = (JCObject)retObjectWrapMode;
-            return new DataGridViewTriState(val);
+            return new DataGridViewTriState(retObjectWrapMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWrapMode != null ? retObjectWrapMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWrapMode != null ? retObjectWrapMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1084,10 +1072,9 @@ public class DataGridViewCellStyle extends NetObject  {
         java.lang.Object retObjectPadding = null;
         try {
             retObjectPadding = classInstance.Get("Padding");
-            JCObject val = (JCObject)retObjectPadding;
-            return new Padding(val);
+            return new Padding(retObjectPadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

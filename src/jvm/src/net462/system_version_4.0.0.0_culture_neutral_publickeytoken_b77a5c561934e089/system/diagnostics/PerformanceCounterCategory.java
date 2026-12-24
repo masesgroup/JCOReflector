@@ -592,10 +592,9 @@ public class PerformanceCounterCategory extends NetObject  {
         java.lang.Object retObjectReadCategory = null;
         try {
             retObjectReadCategory = classInstance.Invoke("ReadCategory");
-            JCObject objReadCategory = (JCObject)retObjectReadCategory;
-            return new InstanceDataCollectionCollection(objReadCategory);
+            return new InstanceDataCollectionCollection(retObjectReadCategory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadCategory != null ? retObjectReadCategory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadCategory != null ? retObjectReadCategory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -738,10 +737,9 @@ public class PerformanceCounterCategory extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", categoryName, categoryHelp, counterData == null ? null : counterData.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new PerformanceCounterCategory(objCreate);
+            return new PerformanceCounterCategory(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -796,10 +794,9 @@ public class PerformanceCounterCategory extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", categoryName, categoryHelp, categoryType == null ? null : categoryType.getJCOInstance(), counterData == null ? null : counterData.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new PerformanceCounterCategory(objCreate);
+            return new PerformanceCounterCategory(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -853,10 +850,9 @@ public class PerformanceCounterCategory extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", categoryName, categoryHelp, categoryType == null ? null : categoryType.getJCOInstance(), counterName, counterHelp);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new PerformanceCounterCategory(objCreate);
+            return new PerformanceCounterCategory(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -909,10 +905,9 @@ public class PerformanceCounterCategory extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", categoryName, categoryHelp, counterName, counterHelp);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new PerformanceCounterCategory(objCreate);
+            return new PerformanceCounterCategory(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1144,10 +1139,9 @@ public class PerformanceCounterCategory extends NetObject  {
         java.lang.Object retObjectCategoryType = null;
         try {
             retObjectCategoryType = classInstance.Get("CategoryType");
-            JCObject val = (JCObject)retObjectCategoryType;
-            return new PerformanceCounterCategoryType(val);
+            return new PerformanceCounterCategoryType(retObjectCategoryType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCategoryType != null ? retObjectCategoryType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCategoryType != null ? retObjectCategoryType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

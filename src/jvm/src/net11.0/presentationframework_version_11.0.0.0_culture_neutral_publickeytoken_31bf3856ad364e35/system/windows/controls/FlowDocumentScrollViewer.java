@@ -1061,10 +1061,9 @@ public class FlowDocumentScrollViewer extends system.windows.controls.Control  {
         java.lang.Object retObjectHorizontalScrollBarVisibility = null;
         try {
             retObjectHorizontalScrollBarVisibility = classInstance.Get("HorizontalScrollBarVisibility");
-            JCObject val = (JCObject)retObjectHorizontalScrollBarVisibility;
-            return new ScrollBarVisibility(val);
+            return new ScrollBarVisibility(retObjectHorizontalScrollBarVisibility);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHorizontalScrollBarVisibility != null ? retObjectHorizontalScrollBarVisibility.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHorizontalScrollBarVisibility != null ? retObjectHorizontalScrollBarVisibility.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1117,10 +1116,9 @@ public class FlowDocumentScrollViewer extends system.windows.controls.Control  {
         java.lang.Object retObjectVerticalScrollBarVisibility = null;
         try {
             retObjectVerticalScrollBarVisibility = classInstance.Get("VerticalScrollBarVisibility");
-            JCObject val = (JCObject)retObjectVerticalScrollBarVisibility;
-            return new ScrollBarVisibility(val);
+            return new ScrollBarVisibility(retObjectVerticalScrollBarVisibility);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerticalScrollBarVisibility != null ? retObjectVerticalScrollBarVisibility.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerticalScrollBarVisibility != null ? retObjectVerticalScrollBarVisibility.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1173,10 +1171,9 @@ public class FlowDocumentScrollViewer extends system.windows.controls.Control  {
         java.lang.Object retObjectDocument = null;
         try {
             retObjectDocument = classInstance.Get("Document");
-            JCObject val = (JCObject)retObjectDocument;
-            return new FlowDocument(val);
+            return new FlowDocument(retObjectDocument);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocument != null ? retObjectDocument.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocument != null ? retObjectDocument.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1229,10 +1226,9 @@ public class FlowDocumentScrollViewer extends system.windows.controls.Control  {
         java.lang.Object retObjectSelection = null;
         try {
             retObjectSelection = classInstance.Get("Selection");
-            JCObject val = (JCObject)retObjectSelection;
-            return new TextSelection(val);
+            return new TextSelection(retObjectSelection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelection != null ? retObjectSelection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelection != null ? retObjectSelection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1259,10 +1255,9 @@ public class FlowDocumentScrollViewer extends system.windows.controls.Control  {
         java.lang.Object retObjectSelectionBrush = null;
         try {
             retObjectSelectionBrush = classInstance.Get("SelectionBrush");
-            JCObject val = (JCObject)retObjectSelectionBrush;
-            return new Brush(val);
+            return new Brush(retObjectSelectionBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionBrush != null ? retObjectSelectionBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionBrush != null ? retObjectSelectionBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

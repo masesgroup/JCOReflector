@@ -190,10 +190,9 @@ public class ActivityMetadata extends system.ValueType  {
         java.lang.Object retObjectGetImportedChildrenWithReflection = null;
         try {
             retObjectGetImportedChildrenWithReflection = classInstance.Invoke("GetImportedChildrenWithReflection");
-            JCObject objGetImportedChildrenWithReflection = (JCObject)retObjectGetImportedChildrenWithReflection;
-            return new Collection_1(objGetImportedChildrenWithReflection);
+            return new Collection_1(retObjectGetImportedChildrenWithReflection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetImportedChildrenWithReflection != null ? retObjectGetImportedChildrenWithReflection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetImportedChildrenWithReflection != null ? retObjectGetImportedChildrenWithReflection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -223,10 +222,9 @@ public class ActivityMetadata extends system.ValueType  {
         java.lang.Object retObjectGetImportedDelegatesWithReflection = null;
         try {
             retObjectGetImportedDelegatesWithReflection = classInstance.Invoke("GetImportedDelegatesWithReflection");
-            JCObject objGetImportedDelegatesWithReflection = (JCObject)retObjectGetImportedDelegatesWithReflection;
-            return new Collection_1(objGetImportedDelegatesWithReflection);
+            return new Collection_1(retObjectGetImportedDelegatesWithReflection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetImportedDelegatesWithReflection != null ? retObjectGetImportedDelegatesWithReflection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetImportedDelegatesWithReflection != null ? retObjectGetImportedDelegatesWithReflection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -256,10 +254,9 @@ public class ActivityMetadata extends system.ValueType  {
         java.lang.Object retObjectGetArgumentsWithReflection = null;
         try {
             retObjectGetArgumentsWithReflection = classInstance.Invoke("GetArgumentsWithReflection");
-            JCObject objGetArgumentsWithReflection = (JCObject)retObjectGetArgumentsWithReflection;
-            return new Collection_1(objGetArgumentsWithReflection);
+            return new Collection_1(retObjectGetArgumentsWithReflection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetArgumentsWithReflection != null ? retObjectGetArgumentsWithReflection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetArgumentsWithReflection != null ? retObjectGetArgumentsWithReflection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -289,10 +286,9 @@ public class ActivityMetadata extends system.ValueType  {
         java.lang.Object retObjectGetVariablesWithReflection = null;
         try {
             retObjectGetVariablesWithReflection = classInstance.Invoke("GetVariablesWithReflection");
-            JCObject objGetVariablesWithReflection = (JCObject)retObjectGetVariablesWithReflection;
-            return new Collection_1(objGetVariablesWithReflection);
+            return new Collection_1(retObjectGetVariablesWithReflection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetVariablesWithReflection != null ? retObjectGetVariablesWithReflection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetVariablesWithReflection != null ? retObjectGetVariablesWithReflection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -773,10 +769,9 @@ public class ActivityMetadata extends system.ValueType  {
         java.lang.Object retObjectEnvironment = null;
         try {
             retObjectEnvironment = classInstance.Get("Environment");
-            JCObject val = (JCObject)retObjectEnvironment;
-            return new LocationReferenceEnvironment(val);
+            return new LocationReferenceEnvironment(retObjectEnvironment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnvironment != null ? retObjectEnvironment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnvironment != null ? retObjectEnvironment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -175,10 +175,9 @@ public class SqlAuthenticationParameters extends NetObject  {
         java.lang.Object retObjectAuthenticationMethod = null;
         try {
             retObjectAuthenticationMethod = classInstance.Get("AuthenticationMethod");
-            JCObject val = (JCObject)retObjectAuthenticationMethod;
-            return new SqlAuthenticationMethod(val);
+            return new SqlAuthenticationMethod(retObjectAuthenticationMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticationMethod != null ? retObjectAuthenticationMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticationMethod != null ? retObjectAuthenticationMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -197,10 +196,9 @@ public class SqlAuthenticationParameters extends NetObject  {
         java.lang.Object retObjectConnectionId = null;
         try {
             retObjectConnectionId = classInstance.Get("ConnectionId");
-            JCObject val = (JCObject)retObjectConnectionId;
-            return new Guid(val);
+            return new Guid(retObjectConnectionId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectionId != null ? retObjectConnectionId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectionId != null ? retObjectConnectionId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

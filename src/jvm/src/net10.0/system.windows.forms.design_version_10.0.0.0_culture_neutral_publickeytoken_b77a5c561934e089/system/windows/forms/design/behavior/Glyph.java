@@ -173,10 +173,9 @@ public class Glyph extends NetObject  {
         java.lang.Object retObjectGetHitTest = null;
         try {
             retObjectGetHitTest = classInstance.Invoke("GetHitTest", p == null ? null : p.getJCOInstance());
-            JCObject objGetHitTest = (JCObject)retObjectGetHitTest;
-            return new Cursor(objGetHitTest);
+            return new Cursor(retObjectGetHitTest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHitTest != null ? retObjectGetHitTest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHitTest != null ? retObjectGetHitTest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class Glyph extends NetObject  {
         java.lang.Object retObjectBounds = null;
         try {
             retObjectBounds = classInstance.Get("Bounds");
-            JCObject val = (JCObject)retObjectBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -238,10 +236,9 @@ public class Glyph extends NetObject  {
         java.lang.Object retObjectBehavior = null;
         try {
             retObjectBehavior = classInstance.Get("Behavior");
-            JCObject val = (JCObject)retObjectBehavior;
-            return new Behavior(val);
+            return new Behavior(retObjectBehavior);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBehavior != null ? retObjectBehavior.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBehavior != null ? retObjectBehavior.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

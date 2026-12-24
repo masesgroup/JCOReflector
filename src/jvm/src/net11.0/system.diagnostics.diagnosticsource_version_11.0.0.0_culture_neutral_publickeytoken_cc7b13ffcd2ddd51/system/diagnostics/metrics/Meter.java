@@ -319,10 +319,9 @@ public class Meter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateCounter = null;
         try {
             retObjectCreateCounter = classInstance.Invoke("CreateCounter", name, unit, description, tags == null ? null : tags.getJCOInstance());
-            JCObject objCreateCounter = (JCObject)retObjectCreateCounter;
-            return new Counter_1(objCreateCounter);
+            return new Counter_1(retObjectCreateCounter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCounter != null ? retObjectCreateCounter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCounter != null ? retObjectCreateCounter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -354,10 +353,9 @@ public class Meter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateCounter = null;
         try {
             retObjectCreateCounter = classInstance.Invoke("CreateCounter", name, unit, description);
-            JCObject objCreateCounter = (JCObject)retObjectCreateCounter;
-            return new Counter_1(objCreateCounter);
+            return new Counter_1(retObjectCreateCounter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCounter != null ? retObjectCreateCounter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCounter != null ? retObjectCreateCounter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -390,10 +388,9 @@ public class Meter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateGauge = null;
         try {
             retObjectCreateGauge = classInstance.Invoke("CreateGauge", name, unit, description, tags == null ? null : tags.getJCOInstance());
-            JCObject objCreateGauge = (JCObject)retObjectCreateGauge;
-            return new Gauge_1(objCreateGauge);
+            return new Gauge_1(retObjectCreateGauge);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateGauge != null ? retObjectCreateGauge.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateGauge != null ? retObjectCreateGauge.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -423,10 +420,9 @@ public class Meter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateGauge = null;
         try {
             retObjectCreateGauge = classInstance.Invoke("CreateGauge", name);
-            JCObject objCreateGauge = (JCObject)retObjectCreateGauge;
-            return new Gauge_1(objCreateGauge);
+            return new Gauge_1(retObjectCreateGauge);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateGauge != null ? retObjectCreateGauge.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateGauge != null ? retObjectCreateGauge.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -460,10 +456,9 @@ public class Meter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateHistogram = null;
         try {
             retObjectCreateHistogram = classInstance.Invoke("CreateHistogram", name, unit, description, tags == null ? null : tags.getJCOInstance(), advice == null ? null : advice.getJCOInstance());
-            JCObject objCreateHistogram = (JCObject)retObjectCreateHistogram;
-            return new Histogram_1(objCreateHistogram);
+            return new Histogram_1(retObjectCreateHistogram);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateHistogram != null ? retObjectCreateHistogram.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateHistogram != null ? retObjectCreateHistogram.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -495,10 +490,9 @@ public class Meter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateHistogram = null;
         try {
             retObjectCreateHistogram = classInstance.Invoke("CreateHistogram", name, unit, description, tags == null ? null : tags.getJCOInstance());
-            JCObject objCreateHistogram = (JCObject)retObjectCreateHistogram;
-            return new Histogram_1(objCreateHistogram);
+            return new Histogram_1(retObjectCreateHistogram);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateHistogram != null ? retObjectCreateHistogram.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateHistogram != null ? retObjectCreateHistogram.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -529,10 +523,9 @@ public class Meter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateHistogram = null;
         try {
             retObjectCreateHistogram = classInstance.Invoke("CreateHistogram", name, unit, description);
-            JCObject objCreateHistogram = (JCObject)retObjectCreateHistogram;
-            return new Histogram_1(objCreateHistogram);
+            return new Histogram_1(retObjectCreateHistogram);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateHistogram != null ? retObjectCreateHistogram.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateHistogram != null ? retObjectCreateHistogram.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -561,10 +554,9 @@ public class Meter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateHistogram = null;
         try {
             retObjectCreateHistogram = classInstance.Invoke("CreateHistogram", name);
-            JCObject objCreateHistogram = (JCObject)retObjectCreateHistogram;
-            return new Histogram_1(objCreateHistogram);
+            return new Histogram_1(retObjectCreateHistogram);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateHistogram != null ? retObjectCreateHistogram.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateHistogram != null ? retObjectCreateHistogram.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -598,10 +590,9 @@ public class Meter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateObservableCounter = null;
         try {
             retObjectCreateObservableCounter = classInstance.Invoke("CreateObservableCounter", name, observeValues, unit, description, tags == null ? null : tags.getJCOInstance());
-            JCObject objCreateObservableCounter = (JCObject)retObjectCreateObservableCounter;
-            return new ObservableCounter_1(objCreateObservableCounter);
+            return new ObservableCounter_1(retObjectCreateObservableCounter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateObservableCounter != null ? retObjectCreateObservableCounter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateObservableCounter != null ? retObjectCreateObservableCounter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -634,10 +625,9 @@ public class Meter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateObservableCounter = null;
         try {
             retObjectCreateObservableCounter = classInstance.Invoke("CreateObservableCounter", name, observeValues, unit, description);
-            JCObject objCreateObservableCounter = (JCObject)retObjectCreateObservableCounter;
-            return new ObservableCounter_1(objCreateObservableCounter);
+            return new ObservableCounter_1(retObjectCreateObservableCounter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateObservableCounter != null ? retObjectCreateObservableCounter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateObservableCounter != null ? retObjectCreateObservableCounter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -671,10 +661,9 @@ public class Meter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateObservableGauge = null;
         try {
             retObjectCreateObservableGauge = classInstance.Invoke("CreateObservableGauge", name, observeValues, unit, description, tags == null ? null : tags.getJCOInstance());
-            JCObject objCreateObservableGauge = (JCObject)retObjectCreateObservableGauge;
-            return new ObservableGauge_1(objCreateObservableGauge);
+            return new ObservableGauge_1(retObjectCreateObservableGauge);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateObservableGauge != null ? retObjectCreateObservableGauge.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateObservableGauge != null ? retObjectCreateObservableGauge.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -707,10 +696,9 @@ public class Meter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateObservableGauge = null;
         try {
             retObjectCreateObservableGauge = classInstance.Invoke("CreateObservableGauge", name, observeValues, unit, description);
-            JCObject objCreateObservableGauge = (JCObject)retObjectCreateObservableGauge;
-            return new ObservableGauge_1(objCreateObservableGauge);
+            return new ObservableGauge_1(retObjectCreateObservableGauge);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateObservableGauge != null ? retObjectCreateObservableGauge.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateObservableGauge != null ? retObjectCreateObservableGauge.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -744,10 +732,9 @@ public class Meter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateObservableUpDownCounter = null;
         try {
             retObjectCreateObservableUpDownCounter = classInstance.Invoke("CreateObservableUpDownCounter", name, observeValues, unit, description, tags == null ? null : tags.getJCOInstance());
-            JCObject objCreateObservableUpDownCounter = (JCObject)retObjectCreateObservableUpDownCounter;
-            return new ObservableUpDownCounter_1(objCreateObservableUpDownCounter);
+            return new ObservableUpDownCounter_1(retObjectCreateObservableUpDownCounter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateObservableUpDownCounter != null ? retObjectCreateObservableUpDownCounter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateObservableUpDownCounter != null ? retObjectCreateObservableUpDownCounter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -780,10 +767,9 @@ public class Meter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateObservableUpDownCounter = null;
         try {
             retObjectCreateObservableUpDownCounter = classInstance.Invoke("CreateObservableUpDownCounter", name, observeValues, unit, description);
-            JCObject objCreateObservableUpDownCounter = (JCObject)retObjectCreateObservableUpDownCounter;
-            return new ObservableUpDownCounter_1(objCreateObservableUpDownCounter);
+            return new ObservableUpDownCounter_1(retObjectCreateObservableUpDownCounter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateObservableUpDownCounter != null ? retObjectCreateObservableUpDownCounter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateObservableUpDownCounter != null ? retObjectCreateObservableUpDownCounter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -816,10 +802,9 @@ public class Meter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateUpDownCounter = null;
         try {
             retObjectCreateUpDownCounter = classInstance.Invoke("CreateUpDownCounter", name, unit, description, tags == null ? null : tags.getJCOInstance());
-            JCObject objCreateUpDownCounter = (JCObject)retObjectCreateUpDownCounter;
-            return new UpDownCounter_1(objCreateUpDownCounter);
+            return new UpDownCounter_1(retObjectCreateUpDownCounter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateUpDownCounter != null ? retObjectCreateUpDownCounter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUpDownCounter != null ? retObjectCreateUpDownCounter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -851,10 +836,9 @@ public class Meter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateUpDownCounter = null;
         try {
             retObjectCreateUpDownCounter = classInstance.Invoke("CreateUpDownCounter", name, unit, description);
-            JCObject objCreateUpDownCounter = (JCObject)retObjectCreateUpDownCounter;
-            return new UpDownCounter_1(objCreateUpDownCounter);
+            return new UpDownCounter_1(retObjectCreateUpDownCounter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateUpDownCounter != null ? retObjectCreateUpDownCounter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUpDownCounter != null ? retObjectCreateUpDownCounter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -916,10 +900,9 @@ public class Meter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectTags = null;
         try {
             retObjectTags = classInstance.Get("Tags");
-            JCObject val = (JCObject)retObjectTags;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectTags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTags != null ? retObjectTags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTags != null ? retObjectTags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -955,10 +938,9 @@ public class Meter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectScope = null;
         try {
             retObjectScope = classInstance.Get("Scope");
-            JCObject val = (JCObject)retObjectScope;
-            return new NetObject(val);
+            return new NetObject(retObjectScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScope != null ? retObjectScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScope != null ? retObjectScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

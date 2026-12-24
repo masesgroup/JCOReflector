@@ -338,10 +338,9 @@ public class ParseChildrenAttribute extends system.Attribute  {
         java.lang.Object retObjectChildControlType = null;
         try {
             retObjectChildControlType = classInstance.Get("ChildControlType");
-            JCObject val = (JCObject)retObjectChildControlType;
-            return new NetType(val);
+            return new NetType(retObjectChildControlType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChildControlType != null ? retObjectChildControlType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChildControlType != null ? retObjectChildControlType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

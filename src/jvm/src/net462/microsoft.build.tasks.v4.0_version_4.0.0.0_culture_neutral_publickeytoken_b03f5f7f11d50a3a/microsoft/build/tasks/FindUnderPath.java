@@ -260,10 +260,9 @@ public class FindUnderPath extends microsoft.build.tasks.TaskExtension  {
         java.lang.Object retObjectPath = null;
         try {
             retObjectPath = classInstance.Get("Path");
-            JCObject val = (JCObject)retObjectPath;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectPath);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPath != null ? retObjectPath.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPath != null ? retObjectPath.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

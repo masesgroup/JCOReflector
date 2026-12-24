@@ -187,10 +187,9 @@ public class HostingAbstractionsHostBuilderExtensions extends NetObject  {
         java.lang.Object retObjectStart = null;
         try {
             retObjectStart = classType.Invoke("Start", hostBuilder == null ? null : hostBuilder.getJCOInstance());
-            JCObject objStart = (JCObject)retObjectStart;
-            return new IHostImplementation(objStart);
+            return new IHostImplementation(retObjectStart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStart != null ? retObjectStart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStart != null ? retObjectStart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +216,9 @@ public class HostingAbstractionsHostBuilderExtensions extends NetObject  {
         java.lang.Object retObjectStartAsync = null;
         try {
             retObjectStartAsync = classType.Invoke("StartAsync", hostBuilder == null ? null : hostBuilder.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objStartAsync = (JCObject)retObjectStartAsync;
-            return new Task_1(objStartAsync);
+            return new Task_1(retObjectStartAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartAsync != null ? retObjectStartAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartAsync != null ? retObjectStartAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

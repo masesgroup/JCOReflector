@@ -257,10 +257,9 @@ public class ManipulationVelocities extends NetObject  {
         java.lang.Object retObjectExpansionVelocity = null;
         try {
             retObjectExpansionVelocity = classInstance.Get("ExpansionVelocity");
-            JCObject val = (JCObject)retObjectExpansionVelocity;
-            return new Vector(val);
+            return new Vector(retObjectExpansionVelocity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpansionVelocity != null ? retObjectExpansionVelocity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpansionVelocity != null ? retObjectExpansionVelocity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -296,10 +295,9 @@ public class ManipulationVelocities extends NetObject  {
         java.lang.Object retObjectLinearVelocity = null;
         try {
             retObjectLinearVelocity = classInstance.Get("LinearVelocity");
-            JCObject val = (JCObject)retObjectLinearVelocity;
-            return new Vector(val);
+            return new Vector(retObjectLinearVelocity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLinearVelocity != null ? retObjectLinearVelocity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinearVelocity != null ? retObjectLinearVelocity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

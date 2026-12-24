@@ -38,7 +38,6 @@ import org.mases.jcobridge.netreflection.*;
 import java.util.ArrayList;
 
 // Import section
-import system.Single;
 import system.windows.media.GlyphTypeface;
 import system.collections.generic.IList_1;
 import system.collections.generic.IList_1Implementation;
@@ -182,7 +181,7 @@ public class GlyphRun extends NetObject  {
     /**
      * Initializes a new instance by invoking the .NET constructor.
      *
-     * @param pixelsPerDip the argument of type {@code Single}
+     * @param pixelsPerDip the argument of type {@code float}
      * @throws Throwable if the .NET constructor fails
      * @throws system.NotSupportedException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -192,11 +191,11 @@ public class GlyphRun extends NetObject  {
      * @throws system.componentmodel.Win32Exception if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Media.GlyphRun.-ctor" target="_top">.NET documentation</a>
      */
-    public GlyphRun(Single pixelsPerDip) throws Throwable, system.NotSupportedException, system.ArgumentException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.componentmodel.Win32Exception {
+    public GlyphRun(float pixelsPerDip) throws Throwable, system.NotSupportedException, system.ArgumentException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.componentmodel.Win32Exception {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(pixelsPerDip == null ? null : pixelsPerDip.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(pixelsPerDip));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -209,7 +208,7 @@ public class GlyphRun extends NetObject  {
      * @param bidiLevel the argument of type {@code int}
      * @param isSideways the argument of type {@code boolean}
      * @param renderingEmSize the argument of type {@code double}
-     * @param pixelsPerDip the argument of type {@code Single}
+     * @param pixelsPerDip the argument of type {@code float}
      * @param glyphIndices the argument of type {@code IList_1}
      * @param baselineOrigin the argument of type {@code Point}
      * @param advanceWidths the argument of type {@code IList_1}
@@ -236,11 +235,11 @@ public class GlyphRun extends NetObject  {
      * @throws system.UnauthorizedAccessException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Media.GlyphRun.-ctor" target="_top">.NET documentation</a>
      */
-    public GlyphRun(GlyphTypeface glyphTypeface, int bidiLevel, boolean isSideways, double renderingEmSize, Single pixelsPerDip, IList_1 glyphIndices, Point baselineOrigin, IList_1 advanceWidths, IList_1<Point> glyphOffsets, IList_1 characters, java.lang.String deviceFontName, IList_1 clusterMap, IList_1 caretStops, XmlLanguage language) throws Throwable, system.NotSupportedException, system.ArgumentException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.componentmodel.Win32Exception, system.IndexOutOfRangeException, system.FormatException, system.ObjectDisposedException, system.OutOfMemoryException, system.security.SecurityException, system.ArrayTypeMismatchException, system.io.IOException, system.UnauthorizedAccessException {
+    public GlyphRun(GlyphTypeface glyphTypeface, int bidiLevel, boolean isSideways, double renderingEmSize, float pixelsPerDip, IList_1 glyphIndices, Point baselineOrigin, IList_1 advanceWidths, IList_1<Point> glyphOffsets, IList_1 characters, java.lang.String deviceFontName, IList_1 clusterMap, IList_1 caretStops, XmlLanguage language) throws Throwable, system.NotSupportedException, system.ArgumentException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.componentmodel.Win32Exception, system.IndexOutOfRangeException, system.FormatException, system.ObjectDisposedException, system.OutOfMemoryException, system.security.SecurityException, system.ArrayTypeMismatchException, system.io.IOException, system.UnauthorizedAccessException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(glyphTypeface == null ? null : glyphTypeface.getJCOInstance(), bidiLevel, isSideways, renderingEmSize, pixelsPerDip == null ? null : pixelsPerDip.getJCOInstance(), glyphIndices == null ? null : glyphIndices.getJCOInstance(), baselineOrigin == null ? null : baselineOrigin.getJCOInstance(), advanceWidths == null ? null : advanceWidths.getJCOInstance(), glyphOffsets == null ? null : glyphOffsets.getJCOInstance(), characters == null ? null : characters.getJCOInstance(), deviceFontName, clusterMap == null ? null : clusterMap.getJCOInstance(), caretStops == null ? null : caretStops.getJCOInstance(), language == null ? null : language.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(glyphTypeface == null ? null : glyphTypeface.getJCOInstance(), bidiLevel, isSideways, renderingEmSize, pixelsPerDip, glyphIndices == null ? null : glyphIndices.getJCOInstance(), baselineOrigin == null ? null : baselineOrigin.getJCOInstance(), advanceWidths == null ? null : advanceWidths.getJCOInstance(), glyphOffsets == null ? null : glyphOffsets.getJCOInstance(), characters == null ? null : characters.getJCOInstance(), deviceFontName, clusterMap == null ? null : clusterMap.getJCOInstance(), caretStops == null ? null : caretStops.getJCOInstance(), language == null ? null : language.getJCOInstance()));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -377,10 +376,9 @@ public class GlyphRun extends NetObject  {
         java.lang.Object retObjectBuildGeometry = null;
         try {
             retObjectBuildGeometry = classInstance.Invoke("BuildGeometry");
-            JCObject objBuildGeometry = (JCObject)retObjectBuildGeometry;
-            return new Geometry(objBuildGeometry);
+            return new Geometry(retObjectBuildGeometry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildGeometry != null ? retObjectBuildGeometry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildGeometry != null ? retObjectBuildGeometry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -409,10 +407,9 @@ public class GlyphRun extends NetObject  {
         java.lang.Object retObjectGetCaretCharacterHitFromDistance = null;
         try {
             retObjectGetCaretCharacterHitFromDistance = classInstance.Invoke("GetCaretCharacterHitFromDistance", distance, isInside.getJCRefOut());
-            JCObject objGetCaretCharacterHitFromDistance = (JCObject)retObjectGetCaretCharacterHitFromDistance;
-            return new CharacterHit(objGetCaretCharacterHitFromDistance);
+            return new CharacterHit(retObjectGetCaretCharacterHitFromDistance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCaretCharacterHitFromDistance != null ? retObjectGetCaretCharacterHitFromDistance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCaretCharacterHitFromDistance != null ? retObjectGetCaretCharacterHitFromDistance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -440,10 +437,9 @@ public class GlyphRun extends NetObject  {
         java.lang.Object retObjectGetNextCaretCharacterHit = null;
         try {
             retObjectGetNextCaretCharacterHit = classInstance.Invoke("GetNextCaretCharacterHit", characterHit == null ? null : characterHit.getJCOInstance());
-            JCObject objGetNextCaretCharacterHit = (JCObject)retObjectGetNextCaretCharacterHit;
-            return new CharacterHit(objGetNextCaretCharacterHit);
+            return new CharacterHit(retObjectGetNextCaretCharacterHit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNextCaretCharacterHit != null ? retObjectGetNextCaretCharacterHit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNextCaretCharacterHit != null ? retObjectGetNextCaretCharacterHit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -471,10 +467,9 @@ public class GlyphRun extends NetObject  {
         java.lang.Object retObjectGetPreviousCaretCharacterHit = null;
         try {
             retObjectGetPreviousCaretCharacterHit = classInstance.Invoke("GetPreviousCaretCharacterHit", characterHit == null ? null : characterHit.getJCOInstance());
-            JCObject objGetPreviousCaretCharacterHit = (JCObject)retObjectGetPreviousCaretCharacterHit;
-            return new CharacterHit(objGetPreviousCaretCharacterHit);
+            return new CharacterHit(retObjectGetPreviousCaretCharacterHit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPreviousCaretCharacterHit != null ? retObjectGetPreviousCaretCharacterHit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPreviousCaretCharacterHit != null ? retObjectGetPreviousCaretCharacterHit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -501,10 +496,9 @@ public class GlyphRun extends NetObject  {
         java.lang.Object retObjectComputeAlignmentBox = null;
         try {
             retObjectComputeAlignmentBox = classInstance.Invoke("ComputeAlignmentBox");
-            JCObject objComputeAlignmentBox = (JCObject)retObjectComputeAlignmentBox;
-            return new Rect(objComputeAlignmentBox);
+            return new Rect(retObjectComputeAlignmentBox);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComputeAlignmentBox != null ? retObjectComputeAlignmentBox.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComputeAlignmentBox != null ? retObjectComputeAlignmentBox.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -539,10 +533,9 @@ public class GlyphRun extends NetObject  {
         java.lang.Object retObjectComputeInkBoundingBox = null;
         try {
             retObjectComputeInkBoundingBox = classInstance.Invoke("ComputeInkBoundingBox");
-            JCObject objComputeInkBoundingBox = (JCObject)retObjectComputeInkBoundingBox;
-            return new Rect(objComputeInkBoundingBox);
+            return new Rect(retObjectComputeInkBoundingBox);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComputeInkBoundingBox != null ? retObjectComputeInkBoundingBox.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComputeInkBoundingBox != null ? retObjectComputeInkBoundingBox.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -834,16 +827,41 @@ public class GlyphRun extends NetObject  {
      * @throws system.ObjectDisposedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Media.GlyphRun.PixelsPerDip" target="_top">.NET documentation</a>
      */
-    public Single getPixelsPerDip() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.InvalidOperationException, system.ObjectDisposedException {
+    public float getPixelsPerDip() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.InvalidOperationException, system.ObjectDisposedException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectPixelsPerDip = null;
         try {
             retObjectPixelsPerDip = classInstance.Get("PixelsPerDip");
-            JCObject val = (JCObject)retObjectPixelsPerDip;
-            return new Single(val);
+            return (float)retObjectPixelsPerDip;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPixelsPerDip != null ? retObjectPixelsPerDip.getClass() : "null"), cce);
+            boolean reportPixelsPerDipError = true;
+            java.lang.String retObjectPixelsPerDip_ToString = retObjectPixelsPerDip == null ? "null" : retObjectPixelsPerDip.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectPixelsPerDip != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectPixelsPerDipClass = retObjectPixelsPerDip.getClass();
+                    // java.lang.reflect.Method retObjectPixelsPerDipMethod = retObjectPixelsPerDipClass.getMethod("floatValue");
+                    // return (float)retObjectPixelsPerDipMethod.invoke(retObjectPixelsPerDip);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectPixelsPerDipNumber = java.text.NumberFormat.getInstance().parse(retObjectPixelsPerDip_ToString);
+                    return retObjectPixelsPerDipNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportPixelsPerDipError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectPixelsPerDip != null ? retObjectPixelsPerDip.getClass() : "null", retObjectPixelsPerDip_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportPixelsPerDipError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -864,11 +882,11 @@ public class GlyphRun extends NetObject  {
      * @throws system.ObjectDisposedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Media.GlyphRun.PixelsPerDip" target="_top">.NET documentation</a>
      */
-    public void setPixelsPerDip(Single PixelsPerDip) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.InvalidOperationException, system.ObjectDisposedException {
+    public void setPixelsPerDip(float PixelsPerDip) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.InvalidOperationException, system.ObjectDisposedException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Set("PixelsPerDip", PixelsPerDip == null ? null : PixelsPerDip.getJCOInstance());
+            classInstance.Set("PixelsPerDip", PixelsPerDip);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -895,10 +913,9 @@ public class GlyphRun extends NetObject  {
         java.lang.Object retObjectCaretStops = null;
         try {
             retObjectCaretStops = classInstance.Get("CaretStops");
-            JCObject val = (JCObject)retObjectCaretStops;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectCaretStops);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCaretStops != null ? retObjectCaretStops.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCaretStops != null ? retObjectCaretStops.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -950,10 +967,9 @@ public class GlyphRun extends NetObject  {
         java.lang.Object retObjectCharacters = null;
         try {
             retObjectCharacters = classInstance.Get("Characters");
-            JCObject val = (JCObject)retObjectCharacters;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectCharacters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCharacters != null ? retObjectCharacters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCharacters != null ? retObjectCharacters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1005,10 +1021,9 @@ public class GlyphRun extends NetObject  {
         java.lang.Object retObjectAdvanceWidths = null;
         try {
             retObjectAdvanceWidths = classInstance.Get("AdvanceWidths");
-            JCObject val = (JCObject)retObjectAdvanceWidths;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectAdvanceWidths);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdvanceWidths != null ? retObjectAdvanceWidths.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdvanceWidths != null ? retObjectAdvanceWidths.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1060,10 +1075,9 @@ public class GlyphRun extends NetObject  {
         java.lang.Object retObjectClusterMap = null;
         try {
             retObjectClusterMap = classInstance.Get("ClusterMap");
-            JCObject val = (JCObject)retObjectClusterMap;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectClusterMap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClusterMap != null ? retObjectClusterMap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClusterMap != null ? retObjectClusterMap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1115,10 +1129,9 @@ public class GlyphRun extends NetObject  {
         java.lang.Object retObjectGlyphIndices = null;
         try {
             retObjectGlyphIndices = classInstance.Get("GlyphIndices");
-            JCObject val = (JCObject)retObjectGlyphIndices;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectGlyphIndices);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGlyphIndices != null ? retObjectGlyphIndices.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGlyphIndices != null ? retObjectGlyphIndices.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1170,10 +1183,9 @@ public class GlyphRun extends NetObject  {
         java.lang.Object retObjectGlyphOffsets = null;
         try {
             retObjectGlyphOffsets = classInstance.Get("GlyphOffsets");
-            JCObject val = (JCObject)retObjectGlyphOffsets;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectGlyphOffsets);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGlyphOffsets != null ? retObjectGlyphOffsets.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGlyphOffsets != null ? retObjectGlyphOffsets.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1279,10 +1291,9 @@ public class GlyphRun extends NetObject  {
         java.lang.Object retObjectLanguage = null;
         try {
             retObjectLanguage = classInstance.Get("Language");
-            JCObject val = (JCObject)retObjectLanguage;
-            return new XmlLanguage(val);
+            return new XmlLanguage(retObjectLanguage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLanguage != null ? retObjectLanguage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLanguage != null ? retObjectLanguage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1334,10 +1345,9 @@ public class GlyphRun extends NetObject  {
         java.lang.Object retObjectGlyphTypeface = null;
         try {
             retObjectGlyphTypeface = classInstance.Get("GlyphTypeface");
-            JCObject val = (JCObject)retObjectGlyphTypeface;
-            return new GlyphTypeface(val);
+            return new GlyphTypeface(retObjectGlyphTypeface);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGlyphTypeface != null ? retObjectGlyphTypeface.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGlyphTypeface != null ? retObjectGlyphTypeface.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1389,10 +1399,9 @@ public class GlyphRun extends NetObject  {
         java.lang.Object retObjectBaselineOrigin = null;
         try {
             retObjectBaselineOrigin = classInstance.Get("BaselineOrigin");
-            JCObject val = (JCObject)retObjectBaselineOrigin;
-            return new Point(val);
+            return new Point(retObjectBaselineOrigin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaselineOrigin != null ? retObjectBaselineOrigin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaselineOrigin != null ? retObjectBaselineOrigin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

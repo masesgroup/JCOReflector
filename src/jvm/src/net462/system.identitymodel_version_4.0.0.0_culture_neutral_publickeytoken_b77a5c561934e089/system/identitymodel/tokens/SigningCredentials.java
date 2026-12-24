@@ -239,10 +239,9 @@ public class SigningCredentials extends NetObject  {
         java.lang.Object retObjectSigningKey = null;
         try {
             retObjectSigningKey = classInstance.Get("SigningKey");
-            JCObject val = (JCObject)retObjectSigningKey;
-            return new SecurityKey(val);
+            return new SecurityKey(retObjectSigningKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSigningKey != null ? retObjectSigningKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSigningKey != null ? retObjectSigningKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -261,10 +260,9 @@ public class SigningCredentials extends NetObject  {
         java.lang.Object retObjectSigningKeyIdentifier = null;
         try {
             retObjectSigningKeyIdentifier = classInstance.Get("SigningKeyIdentifier");
-            JCObject val = (JCObject)retObjectSigningKeyIdentifier;
-            return new SecurityKeyIdentifier(val);
+            return new SecurityKeyIdentifier(retObjectSigningKeyIdentifier);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSigningKeyIdentifier != null ? retObjectSigningKeyIdentifier.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSigningKeyIdentifier != null ? retObjectSigningKeyIdentifier.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

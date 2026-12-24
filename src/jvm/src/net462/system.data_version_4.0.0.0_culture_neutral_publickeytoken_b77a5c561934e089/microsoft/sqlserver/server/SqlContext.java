@@ -204,10 +204,9 @@ public class SqlContext extends NetObject  {
         java.lang.Object retObjectPipe = null;
         try {
             retObjectPipe = classType.Get("Pipe");
-            JCObject val = (JCObject)retObjectPipe;
-            return new SqlPipe(val);
+            return new SqlPipe(retObjectPipe);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPipe != null ? retObjectPipe.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPipe != null ? retObjectPipe.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -233,10 +232,9 @@ public class SqlContext extends NetObject  {
         java.lang.Object retObjectTriggerContext = null;
         try {
             retObjectTriggerContext = classType.Get("TriggerContext");
-            JCObject val = (JCObject)retObjectTriggerContext;
-            return new SqlTriggerContext(val);
+            return new SqlTriggerContext(retObjectTriggerContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTriggerContext != null ? retObjectTriggerContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTriggerContext != null ? retObjectTriggerContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -262,10 +260,9 @@ public class SqlContext extends NetObject  {
         java.lang.Object retObjectWindowsIdentity = null;
         try {
             retObjectWindowsIdentity = classType.Get("WindowsIdentity");
-            JCObject val = (JCObject)retObjectWindowsIdentity;
-            return new WindowsIdentity(val);
+            return new WindowsIdentity(retObjectWindowsIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWindowsIdentity != null ? retObjectWindowsIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWindowsIdentity != null ? retObjectWindowsIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

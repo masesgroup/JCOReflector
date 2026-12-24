@@ -199,10 +199,9 @@ public class XmlWriterSettings extends NetObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new XmlWriterSettings(objClone);
+            return new XmlWriterSettings(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -742,10 +741,9 @@ public class XmlWriterSettings extends NetObject  {
         java.lang.Object retObjectEncoding = null;
         try {
             retObjectEncoding = classInstance.Get("Encoding");
-            JCObject val = (JCObject)retObjectEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncoding != null ? retObjectEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncoding != null ? retObjectEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -792,10 +790,9 @@ public class XmlWriterSettings extends NetObject  {
         java.lang.Object retObjectConformanceLevel = null;
         try {
             retObjectConformanceLevel = classInstance.Get("ConformanceLevel");
-            JCObject val = (JCObject)retObjectConformanceLevel;
-            return new ConformanceLevel(val);
+            return new ConformanceLevel(retObjectConformanceLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConformanceLevel != null ? retObjectConformanceLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConformanceLevel != null ? retObjectConformanceLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -842,10 +839,9 @@ public class XmlWriterSettings extends NetObject  {
         java.lang.Object retObjectNamespaceHandling = null;
         try {
             retObjectNamespaceHandling = classInstance.Get("NamespaceHandling");
-            JCObject val = (JCObject)retObjectNamespaceHandling;
-            return new NamespaceHandling(val);
+            return new NamespaceHandling(retObjectNamespaceHandling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNamespaceHandling != null ? retObjectNamespaceHandling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNamespaceHandling != null ? retObjectNamespaceHandling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -892,10 +888,9 @@ public class XmlWriterSettings extends NetObject  {
         java.lang.Object retObjectNewLineHandling = null;
         try {
             retObjectNewLineHandling = classInstance.Get("NewLineHandling");
-            JCObject val = (JCObject)retObjectNewLineHandling;
-            return new NewLineHandling(val);
+            return new NewLineHandling(retObjectNewLineHandling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewLineHandling != null ? retObjectNewLineHandling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewLineHandling != null ? retObjectNewLineHandling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -942,10 +937,9 @@ public class XmlWriterSettings extends NetObject  {
         java.lang.Object retObjectOutputMethod = null;
         try {
             retObjectOutputMethod = classInstance.Get("OutputMethod");
-            JCObject val = (JCObject)retObjectOutputMethod;
-            return new XmlOutputMethod(val);
+            return new XmlOutputMethod(retObjectOutputMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutputMethod != null ? retObjectOutputMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutputMethod != null ? retObjectOutputMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

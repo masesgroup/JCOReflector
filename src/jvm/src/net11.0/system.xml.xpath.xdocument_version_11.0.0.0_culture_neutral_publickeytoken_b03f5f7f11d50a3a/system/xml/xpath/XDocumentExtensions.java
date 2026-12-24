@@ -171,10 +171,9 @@ public class XDocumentExtensions extends NetObject  {
         java.lang.Object retObjectToXPathNavigable = null;
         try {
             retObjectToXPathNavigable = classType.Invoke("ToXPathNavigable", node == null ? null : node.getJCOInstance());
-            JCObject objToXPathNavigable = (JCObject)retObjectToXPathNavigable;
-            return new IXPathNavigableImplementation(objToXPathNavigable);
+            return new IXPathNavigableImplementation(retObjectToXPathNavigable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToXPathNavigable != null ? retObjectToXPathNavigable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToXPathNavigable != null ? retObjectToXPathNavigable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -459,10 +459,9 @@ public class BulletedList extends system.web.ui.webcontrols.ListControl  {
         java.lang.Object retObjectDisplayMode = null;
         try {
             retObjectDisplayMode = classInstance.Get("DisplayMode");
-            JCObject val = (JCObject)retObjectDisplayMode;
-            return new BulletedListDisplayMode(val);
+            return new BulletedListDisplayMode(retObjectDisplayMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisplayMode != null ? retObjectDisplayMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisplayMode != null ? retObjectDisplayMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -515,10 +514,9 @@ public class BulletedList extends system.web.ui.webcontrols.ListControl  {
         java.lang.Object retObjectBulletStyle = null;
         try {
             retObjectBulletStyle = classInstance.Get("BulletStyle");
-            JCObject val = (JCObject)retObjectBulletStyle;
-            return new BulletStyle(val);
+            return new BulletStyle(retObjectBulletStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBulletStyle != null ? retObjectBulletStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBulletStyle != null ? retObjectBulletStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

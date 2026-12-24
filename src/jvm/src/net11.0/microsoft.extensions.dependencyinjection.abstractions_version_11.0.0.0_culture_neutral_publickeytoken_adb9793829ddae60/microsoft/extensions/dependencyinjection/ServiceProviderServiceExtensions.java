@@ -183,10 +183,9 @@ public class ServiceProviderServiceExtensions extends NetObject  {
         java.lang.Object retObjectCreateAsyncScope = null;
         try {
             retObjectCreateAsyncScope = classType.Invoke("CreateAsyncScope", serviceScopeFactory == null ? null : serviceScopeFactory.getJCOInstance());
-            JCObject objCreateAsyncScope = (JCObject)retObjectCreateAsyncScope;
-            return new AsyncServiceScope(objCreateAsyncScope);
+            return new AsyncServiceScope(retObjectCreateAsyncScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateAsyncScope != null ? retObjectCreateAsyncScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAsyncScope != null ? retObjectCreateAsyncScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -213,10 +212,9 @@ public class ServiceProviderServiceExtensions extends NetObject  {
         java.lang.Object retObjectCreateAsyncScope = null;
         try {
             retObjectCreateAsyncScope = classType.Invoke("CreateAsyncScope", provider == null ? null : provider.getJCOInstance());
-            JCObject objCreateAsyncScope = (JCObject)retObjectCreateAsyncScope;
-            return new AsyncServiceScope(objCreateAsyncScope);
+            return new AsyncServiceScope(retObjectCreateAsyncScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateAsyncScope != null ? retObjectCreateAsyncScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAsyncScope != null ? retObjectCreateAsyncScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -244,10 +242,9 @@ public class ServiceProviderServiceExtensions extends NetObject  {
         java.lang.Object retObjectCreateScope = null;
         try {
             retObjectCreateScope = classType.Invoke("CreateScope", provider == null ? null : provider.getJCOInstance());
-            JCObject objCreateScope = (JCObject)retObjectCreateScope;
-            return new IServiceScopeImplementation(objCreateScope);
+            return new IServiceScopeImplementation(retObjectCreateScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateScope != null ? retObjectCreateScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateScope != null ? retObjectCreateScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -275,10 +272,9 @@ public class ServiceProviderServiceExtensions extends NetObject  {
         java.lang.Object retObjectGetServices = null;
         try {
             retObjectGetServices = classType.Invoke("GetServices", provider == null ? null : provider.getJCOInstance(), serviceType == null ? null : serviceType.getJCOInstance());
-            JCObject objGetServices = (JCObject)retObjectGetServices;
-            return new IEnumerable_1Implementation(objGetServices);
+            return new IEnumerable_1Implementation(retObjectGetServices);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetServices != null ? retObjectGetServices.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetServices != null ? retObjectGetServices.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -306,10 +302,9 @@ public class ServiceProviderServiceExtensions extends NetObject  {
         java.lang.Object retObjectGetServices = null;
         try {
             retObjectGetServices = classType.Invoke("GetServices", provider == null ? null : provider.getJCOInstance());
-            JCObject objGetServices = (JCObject)retObjectGetServices;
-            return new IEnumerable_1Implementation(objGetServices);
+            return new IEnumerable_1Implementation(retObjectGetServices);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetServices != null ? retObjectGetServices.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetServices != null ? retObjectGetServices.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -337,10 +332,9 @@ public class ServiceProviderServiceExtensions extends NetObject  {
         java.lang.Object retObjectGetRequiredService = null;
         try {
             retObjectGetRequiredService = classType.Invoke("GetRequiredService", provider == null ? null : provider.getJCOInstance(), serviceType == null ? null : serviceType.getJCOInstance());
-            JCObject objGetRequiredService = (JCObject)retObjectGetRequiredService;
-            return new NetObject(objGetRequiredService);
+            return new NetObject(retObjectGetRequiredService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRequiredService != null ? retObjectGetRequiredService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRequiredService != null ? retObjectGetRequiredService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

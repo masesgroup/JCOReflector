@@ -321,10 +321,9 @@ public class XamlSourceInfo extends NetObject  {
         java.lang.Object retObjectSourceUri = null;
         try {
             retObjectSourceUri = classInstance.Get("SourceUri");
-            JCObject val = (JCObject)retObjectSourceUri;
-            return new Uri(val);
+            return new Uri(retObjectSourceUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSourceUri != null ? retObjectSourceUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSourceUri != null ? retObjectSourceUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

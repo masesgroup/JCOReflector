@@ -545,10 +545,9 @@ public class WebProxy extends NetObject  {
         java.lang.Object retObjectGetDefaultProxy = null;
         try {
             retObjectGetDefaultProxy = classType.Invoke("GetDefaultProxy");
-            JCObject objGetDefaultProxy = (JCObject)retObjectGetDefaultProxy;
-            return new WebProxy(objGetDefaultProxy);
+            return new WebProxy(retObjectGetDefaultProxy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDefaultProxy != null ? retObjectGetDefaultProxy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDefaultProxy != null ? retObjectGetDefaultProxy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -589,10 +588,9 @@ public class WebProxy extends NetObject  {
         java.lang.Object retObjectGetProxy = null;
         try {
             retObjectGetProxy = classInstance.Invoke("GetProxy", destination == null ? null : destination.getJCOInstance());
-            JCObject objGetProxy = (JCObject)retObjectGetProxy;
-            return new Uri(objGetProxy);
+            return new Uri(retObjectGetProxy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProxy != null ? retObjectGetProxy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProxy != null ? retObjectGetProxy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -705,10 +703,9 @@ public class WebProxy extends NetObject  {
         java.lang.Object retObjectBypassArrayList = null;
         try {
             retObjectBypassArrayList = classInstance.Get("BypassArrayList");
-            JCObject val = (JCObject)retObjectBypassArrayList;
-            return new NetArrayList(val);
+            return new NetArrayList(retObjectBypassArrayList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBypassArrayList != null ? retObjectBypassArrayList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBypassArrayList != null ? retObjectBypassArrayList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -727,10 +724,9 @@ public class WebProxy extends NetObject  {
         java.lang.Object retObjectCredentials = null;
         try {
             retObjectCredentials = classInstance.Get("Credentials");
-            JCObject val = (JCObject)retObjectCredentials;
-            return new ICredentialsImplementation(val);
+            return new ICredentialsImplementation(retObjectCredentials);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCredentials != null ? retObjectCredentials.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCredentials != null ? retObjectCredentials.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -834,10 +830,9 @@ public class WebProxy extends NetObject  {
         java.lang.Object retObjectAddress = null;
         try {
             retObjectAddress = classInstance.Get("Address");
-            JCObject val = (JCObject)retObjectAddress;
-            return new Uri(val);
+            return new Uri(retObjectAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddress != null ? retObjectAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddress != null ? retObjectAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

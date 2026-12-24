@@ -196,10 +196,9 @@ public class DesignerDataRelationship extends NetObject  {
         java.lang.Object retObjectChildColumns = null;
         try {
             retObjectChildColumns = classInstance.Get("ChildColumns");
-            JCObject val = (JCObject)retObjectChildColumns;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectChildColumns);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChildColumns != null ? retObjectChildColumns.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChildColumns != null ? retObjectChildColumns.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -218,10 +217,9 @@ public class DesignerDataRelationship extends NetObject  {
         java.lang.Object retObjectParentColumns = null;
         try {
             retObjectParentColumns = classInstance.Get("ParentColumns");
-            JCObject val = (JCObject)retObjectParentColumns;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectParentColumns);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParentColumns != null ? retObjectParentColumns.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParentColumns != null ? retObjectParentColumns.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -240,10 +238,9 @@ public class DesignerDataRelationship extends NetObject  {
         java.lang.Object retObjectChildTable = null;
         try {
             retObjectChildTable = classInstance.Get("ChildTable");
-            JCObject val = (JCObject)retObjectChildTable;
-            return new DesignerDataTable(val);
+            return new DesignerDataTable(retObjectChildTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChildTable != null ? retObjectChildTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChildTable != null ? retObjectChildTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

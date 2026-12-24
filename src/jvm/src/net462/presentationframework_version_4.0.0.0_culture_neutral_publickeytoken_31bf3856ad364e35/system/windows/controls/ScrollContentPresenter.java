@@ -205,10 +205,9 @@ public class ScrollContentPresenter extends system.windows.controls.ContentPrese
         java.lang.Object retObjectMakeVisible = null;
         try {
             retObjectMakeVisible = classInstance.Invoke("MakeVisible", visual == null ? null : visual.getJCOInstance(), rectangle == null ? null : rectangle.getJCOInstance());
-            JCObject objMakeVisible = (JCObject)retObjectMakeVisible;
-            return new Rect(objMakeVisible);
+            return new Rect(retObjectMakeVisible);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeVisible != null ? retObjectMakeVisible.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeVisible != null ? retObjectMakeVisible.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1111,10 +1110,9 @@ public class ScrollContentPresenter extends system.windows.controls.ContentPrese
         java.lang.Object retObjectScrollOwner = null;
         try {
             retObjectScrollOwner = classInstance.Get("ScrollOwner");
-            JCObject val = (JCObject)retObjectScrollOwner;
-            return new ScrollViewer(val);
+            return new ScrollViewer(retObjectScrollOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScrollOwner != null ? retObjectScrollOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScrollOwner != null ? retObjectScrollOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1150,10 +1148,9 @@ public class ScrollContentPresenter extends system.windows.controls.ContentPrese
         java.lang.Object retObjectAdornerLayer = null;
         try {
             retObjectAdornerLayer = classInstance.Get("AdornerLayer");
-            JCObject val = (JCObject)retObjectAdornerLayer;
-            return new AdornerLayer(val);
+            return new AdornerLayer(retObjectAdornerLayer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdornerLayer != null ? retObjectAdornerLayer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdornerLayer != null ? retObjectAdornerLayer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

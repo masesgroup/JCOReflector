@@ -244,10 +244,9 @@ public class Window extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectShowDialog = null;
         try {
             retObjectShowDialog = classInstance.Invoke("ShowDialog");
-            JCObject objShowDialog = (JCObject)retObjectShowDialog;
-            return new Nullable_1(objShowDialog);
+            return new Nullable_1(retObjectShowDialog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShowDialog != null ? retObjectShowDialog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShowDialog != null ? retObjectShowDialog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -278,10 +277,9 @@ public class Window extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectGetWindow = null;
         try {
             retObjectGetWindow = classType.Invoke("GetWindow", dependencyObject == null ? null : dependencyObject.getJCOInstance());
-            JCObject objGetWindow = (JCObject)retObjectGetWindow;
-            return new Window(objGetWindow);
+            return new Window(retObjectGetWindow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetWindow != null ? retObjectGetWindow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetWindow != null ? retObjectGetWindow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -833,10 +831,9 @@ public class Window extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectDialogResult = null;
         try {
             retObjectDialogResult = classInstance.Get("DialogResult");
-            JCObject val = (JCObject)retObjectDialogResult;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectDialogResult);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDialogResult != null ? retObjectDialogResult.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDialogResult != null ? retObjectDialogResult.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -943,10 +940,9 @@ public class Window extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectIcon = null;
         try {
             retObjectIcon = classInstance.Get("Icon");
-            JCObject val = (JCObject)retObjectIcon;
-            return new ImageSource(val);
+            return new ImageSource(retObjectIcon);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIcon != null ? retObjectIcon.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIcon != null ? retObjectIcon.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1001,10 +997,9 @@ public class Window extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectRestoreBounds = null;
         try {
             retObjectRestoreBounds = classInstance.Get("RestoreBounds");
-            JCObject val = (JCObject)retObjectRestoreBounds;
-            return new Rect(val);
+            return new Rect(retObjectRestoreBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRestoreBounds != null ? retObjectRestoreBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRestoreBounds != null ? retObjectRestoreBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1031,10 +1026,9 @@ public class Window extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectResizeMode = null;
         try {
             retObjectResizeMode = classInstance.Get("ResizeMode");
-            JCObject val = (JCObject)retObjectResizeMode;
-            return new ResizeMode(val);
+            return new ResizeMode(retObjectResizeMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResizeMode != null ? retObjectResizeMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResizeMode != null ? retObjectResizeMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1087,10 +1081,9 @@ public class Window extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectTaskbarItemInfo = null;
         try {
             retObjectTaskbarItemInfo = classInstance.Get("TaskbarItemInfo");
-            JCObject val = (JCObject)retObjectTaskbarItemInfo;
-            return new TaskbarItemInfo(val);
+            return new TaskbarItemInfo(retObjectTaskbarItemInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTaskbarItemInfo != null ? retObjectTaskbarItemInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTaskbarItemInfo != null ? retObjectTaskbarItemInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1143,10 +1136,9 @@ public class Window extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectSizeToContent = null;
         try {
             retObjectSizeToContent = classInstance.Get("SizeToContent");
-            JCObject val = (JCObject)retObjectSizeToContent;
-            return new SizeToContent(val);
+            return new SizeToContent(retObjectSizeToContent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizeToContent != null ? retObjectSizeToContent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSizeToContent != null ? retObjectSizeToContent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1194,10 +1186,9 @@ public class Window extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectThemeMode = null;
         try {
             retObjectThemeMode = classInstance.Get("ThemeMode");
-            JCObject val = (JCObject)retObjectThemeMode;
-            return new ThemeMode(val);
+            return new ThemeMode(retObjectThemeMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectThemeMode != null ? retObjectThemeMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThemeMode != null ? retObjectThemeMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1261,10 +1252,9 @@ public class Window extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectOwner = null;
         try {
             retObjectOwner = classInstance.Get("Owner");
-            JCObject val = (JCObject)retObjectOwner;
-            return new Window(val);
+            return new Window(retObjectOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOwner != null ? retObjectOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOwner != null ? retObjectOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1322,10 +1312,9 @@ public class Window extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectOwnedWindows = null;
         try {
             retObjectOwnedWindows = classInstance.Get("OwnedWindows");
-            JCObject val = (JCObject)retObjectOwnedWindows;
-            return new WindowCollection(val);
+            return new WindowCollection(retObjectOwnedWindows);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOwnedWindows != null ? retObjectOwnedWindows.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOwnedWindows != null ? retObjectOwnedWindows.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1347,10 +1336,9 @@ public class Window extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectWindowStartupLocation = null;
         try {
             retObjectWindowStartupLocation = classInstance.Get("WindowStartupLocation");
-            JCObject val = (JCObject)retObjectWindowStartupLocation;
-            return new WindowStartupLocation(val);
+            return new WindowStartupLocation(retObjectWindowStartupLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWindowStartupLocation != null ? retObjectWindowStartupLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWindowStartupLocation != null ? retObjectWindowStartupLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1402,10 +1390,9 @@ public class Window extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectWindowState = null;
         try {
             retObjectWindowState = classInstance.Get("WindowState");
-            JCObject val = (JCObject)retObjectWindowState;
-            return new WindowState(val);
+            return new WindowState(retObjectWindowState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWindowState != null ? retObjectWindowState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWindowState != null ? retObjectWindowState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1458,10 +1445,9 @@ public class Window extends system.windows.controls.ContentControl  {
         java.lang.Object retObjectWindowStyle = null;
         try {
             retObjectWindowStyle = classInstance.Get("WindowStyle");
-            JCObject val = (JCObject)retObjectWindowStyle;
-            return new WindowStyle(val);
+            return new WindowStyle(retObjectWindowStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWindowStyle != null ? retObjectWindowStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWindowStyle != null ? retObjectWindowStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

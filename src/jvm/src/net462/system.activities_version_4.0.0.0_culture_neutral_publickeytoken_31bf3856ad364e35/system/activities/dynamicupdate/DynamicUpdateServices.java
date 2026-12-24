@@ -183,10 +183,9 @@ public class DynamicUpdateServices extends NetObject  {
         java.lang.Object retObjectCreateUpdateMap = null;
         try {
             retObjectCreateUpdateMap = classType.Invoke("CreateUpdateMap", updatedWorkflowDefinition == null ? null : updatedWorkflowDefinition.getJCOInstance());
-            JCObject objCreateUpdateMap = (JCObject)retObjectCreateUpdateMap;
-            return new DynamicUpdateMap(objCreateUpdateMap);
+            return new DynamicUpdateMap(retObjectCreateUpdateMap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateUpdateMap != null ? retObjectCreateUpdateMap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUpdateMap != null ? retObjectCreateUpdateMap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +216,9 @@ public class DynamicUpdateServices extends NetObject  {
         java.lang.Object retObjectCreateUpdateMap = null;
         try {
             retObjectCreateUpdateMap = classType.Invoke("CreateUpdateMap", updatedWorkflowDefinition == null ? null : updatedWorkflowDefinition.getJCOInstance(), disallowUpdateInsideActivities == null ? null : disallowUpdateInsideActivities.getJCOInstance());
-            JCObject objCreateUpdateMap = (JCObject)retObjectCreateUpdateMap;
-            return new DynamicUpdateMap(objCreateUpdateMap);
+            return new DynamicUpdateMap(retObjectCreateUpdateMap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateUpdateMap != null ? retObjectCreateUpdateMap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUpdateMap != null ? retObjectCreateUpdateMap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -255,10 +253,9 @@ public class DynamicUpdateServices extends NetObject  {
         java.lang.Object retObjectCreateUpdateMap = null;
         try {
             retObjectCreateUpdateMap = classType.Invoke("CreateUpdateMap", updatedWorkflowDefinition == null ? null : updatedWorkflowDefinition.getJCOInstance(), disallowUpdateInsideActivities == null ? null : disallowUpdateInsideActivities.getJCOInstance(), activitiesBlockingUpdate.getJCRefOut());
-            JCObject objCreateUpdateMap = (JCObject)retObjectCreateUpdateMap;
-            return new DynamicUpdateMap(objCreateUpdateMap);
+            return new DynamicUpdateMap(retObjectCreateUpdateMap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateUpdateMap != null ? retObjectCreateUpdateMap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUpdateMap != null ? retObjectCreateUpdateMap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -287,10 +284,9 @@ public class DynamicUpdateServices extends NetObject  {
         java.lang.Object retObjectCreateUpdateMap = null;
         try {
             retObjectCreateUpdateMap = classType.Invoke("CreateUpdateMap", updatedActivityDefinition == null ? null : updatedActivityDefinition.getJCOInstance());
-            JCObject objCreateUpdateMap = (JCObject)retObjectCreateUpdateMap;
-            return new DynamicUpdateMap(objCreateUpdateMap);
+            return new DynamicUpdateMap(retObjectCreateUpdateMap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateUpdateMap != null ? retObjectCreateUpdateMap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUpdateMap != null ? retObjectCreateUpdateMap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -321,10 +317,9 @@ public class DynamicUpdateServices extends NetObject  {
         java.lang.Object retObjectCreateUpdateMap = null;
         try {
             retObjectCreateUpdateMap = classType.Invoke("CreateUpdateMap", updatedActivityDefinition == null ? null : updatedActivityDefinition.getJCOInstance(), disallowUpdateInsideActivities == null ? null : disallowUpdateInsideActivities.getJCOInstance());
-            JCObject objCreateUpdateMap = (JCObject)retObjectCreateUpdateMap;
-            return new DynamicUpdateMap(objCreateUpdateMap);
+            return new DynamicUpdateMap(retObjectCreateUpdateMap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateUpdateMap != null ? retObjectCreateUpdateMap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUpdateMap != null ? retObjectCreateUpdateMap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -359,10 +354,9 @@ public class DynamicUpdateServices extends NetObject  {
         java.lang.Object retObjectCreateUpdateMap = null;
         try {
             retObjectCreateUpdateMap = classType.Invoke("CreateUpdateMap", updatedActivityDefinition == null ? null : updatedActivityDefinition.getJCOInstance(), disallowUpdateInsideActivities == null ? null : disallowUpdateInsideActivities.getJCOInstance(), activitiesBlockingUpdate.getJCRefOut());
-            JCObject objCreateUpdateMap = (JCObject)retObjectCreateUpdateMap;
-            return new DynamicUpdateMap(objCreateUpdateMap);
+            return new DynamicUpdateMap(retObjectCreateUpdateMap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateUpdateMap != null ? retObjectCreateUpdateMap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUpdateMap != null ? retObjectCreateUpdateMap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -388,10 +382,9 @@ public class DynamicUpdateServices extends NetObject  {
         java.lang.Object retObjectGetImplementationMap = null;
         try {
             retObjectGetImplementationMap = classType.Invoke("GetImplementationMap", targetActivity == null ? null : targetActivity.getJCOInstance());
-            JCObject objGetImplementationMap = (JCObject)retObjectGetImplementationMap;
-            return new DynamicUpdateMap(objGetImplementationMap);
+            return new DynamicUpdateMap(retObjectGetImplementationMap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetImplementationMap != null ? retObjectGetImplementationMap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetImplementationMap != null ? retObjectGetImplementationMap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

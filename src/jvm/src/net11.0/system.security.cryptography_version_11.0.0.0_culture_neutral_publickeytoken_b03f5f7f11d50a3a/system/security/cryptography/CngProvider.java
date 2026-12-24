@@ -221,10 +221,9 @@ public class CngProvider extends NetObject  {
         java.lang.Object retObjectMicrosoftPlatformCryptoProvider = null;
         try {
             retObjectMicrosoftPlatformCryptoProvider = classType.Get("MicrosoftPlatformCryptoProvider");
-            JCObject val = (JCObject)retObjectMicrosoftPlatformCryptoProvider;
-            return new CngProvider(val);
+            return new CngProvider(retObjectMicrosoftPlatformCryptoProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMicrosoftPlatformCryptoProvider != null ? retObjectMicrosoftPlatformCryptoProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMicrosoftPlatformCryptoProvider != null ? retObjectMicrosoftPlatformCryptoProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +244,9 @@ public class CngProvider extends NetObject  {
         java.lang.Object retObjectMicrosoftSmartCardKeyStorageProvider = null;
         try {
             retObjectMicrosoftSmartCardKeyStorageProvider = classType.Get("MicrosoftSmartCardKeyStorageProvider");
-            JCObject val = (JCObject)retObjectMicrosoftSmartCardKeyStorageProvider;
-            return new CngProvider(val);
+            return new CngProvider(retObjectMicrosoftSmartCardKeyStorageProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMicrosoftSmartCardKeyStorageProvider != null ? retObjectMicrosoftSmartCardKeyStorageProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMicrosoftSmartCardKeyStorageProvider != null ? retObjectMicrosoftSmartCardKeyStorageProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +267,9 @@ public class CngProvider extends NetObject  {
         java.lang.Object retObjectMicrosoftSoftwareKeyStorageProvider = null;
         try {
             retObjectMicrosoftSoftwareKeyStorageProvider = classType.Get("MicrosoftSoftwareKeyStorageProvider");
-            JCObject val = (JCObject)retObjectMicrosoftSoftwareKeyStorageProvider;
-            return new CngProvider(val);
+            return new CngProvider(retObjectMicrosoftSoftwareKeyStorageProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMicrosoftSoftwareKeyStorageProvider != null ? retObjectMicrosoftSoftwareKeyStorageProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMicrosoftSoftwareKeyStorageProvider != null ? retObjectMicrosoftSoftwareKeyStorageProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

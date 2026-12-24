@@ -267,10 +267,9 @@ public class Viewport2DVisual3D extends system.windows.media.media3d.Visual3D  {
         java.lang.Object retObjectCacheMode = null;
         try {
             retObjectCacheMode = classInstance.Get("CacheMode");
-            JCObject val = (JCObject)retObjectCacheMode;
-            return new CacheMode(val);
+            return new CacheMode(retObjectCacheMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCacheMode != null ? retObjectCacheMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCacheMode != null ? retObjectCacheMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +322,9 @@ public class Viewport2DVisual3D extends system.windows.media.media3d.Visual3D  {
         java.lang.Object retObjectGeometry = null;
         try {
             retObjectGeometry = classInstance.Get("Geometry");
-            JCObject val = (JCObject)retObjectGeometry;
-            return new Geometry3D(val);
+            return new Geometry3D(retObjectGeometry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometry != null ? retObjectGeometry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometry != null ? retObjectGeometry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -379,10 +377,9 @@ public class Viewport2DVisual3D extends system.windows.media.media3d.Visual3D  {
         java.lang.Object retObjectMaterial = null;
         try {
             retObjectMaterial = classInstance.Get("Material");
-            JCObject val = (JCObject)retObjectMaterial;
-            return new Material(val);
+            return new Material(retObjectMaterial);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaterial != null ? retObjectMaterial.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaterial != null ? retObjectMaterial.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -435,10 +432,9 @@ public class Viewport2DVisual3D extends system.windows.media.media3d.Visual3D  {
         java.lang.Object retObjectVisual = null;
         try {
             retObjectVisual = classInstance.Get("Visual");
-            JCObject val = (JCObject)retObjectVisual;
-            return new Visual(val);
+            return new Visual(retObjectVisual);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVisual != null ? retObjectVisual.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVisual != null ? retObjectVisual.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

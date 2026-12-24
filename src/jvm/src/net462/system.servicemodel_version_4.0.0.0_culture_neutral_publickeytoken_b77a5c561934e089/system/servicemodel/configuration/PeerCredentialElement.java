@@ -245,10 +245,9 @@ public class PeerCredentialElement extends system.configuration.ConfigurationEle
         java.lang.Object retObjectMessageSenderAuthentication = null;
         try {
             retObjectMessageSenderAuthentication = classInstance.Get("MessageSenderAuthentication");
-            JCObject val = (JCObject)retObjectMessageSenderAuthentication;
-            return new X509PeerCertificateAuthenticationElement(val);
+            return new X509PeerCertificateAuthenticationElement(retObjectMessageSenderAuthentication);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessageSenderAuthentication != null ? retObjectMessageSenderAuthentication.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessageSenderAuthentication != null ? retObjectMessageSenderAuthentication.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -284,10 +283,9 @@ public class PeerCredentialElement extends system.configuration.ConfigurationEle
         java.lang.Object retObjectPeerAuthentication = null;
         try {
             retObjectPeerAuthentication = classInstance.Get("PeerAuthentication");
-            JCObject val = (JCObject)retObjectPeerAuthentication;
-            return new X509PeerCertificateAuthenticationElement(val);
+            return new X509PeerCertificateAuthenticationElement(retObjectPeerAuthentication);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPeerAuthentication != null ? retObjectPeerAuthentication.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPeerAuthentication != null ? retObjectPeerAuthentication.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +321,9 @@ public class PeerCredentialElement extends system.configuration.ConfigurationEle
         java.lang.Object retObjectCertificate = null;
         try {
             retObjectCertificate = classInstance.Get("Certificate");
-            JCObject val = (JCObject)retObjectCertificate;
-            return new X509PeerCertificateElement(val);
+            return new X509PeerCertificateElement(retObjectCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCertificate != null ? retObjectCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCertificate != null ? retObjectCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

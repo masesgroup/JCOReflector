@@ -356,10 +356,9 @@ public class CultureNotFoundException extends system.ArgumentException {
         java.lang.Object retObjectInvalidCultureId = null;
         try {
             retObjectInvalidCultureId = classInstance.Get("InvalidCultureId");
-            JCObject val = (JCObject)retObjectInvalidCultureId;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectInvalidCultureId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvalidCultureId != null ? retObjectInvalidCultureId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvalidCultureId != null ? retObjectInvalidCultureId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

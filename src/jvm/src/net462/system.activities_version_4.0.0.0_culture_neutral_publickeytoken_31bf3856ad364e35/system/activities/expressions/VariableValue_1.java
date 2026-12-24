@@ -209,10 +209,9 @@ public class VariableValue_1<T extends IJCOBridgeReflected> extends system.activ
         java.lang.Object retObjectVariable = null;
         try {
             retObjectVariable = classInstance.Get("Variable");
-            JCObject val = (JCObject)retObjectVariable;
-            return new Variable(val);
+            return new Variable(retObjectVariable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVariable != null ? retObjectVariable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVariable != null ? retObjectVariable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

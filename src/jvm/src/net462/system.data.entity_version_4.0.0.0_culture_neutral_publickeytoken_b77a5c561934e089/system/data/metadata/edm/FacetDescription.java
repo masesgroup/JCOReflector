@@ -217,10 +217,9 @@ public class FacetDescription extends NetObject  {
         java.lang.Object retObjectFacetType = null;
         try {
             retObjectFacetType = classInstance.Get("FacetType");
-            JCObject val = (JCObject)retObjectFacetType;
-            return new EdmType(val);
+            return new EdmType(retObjectFacetType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFacetType != null ? retObjectFacetType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFacetType != null ? retObjectFacetType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +238,9 @@ public class FacetDescription extends NetObject  {
         java.lang.Object retObjectMaxValue = null;
         try {
             retObjectMaxValue = classInstance.Get("MaxValue");
-            JCObject val = (JCObject)retObjectMaxValue;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectMaxValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxValue != null ? retObjectMaxValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxValue != null ? retObjectMaxValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -261,10 +259,9 @@ public class FacetDescription extends NetObject  {
         java.lang.Object retObjectMinValue = null;
         try {
             retObjectMinValue = classInstance.Get("MinValue");
-            JCObject val = (JCObject)retObjectMinValue;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectMinValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinValue != null ? retObjectMinValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinValue != null ? retObjectMinValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -283,10 +280,9 @@ public class FacetDescription extends NetObject  {
         java.lang.Object retObjectDefaultValue = null;
         try {
             retObjectDefaultValue = classInstance.Get("DefaultValue");
-            JCObject val = (JCObject)retObjectDefaultValue;
-            return new NetObject(val);
+            return new NetObject(retObjectDefaultValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultValue != null ? retObjectDefaultValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultValue != null ? retObjectDefaultValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

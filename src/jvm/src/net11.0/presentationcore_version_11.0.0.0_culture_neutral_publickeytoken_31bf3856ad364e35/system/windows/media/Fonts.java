@@ -194,10 +194,9 @@ public class Fonts extends NetObject  {
         java.lang.Object retObjectGetFontFamilies = null;
         try {
             retObjectGetFontFamilies = classType.Invoke("GetFontFamilies", location);
-            JCObject objGetFontFamilies = (JCObject)retObjectGetFontFamilies;
-            return new ICollection_1Implementation(objGetFontFamilies);
+            return new ICollection_1Implementation(retObjectGetFontFamilies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFontFamilies != null ? retObjectGetFontFamilies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFontFamilies != null ? retObjectGetFontFamilies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +238,9 @@ public class Fonts extends NetObject  {
         java.lang.Object retObjectGetFontFamilies = null;
         try {
             retObjectGetFontFamilies = classType.Invoke("GetFontFamilies", baseUri == null ? null : baseUri.getJCOInstance(), location);
-            JCObject objGetFontFamilies = (JCObject)retObjectGetFontFamilies;
-            return new ICollection_1Implementation(objGetFontFamilies);
+            return new ICollection_1Implementation(retObjectGetFontFamilies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFontFamilies != null ? retObjectGetFontFamilies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFontFamilies != null ? retObjectGetFontFamilies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -283,10 +281,9 @@ public class Fonts extends NetObject  {
         java.lang.Object retObjectGetFontFamilies = null;
         try {
             retObjectGetFontFamilies = classType.Invoke("GetFontFamilies", baseUri == null ? null : baseUri.getJCOInstance());
-            JCObject objGetFontFamilies = (JCObject)retObjectGetFontFamilies;
-            return new ICollection_1Implementation(objGetFontFamilies);
+            return new ICollection_1Implementation(retObjectGetFontFamilies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFontFamilies != null ? retObjectGetFontFamilies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFontFamilies != null ? retObjectGetFontFamilies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -327,10 +324,9 @@ public class Fonts extends NetObject  {
         java.lang.Object retObjectGetTypefaces = null;
         try {
             retObjectGetTypefaces = classType.Invoke("GetTypefaces", location);
-            JCObject objGetTypefaces = (JCObject)retObjectGetTypefaces;
-            return new ICollection_1Implementation(objGetTypefaces);
+            return new ICollection_1Implementation(retObjectGetTypefaces);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTypefaces != null ? retObjectGetTypefaces.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTypefaces != null ? retObjectGetTypefaces.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -372,10 +368,9 @@ public class Fonts extends NetObject  {
         java.lang.Object retObjectGetTypefaces = null;
         try {
             retObjectGetTypefaces = classType.Invoke("GetTypefaces", baseUri == null ? null : baseUri.getJCOInstance(), location);
-            JCObject objGetTypefaces = (JCObject)retObjectGetTypefaces;
-            return new ICollection_1Implementation(objGetTypefaces);
+            return new ICollection_1Implementation(retObjectGetTypefaces);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTypefaces != null ? retObjectGetTypefaces.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTypefaces != null ? retObjectGetTypefaces.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -416,10 +411,9 @@ public class Fonts extends NetObject  {
         java.lang.Object retObjectGetTypefaces = null;
         try {
             retObjectGetTypefaces = classType.Invoke("GetTypefaces", baseUri == null ? null : baseUri.getJCOInstance());
-            JCObject objGetTypefaces = (JCObject)retObjectGetTypefaces;
-            return new ICollection_1Implementation(objGetTypefaces);
+            return new ICollection_1Implementation(retObjectGetTypefaces);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTypefaces != null ? retObjectGetTypefaces.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTypefaces != null ? retObjectGetTypefaces.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -442,10 +436,9 @@ public class Fonts extends NetObject  {
         java.lang.Object retObjectSystemFontFamilies = null;
         try {
             retObjectSystemFontFamilies = classType.Get("SystemFontFamilies");
-            JCObject val = (JCObject)retObjectSystemFontFamilies;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectSystemFontFamilies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSystemFontFamilies != null ? retObjectSystemFontFamilies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSystemFontFamilies != null ? retObjectSystemFontFamilies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -464,10 +457,9 @@ public class Fonts extends NetObject  {
         java.lang.Object retObjectSystemTypefaces = null;
         try {
             retObjectSystemTypefaces = classType.Get("SystemTypefaces");
-            JCObject val = (JCObject)retObjectSystemTypefaces;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectSystemTypefaces);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSystemTypefaces != null ? retObjectSystemTypefaces.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSystemTypefaces != null ? retObjectSystemTypefaces.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

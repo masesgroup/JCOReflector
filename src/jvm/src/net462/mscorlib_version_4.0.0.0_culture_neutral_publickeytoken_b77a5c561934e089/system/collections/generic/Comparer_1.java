@@ -38,6 +38,7 @@ import org.mases.jcobridge.netreflection.*;
 import java.util.ArrayList;
 
 // Import section
+import system.Comparison_1;
 
 
 /**
@@ -201,6 +202,44 @@ public class Comparer_1<T extends IJCOBridgeReflected> extends NetObject  {
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
+    }
+
+    /**
+     * Invokes the .NET member Create on the type closed over the given type arguments.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @param comparison the argument of type {@code Comparison_1<T>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Collections.Generic.Comparer-1.Create" target="_top">.NET documentation</a>
+     */
+    @SuppressWarnings("unchecked")
+    public static <T extends IJCOBridgeReflected> Comparer_1<T> Create(java.lang.Class<T> typeArgumentT, Comparison_1<T> comparison) throws Throwable, system.ArgumentNullException {
+        java.lang.Class<?>[] typeArguments = new java.lang.Class<?>[] { typeArgumentT };
+        java.lang.Object handle = invokeOnClosedType(className, assemblyFullName, assemblyShortName, typeArguments, "Create", comparison == null ? null : comparison.getJCOInstance());
+        Comparer_1<T> result = new Comparer_1<T>(handle);
+        result.setGenericArgumentClasses(typeArguments);
+        return result;
+    }
+    /**
+     * Invokes the .NET member Create on the type closed over the given type arguments.
+     *
+     * @param <T> the type of the generic argument T
+     * @param comparison the argument of type {@code Comparison_1<T>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Collections.Generic.Comparer-1.Create" target="_top">.NET documentation</a>
+     */
+    @SuppressWarnings("unchecked")
+    public static <T extends IJCOBridgeReflected> Comparer_1<T> Create(Comparison_1<T> comparison) throws Throwable, system.ArgumentNullException {
+        java.lang.Class<?>[] typeArguments = org.mases.jcobridge.netreflection.NetGenericHelper.resolveTypeArguments(comparison.getClass());
+        java.lang.Object handle = invokeOnClosedType(className, assemblyFullName, assemblyShortName, typeArguments, "Create", comparison == null ? null : comparison.getJCOInstance());
+        Comparer_1<T> result = new Comparer_1<T>(handle);
+        result.setGenericArgumentClasses(typeArguments);
+        return result;
     }
 
     /**

@@ -236,10 +236,9 @@ public class GestureRecognizer extends system.windows.DependencyObject implement
         java.lang.Object retObjectGetEnabledGestures = null;
         try {
             retObjectGetEnabledGestures = classInstance.Invoke("GetEnabledGestures");
-            JCObject objGetEnabledGestures = (JCObject)retObjectGetEnabledGestures;
-            return new ReadOnlyCollection_1(objGetEnabledGestures);
+            return new ReadOnlyCollection_1(retObjectGetEnabledGestures);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEnabledGestures != null ? retObjectGetEnabledGestures.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEnabledGestures != null ? retObjectGetEnabledGestures.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +268,9 @@ public class GestureRecognizer extends system.windows.DependencyObject implement
         java.lang.Object retObjectRecognize = null;
         try {
             retObjectRecognize = classInstance.Invoke("Recognize", strokes == null ? null : strokes.getJCOInstance());
-            JCObject objRecognize = (JCObject)retObjectRecognize;
-            return new ReadOnlyCollection_1(objRecognize);
+            return new ReadOnlyCollection_1(retObjectRecognize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRecognize != null ? retObjectRecognize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRecognize != null ? retObjectRecognize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

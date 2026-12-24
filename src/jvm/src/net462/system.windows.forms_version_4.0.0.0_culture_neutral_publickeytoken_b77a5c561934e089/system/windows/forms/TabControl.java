@@ -230,10 +230,9 @@ public class TabControl extends system.windows.forms.Control  {
         java.lang.Object retObjectGetTabRect = null;
         try {
             retObjectGetTabRect = classInstance.Invoke("GetTabRect", index);
-            JCObject objGetTabRect = (JCObject)retObjectGetTabRect;
-            return new Rectangle(objGetTabRect);
+            return new Rectangle(retObjectGetTabRect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTabRect != null ? retObjectGetTabRect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTabRect != null ? retObjectGetTabRect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -267,10 +266,9 @@ public class TabControl extends system.windows.forms.Control  {
         java.lang.Object retObjectGetControl = null;
         try {
             retObjectGetControl = classInstance.Invoke("GetControl", index);
-            JCObject objGetControl = (JCObject)retObjectGetControl;
-            return new Control(objGetControl);
+            return new Control(retObjectGetControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetControl != null ? retObjectGetControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetControl != null ? retObjectGetControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -911,10 +909,9 @@ public class TabControl extends system.windows.forms.Control  {
         java.lang.Object retObjectPadding = null;
         try {
             retObjectPadding = classInstance.Get("Padding");
-            JCObject val = (JCObject)retObjectPadding;
-            return new Point(val);
+            return new Point(retObjectPadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -992,10 +989,9 @@ public class TabControl extends system.windows.forms.Control  {
         java.lang.Object retObjectItemSize = null;
         try {
             retObjectItemSize = classInstance.Get("ItemSize");
-            JCObject val = (JCObject)retObjectItemSize;
-            return new Size(val);
+            return new Size(retObjectItemSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemSize != null ? retObjectItemSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemSize != null ? retObjectItemSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1046,10 +1042,9 @@ public class TabControl extends system.windows.forms.Control  {
         java.lang.Object retObjectImageList = null;
         try {
             retObjectImageList = classInstance.Get("ImageList");
-            JCObject val = (JCObject)retObjectImageList;
-            return new ImageList(val);
+            return new ImageList(retObjectImageList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageList != null ? retObjectImageList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImageList != null ? retObjectImageList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1099,10 +1094,9 @@ public class TabControl extends system.windows.forms.Control  {
         java.lang.Object retObjectAlignment = null;
         try {
             retObjectAlignment = classInstance.Get("Alignment");
-            JCObject val = (JCObject)retObjectAlignment;
-            return new TabAlignment(val);
+            return new TabAlignment(retObjectAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlignment != null ? retObjectAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlignment != null ? retObjectAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1163,10 +1157,9 @@ public class TabControl extends system.windows.forms.Control  {
         java.lang.Object retObjectAppearance = null;
         try {
             retObjectAppearance = classInstance.Get("Appearance");
-            JCObject val = (JCObject)retObjectAppearance;
-            return new TabAppearance(val);
+            return new TabAppearance(retObjectAppearance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAppearance != null ? retObjectAppearance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAppearance != null ? retObjectAppearance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1228,10 +1221,9 @@ public class TabControl extends system.windows.forms.Control  {
         java.lang.Object retObjectDrawMode = null;
         try {
             retObjectDrawMode = classInstance.Get("DrawMode");
-            JCObject val = (JCObject)retObjectDrawMode;
-            return new TabDrawMode(val);
+            return new TabDrawMode(retObjectDrawMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDrawMode != null ? retObjectDrawMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDrawMode != null ? retObjectDrawMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1306,10 +1298,9 @@ public class TabControl extends system.windows.forms.Control  {
         java.lang.Object retObjectSelectedTab = null;
         try {
             retObjectSelectedTab = classInstance.Get("SelectedTab");
-            JCObject val = (JCObject)retObjectSelectedTab;
-            return new TabPage(val);
+            return new TabPage(retObjectSelectedTab);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedTab != null ? retObjectSelectedTab.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedTab != null ? retObjectSelectedTab.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1361,10 +1352,9 @@ public class TabControl extends system.windows.forms.Control  {
         java.lang.Object retObjectSizeMode = null;
         try {
             retObjectSizeMode = classInstance.Get("SizeMode");
-            JCObject val = (JCObject)retObjectSizeMode;
-            return new TabSizeMode(val);
+            return new TabSizeMode(retObjectSizeMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizeMode != null ? retObjectSizeMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSizeMode != null ? retObjectSizeMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

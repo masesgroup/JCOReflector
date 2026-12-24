@@ -390,10 +390,9 @@ public class JSObject extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetPropertyAsJSObject = null;
         try {
             retObjectGetPropertyAsJSObject = classInstance.Invoke("GetPropertyAsJSObject", propertyName);
-            JCObject objGetPropertyAsJSObject = (JCObject)retObjectGetPropertyAsJSObject;
-            return new JSObject(objGetPropertyAsJSObject);
+            return new JSObject(retObjectGetPropertyAsJSObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPropertyAsJSObject != null ? retObjectGetPropertyAsJSObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPropertyAsJSObject != null ? retObjectGetPropertyAsJSObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

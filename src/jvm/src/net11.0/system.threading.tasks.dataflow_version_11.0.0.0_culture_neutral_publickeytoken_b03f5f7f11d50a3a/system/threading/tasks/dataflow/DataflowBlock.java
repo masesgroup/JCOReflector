@@ -262,10 +262,9 @@ public class DataflowBlock extends NetObject  {
         java.lang.Object retObjectReceiveAllAsync = null;
         try {
             retObjectReceiveAllAsync = classType.Invoke("ReceiveAllAsync", source == null ? null : source.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReceiveAllAsync = (JCObject)retObjectReceiveAllAsync;
-            return new IAsyncEnumerable_1Implementation(objReceiveAllAsync);
+            return new IAsyncEnumerable_1Implementation(retObjectReceiveAllAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReceiveAllAsync != null ? retObjectReceiveAllAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReceiveAllAsync != null ? retObjectReceiveAllAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -293,10 +292,9 @@ public class DataflowBlock extends NetObject  {
         java.lang.Object retObjectLinkTo = null;
         try {
             retObjectLinkTo = classType.Invoke("LinkTo", source == null ? null : source.getJCOInstance(), target == null ? null : target.getJCOInstance(), predicate);
-            JCObject objLinkTo = (JCObject)retObjectLinkTo;
-            return new IDisposableImplementation(objLinkTo);
+            return new IDisposableImplementation(retObjectLinkTo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLinkTo != null ? retObjectLinkTo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinkTo != null ? retObjectLinkTo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -327,10 +325,9 @@ public class DataflowBlock extends NetObject  {
         java.lang.Object retObjectLinkTo = null;
         try {
             retObjectLinkTo = classType.Invoke("LinkTo", source == null ? null : source.getJCOInstance(), target == null ? null : target.getJCOInstance(), linkOptions == null ? null : linkOptions.getJCOInstance(), predicate);
-            JCObject objLinkTo = (JCObject)retObjectLinkTo;
-            return new IDisposableImplementation(objLinkTo);
+            return new IDisposableImplementation(retObjectLinkTo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLinkTo != null ? retObjectLinkTo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinkTo != null ? retObjectLinkTo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -359,10 +356,9 @@ public class DataflowBlock extends NetObject  {
         java.lang.Object retObjectLinkTo = null;
         try {
             retObjectLinkTo = classType.Invoke("LinkTo", source == null ? null : source.getJCOInstance(), target == null ? null : target.getJCOInstance());
-            JCObject objLinkTo = (JCObject)retObjectLinkTo;
-            return new IDisposableImplementation(objLinkTo);
+            return new IDisposableImplementation(retObjectLinkTo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLinkTo != null ? retObjectLinkTo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinkTo != null ? retObjectLinkTo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -391,10 +387,9 @@ public class DataflowBlock extends NetObject  {
         java.lang.Object retObjectAsObservable = null;
         try {
             retObjectAsObservable = classType.Invoke("AsObservable", source == null ? null : source.getJCOInstance());
-            JCObject objAsObservable = (JCObject)retObjectAsObservable;
-            return new IObservable_1Implementation(objAsObservable);
+            return new IObservable_1Implementation(retObjectAsObservable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsObservable != null ? retObjectAsObservable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsObservable != null ? retObjectAsObservable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -422,10 +417,9 @@ public class DataflowBlock extends NetObject  {
         java.lang.Object retObjectAsObserver = null;
         try {
             retObjectAsObserver = classType.Invoke("AsObserver", target == null ? null : target.getJCOInstance());
-            JCObject objAsObserver = (JCObject)retObjectAsObserver;
-            return new IObserver_1Implementation(objAsObserver);
+            return new IObserver_1Implementation(retObjectAsObserver);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsObserver != null ? retObjectAsObserver.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsObserver != null ? retObjectAsObserver.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -455,10 +449,9 @@ public class DataflowBlock extends NetObject  {
         java.lang.Object retObjectEncapsulate = null;
         try {
             retObjectEncapsulate = classType.Invoke("Encapsulate", target == null ? null : target.getJCOInstance(), source == null ? null : source.getJCOInstance());
-            JCObject objEncapsulate = (JCObject)retObjectEncapsulate;
-            return new IPropagatorBlock_2Implementation(objEncapsulate);
+            return new IPropagatorBlock_2Implementation(retObjectEncapsulate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncapsulate != null ? retObjectEncapsulate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncapsulate != null ? retObjectEncapsulate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -478,10 +471,9 @@ public class DataflowBlock extends NetObject  {
         java.lang.Object retObjectNullTarget = null;
         try {
             retObjectNullTarget = classType.Invoke("NullTarget");
-            JCObject objNullTarget = (JCObject)retObjectNullTarget;
-            return new ITargetBlock_1Implementation(objNullTarget);
+            return new ITargetBlock_1Implementation(retObjectNullTarget);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNullTarget != null ? retObjectNullTarget.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNullTarget != null ? retObjectNullTarget.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -508,10 +500,9 @@ public class DataflowBlock extends NetObject  {
         java.lang.Object retObjectOutputAvailableAsync = null;
         try {
             retObjectOutputAvailableAsync = classType.Invoke("OutputAvailableAsync", source == null ? null : source.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objOutputAvailableAsync = (JCObject)retObjectOutputAvailableAsync;
-            return new Task_1(objOutputAvailableAsync);
+            return new Task_1(retObjectOutputAvailableAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutputAvailableAsync != null ? retObjectOutputAvailableAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutputAvailableAsync != null ? retObjectOutputAvailableAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -535,10 +526,9 @@ public class DataflowBlock extends NetObject  {
         java.lang.Object retObjectOutputAvailableAsync = null;
         try {
             retObjectOutputAvailableAsync = classType.Invoke("OutputAvailableAsync", source == null ? null : source.getJCOInstance());
-            JCObject objOutputAvailableAsync = (JCObject)retObjectOutputAvailableAsync;
-            return new Task_1(objOutputAvailableAsync);
+            return new Task_1(retObjectOutputAvailableAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutputAvailableAsync != null ? retObjectOutputAvailableAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutputAvailableAsync != null ? retObjectOutputAvailableAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -572,10 +562,9 @@ public class DataflowBlock extends NetObject  {
         java.lang.Object retObjectSendAsync = null;
         try {
             retObjectSendAsync = classType.Invoke("SendAsync", target == null ? null : target.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objSendAsync = (JCObject)retObjectSendAsync;
-            return new Task_1(objSendAsync);
+            return new Task_1(retObjectSendAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -606,10 +595,9 @@ public class DataflowBlock extends NetObject  {
         java.lang.Object retObjectSendAsync = null;
         try {
             retObjectSendAsync = classType.Invoke("SendAsync", target == null ? null : target.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
-            JCObject objSendAsync = (JCObject)retObjectSendAsync;
-            return new Task_1(objSendAsync);
+            return new Task_1(retObjectSendAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -649,10 +637,9 @@ public class DataflowBlock extends NetObject  {
         java.lang.Object retObjectChoose = null;
         try {
             retObjectChoose = classType.Invoke("Choose", source1 == null ? null : source1.getJCOInstance(), action1, source2 == null ? null : source2.getJCOInstance(), action2, source3 == null ? null : source3.getJCOInstance(), action3, dataflowBlockOptions == null ? null : dataflowBlockOptions.getJCOInstance());
-            JCObject objChoose = (JCObject)retObjectChoose;
-            return new Task_1(objChoose);
+            return new Task_1(retObjectChoose);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChoose != null ? retObjectChoose.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChoose != null ? retObjectChoose.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -690,10 +677,9 @@ public class DataflowBlock extends NetObject  {
         java.lang.Object retObjectChoose = null;
         try {
             retObjectChoose = classType.Invoke("Choose", source1 == null ? null : source1.getJCOInstance(), action1, source2 == null ? null : source2.getJCOInstance(), action2, source3 == null ? null : source3.getJCOInstance(), action3);
-            JCObject objChoose = (JCObject)retObjectChoose;
-            return new Task_1(objChoose);
+            return new Task_1(retObjectChoose);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChoose != null ? retObjectChoose.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChoose != null ? retObjectChoose.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -730,10 +716,9 @@ public class DataflowBlock extends NetObject  {
         java.lang.Object retObjectChoose = null;
         try {
             retObjectChoose = classType.Invoke("Choose", source1 == null ? null : source1.getJCOInstance(), action1, source2 == null ? null : source2.getJCOInstance(), action2, dataflowBlockOptions == null ? null : dataflowBlockOptions.getJCOInstance());
-            JCObject objChoose = (JCObject)retObjectChoose;
-            return new Task_1(objChoose);
+            return new Task_1(retObjectChoose);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChoose != null ? retObjectChoose.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChoose != null ? retObjectChoose.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -768,10 +753,9 @@ public class DataflowBlock extends NetObject  {
         java.lang.Object retObjectChoose = null;
         try {
             retObjectChoose = classType.Invoke("Choose", source1 == null ? null : source1.getJCOInstance(), action1, source2 == null ? null : source2.getJCOInstance(), action2);
-            JCObject objChoose = (JCObject)retObjectChoose;
-            return new Task_1(objChoose);
+            return new Task_1(retObjectChoose);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChoose != null ? retObjectChoose.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChoose != null ? retObjectChoose.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -802,10 +786,9 @@ public class DataflowBlock extends NetObject  {
         java.lang.Object retObjectReceiveAsync = null;
         try {
             retObjectReceiveAsync = classType.Invoke("ReceiveAsync", source == null ? null : source.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReceiveAsync = (JCObject)retObjectReceiveAsync;
-            return new Task_1(objReceiveAsync);
+            return new Task_1(retObjectReceiveAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReceiveAsync != null ? retObjectReceiveAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReceiveAsync != null ? retObjectReceiveAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -838,10 +821,9 @@ public class DataflowBlock extends NetObject  {
         java.lang.Object retObjectReceiveAsync = null;
         try {
             retObjectReceiveAsync = classType.Invoke("ReceiveAsync", source == null ? null : source.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReceiveAsync = (JCObject)retObjectReceiveAsync;
-            return new Task_1(objReceiveAsync);
+            return new Task_1(retObjectReceiveAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReceiveAsync != null ? retObjectReceiveAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReceiveAsync != null ? retObjectReceiveAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -872,10 +854,9 @@ public class DataflowBlock extends NetObject  {
         java.lang.Object retObjectReceiveAsync = null;
         try {
             retObjectReceiveAsync = classType.Invoke("ReceiveAsync", source == null ? null : source.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance());
-            JCObject objReceiveAsync = (JCObject)retObjectReceiveAsync;
-            return new Task_1(objReceiveAsync);
+            return new Task_1(retObjectReceiveAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReceiveAsync != null ? retObjectReceiveAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReceiveAsync != null ? retObjectReceiveAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -905,10 +886,9 @@ public class DataflowBlock extends NetObject  {
         java.lang.Object retObjectReceiveAsync = null;
         try {
             retObjectReceiveAsync = classType.Invoke("ReceiveAsync", source == null ? null : source.getJCOInstance());
-            JCObject objReceiveAsync = (JCObject)retObjectReceiveAsync;
-            return new Task_1(objReceiveAsync);
+            return new Task_1(retObjectReceiveAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReceiveAsync != null ? retObjectReceiveAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReceiveAsync != null ? retObjectReceiveAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -38,7 +38,6 @@ import org.mases.jcobridge.netreflection.*;
 import java.util.ArrayList;
 
 // Import section
-import system.Single;
 import system.MidpointRounding;
 import system.ValueTuple_2;
 
@@ -160,7 +159,7 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member ILogB.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.NotSupportedException if the .NET member raises it
@@ -168,12 +167,12 @@ public class MathF extends NetObject  {
      * @throws system.ArgumentException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.ILogB" target="_top">.NET documentation</a>
      */
-    public static int ILogB(Single x) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentException {
+    public static int ILogB(float x) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectILogB = null;
         try {
-            retObjectILogB = classType.Invoke("ILogB", x == null ? null : x.getJCOInstance());
+            retObjectILogB = classType.Invoke("ILogB", x);
             return (int)retObjectILogB;
         } catch (java.lang.ClassCastException cce) {
             boolean reportILogBError = true;
@@ -211,7 +210,7 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Sign.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
@@ -226,12 +225,12 @@ public class MathF extends NetObject  {
      * @throws system.ArithmeticException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Sign" target="_top">.NET documentation</a>
      */
-    public static int Sign(Single x) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.NotSupportedException, system.ArrayTypeMismatchException, system.globalization.CultureNotFoundException, system.ObjectDisposedException, system.ArithmeticException {
+    public static int Sign(float x) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.NotSupportedException, system.ArrayTypeMismatchException, system.globalization.CultureNotFoundException, system.ObjectDisposedException, system.ArithmeticException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSign = null;
         try {
-            retObjectSign = classType.Invoke("Sign", x == null ? null : x.getJCOInstance());
+            retObjectSign = classType.Invoke("Sign", x);
             return (int)retObjectSign;
         } catch (java.lang.ClassCastException cce) {
             boolean reportSignError = true;
@@ -269,7 +268,7 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Abs.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.NotSupportedException if the .NET member raises it
@@ -277,16 +276,41 @@ public class MathF extends NetObject  {
      * @throws system.PlatformNotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Abs" target="_top">.NET documentation</a>
      */
-    public static Single Abs(Single x) throws Throwable, system.NotSupportedException, system.ArgumentException, system.PlatformNotSupportedException {
+    public static float Abs(float x) throws Throwable, system.NotSupportedException, system.ArgumentException, system.PlatformNotSupportedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAbs = null;
         try {
-            retObjectAbs = classType.Invoke("Abs", x == null ? null : x.getJCOInstance());
-            JCObject objAbs = (JCObject)retObjectAbs;
-            return new Single(objAbs);
+            retObjectAbs = classType.Invoke("Abs", x);
+            return (float)retObjectAbs;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAbs != null ? retObjectAbs.getClass() : "null"), cce);
+            boolean reportAbsError = true;
+            java.lang.String retObjectAbs_ToString = retObjectAbs == null ? "null" : retObjectAbs.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectAbs != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectAbsClass = retObjectAbs.getClass();
+                    // java.lang.reflect.Method retObjectAbsMethod = retObjectAbsClass.getMethod("floatValue");
+                    // return (float)retObjectAbsMethod.invoke(retObjectAbs);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectAbsNumber = java.text.NumberFormat.getInstance().parse(retObjectAbs_ToString);
+                    return retObjectAbsNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportAbsError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectAbs != null ? retObjectAbs.getClass() : "null", retObjectAbs_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportAbsError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -295,21 +319,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Acos.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Acos" target="_top">.NET documentation</a>
      */
-    public static Single Acos(Single x) throws Throwable {
+    public static float Acos(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAcos = null;
         try {
-            retObjectAcos = classType.Invoke("Acos", x == null ? null : x.getJCOInstance());
-            JCObject objAcos = (JCObject)retObjectAcos;
-            return new Single(objAcos);
+            retObjectAcos = classType.Invoke("Acos", x);
+            return (float)retObjectAcos;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcos != null ? retObjectAcos.getClass() : "null"), cce);
+            boolean reportAcosError = true;
+            java.lang.String retObjectAcos_ToString = retObjectAcos == null ? "null" : retObjectAcos.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectAcos != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectAcosClass = retObjectAcos.getClass();
+                    // java.lang.reflect.Method retObjectAcosMethod = retObjectAcosClass.getMethod("floatValue");
+                    // return (float)retObjectAcosMethod.invoke(retObjectAcos);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectAcosNumber = java.text.NumberFormat.getInstance().parse(retObjectAcos_ToString);
+                    return retObjectAcosNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportAcosError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectAcos != null ? retObjectAcos.getClass() : "null", retObjectAcos_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportAcosError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -318,21 +367,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Acosh.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Acosh" target="_top">.NET documentation</a>
      */
-    public static Single Acosh(Single x) throws Throwable {
+    public static float Acosh(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAcosh = null;
         try {
-            retObjectAcosh = classType.Invoke("Acosh", x == null ? null : x.getJCOInstance());
-            JCObject objAcosh = (JCObject)retObjectAcosh;
-            return new Single(objAcosh);
+            retObjectAcosh = classType.Invoke("Acosh", x);
+            return (float)retObjectAcosh;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcosh != null ? retObjectAcosh.getClass() : "null"), cce);
+            boolean reportAcoshError = true;
+            java.lang.String retObjectAcosh_ToString = retObjectAcosh == null ? "null" : retObjectAcosh.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectAcosh != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectAcoshClass = retObjectAcosh.getClass();
+                    // java.lang.reflect.Method retObjectAcoshMethod = retObjectAcoshClass.getMethod("floatValue");
+                    // return (float)retObjectAcoshMethod.invoke(retObjectAcosh);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectAcoshNumber = java.text.NumberFormat.getInstance().parse(retObjectAcosh_ToString);
+                    return retObjectAcoshNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportAcoshError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectAcosh != null ? retObjectAcosh.getClass() : "null", retObjectAcosh_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportAcoshError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -341,21 +415,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Asin.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Asin" target="_top">.NET documentation</a>
      */
-    public static Single Asin(Single x) throws Throwable {
+    public static float Asin(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsin = null;
         try {
-            retObjectAsin = classType.Invoke("Asin", x == null ? null : x.getJCOInstance());
-            JCObject objAsin = (JCObject)retObjectAsin;
-            return new Single(objAsin);
+            retObjectAsin = classType.Invoke("Asin", x);
+            return (float)retObjectAsin;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsin != null ? retObjectAsin.getClass() : "null"), cce);
+            boolean reportAsinError = true;
+            java.lang.String retObjectAsin_ToString = retObjectAsin == null ? "null" : retObjectAsin.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectAsin != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectAsinClass = retObjectAsin.getClass();
+                    // java.lang.reflect.Method retObjectAsinMethod = retObjectAsinClass.getMethod("floatValue");
+                    // return (float)retObjectAsinMethod.invoke(retObjectAsin);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectAsinNumber = java.text.NumberFormat.getInstance().parse(retObjectAsin_ToString);
+                    return retObjectAsinNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportAsinError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectAsin != null ? retObjectAsin.getClass() : "null", retObjectAsin_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportAsinError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -364,21 +463,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Asinh.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Asinh" target="_top">.NET documentation</a>
      */
-    public static Single Asinh(Single x) throws Throwable {
+    public static float Asinh(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsinh = null;
         try {
-            retObjectAsinh = classType.Invoke("Asinh", x == null ? null : x.getJCOInstance());
-            JCObject objAsinh = (JCObject)retObjectAsinh;
-            return new Single(objAsinh);
+            retObjectAsinh = classType.Invoke("Asinh", x);
+            return (float)retObjectAsinh;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsinh != null ? retObjectAsinh.getClass() : "null"), cce);
+            boolean reportAsinhError = true;
+            java.lang.String retObjectAsinh_ToString = retObjectAsinh == null ? "null" : retObjectAsinh.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectAsinh != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectAsinhClass = retObjectAsinh.getClass();
+                    // java.lang.reflect.Method retObjectAsinhMethod = retObjectAsinhClass.getMethod("floatValue");
+                    // return (float)retObjectAsinhMethod.invoke(retObjectAsinh);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectAsinhNumber = java.text.NumberFormat.getInstance().parse(retObjectAsinh_ToString);
+                    return retObjectAsinhNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportAsinhError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectAsinh != null ? retObjectAsinh.getClass() : "null", retObjectAsinh_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportAsinhError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -387,21 +511,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Atan.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Atan" target="_top">.NET documentation</a>
      */
-    public static Single Atan(Single x) throws Throwable {
+    public static float Atan(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAtan = null;
         try {
-            retObjectAtan = classType.Invoke("Atan", x == null ? null : x.getJCOInstance());
-            JCObject objAtan = (JCObject)retObjectAtan;
-            return new Single(objAtan);
+            retObjectAtan = classType.Invoke("Atan", x);
+            return (float)retObjectAtan;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAtan != null ? retObjectAtan.getClass() : "null"), cce);
+            boolean reportAtanError = true;
+            java.lang.String retObjectAtan_ToString = retObjectAtan == null ? "null" : retObjectAtan.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectAtan != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectAtanClass = retObjectAtan.getClass();
+                    // java.lang.reflect.Method retObjectAtanMethod = retObjectAtanClass.getMethod("floatValue");
+                    // return (float)retObjectAtanMethod.invoke(retObjectAtan);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectAtanNumber = java.text.NumberFormat.getInstance().parse(retObjectAtan_ToString);
+                    return retObjectAtanNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportAtanError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectAtan != null ? retObjectAtan.getClass() : "null", retObjectAtan_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportAtanError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -410,22 +559,47 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Atan2.
      *
-     * @param y the argument of type {@code Single}
-     * @param x the argument of type {@code Single}
+     * @param y the argument of type {@code float}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Atan2" target="_top">.NET documentation</a>
      */
-    public static Single Atan2(Single y, Single x) throws Throwable {
+    public static float Atan2(float y, float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAtan2 = null;
         try {
-            retObjectAtan2 = classType.Invoke("Atan2", y == null ? null : y.getJCOInstance(), x == null ? null : x.getJCOInstance());
-            JCObject objAtan2 = (JCObject)retObjectAtan2;
-            return new Single(objAtan2);
+            retObjectAtan2 = classType.Invoke("Atan2", y, x);
+            return (float)retObjectAtan2;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAtan2 != null ? retObjectAtan2.getClass() : "null"), cce);
+            boolean reportAtan2Error = true;
+            java.lang.String retObjectAtan2_ToString = retObjectAtan2 == null ? "null" : retObjectAtan2.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectAtan2 != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectAtan2Class = retObjectAtan2.getClass();
+                    // java.lang.reflect.Method retObjectAtan2Method = retObjectAtan2Class.getMethod("floatValue");
+                    // return (float)retObjectAtan2Method.invoke(retObjectAtan2);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectAtan2Number = java.text.NumberFormat.getInstance().parse(retObjectAtan2_ToString);
+                    return retObjectAtan2Number.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportAtan2Error = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectAtan2 != null ? retObjectAtan2.getClass() : "null", retObjectAtan2_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportAtan2Error) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -434,21 +608,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Atanh.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Atanh" target="_top">.NET documentation</a>
      */
-    public static Single Atanh(Single x) throws Throwable {
+    public static float Atanh(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAtanh = null;
         try {
-            retObjectAtanh = classType.Invoke("Atanh", x == null ? null : x.getJCOInstance());
-            JCObject objAtanh = (JCObject)retObjectAtanh;
-            return new Single(objAtanh);
+            retObjectAtanh = classType.Invoke("Atanh", x);
+            return (float)retObjectAtanh;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAtanh != null ? retObjectAtanh.getClass() : "null"), cce);
+            boolean reportAtanhError = true;
+            java.lang.String retObjectAtanh_ToString = retObjectAtanh == null ? "null" : retObjectAtanh.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectAtanh != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectAtanhClass = retObjectAtanh.getClass();
+                    // java.lang.reflect.Method retObjectAtanhMethod = retObjectAtanhClass.getMethod("floatValue");
+                    // return (float)retObjectAtanhMethod.invoke(retObjectAtanh);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectAtanhNumber = java.text.NumberFormat.getInstance().parse(retObjectAtanh_ToString);
+                    return retObjectAtanhNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportAtanhError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectAtanh != null ? retObjectAtanh.getClass() : "null", retObjectAtanh_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportAtanhError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -457,7 +656,7 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member BitDecrement.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
@@ -467,16 +666,41 @@ public class MathF extends NetObject  {
      * @throws system.PlatformNotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.BitDecrement" target="_top">.NET documentation</a>
      */
-    public static Single BitDecrement(Single x) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException {
+    public static float BitDecrement(float x) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectBitDecrement = null;
         try {
-            retObjectBitDecrement = classType.Invoke("BitDecrement", x == null ? null : x.getJCOInstance());
-            JCObject objBitDecrement = (JCObject)retObjectBitDecrement;
-            return new Single(objBitDecrement);
+            retObjectBitDecrement = classType.Invoke("BitDecrement", x);
+            return (float)retObjectBitDecrement;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBitDecrement != null ? retObjectBitDecrement.getClass() : "null"), cce);
+            boolean reportBitDecrementError = true;
+            java.lang.String retObjectBitDecrement_ToString = retObjectBitDecrement == null ? "null" : retObjectBitDecrement.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectBitDecrement != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectBitDecrementClass = retObjectBitDecrement.getClass();
+                    // java.lang.reflect.Method retObjectBitDecrementMethod = retObjectBitDecrementClass.getMethod("floatValue");
+                    // return (float)retObjectBitDecrementMethod.invoke(retObjectBitDecrement);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectBitDecrementNumber = java.text.NumberFormat.getInstance().parse(retObjectBitDecrement_ToString);
+                    return retObjectBitDecrementNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportBitDecrementError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectBitDecrement != null ? retObjectBitDecrement.getClass() : "null", retObjectBitDecrement_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportBitDecrementError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -485,7 +709,7 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member BitIncrement.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
@@ -495,16 +719,41 @@ public class MathF extends NetObject  {
      * @throws system.PlatformNotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.BitIncrement" target="_top">.NET documentation</a>
      */
-    public static Single BitIncrement(Single x) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException {
+    public static float BitIncrement(float x) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectBitIncrement = null;
         try {
-            retObjectBitIncrement = classType.Invoke("BitIncrement", x == null ? null : x.getJCOInstance());
-            JCObject objBitIncrement = (JCObject)retObjectBitIncrement;
-            return new Single(objBitIncrement);
+            retObjectBitIncrement = classType.Invoke("BitIncrement", x);
+            return (float)retObjectBitIncrement;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBitIncrement != null ? retObjectBitIncrement.getClass() : "null"), cce);
+            boolean reportBitIncrementError = true;
+            java.lang.String retObjectBitIncrement_ToString = retObjectBitIncrement == null ? "null" : retObjectBitIncrement.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectBitIncrement != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectBitIncrementClass = retObjectBitIncrement.getClass();
+                    // java.lang.reflect.Method retObjectBitIncrementMethod = retObjectBitIncrementClass.getMethod("floatValue");
+                    // return (float)retObjectBitIncrementMethod.invoke(retObjectBitIncrement);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectBitIncrementNumber = java.text.NumberFormat.getInstance().parse(retObjectBitIncrement_ToString);
+                    return retObjectBitIncrementNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportBitIncrementError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectBitIncrement != null ? retObjectBitIncrement.getClass() : "null", retObjectBitIncrement_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportBitIncrementError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -513,21 +762,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Cbrt.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Cbrt" target="_top">.NET documentation</a>
      */
-    public static Single Cbrt(Single x) throws Throwable {
+    public static float Cbrt(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCbrt = null;
         try {
-            retObjectCbrt = classType.Invoke("Cbrt", x == null ? null : x.getJCOInstance());
-            JCObject objCbrt = (JCObject)retObjectCbrt;
-            return new Single(objCbrt);
+            retObjectCbrt = classType.Invoke("Cbrt", x);
+            return (float)retObjectCbrt;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCbrt != null ? retObjectCbrt.getClass() : "null"), cce);
+            boolean reportCbrtError = true;
+            java.lang.String retObjectCbrt_ToString = retObjectCbrt == null ? "null" : retObjectCbrt.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectCbrt != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectCbrtClass = retObjectCbrt.getClass();
+                    // java.lang.reflect.Method retObjectCbrtMethod = retObjectCbrtClass.getMethod("floatValue");
+                    // return (float)retObjectCbrtMethod.invoke(retObjectCbrt);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectCbrtNumber = java.text.NumberFormat.getInstance().parse(retObjectCbrt_ToString);
+                    return retObjectCbrtNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportCbrtError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectCbrt != null ? retObjectCbrt.getClass() : "null", retObjectCbrt_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportCbrtError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -536,21 +810,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Ceiling.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Ceiling" target="_top">.NET documentation</a>
      */
-    public static Single Ceiling(Single x) throws Throwable {
+    public static float Ceiling(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCeiling = null;
         try {
-            retObjectCeiling = classType.Invoke("Ceiling", x == null ? null : x.getJCOInstance());
-            JCObject objCeiling = (JCObject)retObjectCeiling;
-            return new Single(objCeiling);
+            retObjectCeiling = classType.Invoke("Ceiling", x);
+            return (float)retObjectCeiling;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCeiling != null ? retObjectCeiling.getClass() : "null"), cce);
+            boolean reportCeilingError = true;
+            java.lang.String retObjectCeiling_ToString = retObjectCeiling == null ? "null" : retObjectCeiling.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectCeiling != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectCeilingClass = retObjectCeiling.getClass();
+                    // java.lang.reflect.Method retObjectCeilingMethod = retObjectCeilingClass.getMethod("floatValue");
+                    // return (float)retObjectCeilingMethod.invoke(retObjectCeiling);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectCeilingNumber = java.text.NumberFormat.getInstance().parse(retObjectCeiling_ToString);
+                    return retObjectCeilingNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportCeilingError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectCeiling != null ? retObjectCeiling.getClass() : "null", retObjectCeiling_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportCeilingError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -559,8 +858,8 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member CopySign.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.NotSupportedException if the .NET member raises it
@@ -568,16 +867,41 @@ public class MathF extends NetObject  {
      * @throws system.PlatformNotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.CopySign" target="_top">.NET documentation</a>
      */
-    public static Single CopySign(Single x, Single y) throws Throwable, system.NotSupportedException, system.ArgumentException, system.PlatformNotSupportedException {
+    public static float CopySign(float x, float y) throws Throwable, system.NotSupportedException, system.ArgumentException, system.PlatformNotSupportedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCopySign = null;
         try {
-            retObjectCopySign = classType.Invoke("CopySign", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objCopySign = (JCObject)retObjectCopySign;
-            return new Single(objCopySign);
+            retObjectCopySign = classType.Invoke("CopySign", x, y);
+            return (float)retObjectCopySign;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopySign != null ? retObjectCopySign.getClass() : "null"), cce);
+            boolean reportCopySignError = true;
+            java.lang.String retObjectCopySign_ToString = retObjectCopySign == null ? "null" : retObjectCopySign.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectCopySign != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectCopySignClass = retObjectCopySign.getClass();
+                    // java.lang.reflect.Method retObjectCopySignMethod = retObjectCopySignClass.getMethod("floatValue");
+                    // return (float)retObjectCopySignMethod.invoke(retObjectCopySign);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectCopySignNumber = java.text.NumberFormat.getInstance().parse(retObjectCopySign_ToString);
+                    return retObjectCopySignNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportCopySignError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectCopySign != null ? retObjectCopySign.getClass() : "null", retObjectCopySign_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportCopySignError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -586,21 +910,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Cos.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Cos" target="_top">.NET documentation</a>
      */
-    public static Single Cos(Single x) throws Throwable {
+    public static float Cos(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCos = null;
         try {
-            retObjectCos = classType.Invoke("Cos", x == null ? null : x.getJCOInstance());
-            JCObject objCos = (JCObject)retObjectCos;
-            return new Single(objCos);
+            retObjectCos = classType.Invoke("Cos", x);
+            return (float)retObjectCos;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCos != null ? retObjectCos.getClass() : "null"), cce);
+            boolean reportCosError = true;
+            java.lang.String retObjectCos_ToString = retObjectCos == null ? "null" : retObjectCos.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectCos != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectCosClass = retObjectCos.getClass();
+                    // java.lang.reflect.Method retObjectCosMethod = retObjectCosClass.getMethod("floatValue");
+                    // return (float)retObjectCosMethod.invoke(retObjectCos);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectCosNumber = java.text.NumberFormat.getInstance().parse(retObjectCos_ToString);
+                    return retObjectCosNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportCosError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectCos != null ? retObjectCos.getClass() : "null", retObjectCos_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportCosError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -609,21 +958,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Cosh.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Cosh" target="_top">.NET documentation</a>
      */
-    public static Single Cosh(Single x) throws Throwable {
+    public static float Cosh(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCosh = null;
         try {
-            retObjectCosh = classType.Invoke("Cosh", x == null ? null : x.getJCOInstance());
-            JCObject objCosh = (JCObject)retObjectCosh;
-            return new Single(objCosh);
+            retObjectCosh = classType.Invoke("Cosh", x);
+            return (float)retObjectCosh;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCosh != null ? retObjectCosh.getClass() : "null"), cce);
+            boolean reportCoshError = true;
+            java.lang.String retObjectCosh_ToString = retObjectCosh == null ? "null" : retObjectCosh.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectCosh != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectCoshClass = retObjectCosh.getClass();
+                    // java.lang.reflect.Method retObjectCoshMethod = retObjectCoshClass.getMethod("floatValue");
+                    // return (float)retObjectCoshMethod.invoke(retObjectCosh);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectCoshNumber = java.text.NumberFormat.getInstance().parse(retObjectCosh_ToString);
+                    return retObjectCoshNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportCoshError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectCosh != null ? retObjectCosh.getClass() : "null", retObjectCosh_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportCoshError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -632,21 +1006,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Exp.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Exp" target="_top">.NET documentation</a>
      */
-    public static Single Exp(Single x) throws Throwable {
+    public static float Exp(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectExp = null;
         try {
-            retObjectExp = classType.Invoke("Exp", x == null ? null : x.getJCOInstance());
-            JCObject objExp = (JCObject)retObjectExp;
-            return new Single(objExp);
+            retObjectExp = classType.Invoke("Exp", x);
+            return (float)retObjectExp;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExp != null ? retObjectExp.getClass() : "null"), cce);
+            boolean reportExpError = true;
+            java.lang.String retObjectExp_ToString = retObjectExp == null ? "null" : retObjectExp.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectExp != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectExpClass = retObjectExp.getClass();
+                    // java.lang.reflect.Method retObjectExpMethod = retObjectExpClass.getMethod("floatValue");
+                    // return (float)retObjectExpMethod.invoke(retObjectExp);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectExpNumber = java.text.NumberFormat.getInstance().parse(retObjectExp_ToString);
+                    return retObjectExpNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportExpError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectExp != null ? retObjectExp.getClass() : "null", retObjectExp_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportExpError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -655,21 +1054,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Floor.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Floor" target="_top">.NET documentation</a>
      */
-    public static Single Floor(Single x) throws Throwable {
+    public static float Floor(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectFloor = null;
         try {
-            retObjectFloor = classType.Invoke("Floor", x == null ? null : x.getJCOInstance());
-            JCObject objFloor = (JCObject)retObjectFloor;
-            return new Single(objFloor);
+            retObjectFloor = classType.Invoke("Floor", x);
+            return (float)retObjectFloor;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFloor != null ? retObjectFloor.getClass() : "null"), cce);
+            boolean reportFloorError = true;
+            java.lang.String retObjectFloor_ToString = retObjectFloor == null ? "null" : retObjectFloor.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectFloor != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectFloorClass = retObjectFloor.getClass();
+                    // java.lang.reflect.Method retObjectFloorMethod = retObjectFloorClass.getMethod("floatValue");
+                    // return (float)retObjectFloorMethod.invoke(retObjectFloor);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectFloorNumber = java.text.NumberFormat.getInstance().parse(retObjectFloor_ToString);
+                    return retObjectFloorNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportFloorError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectFloor != null ? retObjectFloor.getClass() : "null", retObjectFloor_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportFloorError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -678,23 +1102,48 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member FusedMultiplyAdd.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
-     * @param z the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
+     * @param z the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.FusedMultiplyAdd" target="_top">.NET documentation</a>
      */
-    public static Single FusedMultiplyAdd(Single x, Single y, Single z) throws Throwable {
+    public static float FusedMultiplyAdd(float x, float y, float z) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectFusedMultiplyAdd = null;
         try {
-            retObjectFusedMultiplyAdd = classType.Invoke("FusedMultiplyAdd", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), z == null ? null : z.getJCOInstance());
-            JCObject objFusedMultiplyAdd = (JCObject)retObjectFusedMultiplyAdd;
-            return new Single(objFusedMultiplyAdd);
+            retObjectFusedMultiplyAdd = classType.Invoke("FusedMultiplyAdd", x, y, z);
+            return (float)retObjectFusedMultiplyAdd;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFusedMultiplyAdd != null ? retObjectFusedMultiplyAdd.getClass() : "null"), cce);
+            boolean reportFusedMultiplyAddError = true;
+            java.lang.String retObjectFusedMultiplyAdd_ToString = retObjectFusedMultiplyAdd == null ? "null" : retObjectFusedMultiplyAdd.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectFusedMultiplyAdd != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectFusedMultiplyAddClass = retObjectFusedMultiplyAdd.getClass();
+                    // java.lang.reflect.Method retObjectFusedMultiplyAddMethod = retObjectFusedMultiplyAddClass.getMethod("floatValue");
+                    // return (float)retObjectFusedMultiplyAddMethod.invoke(retObjectFusedMultiplyAdd);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectFusedMultiplyAddNumber = java.text.NumberFormat.getInstance().parse(retObjectFusedMultiplyAdd_ToString);
+                    return retObjectFusedMultiplyAddNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportFusedMultiplyAddError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectFusedMultiplyAdd != null ? retObjectFusedMultiplyAdd.getClass() : "null", retObjectFusedMultiplyAdd_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportFusedMultiplyAddError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -703,8 +1152,8 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member IEEERemainder.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.NotSupportedException if the .NET member raises it
@@ -713,16 +1162,41 @@ public class MathF extends NetObject  {
      * @throws system.ArithmeticException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.IEEERemainder" target="_top">.NET documentation</a>
      */
-    public static Single IEEERemainder(Single x, Single y) throws Throwable, system.NotSupportedException, system.ArgumentException, system.PlatformNotSupportedException, system.ArithmeticException {
+    public static float IEEERemainder(float x, float y) throws Throwable, system.NotSupportedException, system.ArgumentException, system.PlatformNotSupportedException, system.ArithmeticException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIEEERemainder = null;
         try {
-            retObjectIEEERemainder = classType.Invoke("IEEERemainder", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objIEEERemainder = (JCObject)retObjectIEEERemainder;
-            return new Single(objIEEERemainder);
+            retObjectIEEERemainder = classType.Invoke("IEEERemainder", x, y);
+            return (float)retObjectIEEERemainder;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIEEERemainder != null ? retObjectIEEERemainder.getClass() : "null"), cce);
+            boolean reportIEEERemainderError = true;
+            java.lang.String retObjectIEEERemainder_ToString = retObjectIEEERemainder == null ? "null" : retObjectIEEERemainder.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectIEEERemainder != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectIEEERemainderClass = retObjectIEEERemainder.getClass();
+                    // java.lang.reflect.Method retObjectIEEERemainderMethod = retObjectIEEERemainderClass.getMethod("floatValue");
+                    // return (float)retObjectIEEERemainderMethod.invoke(retObjectIEEERemainder);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectIEEERemainderNumber = java.text.NumberFormat.getInstance().parse(retObjectIEEERemainder_ToString);
+                    return retObjectIEEERemainderNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportIEEERemainderError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectIEEERemainder != null ? retObjectIEEERemainder.getClass() : "null", retObjectIEEERemainder_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportIEEERemainderError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -731,22 +1205,47 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Log.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Log" target="_top">.NET documentation</a>
      */
-    public static Single Log(Single x, Single y) throws Throwable {
+    public static float Log(float x, float y) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLog = null;
         try {
-            retObjectLog = classType.Invoke("Log", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objLog = (JCObject)retObjectLog;
-            return new Single(objLog);
+            retObjectLog = classType.Invoke("Log", x, y);
+            return (float)retObjectLog;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLog != null ? retObjectLog.getClass() : "null"), cce);
+            boolean reportLogError = true;
+            java.lang.String retObjectLog_ToString = retObjectLog == null ? "null" : retObjectLog.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectLog != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectLogClass = retObjectLog.getClass();
+                    // java.lang.reflect.Method retObjectLogMethod = retObjectLogClass.getMethod("floatValue");
+                    // return (float)retObjectLogMethod.invoke(retObjectLog);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectLogNumber = java.text.NumberFormat.getInstance().parse(retObjectLog_ToString);
+                    return retObjectLogNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportLogError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectLog != null ? retObjectLog.getClass() : "null", retObjectLog_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportLogError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -755,21 +1254,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Log.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Log" target="_top">.NET documentation</a>
      */
-    public static Single Log(Single x) throws Throwable {
+    public static float Log(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLog = null;
         try {
-            retObjectLog = classType.Invoke("Log", x == null ? null : x.getJCOInstance());
-            JCObject objLog = (JCObject)retObjectLog;
-            return new Single(objLog);
+            retObjectLog = classType.Invoke("Log", x);
+            return (float)retObjectLog;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLog != null ? retObjectLog.getClass() : "null"), cce);
+            boolean reportLogError = true;
+            java.lang.String retObjectLog_ToString = retObjectLog == null ? "null" : retObjectLog.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectLog != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectLogClass = retObjectLog.getClass();
+                    // java.lang.reflect.Method retObjectLogMethod = retObjectLogClass.getMethod("floatValue");
+                    // return (float)retObjectLogMethod.invoke(retObjectLog);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectLogNumber = java.text.NumberFormat.getInstance().parse(retObjectLog_ToString);
+                    return retObjectLogNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportLogError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectLog != null ? retObjectLog.getClass() : "null", retObjectLog_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportLogError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -778,21 +1302,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Log10.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Log10" target="_top">.NET documentation</a>
      */
-    public static Single Log10(Single x) throws Throwable {
+    public static float Log10(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLog10 = null;
         try {
-            retObjectLog10 = classType.Invoke("Log10", x == null ? null : x.getJCOInstance());
-            JCObject objLog10 = (JCObject)retObjectLog10;
-            return new Single(objLog10);
+            retObjectLog10 = classType.Invoke("Log10", x);
+            return (float)retObjectLog10;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLog10 != null ? retObjectLog10.getClass() : "null"), cce);
+            boolean reportLog10Error = true;
+            java.lang.String retObjectLog10_ToString = retObjectLog10 == null ? "null" : retObjectLog10.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectLog10 != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectLog10Class = retObjectLog10.getClass();
+                    // java.lang.reflect.Method retObjectLog10Method = retObjectLog10Class.getMethod("floatValue");
+                    // return (float)retObjectLog10Method.invoke(retObjectLog10);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectLog10Number = java.text.NumberFormat.getInstance().parse(retObjectLog10_ToString);
+                    return retObjectLog10Number.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportLog10Error = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectLog10 != null ? retObjectLog10.getClass() : "null", retObjectLog10_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportLog10Error) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -801,21 +1350,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Log2.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Log2" target="_top">.NET documentation</a>
      */
-    public static Single Log2(Single x) throws Throwable {
+    public static float Log2(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLog2 = null;
         try {
-            retObjectLog2 = classType.Invoke("Log2", x == null ? null : x.getJCOInstance());
-            JCObject objLog2 = (JCObject)retObjectLog2;
-            return new Single(objLog2);
+            retObjectLog2 = classType.Invoke("Log2", x);
+            return (float)retObjectLog2;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLog2 != null ? retObjectLog2.getClass() : "null"), cce);
+            boolean reportLog2Error = true;
+            java.lang.String retObjectLog2_ToString = retObjectLog2 == null ? "null" : retObjectLog2.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectLog2 != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectLog2Class = retObjectLog2.getClass();
+                    // java.lang.reflect.Method retObjectLog2Method = retObjectLog2Class.getMethod("floatValue");
+                    // return (float)retObjectLog2Method.invoke(retObjectLog2);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectLog2Number = java.text.NumberFormat.getInstance().parse(retObjectLog2_ToString);
+                    return retObjectLog2Number.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportLog2Error = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectLog2 != null ? retObjectLog2.getClass() : "null", retObjectLog2_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportLog2Error) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -824,24 +1398,49 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Max.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.NotSupportedException if the .NET member raises it
      * @throws system.PlatformNotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Max" target="_top">.NET documentation</a>
      */
-    public static Single Max(Single x, Single y) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
+    public static float Max(float x, float y) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMax = null;
         try {
-            retObjectMax = classType.Invoke("Max", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMax = (JCObject)retObjectMax;
-            return new Single(objMax);
+            retObjectMax = classType.Invoke("Max", x, y);
+            return (float)retObjectMax;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMax != null ? retObjectMax.getClass() : "null"), cce);
+            boolean reportMaxError = true;
+            java.lang.String retObjectMax_ToString = retObjectMax == null ? "null" : retObjectMax.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectMax != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectMaxClass = retObjectMax.getClass();
+                    // java.lang.reflect.Method retObjectMaxMethod = retObjectMaxClass.getMethod("floatValue");
+                    // return (float)retObjectMaxMethod.invoke(retObjectMax);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectMaxNumber = java.text.NumberFormat.getInstance().parse(retObjectMax_ToString);
+                    return retObjectMaxNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportMaxError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectMax != null ? retObjectMax.getClass() : "null", retObjectMax_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportMaxError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -850,24 +1449,49 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member MaxMagnitude.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.NotSupportedException if the .NET member raises it
      * @throws system.PlatformNotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.MaxMagnitude" target="_top">.NET documentation</a>
      */
-    public static Single MaxMagnitude(Single x, Single y) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
+    public static float MaxMagnitude(float x, float y) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMaxMagnitude = null;
         try {
-            retObjectMaxMagnitude = classType.Invoke("MaxMagnitude", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMaxMagnitude = (JCObject)retObjectMaxMagnitude;
-            return new Single(objMaxMagnitude);
+            retObjectMaxMagnitude = classType.Invoke("MaxMagnitude", x, y);
+            return (float)retObjectMaxMagnitude;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxMagnitude != null ? retObjectMaxMagnitude.getClass() : "null"), cce);
+            boolean reportMaxMagnitudeError = true;
+            java.lang.String retObjectMaxMagnitude_ToString = retObjectMaxMagnitude == null ? "null" : retObjectMaxMagnitude.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectMaxMagnitude != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectMaxMagnitudeClass = retObjectMaxMagnitude.getClass();
+                    // java.lang.reflect.Method retObjectMaxMagnitudeMethod = retObjectMaxMagnitudeClass.getMethod("floatValue");
+                    // return (float)retObjectMaxMagnitudeMethod.invoke(retObjectMaxMagnitude);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectMaxMagnitudeNumber = java.text.NumberFormat.getInstance().parse(retObjectMaxMagnitude_ToString);
+                    return retObjectMaxMagnitudeNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportMaxMagnitudeError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectMaxMagnitude != null ? retObjectMaxMagnitude.getClass() : "null", retObjectMaxMagnitude_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportMaxMagnitudeError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -876,24 +1500,49 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Min.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.NotSupportedException if the .NET member raises it
      * @throws system.PlatformNotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Min" target="_top">.NET documentation</a>
      */
-    public static Single Min(Single x, Single y) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
+    public static float Min(float x, float y) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMin = null;
         try {
-            retObjectMin = classType.Invoke("Min", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMin = (JCObject)retObjectMin;
-            return new Single(objMin);
+            retObjectMin = classType.Invoke("Min", x, y);
+            return (float)retObjectMin;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMin != null ? retObjectMin.getClass() : "null"), cce);
+            boolean reportMinError = true;
+            java.lang.String retObjectMin_ToString = retObjectMin == null ? "null" : retObjectMin.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectMin != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectMinClass = retObjectMin.getClass();
+                    // java.lang.reflect.Method retObjectMinMethod = retObjectMinClass.getMethod("floatValue");
+                    // return (float)retObjectMinMethod.invoke(retObjectMin);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectMinNumber = java.text.NumberFormat.getInstance().parse(retObjectMin_ToString);
+                    return retObjectMinNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportMinError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectMin != null ? retObjectMin.getClass() : "null", retObjectMin_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportMinError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -902,24 +1551,49 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member MinMagnitude.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.NotSupportedException if the .NET member raises it
      * @throws system.PlatformNotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.MinMagnitude" target="_top">.NET documentation</a>
      */
-    public static Single MinMagnitude(Single x, Single y) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
+    public static float MinMagnitude(float x, float y) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMinMagnitude = null;
         try {
-            retObjectMinMagnitude = classType.Invoke("MinMagnitude", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMinMagnitude = (JCObject)retObjectMinMagnitude;
-            return new Single(objMinMagnitude);
+            retObjectMinMagnitude = classType.Invoke("MinMagnitude", x, y);
+            return (float)retObjectMinMagnitude;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinMagnitude != null ? retObjectMinMagnitude.getClass() : "null"), cce);
+            boolean reportMinMagnitudeError = true;
+            java.lang.String retObjectMinMagnitude_ToString = retObjectMinMagnitude == null ? "null" : retObjectMinMagnitude.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectMinMagnitude != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectMinMagnitudeClass = retObjectMinMagnitude.getClass();
+                    // java.lang.reflect.Method retObjectMinMagnitudeMethod = retObjectMinMagnitudeClass.getMethod("floatValue");
+                    // return (float)retObjectMinMagnitudeMethod.invoke(retObjectMinMagnitude);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectMinMagnitudeNumber = java.text.NumberFormat.getInstance().parse(retObjectMinMagnitude_ToString);
+                    return retObjectMinMagnitudeNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportMinMagnitudeError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectMinMagnitude != null ? retObjectMinMagnitude.getClass() : "null", retObjectMinMagnitude_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportMinMagnitudeError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -928,22 +1602,47 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Pow.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Pow" target="_top">.NET documentation</a>
      */
-    public static Single Pow(Single x, Single y) throws Throwable {
+    public static float Pow(float x, float y) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPow = null;
         try {
-            retObjectPow = classType.Invoke("Pow", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objPow = (JCObject)retObjectPow;
-            return new Single(objPow);
+            retObjectPow = classType.Invoke("Pow", x, y);
+            return (float)retObjectPow;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPow != null ? retObjectPow.getClass() : "null"), cce);
+            boolean reportPowError = true;
+            java.lang.String retObjectPow_ToString = retObjectPow == null ? "null" : retObjectPow.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectPow != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectPowClass = retObjectPow.getClass();
+                    // java.lang.reflect.Method retObjectPowMethod = retObjectPowClass.getMethod("floatValue");
+                    // return (float)retObjectPowMethod.invoke(retObjectPow);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectPowNumber = java.text.NumberFormat.getInstance().parse(retObjectPow_ToString);
+                    return retObjectPowNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportPowError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectPow != null ? retObjectPow.getClass() : "null", retObjectPow_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportPowError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -952,21 +1651,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member ReciprocalEstimate.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.ReciprocalEstimate" target="_top">.NET documentation</a>
      */
-    public static Single ReciprocalEstimate(Single x) throws Throwable {
+    public static float ReciprocalEstimate(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectReciprocalEstimate = null;
         try {
-            retObjectReciprocalEstimate = classType.Invoke("ReciprocalEstimate", x == null ? null : x.getJCOInstance());
-            JCObject objReciprocalEstimate = (JCObject)retObjectReciprocalEstimate;
-            return new Single(objReciprocalEstimate);
+            retObjectReciprocalEstimate = classType.Invoke("ReciprocalEstimate", x);
+            return (float)retObjectReciprocalEstimate;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReciprocalEstimate != null ? retObjectReciprocalEstimate.getClass() : "null"), cce);
+            boolean reportReciprocalEstimateError = true;
+            java.lang.String retObjectReciprocalEstimate_ToString = retObjectReciprocalEstimate == null ? "null" : retObjectReciprocalEstimate.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectReciprocalEstimate != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectReciprocalEstimateClass = retObjectReciprocalEstimate.getClass();
+                    // java.lang.reflect.Method retObjectReciprocalEstimateMethod = retObjectReciprocalEstimateClass.getMethod("floatValue");
+                    // return (float)retObjectReciprocalEstimateMethod.invoke(retObjectReciprocalEstimate);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectReciprocalEstimateNumber = java.text.NumberFormat.getInstance().parse(retObjectReciprocalEstimate_ToString);
+                    return retObjectReciprocalEstimateNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportReciprocalEstimateError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectReciprocalEstimate != null ? retObjectReciprocalEstimate.getClass() : "null", retObjectReciprocalEstimate_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportReciprocalEstimateError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -975,21 +1699,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member ReciprocalSqrtEstimate.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.ReciprocalSqrtEstimate" target="_top">.NET documentation</a>
      */
-    public static Single ReciprocalSqrtEstimate(Single x) throws Throwable {
+    public static float ReciprocalSqrtEstimate(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectReciprocalSqrtEstimate = null;
         try {
-            retObjectReciprocalSqrtEstimate = classType.Invoke("ReciprocalSqrtEstimate", x == null ? null : x.getJCOInstance());
-            JCObject objReciprocalSqrtEstimate = (JCObject)retObjectReciprocalSqrtEstimate;
-            return new Single(objReciprocalSqrtEstimate);
+            retObjectReciprocalSqrtEstimate = classType.Invoke("ReciprocalSqrtEstimate", x);
+            return (float)retObjectReciprocalSqrtEstimate;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReciprocalSqrtEstimate != null ? retObjectReciprocalSqrtEstimate.getClass() : "null"), cce);
+            boolean reportReciprocalSqrtEstimateError = true;
+            java.lang.String retObjectReciprocalSqrtEstimate_ToString = retObjectReciprocalSqrtEstimate == null ? "null" : retObjectReciprocalSqrtEstimate.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectReciprocalSqrtEstimate != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectReciprocalSqrtEstimateClass = retObjectReciprocalSqrtEstimate.getClass();
+                    // java.lang.reflect.Method retObjectReciprocalSqrtEstimateMethod = retObjectReciprocalSqrtEstimateClass.getMethod("floatValue");
+                    // return (float)retObjectReciprocalSqrtEstimateMethod.invoke(retObjectReciprocalSqrtEstimate);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectReciprocalSqrtEstimateNumber = java.text.NumberFormat.getInstance().parse(retObjectReciprocalSqrtEstimate_ToString);
+                    return retObjectReciprocalSqrtEstimateNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportReciprocalSqrtEstimateError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectReciprocalSqrtEstimate != null ? retObjectReciprocalSqrtEstimate.getClass() : "null", retObjectReciprocalSqrtEstimate_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportReciprocalSqrtEstimateError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -998,7 +1747,7 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Round.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @param digits the argument of type {@code int}
      * @param mode the argument of type {@code MidpointRounding}
      * @return the value returned by the .NET member
@@ -1018,16 +1767,41 @@ public class MathF extends NetObject  {
      * @throws system.DivideByZeroException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Round" target="_top">.NET documentation</a>
      */
-    public static Single Round(Single x, int digits, MidpointRounding mode) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.NotSupportedException, system.ArrayTypeMismatchException, system.globalization.CultureNotFoundException, system.ObjectDisposedException, system.IndexOutOfRangeException, system.OverflowException, system.diagnostics.UnreachableException, system.DivideByZeroException {
+    public static float Round(float x, int digits, MidpointRounding mode) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.NotSupportedException, system.ArrayTypeMismatchException, system.globalization.CultureNotFoundException, system.ObjectDisposedException, system.IndexOutOfRangeException, system.OverflowException, system.diagnostics.UnreachableException, system.DivideByZeroException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectRound = null;
         try {
-            retObjectRound = classType.Invoke("Round", x == null ? null : x.getJCOInstance(), digits, mode == null ? null : mode.getJCOInstance());
-            JCObject objRound = (JCObject)retObjectRound;
-            return new Single(objRound);
+            retObjectRound = classType.Invoke("Round", x, digits, mode == null ? null : mode.getJCOInstance());
+            return (float)retObjectRound;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRound != null ? retObjectRound.getClass() : "null"), cce);
+            boolean reportRoundError = true;
+            java.lang.String retObjectRound_ToString = retObjectRound == null ? "null" : retObjectRound.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectRound != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectRoundClass = retObjectRound.getClass();
+                    // java.lang.reflect.Method retObjectRoundMethod = retObjectRoundClass.getMethod("floatValue");
+                    // return (float)retObjectRoundMethod.invoke(retObjectRound);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectRoundNumber = java.text.NumberFormat.getInstance().parse(retObjectRound_ToString);
+                    return retObjectRoundNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportRoundError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectRound != null ? retObjectRound.getClass() : "null", retObjectRound_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportRoundError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1036,7 +1810,7 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Round.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @param digits the argument of type {@code int}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -1055,16 +1829,41 @@ public class MathF extends NetObject  {
      * @throws system.DivideByZeroException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Round" target="_top">.NET documentation</a>
      */
-    public static Single Round(Single x, int digits) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArrayTypeMismatchException, system.NotSupportedException, system.ObjectDisposedException, system.RankException, system.IndexOutOfRangeException, system.OverflowException, system.diagnostics.UnreachableException, system.DivideByZeroException {
+    public static float Round(float x, int digits) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArrayTypeMismatchException, system.NotSupportedException, system.ObjectDisposedException, system.RankException, system.IndexOutOfRangeException, system.OverflowException, system.diagnostics.UnreachableException, system.DivideByZeroException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectRound = null;
         try {
-            retObjectRound = classType.Invoke("Round", x == null ? null : x.getJCOInstance(), digits);
-            JCObject objRound = (JCObject)retObjectRound;
-            return new Single(objRound);
+            retObjectRound = classType.Invoke("Round", x, digits);
+            return (float)retObjectRound;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRound != null ? retObjectRound.getClass() : "null"), cce);
+            boolean reportRoundError = true;
+            java.lang.String retObjectRound_ToString = retObjectRound == null ? "null" : retObjectRound.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectRound != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectRoundClass = retObjectRound.getClass();
+                    // java.lang.reflect.Method retObjectRoundMethod = retObjectRoundClass.getMethod("floatValue");
+                    // return (float)retObjectRoundMethod.invoke(retObjectRound);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectRoundNumber = java.text.NumberFormat.getInstance().parse(retObjectRound_ToString);
+                    return retObjectRoundNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportRoundError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectRound != null ? retObjectRound.getClass() : "null", retObjectRound_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportRoundError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1073,7 +1872,7 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Round.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @param mode the argument of type {@code MidpointRounding}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -1084,16 +1883,41 @@ public class MathF extends NetObject  {
      * @throws system.ArgumentOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Round" target="_top">.NET documentation</a>
      */
-    public static Single Round(Single x, MidpointRounding mode) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.ArgumentException, system.ArgumentOutOfRangeException {
+    public static float Round(float x, MidpointRounding mode) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.ArgumentException, system.ArgumentOutOfRangeException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectRound = null;
         try {
-            retObjectRound = classType.Invoke("Round", x == null ? null : x.getJCOInstance(), mode == null ? null : mode.getJCOInstance());
-            JCObject objRound = (JCObject)retObjectRound;
-            return new Single(objRound);
+            retObjectRound = classType.Invoke("Round", x, mode == null ? null : mode.getJCOInstance());
+            return (float)retObjectRound;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRound != null ? retObjectRound.getClass() : "null"), cce);
+            boolean reportRoundError = true;
+            java.lang.String retObjectRound_ToString = retObjectRound == null ? "null" : retObjectRound.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectRound != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectRoundClass = retObjectRound.getClass();
+                    // java.lang.reflect.Method retObjectRoundMethod = retObjectRoundClass.getMethod("floatValue");
+                    // return (float)retObjectRoundMethod.invoke(retObjectRound);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectRoundNumber = java.text.NumberFormat.getInstance().parse(retObjectRound_ToString);
+                    return retObjectRoundNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportRoundError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectRound != null ? retObjectRound.getClass() : "null", retObjectRound_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportRoundError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1102,23 +1926,48 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Round.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.NotSupportedException if the .NET member raises it
      * @throws system.PlatformNotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Round" target="_top">.NET documentation</a>
      */
-    public static Single Round(Single x) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
+    public static float Round(float x) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectRound = null;
         try {
-            retObjectRound = classType.Invoke("Round", x == null ? null : x.getJCOInstance());
-            JCObject objRound = (JCObject)retObjectRound;
-            return new Single(objRound);
+            retObjectRound = classType.Invoke("Round", x);
+            return (float)retObjectRound;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRound != null ? retObjectRound.getClass() : "null"), cce);
+            boolean reportRoundError = true;
+            java.lang.String retObjectRound_ToString = retObjectRound == null ? "null" : retObjectRound.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectRound != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectRoundClass = retObjectRound.getClass();
+                    // java.lang.reflect.Method retObjectRoundMethod = retObjectRoundClass.getMethod("floatValue");
+                    // return (float)retObjectRoundMethod.invoke(retObjectRound);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectRoundNumber = java.text.NumberFormat.getInstance().parse(retObjectRound_ToString);
+                    return retObjectRoundNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportRoundError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectRound != null ? retObjectRound.getClass() : "null", retObjectRound_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportRoundError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1127,7 +1976,7 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member ScaleB.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @param n the argument of type {@code int}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -1138,16 +1987,41 @@ public class MathF extends NetObject  {
      * @throws system.PlatformNotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.ScaleB" target="_top">.NET documentation</a>
      */
-    public static Single ScaleB(Single x, int n) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException {
+    public static float ScaleB(float x, int n) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectScaleB = null;
         try {
-            retObjectScaleB = classType.Invoke("ScaleB", x == null ? null : x.getJCOInstance(), n);
-            JCObject objScaleB = (JCObject)retObjectScaleB;
-            return new Single(objScaleB);
+            retObjectScaleB = classType.Invoke("ScaleB", x, n);
+            return (float)retObjectScaleB;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScaleB != null ? retObjectScaleB.getClass() : "null"), cce);
+            boolean reportScaleBError = true;
+            java.lang.String retObjectScaleB_ToString = retObjectScaleB == null ? "null" : retObjectScaleB.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectScaleB != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectScaleBClass = retObjectScaleB.getClass();
+                    // java.lang.reflect.Method retObjectScaleBMethod = retObjectScaleBClass.getMethod("floatValue");
+                    // return (float)retObjectScaleBMethod.invoke(retObjectScaleB);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectScaleBNumber = java.text.NumberFormat.getInstance().parse(retObjectScaleB_ToString);
+                    return retObjectScaleBNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportScaleBError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectScaleB != null ? retObjectScaleB.getClass() : "null", retObjectScaleB_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportScaleBError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1156,21 +2030,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Sin.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Sin" target="_top">.NET documentation</a>
      */
-    public static Single Sin(Single x) throws Throwable {
+    public static float Sin(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSin = null;
         try {
-            retObjectSin = classType.Invoke("Sin", x == null ? null : x.getJCOInstance());
-            JCObject objSin = (JCObject)retObjectSin;
-            return new Single(objSin);
+            retObjectSin = classType.Invoke("Sin", x);
+            return (float)retObjectSin;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSin != null ? retObjectSin.getClass() : "null"), cce);
+            boolean reportSinError = true;
+            java.lang.String retObjectSin_ToString = retObjectSin == null ? "null" : retObjectSin.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectSin != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectSinClass = retObjectSin.getClass();
+                    // java.lang.reflect.Method retObjectSinMethod = retObjectSinClass.getMethod("floatValue");
+                    // return (float)retObjectSinMethod.invoke(retObjectSin);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectSinNumber = java.text.NumberFormat.getInstance().parse(retObjectSin_ToString);
+                    return retObjectSinNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportSinError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectSin != null ? retObjectSin.getClass() : "null", retObjectSin_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportSinError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1179,21 +2078,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Sinh.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Sinh" target="_top">.NET documentation</a>
      */
-    public static Single Sinh(Single x) throws Throwable {
+    public static float Sinh(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSinh = null;
         try {
-            retObjectSinh = classType.Invoke("Sinh", x == null ? null : x.getJCOInstance());
-            JCObject objSinh = (JCObject)retObjectSinh;
-            return new Single(objSinh);
+            retObjectSinh = classType.Invoke("Sinh", x);
+            return (float)retObjectSinh;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSinh != null ? retObjectSinh.getClass() : "null"), cce);
+            boolean reportSinhError = true;
+            java.lang.String retObjectSinh_ToString = retObjectSinh == null ? "null" : retObjectSinh.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectSinh != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectSinhClass = retObjectSinh.getClass();
+                    // java.lang.reflect.Method retObjectSinhMethod = retObjectSinhClass.getMethod("floatValue");
+                    // return (float)retObjectSinhMethod.invoke(retObjectSinh);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectSinhNumber = java.text.NumberFormat.getInstance().parse(retObjectSinh_ToString);
+                    return retObjectSinhNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportSinhError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectSinh != null ? retObjectSinh.getClass() : "null", retObjectSinh_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportSinhError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1202,21 +2126,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Sqrt.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Sqrt" target="_top">.NET documentation</a>
      */
-    public static Single Sqrt(Single x) throws Throwable {
+    public static float Sqrt(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSqrt = null;
         try {
-            retObjectSqrt = classType.Invoke("Sqrt", x == null ? null : x.getJCOInstance());
-            JCObject objSqrt = (JCObject)retObjectSqrt;
-            return new Single(objSqrt);
+            retObjectSqrt = classType.Invoke("Sqrt", x);
+            return (float)retObjectSqrt;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSqrt != null ? retObjectSqrt.getClass() : "null"), cce);
+            boolean reportSqrtError = true;
+            java.lang.String retObjectSqrt_ToString = retObjectSqrt == null ? "null" : retObjectSqrt.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectSqrt != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectSqrtClass = retObjectSqrt.getClass();
+                    // java.lang.reflect.Method retObjectSqrtMethod = retObjectSqrtClass.getMethod("floatValue");
+                    // return (float)retObjectSqrtMethod.invoke(retObjectSqrt);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectSqrtNumber = java.text.NumberFormat.getInstance().parse(retObjectSqrt_ToString);
+                    return retObjectSqrtNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportSqrtError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectSqrt != null ? retObjectSqrt.getClass() : "null", retObjectSqrt_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportSqrtError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1225,21 +2174,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Tan.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Tan" target="_top">.NET documentation</a>
      */
-    public static Single Tan(Single x) throws Throwable {
+    public static float Tan(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectTan = null;
         try {
-            retObjectTan = classType.Invoke("Tan", x == null ? null : x.getJCOInstance());
-            JCObject objTan = (JCObject)retObjectTan;
-            return new Single(objTan);
+            retObjectTan = classType.Invoke("Tan", x);
+            return (float)retObjectTan;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTan != null ? retObjectTan.getClass() : "null"), cce);
+            boolean reportTanError = true;
+            java.lang.String retObjectTan_ToString = retObjectTan == null ? "null" : retObjectTan.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectTan != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectTanClass = retObjectTan.getClass();
+                    // java.lang.reflect.Method retObjectTanMethod = retObjectTanClass.getMethod("floatValue");
+                    // return (float)retObjectTanMethod.invoke(retObjectTan);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectTanNumber = java.text.NumberFormat.getInstance().parse(retObjectTan_ToString);
+                    return retObjectTanNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportTanError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectTan != null ? retObjectTan.getClass() : "null", retObjectTan_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportTanError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1248,21 +2222,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Tanh.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Tanh" target="_top">.NET documentation</a>
      */
-    public static Single Tanh(Single x) throws Throwable {
+    public static float Tanh(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectTanh = null;
         try {
-            retObjectTanh = classType.Invoke("Tanh", x == null ? null : x.getJCOInstance());
-            JCObject objTanh = (JCObject)retObjectTanh;
-            return new Single(objTanh);
+            retObjectTanh = classType.Invoke("Tanh", x);
+            return (float)retObjectTanh;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTanh != null ? retObjectTanh.getClass() : "null"), cce);
+            boolean reportTanhError = true;
+            java.lang.String retObjectTanh_ToString = retObjectTanh == null ? "null" : retObjectTanh.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectTanh != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectTanhClass = retObjectTanh.getClass();
+                    // java.lang.reflect.Method retObjectTanhMethod = retObjectTanhClass.getMethod("floatValue");
+                    // return (float)retObjectTanhMethod.invoke(retObjectTanh);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectTanhNumber = java.text.NumberFormat.getInstance().parse(retObjectTanh_ToString);
+                    return retObjectTanhNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportTanhError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectTanh != null ? retObjectTanh.getClass() : "null", retObjectTanh_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportTanhError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1271,21 +2270,46 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member Truncate.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.Truncate" target="_top">.NET documentation</a>
      */
-    public static Single Truncate(Single x) throws Throwable {
+    public static float Truncate(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectTruncate = null;
         try {
-            retObjectTruncate = classType.Invoke("Truncate", x == null ? null : x.getJCOInstance());
-            JCObject objTruncate = (JCObject)retObjectTruncate;
-            return new Single(objTruncate);
+            retObjectTruncate = classType.Invoke("Truncate", x);
+            return (float)retObjectTruncate;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTruncate != null ? retObjectTruncate.getClass() : "null"), cce);
+            boolean reportTruncateError = true;
+            java.lang.String retObjectTruncate_ToString = retObjectTruncate == null ? "null" : retObjectTruncate.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectTruncate != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectTruncateClass = retObjectTruncate.getClass();
+                    // java.lang.reflect.Method retObjectTruncateMethod = retObjectTruncateClass.getMethod("floatValue");
+                    // return (float)retObjectTruncateMethod.invoke(retObjectTruncate);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectTruncateNumber = java.text.NumberFormat.getInstance().parse(retObjectTruncate_ToString);
+                    return retObjectTruncateNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportTruncateError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectTruncate != null ? retObjectTruncate.getClass() : "null", retObjectTruncate_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportTruncateError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1294,21 +2318,20 @@ public class MathF extends NetObject  {
     /**
      * Invokes the .NET member SinCos.
      *
-     * @param x the argument of type {@code Single}
+     * @param x the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.MathF.SinCos" target="_top">.NET documentation</a>
      */
-    public static ValueTuple_2 SinCos(Single x) throws Throwable {
+    public static ValueTuple_2 SinCos(float x) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSinCos = null;
         try {
-            retObjectSinCos = classType.Invoke("SinCos", x == null ? null : x.getJCOInstance());
-            JCObject objSinCos = (JCObject)retObjectSinCos;
-            return new ValueTuple_2(objSinCos);
+            retObjectSinCos = classType.Invoke("SinCos", x);
+            return new ValueTuple_2(retObjectSinCos);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSinCos != null ? retObjectSinCos.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSinCos != null ? retObjectSinCos.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

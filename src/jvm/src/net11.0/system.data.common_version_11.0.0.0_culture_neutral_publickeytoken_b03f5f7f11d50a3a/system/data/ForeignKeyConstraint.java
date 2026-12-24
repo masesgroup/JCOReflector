@@ -351,10 +351,9 @@ public class ForeignKeyConstraint extends system.data.Constraint  {
         java.lang.Object retObjectAcceptRejectRule = null;
         try {
             retObjectAcceptRejectRule = classInstance.Get("AcceptRejectRule");
-            JCObject val = (JCObject)retObjectAcceptRejectRule;
-            return new AcceptRejectRule(val);
+            return new AcceptRejectRule(retObjectAcceptRejectRule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcceptRejectRule != null ? retObjectAcceptRejectRule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcceptRejectRule != null ? retObjectAcceptRejectRule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -485,10 +484,9 @@ public class ForeignKeyConstraint extends system.data.Constraint  {
         java.lang.Object retObjectRelatedTable = null;
         try {
             retObjectRelatedTable = classInstance.Get("RelatedTable");
-            JCObject val = (JCObject)retObjectRelatedTable;
-            return new DataTable(val);
+            return new DataTable(retObjectRelatedTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRelatedTable != null ? retObjectRelatedTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRelatedTable != null ? retObjectRelatedTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -517,10 +515,9 @@ public class ForeignKeyConstraint extends system.data.Constraint  {
         java.lang.Object retObjectDeleteRule = null;
         try {
             retObjectDeleteRule = classInstance.Get("DeleteRule");
-            JCObject val = (JCObject)retObjectDeleteRule;
-            return new Rule(val);
+            return new Rule(retObjectDeleteRule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeleteRule != null ? retObjectDeleteRule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeleteRule != null ? retObjectDeleteRule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -575,10 +572,9 @@ public class ForeignKeyConstraint extends system.data.Constraint  {
         java.lang.Object retObjectUpdateRule = null;
         try {
             retObjectUpdateRule = classInstance.Get("UpdateRule");
-            JCObject val = (JCObject)retObjectUpdateRule;
-            return new Rule(val);
+            return new Rule(retObjectUpdateRule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUpdateRule != null ? retObjectUpdateRule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUpdateRule != null ? retObjectUpdateRule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

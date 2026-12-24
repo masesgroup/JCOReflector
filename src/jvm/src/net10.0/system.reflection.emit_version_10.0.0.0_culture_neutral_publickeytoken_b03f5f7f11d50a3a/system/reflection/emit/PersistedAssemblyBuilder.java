@@ -211,10 +211,9 @@ public class PersistedAssemblyBuilder extends system.reflection.emit.AssemblyBui
         java.lang.Object retObjectGetName = null;
         try {
             retObjectGetName = classInstance.Invoke("GetName", copiedName);
-            JCObject objGetName = (JCObject)retObjectGetName;
-            return new AssemblyName(objGetName);
+            return new AssemblyName(retObjectGetName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetName != null ? retObjectGetName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetName != null ? retObjectGetName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -252,10 +251,9 @@ public class PersistedAssemblyBuilder extends system.reflection.emit.AssemblyBui
         java.lang.Object retObjectGenerateMetadata = null;
         try {
             retObjectGenerateMetadata = classInstance.Invoke("GenerateMetadata", ilStream.getJCRefOut(), mappedFieldData.getJCRefOut(), pdbBuilder.getJCRefOut());
-            JCObject objGenerateMetadata = (JCObject)retObjectGenerateMetadata;
-            return new MetadataBuilder(objGenerateMetadata);
+            return new MetadataBuilder(retObjectGenerateMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGenerateMetadata != null ? retObjectGenerateMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGenerateMetadata != null ? retObjectGenerateMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -292,10 +290,9 @@ public class PersistedAssemblyBuilder extends system.reflection.emit.AssemblyBui
         java.lang.Object retObjectGenerateMetadata = null;
         try {
             retObjectGenerateMetadata = classInstance.Invoke("GenerateMetadata", ilStream.getJCRefOut(), mappedFieldData.getJCRefOut());
-            JCObject objGenerateMetadata = (JCObject)retObjectGenerateMetadata;
-            return new MetadataBuilder(objGenerateMetadata);
+            return new MetadataBuilder(retObjectGenerateMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGenerateMetadata != null ? retObjectGenerateMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGenerateMetadata != null ? retObjectGenerateMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

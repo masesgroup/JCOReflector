@@ -245,10 +245,9 @@ public class Metafile extends system.drawing.Image  {
         java.lang.Object retObjectGetMetafileHeader = null;
         try {
             retObjectGetMetafileHeader = classInstance.Invoke("GetMetafileHeader");
-            JCObject objGetMetafileHeader = (JCObject)retObjectGetMetafileHeader;
-            return new MetafileHeader(objGetMetafileHeader);
+            return new MetafileHeader(retObjectGetMetafileHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMetafileHeader != null ? retObjectGetMetafileHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMetafileHeader != null ? retObjectGetMetafileHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +279,9 @@ public class Metafile extends system.drawing.Image  {
         java.lang.Object retObjectGetMetafileHeader = null;
         try {
             retObjectGetMetafileHeader = classType.Invoke("GetMetafileHeader", stream == null ? null : stream.getJCOInstance());
-            JCObject objGetMetafileHeader = (JCObject)retObjectGetMetafileHeader;
-            return new MetafileHeader(objGetMetafileHeader);
+            return new MetafileHeader(retObjectGetMetafileHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMetafileHeader != null ? retObjectGetMetafileHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMetafileHeader != null ? retObjectGetMetafileHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -318,10 +316,9 @@ public class Metafile extends system.drawing.Image  {
         java.lang.Object retObjectGetMetafileHeader = null;
         try {
             retObjectGetMetafileHeader = classType.Invoke("GetMetafileHeader", fileName);
-            JCObject objGetMetafileHeader = (JCObject)retObjectGetMetafileHeader;
-            return new MetafileHeader(objGetMetafileHeader);
+            return new MetafileHeader(retObjectGetMetafileHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMetafileHeader != null ? retObjectGetMetafileHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMetafileHeader != null ? retObjectGetMetafileHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

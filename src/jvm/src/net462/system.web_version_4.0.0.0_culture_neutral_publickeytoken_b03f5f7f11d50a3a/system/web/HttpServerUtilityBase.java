@@ -204,10 +204,9 @@ public class HttpServerUtilityBase extends NetObject  {
         java.lang.Object retObjectGetLastError = null;
         try {
             retObjectGetLastError = classInstance.Invoke("GetLastError");
-            JCObject objGetLastError = (JCObject)retObjectGetLastError;
-            return new NetException(objGetLastError);
+            return new NetException(retObjectGetLastError);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLastError != null ? retObjectGetLastError.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLastError != null ? retObjectGetLastError.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -228,10 +227,9 @@ public class HttpServerUtilityBase extends NetObject  {
         java.lang.Object retObjectCreateObject = null;
         try {
             retObjectCreateObject = classInstance.Invoke("CreateObject", progID);
-            JCObject objCreateObject = (JCObject)retObjectCreateObject;
-            return new NetObject(objCreateObject);
+            return new NetObject(retObjectCreateObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateObject != null ? retObjectCreateObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateObject != null ? retObjectCreateObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -252,10 +250,9 @@ public class HttpServerUtilityBase extends NetObject  {
         java.lang.Object retObjectCreateObject = null;
         try {
             retObjectCreateObject = classInstance.Invoke("CreateObject", type == null ? null : type.getJCOInstance());
-            JCObject objCreateObject = (JCObject)retObjectCreateObject;
-            return new NetObject(objCreateObject);
+            return new NetObject(retObjectCreateObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateObject != null ? retObjectCreateObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateObject != null ? retObjectCreateObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -276,10 +273,9 @@ public class HttpServerUtilityBase extends NetObject  {
         java.lang.Object retObjectCreateObjectFromClsid = null;
         try {
             retObjectCreateObjectFromClsid = classInstance.Invoke("CreateObjectFromClsid", clsid);
-            JCObject objCreateObjectFromClsid = (JCObject)retObjectCreateObjectFromClsid;
-            return new NetObject(objCreateObjectFromClsid);
+            return new NetObject(retObjectCreateObjectFromClsid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateObjectFromClsid != null ? retObjectCreateObjectFromClsid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateObjectFromClsid != null ? retObjectCreateObjectFromClsid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

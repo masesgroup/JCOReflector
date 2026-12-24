@@ -210,10 +210,9 @@ public class KeyInfoEncryptedKey extends system.security.cryptography.xml.KeyInf
         java.lang.Object retObjectGetXml = null;
         try {
             retObjectGetXml = classInstance.Invoke("GetXml");
-            JCObject objGetXml = (JCObject)retObjectGetXml;
-            return new XmlElement(objGetXml);
+            return new XmlElement(retObjectGetXml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetXml != null ? retObjectGetXml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetXml != null ? retObjectGetXml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +252,9 @@ public class KeyInfoEncryptedKey extends system.security.cryptography.xml.KeyInf
         java.lang.Object retObjectEncryptedKey = null;
         try {
             retObjectEncryptedKey = classInstance.Get("EncryptedKey");
-            JCObject val = (JCObject)retObjectEncryptedKey;
-            return new EncryptedKey(val);
+            return new EncryptedKey(retObjectEncryptedKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncryptedKey != null ? retObjectEncryptedKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncryptedKey != null ? retObjectEncryptedKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

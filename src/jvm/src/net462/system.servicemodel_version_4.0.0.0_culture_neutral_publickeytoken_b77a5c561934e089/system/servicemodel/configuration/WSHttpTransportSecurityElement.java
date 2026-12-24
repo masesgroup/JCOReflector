@@ -210,10 +210,9 @@ public class WSHttpTransportSecurityElement extends system.servicemodel.configur
         java.lang.Object retObjectExtendedProtectionPolicy = null;
         try {
             retObjectExtendedProtectionPolicy = classInstance.Get("ExtendedProtectionPolicy");
-            JCObject val = (JCObject)retObjectExtendedProtectionPolicy;
-            return new ExtendedProtectionPolicyElement(val);
+            return new ExtendedProtectionPolicyElement(retObjectExtendedProtectionPolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtendedProtectionPolicy != null ? retObjectExtendedProtectionPolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtendedProtectionPolicy != null ? retObjectExtendedProtectionPolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -284,10 +283,9 @@ public class WSHttpTransportSecurityElement extends system.servicemodel.configur
         java.lang.Object retObjectClientCredentialType = null;
         try {
             retObjectClientCredentialType = classInstance.Get("ClientCredentialType");
-            JCObject val = (JCObject)retObjectClientCredentialType;
-            return new HttpClientCredentialType(val);
+            return new HttpClientCredentialType(retObjectClientCredentialType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientCredentialType != null ? retObjectClientCredentialType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientCredentialType != null ? retObjectClientCredentialType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -358,10 +356,9 @@ public class WSHttpTransportSecurityElement extends system.servicemodel.configur
         java.lang.Object retObjectProxyCredentialType = null;
         try {
             retObjectProxyCredentialType = classInstance.Get("ProxyCredentialType");
-            JCObject val = (JCObject)retObjectProxyCredentialType;
-            return new HttpProxyCredentialType(val);
+            return new HttpProxyCredentialType(retObjectProxyCredentialType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProxyCredentialType != null ? retObjectProxyCredentialType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProxyCredentialType != null ? retObjectProxyCredentialType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

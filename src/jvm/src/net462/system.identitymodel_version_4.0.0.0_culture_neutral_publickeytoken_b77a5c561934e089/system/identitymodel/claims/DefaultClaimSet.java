@@ -328,10 +328,9 @@ public class DefaultClaimSet extends system.identitymodel.claims.ClaimSet  {
         java.lang.Object retObjectFindClaims = null;
         try {
             retObjectFindClaims = classInstance.Invoke("FindClaims", claimType, right);
-            JCObject objFindClaims = (JCObject)retObjectFindClaims;
-            return new IEnumerable_1Implementation(objFindClaims);
+            return new IEnumerable_1Implementation(retObjectFindClaims);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindClaims != null ? retObjectFindClaims.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindClaims != null ? retObjectFindClaims.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

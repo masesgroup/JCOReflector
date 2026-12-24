@@ -189,10 +189,9 @@ public class TextRenderer extends NetObject  {
         java.lang.Object retObjectMeasureText = null;
         try {
             retObjectMeasureText = classType.Invoke("MeasureText", dc == null ? null : dc.getJCOInstance(), text, font == null ? null : font.getJCOInstance());
-            JCObject objMeasureText = (JCObject)retObjectMeasureText;
-            return new Size(objMeasureText);
+            return new Size(retObjectMeasureText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMeasureText != null ? retObjectMeasureText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMeasureText != null ? retObjectMeasureText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -224,10 +223,9 @@ public class TextRenderer extends NetObject  {
         java.lang.Object retObjectMeasureText = null;
         try {
             retObjectMeasureText = classType.Invoke("MeasureText", dc == null ? null : dc.getJCOInstance(), text, font == null ? null : font.getJCOInstance(), proposedSize == null ? null : proposedSize.getJCOInstance());
-            JCObject objMeasureText = (JCObject)retObjectMeasureText;
-            return new Size(objMeasureText);
+            return new Size(retObjectMeasureText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMeasureText != null ? retObjectMeasureText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMeasureText != null ? retObjectMeasureText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -261,10 +259,9 @@ public class TextRenderer extends NetObject  {
         java.lang.Object retObjectMeasureText = null;
         try {
             retObjectMeasureText = classType.Invoke("MeasureText", dc == null ? null : dc.getJCOInstance(), text, font == null ? null : font.getJCOInstance(), proposedSize == null ? null : proposedSize.getJCOInstance(), flags == null ? null : flags.getJCOInstance());
-            JCObject objMeasureText = (JCObject)retObjectMeasureText;
-            return new Size(objMeasureText);
+            return new Size(retObjectMeasureText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMeasureText != null ? retObjectMeasureText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMeasureText != null ? retObjectMeasureText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -292,10 +289,9 @@ public class TextRenderer extends NetObject  {
         java.lang.Object retObjectMeasureText = null;
         try {
             retObjectMeasureText = classType.Invoke("MeasureText", text, font == null ? null : font.getJCOInstance());
-            JCObject objMeasureText = (JCObject)retObjectMeasureText;
-            return new Size(objMeasureText);
+            return new Size(retObjectMeasureText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMeasureText != null ? retObjectMeasureText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMeasureText != null ? retObjectMeasureText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -324,10 +320,9 @@ public class TextRenderer extends NetObject  {
         java.lang.Object retObjectMeasureText = null;
         try {
             retObjectMeasureText = classType.Invoke("MeasureText", text, font == null ? null : font.getJCOInstance(), proposedSize == null ? null : proposedSize.getJCOInstance());
-            JCObject objMeasureText = (JCObject)retObjectMeasureText;
-            return new Size(objMeasureText);
+            return new Size(retObjectMeasureText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMeasureText != null ? retObjectMeasureText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMeasureText != null ? retObjectMeasureText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -357,10 +352,9 @@ public class TextRenderer extends NetObject  {
         java.lang.Object retObjectMeasureText = null;
         try {
             retObjectMeasureText = classType.Invoke("MeasureText", text, font == null ? null : font.getJCOInstance(), proposedSize == null ? null : proposedSize.getJCOInstance(), flags == null ? null : flags.getJCOInstance());
-            JCObject objMeasureText = (JCObject)retObjectMeasureText;
-            return new Size(objMeasureText);
+            return new Size(retObjectMeasureText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMeasureText != null ? retObjectMeasureText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMeasureText != null ? retObjectMeasureText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -236,10 +236,9 @@ public class FlowDecision extends system.activities.statements.FlowNode  {
         java.lang.Object retObjectCondition = null;
         try {
             retObjectCondition = classInstance.Get("Condition");
-            JCObject val = (JCObject)retObjectCondition;
-            return new Activity_1(val);
+            return new Activity_1(retObjectCondition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCondition != null ? retObjectCondition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCondition != null ? retObjectCondition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -275,10 +274,9 @@ public class FlowDecision extends system.activities.statements.FlowNode  {
         java.lang.Object retObjectFalse = null;
         try {
             retObjectFalse = classInstance.Get("False");
-            JCObject val = (JCObject)retObjectFalse;
-            return new FlowNode(val);
+            return new FlowNode(retObjectFalse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFalse != null ? retObjectFalse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFalse != null ? retObjectFalse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -314,10 +312,9 @@ public class FlowDecision extends system.activities.statements.FlowNode  {
         java.lang.Object retObjectTrue = null;
         try {
             retObjectTrue = classInstance.Get("True");
-            JCObject val = (JCObject)retObjectTrue;
-            return new FlowNode(val);
+            return new FlowNode(retObjectTrue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrue != null ? retObjectTrue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrue != null ? retObjectTrue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

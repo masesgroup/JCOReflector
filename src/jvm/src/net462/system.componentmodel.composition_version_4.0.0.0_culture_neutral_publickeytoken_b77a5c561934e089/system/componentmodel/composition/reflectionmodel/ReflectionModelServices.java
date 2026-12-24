@@ -308,10 +308,9 @@ public class ReflectionModelServices extends NetObject  {
         java.lang.Object retObjectCreatePartDefinition = null;
         try {
             retObjectCreatePartDefinition = classType.Invoke("CreatePartDefinition", partType == null ? null : partType.getJCOInstance(), isDisposalRequired, imports == null ? null : imports.getJCOInstance(), exports == null ? null : exports.getJCOInstance(), metadata == null ? null : metadata.getJCOInstance(), origin == null ? null : origin.getJCOInstance());
-            JCObject objCreatePartDefinition = (JCObject)retObjectCreatePartDefinition;
-            return new ComposablePartDefinition(objCreatePartDefinition);
+            return new ComposablePartDefinition(retObjectCreatePartDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePartDefinition != null ? retObjectCreatePartDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePartDefinition != null ? retObjectCreatePartDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -354,10 +353,9 @@ public class ReflectionModelServices extends NetObject  {
         java.lang.Object retObjectCreateImportDefinition = null;
         try {
             retObjectCreateImportDefinition = classType.Invoke("CreateImportDefinition", importingMember == null ? null : importingMember.getJCOInstance(), contractName, requiredTypeIdentity, requiredMetadata == null ? null : requiredMetadata.getJCOInstance(), cardinality == null ? null : cardinality.getJCOInstance(), isRecomposable, isPreRequisite, requiredCreationPolicy == null ? null : requiredCreationPolicy.getJCOInstance(), metadata == null ? null : metadata.getJCOInstance(), isExportFactory, origin == null ? null : origin.getJCOInstance());
-            JCObject objCreateImportDefinition = (JCObject)retObjectCreateImportDefinition;
-            return new ContractBasedImportDefinition(objCreateImportDefinition);
+            return new ContractBasedImportDefinition(retObjectCreateImportDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateImportDefinition != null ? retObjectCreateImportDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateImportDefinition != null ? retObjectCreateImportDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -398,10 +396,9 @@ public class ReflectionModelServices extends NetObject  {
         java.lang.Object retObjectCreateImportDefinition = null;
         try {
             retObjectCreateImportDefinition = classType.Invoke("CreateImportDefinition", importingMember == null ? null : importingMember.getJCOInstance(), contractName, requiredTypeIdentity, requiredMetadata == null ? null : requiredMetadata.getJCOInstance(), cardinality == null ? null : cardinality.getJCOInstance(), isRecomposable, requiredCreationPolicy == null ? null : requiredCreationPolicy.getJCOInstance(), metadata == null ? null : metadata.getJCOInstance(), isExportFactory, origin == null ? null : origin.getJCOInstance());
-            JCObject objCreateImportDefinition = (JCObject)retObjectCreateImportDefinition;
-            return new ContractBasedImportDefinition(objCreateImportDefinition);
+            return new ContractBasedImportDefinition(retObjectCreateImportDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateImportDefinition != null ? retObjectCreateImportDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateImportDefinition != null ? retObjectCreateImportDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -438,10 +435,9 @@ public class ReflectionModelServices extends NetObject  {
         java.lang.Object retObjectCreateImportDefinition = null;
         try {
             retObjectCreateImportDefinition = classType.Invoke("CreateImportDefinition", importingMember == null ? null : importingMember.getJCOInstance(), contractName, requiredTypeIdentity, requiredMetadata == null ? null : requiredMetadata.getJCOInstance(), cardinality == null ? null : cardinality.getJCOInstance(), isRecomposable, requiredCreationPolicy == null ? null : requiredCreationPolicy.getJCOInstance(), origin == null ? null : origin.getJCOInstance());
-            JCObject objCreateImportDefinition = (JCObject)retObjectCreateImportDefinition;
-            return new ContractBasedImportDefinition(objCreateImportDefinition);
+            return new ContractBasedImportDefinition(retObjectCreateImportDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateImportDefinition != null ? retObjectCreateImportDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateImportDefinition != null ? retObjectCreateImportDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -482,10 +478,9 @@ public class ReflectionModelServices extends NetObject  {
         java.lang.Object retObjectCreateImportDefinition = null;
         try {
             retObjectCreateImportDefinition = classType.Invoke("CreateImportDefinition", parameter == null ? null : parameter.getJCOInstance(), contractName, requiredTypeIdentity, requiredMetadata == null ? null : requiredMetadata.getJCOInstance(), cardinality == null ? null : cardinality.getJCOInstance(), requiredCreationPolicy == null ? null : requiredCreationPolicy.getJCOInstance(), metadata == null ? null : metadata.getJCOInstance(), isExportFactory, origin == null ? null : origin.getJCOInstance());
-            JCObject objCreateImportDefinition = (JCObject)retObjectCreateImportDefinition;
-            return new ContractBasedImportDefinition(objCreateImportDefinition);
+            return new ContractBasedImportDefinition(retObjectCreateImportDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateImportDefinition != null ? retObjectCreateImportDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateImportDefinition != null ? retObjectCreateImportDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -523,10 +518,9 @@ public class ReflectionModelServices extends NetObject  {
         java.lang.Object retObjectCreateImportDefinition = null;
         try {
             retObjectCreateImportDefinition = classType.Invoke("CreateImportDefinition", parameter == null ? null : parameter.getJCOInstance(), contractName, requiredTypeIdentity, requiredMetadata == null ? null : requiredMetadata.getJCOInstance(), cardinality == null ? null : cardinality.getJCOInstance(), requiredCreationPolicy == null ? null : requiredCreationPolicy.getJCOInstance(), origin == null ? null : origin.getJCOInstance());
-            JCObject objCreateImportDefinition = (JCObject)retObjectCreateImportDefinition;
-            return new ContractBasedImportDefinition(objCreateImportDefinition);
+            return new ContractBasedImportDefinition(retObjectCreateImportDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateImportDefinition != null ? retObjectCreateImportDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateImportDefinition != null ? retObjectCreateImportDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -559,10 +553,9 @@ public class ReflectionModelServices extends NetObject  {
         java.lang.Object retObjectGetExportFactoryProductImportDefinition = null;
         try {
             retObjectGetExportFactoryProductImportDefinition = classType.Invoke("GetExportFactoryProductImportDefinition", importDefinition == null ? null : importDefinition.getJCOInstance());
-            JCObject objGetExportFactoryProductImportDefinition = (JCObject)retObjectGetExportFactoryProductImportDefinition;
-            return new ContractBasedImportDefinition(objGetExportFactoryProductImportDefinition);
+            return new ContractBasedImportDefinition(retObjectGetExportFactoryProductImportDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetExportFactoryProductImportDefinition != null ? retObjectGetExportFactoryProductImportDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetExportFactoryProductImportDefinition != null ? retObjectGetExportFactoryProductImportDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -598,10 +591,9 @@ public class ReflectionModelServices extends NetObject  {
         java.lang.Object retObjectCreateExportDefinition = null;
         try {
             retObjectCreateExportDefinition = classType.Invoke("CreateExportDefinition", exportingMember == null ? null : exportingMember.getJCOInstance(), contractName, metadata == null ? null : metadata.getJCOInstance(), origin == null ? null : origin.getJCOInstance());
-            JCObject objCreateExportDefinition = (JCObject)retObjectCreateExportDefinition;
-            return new ExportDefinition(objCreateExportDefinition);
+            return new ExportDefinition(retObjectCreateExportDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateExportDefinition != null ? retObjectCreateExportDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateExportDefinition != null ? retObjectCreateExportDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -634,10 +626,9 @@ public class ReflectionModelServices extends NetObject  {
         java.lang.Object retObjectGetExportingMember = null;
         try {
             retObjectGetExportingMember = classType.Invoke("GetExportingMember", exportDefinition == null ? null : exportDefinition.getJCOInstance());
-            JCObject objGetExportingMember = (JCObject)retObjectGetExportingMember;
-            return new LazyMemberInfo(objGetExportingMember);
+            return new LazyMemberInfo(retObjectGetExportingMember);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetExportingMember != null ? retObjectGetExportingMember.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetExportingMember != null ? retObjectGetExportingMember.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -670,10 +661,9 @@ public class ReflectionModelServices extends NetObject  {
         java.lang.Object retObjectGetImportingMember = null;
         try {
             retObjectGetImportingMember = classType.Invoke("GetImportingMember", importDefinition == null ? null : importDefinition.getJCOInstance());
-            JCObject objGetImportingMember = (JCObject)retObjectGetImportingMember;
-            return new LazyMemberInfo(objGetImportingMember);
+            return new LazyMemberInfo(retObjectGetImportingMember);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetImportingMember != null ? retObjectGetImportingMember.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetImportingMember != null ? retObjectGetImportingMember.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -706,10 +696,9 @@ public class ReflectionModelServices extends NetObject  {
         java.lang.Object retObjectGetImportingParameter = null;
         try {
             retObjectGetImportingParameter = classType.Invoke("GetImportingParameter", importDefinition == null ? null : importDefinition.getJCOInstance());
-            JCObject objGetImportingParameter = (JCObject)retObjectGetImportingParameter;
-            return new Lazy_1(objGetImportingParameter);
+            return new Lazy_1(retObjectGetImportingParameter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetImportingParameter != null ? retObjectGetImportingParameter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetImportingParameter != null ? retObjectGetImportingParameter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -733,10 +722,9 @@ public class ReflectionModelServices extends NetObject  {
         java.lang.Object retObjectGetPartType = null;
         try {
             retObjectGetPartType = classType.Invoke("GetPartType", partDefinition == null ? null : partDefinition.getJCOInstance());
-            JCObject objGetPartType = (JCObject)retObjectGetPartType;
-            return new Lazy_1(objGetPartType);
+            return new Lazy_1(retObjectGetPartType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPartType != null ? retObjectGetPartType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPartType != null ? retObjectGetPartType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

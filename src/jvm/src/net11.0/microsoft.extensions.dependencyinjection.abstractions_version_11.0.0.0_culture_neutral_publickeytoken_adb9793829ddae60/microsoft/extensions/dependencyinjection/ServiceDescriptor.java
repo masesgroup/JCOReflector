@@ -337,10 +337,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectDescribe = null;
         try {
             retObjectDescribe = classType.Invoke("Describe", serviceType == null ? null : serviceType.getJCOInstance(), implementationFactory, lifetime == null ? null : lifetime.getJCOInstance());
-            JCObject objDescribe = (JCObject)retObjectDescribe;
-            return new ServiceDescriptor(objDescribe);
+            return new ServiceDescriptor(retObjectDescribe);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDescribe != null ? retObjectDescribe.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDescribe != null ? retObjectDescribe.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -365,10 +364,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectDescribe = null;
         try {
             retObjectDescribe = classType.Invoke("Describe", serviceType == null ? null : serviceType.getJCOInstance(), implementationType == null ? null : implementationType.getJCOInstance(), lifetime == null ? null : lifetime.getJCOInstance());
-            JCObject objDescribe = (JCObject)retObjectDescribe;
-            return new ServiceDescriptor(objDescribe);
+            return new ServiceDescriptor(retObjectDescribe);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDescribe != null ? retObjectDescribe.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDescribe != null ? retObjectDescribe.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -396,10 +394,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectDescribeKeyed = null;
         try {
             retObjectDescribeKeyed = classType.Invoke("DescribeKeyed", serviceType == null ? null : serviceType.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance(), implementationFactory, lifetime == null ? null : lifetime.getJCOInstance());
-            JCObject objDescribeKeyed = (JCObject)retObjectDescribeKeyed;
-            return new ServiceDescriptor(objDescribeKeyed);
+            return new ServiceDescriptor(retObjectDescribeKeyed);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDescribeKeyed != null ? retObjectDescribeKeyed.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDescribeKeyed != null ? retObjectDescribeKeyed.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -427,10 +424,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectDescribeKeyed = null;
         try {
             retObjectDescribeKeyed = classType.Invoke("DescribeKeyed", serviceType == null ? null : serviceType.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance(), implementationType == null ? null : implementationType.getJCOInstance(), lifetime == null ? null : lifetime.getJCOInstance());
-            JCObject objDescribeKeyed = (JCObject)retObjectDescribeKeyed;
-            return new ServiceDescriptor(objDescribeKeyed);
+            return new ServiceDescriptor(retObjectDescribeKeyed);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDescribeKeyed != null ? retObjectDescribeKeyed.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDescribeKeyed != null ? retObjectDescribeKeyed.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -459,10 +455,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectKeyedScoped = null;
         try {
             retObjectKeyedScoped = classType.Invoke("KeyedScoped", service == null ? null : service.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance(), implementationFactory);
-            JCObject objKeyedScoped = (JCObject)retObjectKeyedScoped;
-            return new ServiceDescriptor(objKeyedScoped);
+            return new ServiceDescriptor(retObjectKeyedScoped);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyedScoped != null ? retObjectKeyedScoped.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyedScoped != null ? retObjectKeyedScoped.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -487,10 +482,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectKeyedScoped = null;
         try {
             retObjectKeyedScoped = classType.Invoke("KeyedScoped", service == null ? null : service.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance(), implementationType == null ? null : implementationType.getJCOInstance());
-            JCObject objKeyedScoped = (JCObject)retObjectKeyedScoped;
-            return new ServiceDescriptor(objKeyedScoped);
+            return new ServiceDescriptor(retObjectKeyedScoped);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyedScoped != null ? retObjectKeyedScoped.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyedScoped != null ? retObjectKeyedScoped.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -520,10 +514,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectKeyedScoped = null;
         try {
             retObjectKeyedScoped = classType.Invoke("KeyedScoped", serviceKey == null ? null : serviceKey.getJCOInstance(), implementationFactory);
-            JCObject objKeyedScoped = (JCObject)retObjectKeyedScoped;
-            return new ServiceDescriptor(objKeyedScoped);
+            return new ServiceDescriptor(retObjectKeyedScoped);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyedScoped != null ? retObjectKeyedScoped.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyedScoped != null ? retObjectKeyedScoped.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -546,10 +539,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectKeyedScoped = null;
         try {
             retObjectKeyedScoped = classType.Invoke("KeyedScoped", serviceKey == null ? null : serviceKey.getJCOInstance());
-            JCObject objKeyedScoped = (JCObject)retObjectKeyedScoped;
-            return new ServiceDescriptor(objKeyedScoped);
+            return new ServiceDescriptor(retObjectKeyedScoped);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyedScoped != null ? retObjectKeyedScoped.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyedScoped != null ? retObjectKeyedScoped.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -578,10 +570,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectKeyedSingleton = null;
         try {
             retObjectKeyedSingleton = classType.Invoke("KeyedSingleton", serviceType == null ? null : serviceType.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance(), implementationFactory);
-            JCObject objKeyedSingleton = (JCObject)retObjectKeyedSingleton;
-            return new ServiceDescriptor(objKeyedSingleton);
+            return new ServiceDescriptor(retObjectKeyedSingleton);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyedSingleton != null ? retObjectKeyedSingleton.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyedSingleton != null ? retObjectKeyedSingleton.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -610,10 +601,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectKeyedSingleton = null;
         try {
             retObjectKeyedSingleton = classType.Invoke("KeyedSingleton", serviceType == null ? null : serviceType.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance(), implementationInstance == null ? null : implementationInstance.getJCOInstance());
-            JCObject objKeyedSingleton = (JCObject)retObjectKeyedSingleton;
-            return new ServiceDescriptor(objKeyedSingleton);
+            return new ServiceDescriptor(retObjectKeyedSingleton);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyedSingleton != null ? retObjectKeyedSingleton.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyedSingleton != null ? retObjectKeyedSingleton.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -642,10 +632,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectKeyedSingleton = null;
         try {
             retObjectKeyedSingleton = classType.Invoke("KeyedSingleton", service == null ? null : service.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance(), implementationType == null ? null : implementationType.getJCOInstance());
-            JCObject objKeyedSingleton = (JCObject)retObjectKeyedSingleton;
-            return new ServiceDescriptor(objKeyedSingleton);
+            return new ServiceDescriptor(retObjectKeyedSingleton);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyedSingleton != null ? retObjectKeyedSingleton.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyedSingleton != null ? retObjectKeyedSingleton.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -675,10 +664,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectKeyedSingleton = null;
         try {
             retObjectKeyedSingleton = classType.Invoke("KeyedSingleton", serviceKey == null ? null : serviceKey.getJCOInstance(), implementationFactory);
-            JCObject objKeyedSingleton = (JCObject)retObjectKeyedSingleton;
-            return new ServiceDescriptor(objKeyedSingleton);
+            return new ServiceDescriptor(retObjectKeyedSingleton);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyedSingleton != null ? retObjectKeyedSingleton.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyedSingleton != null ? retObjectKeyedSingleton.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -701,10 +689,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectKeyedSingleton = null;
         try {
             retObjectKeyedSingleton = classType.Invoke("KeyedSingleton", serviceKey == null ? null : serviceKey.getJCOInstance());
-            JCObject objKeyedSingleton = (JCObject)retObjectKeyedSingleton;
-            return new ServiceDescriptor(objKeyedSingleton);
+            return new ServiceDescriptor(retObjectKeyedSingleton);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyedSingleton != null ? retObjectKeyedSingleton.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyedSingleton != null ? retObjectKeyedSingleton.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -733,10 +720,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectKeyedSingleton = null;
         try {
             retObjectKeyedSingleton = classType.Invoke("KeyedSingleton", serviceKey == null ? null : serviceKey.getJCOInstance(), implementationInstance == null ? null : ((IJCOBridgeReflected)implementationInstance).getJCOInstance());
-            JCObject objKeyedSingleton = (JCObject)retObjectKeyedSingleton;
-            return new ServiceDescriptor(objKeyedSingleton);
+            return new ServiceDescriptor(retObjectKeyedSingleton);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyedSingleton != null ? retObjectKeyedSingleton.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyedSingleton != null ? retObjectKeyedSingleton.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -765,10 +751,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectKeyedTransient = null;
         try {
             retObjectKeyedTransient = classType.Invoke("KeyedTransient", service == null ? null : service.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance(), implementationFactory);
-            JCObject objKeyedTransient = (JCObject)retObjectKeyedTransient;
-            return new ServiceDescriptor(objKeyedTransient);
+            return new ServiceDescriptor(retObjectKeyedTransient);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyedTransient != null ? retObjectKeyedTransient.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyedTransient != null ? retObjectKeyedTransient.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -797,10 +782,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectKeyedTransient = null;
         try {
             retObjectKeyedTransient = classType.Invoke("KeyedTransient", service == null ? null : service.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance(), implementationType == null ? null : implementationType.getJCOInstance());
-            JCObject objKeyedTransient = (JCObject)retObjectKeyedTransient;
-            return new ServiceDescriptor(objKeyedTransient);
+            return new ServiceDescriptor(retObjectKeyedTransient);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyedTransient != null ? retObjectKeyedTransient.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyedTransient != null ? retObjectKeyedTransient.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -830,10 +814,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectKeyedTransient = null;
         try {
             retObjectKeyedTransient = classType.Invoke("KeyedTransient", serviceKey == null ? null : serviceKey.getJCOInstance(), implementationFactory);
-            JCObject objKeyedTransient = (JCObject)retObjectKeyedTransient;
-            return new ServiceDescriptor(objKeyedTransient);
+            return new ServiceDescriptor(retObjectKeyedTransient);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyedTransient != null ? retObjectKeyedTransient.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyedTransient != null ? retObjectKeyedTransient.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -856,10 +839,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectKeyedTransient = null;
         try {
             retObjectKeyedTransient = classType.Invoke("KeyedTransient", serviceKey == null ? null : serviceKey.getJCOInstance());
-            JCObject objKeyedTransient = (JCObject)retObjectKeyedTransient;
-            return new ServiceDescriptor(objKeyedTransient);
+            return new ServiceDescriptor(retObjectKeyedTransient);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyedTransient != null ? retObjectKeyedTransient.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyedTransient != null ? retObjectKeyedTransient.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -887,10 +869,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectScoped = null;
         try {
             retObjectScoped = classType.Invoke("Scoped", service == null ? null : service.getJCOInstance(), implementationFactory);
-            JCObject objScoped = (JCObject)retObjectScoped;
-            return new ServiceDescriptor(objScoped);
+            return new ServiceDescriptor(retObjectScoped);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScoped != null ? retObjectScoped.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScoped != null ? retObjectScoped.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -912,10 +893,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectScoped = null;
         try {
             retObjectScoped = classType.Invoke("Scoped", service == null ? null : service.getJCOInstance(), implementationType == null ? null : implementationType.getJCOInstance());
-            JCObject objScoped = (JCObject)retObjectScoped;
-            return new ServiceDescriptor(objScoped);
+            return new ServiceDescriptor(retObjectScoped);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScoped != null ? retObjectScoped.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScoped != null ? retObjectScoped.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -937,10 +917,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectScoped = null;
         try {
             retObjectScoped = classType.Invoke("Scoped");
-            JCObject objScoped = (JCObject)retObjectScoped;
-            return new ServiceDescriptor(objScoped);
+            return new ServiceDescriptor(retObjectScoped);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScoped != null ? retObjectScoped.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScoped != null ? retObjectScoped.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -969,10 +948,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectScoped = null;
         try {
             retObjectScoped = classType.Invoke("Scoped", implementationFactory);
-            JCObject objScoped = (JCObject)retObjectScoped;
-            return new ServiceDescriptor(objScoped);
+            return new ServiceDescriptor(retObjectScoped);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScoped != null ? retObjectScoped.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScoped != null ? retObjectScoped.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1000,10 +978,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectSingleton = null;
         try {
             retObjectSingleton = classType.Invoke("Singleton", serviceType == null ? null : serviceType.getJCOInstance(), implementationFactory);
-            JCObject objSingleton = (JCObject)retObjectSingleton;
-            return new ServiceDescriptor(objSingleton);
+            return new ServiceDescriptor(retObjectSingleton);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSingleton != null ? retObjectSingleton.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSingleton != null ? retObjectSingleton.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1031,10 +1008,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectSingleton = null;
         try {
             retObjectSingleton = classType.Invoke("Singleton", serviceType == null ? null : serviceType.getJCOInstance(), implementationInstance == null ? null : implementationInstance.getJCOInstance());
-            JCObject objSingleton = (JCObject)retObjectSingleton;
-            return new ServiceDescriptor(objSingleton);
+            return new ServiceDescriptor(retObjectSingleton);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSingleton != null ? retObjectSingleton.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSingleton != null ? retObjectSingleton.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1062,10 +1038,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectSingleton = null;
         try {
             retObjectSingleton = classType.Invoke("Singleton", service == null ? null : service.getJCOInstance(), implementationType == null ? null : implementationType.getJCOInstance());
-            JCObject objSingleton = (JCObject)retObjectSingleton;
-            return new ServiceDescriptor(objSingleton);
+            return new ServiceDescriptor(retObjectSingleton);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSingleton != null ? retObjectSingleton.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSingleton != null ? retObjectSingleton.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1087,10 +1062,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectSingleton = null;
         try {
             retObjectSingleton = classType.Invoke("Singleton");
-            JCObject objSingleton = (JCObject)retObjectSingleton;
-            return new ServiceDescriptor(objSingleton);
+            return new ServiceDescriptor(retObjectSingleton);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSingleton != null ? retObjectSingleton.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSingleton != null ? retObjectSingleton.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1119,10 +1093,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectSingleton = null;
         try {
             retObjectSingleton = classType.Invoke("Singleton", implementationFactory);
-            JCObject objSingleton = (JCObject)retObjectSingleton;
-            return new ServiceDescriptor(objSingleton);
+            return new ServiceDescriptor(retObjectSingleton);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSingleton != null ? retObjectSingleton.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSingleton != null ? retObjectSingleton.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1150,10 +1123,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectSingleton = null;
         try {
             retObjectSingleton = classType.Invoke("Singleton", implementationInstance == null ? null : ((IJCOBridgeReflected)implementationInstance).getJCOInstance());
-            JCObject objSingleton = (JCObject)retObjectSingleton;
-            return new ServiceDescriptor(objSingleton);
+            return new ServiceDescriptor(retObjectSingleton);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSingleton != null ? retObjectSingleton.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSingleton != null ? retObjectSingleton.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1181,10 +1153,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectTransient = null;
         try {
             retObjectTransient = classType.Invoke("Transient", service == null ? null : service.getJCOInstance(), implementationFactory);
-            JCObject objTransient = (JCObject)retObjectTransient;
-            return new ServiceDescriptor(objTransient);
+            return new ServiceDescriptor(retObjectTransient);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransient != null ? retObjectTransient.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransient != null ? retObjectTransient.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1212,10 +1183,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectTransient = null;
         try {
             retObjectTransient = classType.Invoke("Transient", service == null ? null : service.getJCOInstance(), implementationType == null ? null : implementationType.getJCOInstance());
-            JCObject objTransient = (JCObject)retObjectTransient;
-            return new ServiceDescriptor(objTransient);
+            return new ServiceDescriptor(retObjectTransient);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransient != null ? retObjectTransient.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransient != null ? retObjectTransient.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1237,10 +1207,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectTransient = null;
         try {
             retObjectTransient = classType.Invoke("Transient");
-            JCObject objTransient = (JCObject)retObjectTransient;
-            return new ServiceDescriptor(objTransient);
+            return new ServiceDescriptor(retObjectTransient);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransient != null ? retObjectTransient.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransient != null ? retObjectTransient.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1269,10 +1238,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectTransient = null;
         try {
             retObjectTransient = classType.Invoke("Transient", implementationFactory);
-            JCObject objTransient = (JCObject)retObjectTransient;
-            return new ServiceDescriptor(objTransient);
+            return new ServiceDescriptor(retObjectTransient);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransient != null ? retObjectTransient.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransient != null ? retObjectTransient.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1316,10 +1284,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectLifetime = null;
         try {
             retObjectLifetime = classInstance.Get("Lifetime");
-            JCObject val = (JCObject)retObjectLifetime;
-            return new ServiceLifetime(val);
+            return new ServiceLifetime(retObjectLifetime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLifetime != null ? retObjectLifetime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLifetime != null ? retObjectLifetime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1388,10 +1355,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectImplementationInstance = null;
         try {
             retObjectImplementationInstance = classInstance.Get("ImplementationInstance");
-            JCObject val = (JCObject)retObjectImplementationInstance;
-            return new NetObject(val);
+            return new NetObject(retObjectImplementationInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImplementationInstance != null ? retObjectImplementationInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImplementationInstance != null ? retObjectImplementationInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1418,10 +1384,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectKeyedImplementationInstance = null;
         try {
             retObjectKeyedImplementationInstance = classInstance.Get("KeyedImplementationInstance");
-            JCObject val = (JCObject)retObjectKeyedImplementationInstance;
-            return new NetObject(val);
+            return new NetObject(retObjectKeyedImplementationInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyedImplementationInstance != null ? retObjectKeyedImplementationInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyedImplementationInstance != null ? retObjectKeyedImplementationInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1440,10 +1405,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectServiceKey = null;
         try {
             retObjectServiceKey = classInstance.Get("ServiceKey");
-            JCObject val = (JCObject)retObjectServiceKey;
-            return new NetObject(val);
+            return new NetObject(retObjectServiceKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServiceKey != null ? retObjectServiceKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServiceKey != null ? retObjectServiceKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1462,10 +1426,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectImplementationType = null;
         try {
             retObjectImplementationType = classInstance.Get("ImplementationType");
-            JCObject val = (JCObject)retObjectImplementationType;
-            return new NetType(val);
+            return new NetType(retObjectImplementationType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImplementationType != null ? retObjectImplementationType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImplementationType != null ? retObjectImplementationType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1492,10 +1455,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectKeyedImplementationType = null;
         try {
             retObjectKeyedImplementationType = classInstance.Get("KeyedImplementationType");
-            JCObject val = (JCObject)retObjectKeyedImplementationType;
-            return new NetType(val);
+            return new NetType(retObjectKeyedImplementationType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyedImplementationType != null ? retObjectKeyedImplementationType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyedImplementationType != null ? retObjectKeyedImplementationType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1514,10 +1476,9 @@ public class ServiceDescriptor extends NetObject  {
         java.lang.Object retObjectServiceType = null;
         try {
             retObjectServiceType = classInstance.Get("ServiceType");
-            JCObject val = (JCObject)retObjectServiceType;
-            return new NetType(val);
+            return new NetType(retObjectServiceType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServiceType != null ? retObjectServiceType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServiceType != null ? retObjectServiceType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

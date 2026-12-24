@@ -175,10 +175,9 @@ public class DpiChangedEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectNewDpi = null;
         try {
             retObjectNewDpi = classInstance.Get("NewDpi");
-            JCObject val = (JCObject)retObjectNewDpi;
-            return new DpiScale(val);
+            return new DpiScale(retObjectNewDpi);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewDpi != null ? retObjectNewDpi.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewDpi != null ? retObjectNewDpi.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -214,10 +213,9 @@ public class DpiChangedEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectOldDpi = null;
         try {
             retObjectOldDpi = classInstance.Get("OldDpi");
-            JCObject val = (JCObject)retObjectOldDpi;
-            return new DpiScale(val);
+            return new DpiScale(retObjectOldDpi);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOldDpi != null ? retObjectOldDpi.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOldDpi != null ? retObjectOldDpi.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

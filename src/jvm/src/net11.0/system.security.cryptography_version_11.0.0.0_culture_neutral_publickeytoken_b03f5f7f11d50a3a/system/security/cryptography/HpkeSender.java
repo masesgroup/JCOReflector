@@ -366,10 +366,9 @@ public class HpkeSender extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSuite = null;
         try {
             retObjectSuite = classInstance.Get("Suite");
-            JCObject val = (JCObject)retObjectSuite;
-            return new HpkeSuite(val);
+            return new HpkeSuite(retObjectSuite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSuite != null ? retObjectSuite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSuite != null ? retObjectSuite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

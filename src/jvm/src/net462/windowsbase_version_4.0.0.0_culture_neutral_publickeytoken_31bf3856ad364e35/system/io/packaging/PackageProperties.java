@@ -203,10 +203,9 @@ public class PackageProperties extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreated = null;
         try {
             retObjectCreated = classInstance.Get("Created");
-            JCObject val = (JCObject)retObjectCreated;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectCreated);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreated != null ? retObjectCreated.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreated != null ? retObjectCreated.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -242,10 +241,9 @@ public class PackageProperties extends NetObject implements AutoCloseable {
         java.lang.Object retObjectLastPrinted = null;
         try {
             retObjectLastPrinted = classInstance.Get("LastPrinted");
-            JCObject val = (JCObject)retObjectLastPrinted;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectLastPrinted);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastPrinted != null ? retObjectLastPrinted.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastPrinted != null ? retObjectLastPrinted.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -281,10 +279,9 @@ public class PackageProperties extends NetObject implements AutoCloseable {
         java.lang.Object retObjectModified = null;
         try {
             retObjectModified = classInstance.Get("Modified");
-            JCObject val = (JCObject)retObjectModified;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectModified);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModified != null ? retObjectModified.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModified != null ? retObjectModified.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

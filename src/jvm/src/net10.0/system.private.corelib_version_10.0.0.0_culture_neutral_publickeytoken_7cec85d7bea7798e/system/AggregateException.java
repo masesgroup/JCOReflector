@@ -310,10 +310,9 @@ public class AggregateException extends NetException {
         java.lang.Object retObjectFlatten = null;
         try {
             retObjectFlatten = classInstance.Invoke("Flatten");
-            JCObject objFlatten = (JCObject)retObjectFlatten;
-            return new AggregateException(objFlatten);
+            return new AggregateException(retObjectFlatten);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlatten != null ? retObjectFlatten.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlatten != null ? retObjectFlatten.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -337,10 +336,9 @@ public class AggregateException extends NetException {
         java.lang.Object retObjectGetBaseException = null;
         try {
             retObjectGetBaseException = classInstance.Invoke("GetBaseException");
-            JCObject objGetBaseException = (JCObject)retObjectGetBaseException;
-            return new NetException(objGetBaseException);
+            return new NetException(retObjectGetBaseException);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBaseException != null ? retObjectGetBaseException.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBaseException != null ? retObjectGetBaseException.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -427,10 +425,9 @@ public class AggregateException extends NetException {
         java.lang.Object retObjectInnerExceptions = null;
         try {
             retObjectInnerExceptions = classInstance.Get("InnerExceptions");
-            JCObject val = (JCObject)retObjectInnerExceptions;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectInnerExceptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInnerExceptions != null ? retObjectInnerExceptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInnerExceptions != null ? retObjectInnerExceptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

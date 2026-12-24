@@ -201,10 +201,9 @@ public class MediaPermissionAttribute extends system.security.permissions.CodeAc
         java.lang.Object retObjectCreatePermission = null;
         try {
             retObjectCreatePermission = classInstance.Invoke("CreatePermission");
-            JCObject objCreatePermission = (JCObject)retObjectCreatePermission;
-            return new IPermissionImplementation(objCreatePermission);
+            return new IPermissionImplementation(retObjectCreatePermission);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePermission != null ? retObjectCreatePermission.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePermission != null ? retObjectCreatePermission.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -227,10 +226,9 @@ public class MediaPermissionAttribute extends system.security.permissions.CodeAc
         java.lang.Object retObjectAudio = null;
         try {
             retObjectAudio = classInstance.Get("Audio");
-            JCObject val = (JCObject)retObjectAudio;
-            return new MediaPermissionAudio(val);
+            return new MediaPermissionAudio(retObjectAudio);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAudio != null ? retObjectAudio.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAudio != null ? retObjectAudio.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +272,9 @@ public class MediaPermissionAttribute extends system.security.permissions.CodeAc
         java.lang.Object retObjectImage = null;
         try {
             retObjectImage = classInstance.Get("Image");
-            JCObject val = (JCObject)retObjectImage;
-            return new MediaPermissionImage(val);
+            return new MediaPermissionImage(retObjectImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImage != null ? retObjectImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImage != null ? retObjectImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -321,10 +318,9 @@ public class MediaPermissionAttribute extends system.security.permissions.CodeAc
         java.lang.Object retObjectVideo = null;
         try {
             retObjectVideo = classInstance.Get("Video");
-            JCObject val = (JCObject)retObjectVideo;
-            return new MediaPermissionVideo(val);
+            return new MediaPermissionVideo(retObjectVideo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVideo != null ? retObjectVideo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVideo != null ? retObjectVideo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

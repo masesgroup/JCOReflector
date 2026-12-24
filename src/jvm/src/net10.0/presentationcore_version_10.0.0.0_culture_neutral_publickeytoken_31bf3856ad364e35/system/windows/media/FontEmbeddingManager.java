@@ -199,10 +199,9 @@ public class FontEmbeddingManager extends NetObject  {
         java.lang.Object retObjectGetUsedGlyphs = null;
         try {
             retObjectGetUsedGlyphs = classInstance.Invoke("GetUsedGlyphs", glyphTypeface == null ? null : glyphTypeface.getJCOInstance());
-            JCObject objGetUsedGlyphs = (JCObject)retObjectGetUsedGlyphs;
-            return new ICollection_1Implementation(objGetUsedGlyphs);
+            return new ICollection_1Implementation(retObjectGetUsedGlyphs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUsedGlyphs != null ? retObjectGetUsedGlyphs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUsedGlyphs != null ? retObjectGetUsedGlyphs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -259,10 +258,9 @@ public class FontEmbeddingManager extends NetObject  {
         java.lang.Object retObjectGlyphTypefaceUris = null;
         try {
             retObjectGlyphTypefaceUris = classInstance.Get("GlyphTypefaceUris");
-            JCObject val = (JCObject)retObjectGlyphTypefaceUris;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectGlyphTypefaceUris);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGlyphTypefaceUris != null ? retObjectGlyphTypefaceUris.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGlyphTypefaceUris != null ? retObjectGlyphTypefaceUris.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

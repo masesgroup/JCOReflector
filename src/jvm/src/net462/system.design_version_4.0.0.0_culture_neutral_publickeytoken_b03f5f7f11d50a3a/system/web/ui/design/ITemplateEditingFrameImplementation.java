@@ -443,10 +443,9 @@ public class ITemplateEditingFrameImplementation extends NetObject implements IT
         java.lang.Object retObjectVerb = null;
         try {
             retObjectVerb = classInstance.Get("Verb");
-            JCObject val = (JCObject)retObjectVerb;
-            return new TemplateEditingVerb(val);
+            return new TemplateEditingVerb(retObjectVerb);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerb != null ? retObjectVerb.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerb != null ? retObjectVerb.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -482,10 +481,9 @@ public class ITemplateEditingFrameImplementation extends NetObject implements IT
         java.lang.Object retObjectControlStyle = null;
         try {
             retObjectControlStyle = classInstance.Get("ControlStyle");
-            JCObject val = (JCObject)retObjectControlStyle;
-            return new Style(val);
+            return new Style(retObjectControlStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectControlStyle != null ? retObjectControlStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectControlStyle != null ? retObjectControlStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

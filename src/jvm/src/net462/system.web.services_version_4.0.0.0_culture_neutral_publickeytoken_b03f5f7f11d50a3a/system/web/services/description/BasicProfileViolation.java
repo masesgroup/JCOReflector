@@ -175,10 +175,9 @@ public class BasicProfileViolation extends NetObject  {
         java.lang.Object retObjectElements = null;
         try {
             retObjectElements = classInstance.Get("Elements");
-            JCObject val = (JCObject)retObjectElements;
-            return new StringCollection(val);
+            return new StringCollection(retObjectElements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectElements != null ? retObjectElements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectElements != null ? retObjectElements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -260,10 +259,9 @@ public class BasicProfileViolation extends NetObject  {
         java.lang.Object retObjectClaims = null;
         try {
             retObjectClaims = classInstance.Get("Claims");
-            JCObject val = (JCObject)retObjectClaims;
-            return new WsiProfiles(val);
+            return new WsiProfiles(retObjectClaims);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClaims != null ? retObjectClaims.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClaims != null ? retObjectClaims.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

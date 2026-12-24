@@ -239,10 +239,9 @@ public class WebControlToolboxItem extends system.drawing.design.ToolboxItem  {
         java.lang.Object retObjectGetToolAttributeValue = null;
         try {
             retObjectGetToolAttributeValue = classInstance.Invoke("GetToolAttributeValue", host == null ? null : host.getJCOInstance(), attributeType == null ? null : attributeType.getJCOInstance());
-            JCObject objGetToolAttributeValue = (JCObject)retObjectGetToolAttributeValue;
-            return new NetObject(objGetToolAttributeValue);
+            return new NetObject(retObjectGetToolAttributeValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetToolAttributeValue != null ? retObjectGetToolAttributeValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetToolAttributeValue != null ? retObjectGetToolAttributeValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -312,10 +311,9 @@ public class WebControlToolboxItem extends system.drawing.design.ToolboxItem  {
         java.lang.Object retObjectGetToolType = null;
         try {
             retObjectGetToolType = classInstance.Invoke("GetToolType", host == null ? null : host.getJCOInstance());
-            JCObject objGetToolType = (JCObject)retObjectGetToolType;
-            return new NetType(objGetToolType);
+            return new NetType(retObjectGetToolType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetToolType != null ? retObjectGetToolType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetToolType != null ? retObjectGetToolType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

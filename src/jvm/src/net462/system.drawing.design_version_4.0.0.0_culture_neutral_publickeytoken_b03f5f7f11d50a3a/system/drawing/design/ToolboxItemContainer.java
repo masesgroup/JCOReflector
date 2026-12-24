@@ -236,10 +236,9 @@ public class ToolboxItemContainer extends NetObject  {
         java.lang.Object retObjectGetFilter = null;
         try {
             retObjectGetFilter = classInstance.Invoke("GetFilter", creators == null ? null : creators.getJCOInstance());
-            JCObject objGetFilter = (JCObject)retObjectGetFilter;
-            return new ICollectionImplementation(objGetFilter);
+            return new ICollectionImplementation(retObjectGetFilter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFilter != null ? retObjectGetFilter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFilter != null ? retObjectGetFilter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -273,10 +272,9 @@ public class ToolboxItemContainer extends NetObject  {
         java.lang.Object retObjectGetToolboxItem = null;
         try {
             retObjectGetToolboxItem = classInstance.Invoke("GetToolboxItem", creators == null ? null : creators.getJCOInstance());
-            JCObject objGetToolboxItem = (JCObject)retObjectGetToolboxItem;
-            return new ToolboxItem(objGetToolboxItem);
+            return new ToolboxItem(retObjectGetToolboxItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetToolboxItem != null ? retObjectGetToolboxItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetToolboxItem != null ? retObjectGetToolboxItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -390,10 +388,9 @@ public class ToolboxItemContainer extends NetObject  {
         java.lang.Object retObjectToolboxData = null;
         try {
             retObjectToolboxData = classInstance.Get("ToolboxData");
-            JCObject val = (JCObject)retObjectToolboxData;
-            return new IDataObjectImplementation(val);
+            return new IDataObjectImplementation(retObjectToolboxData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToolboxData != null ? retObjectToolboxData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToolboxData != null ? retObjectToolboxData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

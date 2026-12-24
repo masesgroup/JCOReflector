@@ -174,10 +174,9 @@ public class CacheEntryChangeMonitor extends system.runtime.caching.ChangeMonito
         java.lang.Object retObjectCacheKeys = null;
         try {
             retObjectCacheKeys = classInstance.Get("CacheKeys");
-            JCObject val = (JCObject)retObjectCacheKeys;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectCacheKeys);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCacheKeys != null ? retObjectCacheKeys.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCacheKeys != null ? retObjectCacheKeys.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -196,10 +195,9 @@ public class CacheEntryChangeMonitor extends system.runtime.caching.ChangeMonito
         java.lang.Object retObjectLastModified = null;
         try {
             retObjectLastModified = classInstance.Get("LastModified");
-            JCObject val = (JCObject)retObjectLastModified;
-            return new DateTimeOffset(val);
+            return new DateTimeOffset(retObjectLastModified);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastModified != null ? retObjectLastModified.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastModified != null ? retObjectLastModified.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

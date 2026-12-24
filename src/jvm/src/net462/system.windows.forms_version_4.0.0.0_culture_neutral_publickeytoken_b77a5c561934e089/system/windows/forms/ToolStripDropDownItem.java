@@ -288,10 +288,9 @@ public class ToolStripDropDownItem extends system.windows.forms.ToolStripItem  {
         java.lang.Object retObjectDropDown = null;
         try {
             retObjectDropDown = classInstance.Get("DropDown");
-            JCObject val = (JCObject)retObjectDropDown;
-            return new ToolStripDropDown(val);
+            return new ToolStripDropDown(retObjectDropDown);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDropDown != null ? retObjectDropDown.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDropDown != null ? retObjectDropDown.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -337,10 +336,9 @@ public class ToolStripDropDownItem extends system.windows.forms.ToolStripItem  {
         java.lang.Object retObjectDropDownDirection = null;
         try {
             retObjectDropDownDirection = classInstance.Get("DropDownDirection");
-            JCObject val = (JCObject)retObjectDropDownDirection;
-            return new ToolStripDropDownDirection(val);
+            return new ToolStripDropDownDirection(retObjectDropDownDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDropDownDirection != null ? retObjectDropDownDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDropDownDirection != null ? retObjectDropDownDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -398,10 +396,9 @@ public class ToolStripDropDownItem extends system.windows.forms.ToolStripItem  {
         java.lang.Object retObjectDropDownItems = null;
         try {
             retObjectDropDownItems = classInstance.Get("DropDownItems");
-            JCObject val = (JCObject)retObjectDropDownItems;
-            return new ToolStripItemCollection(val);
+            return new ToolStripItemCollection(retObjectDropDownItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDropDownItems != null ? retObjectDropDownItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDropDownItems != null ? retObjectDropDownItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

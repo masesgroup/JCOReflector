@@ -207,10 +207,9 @@ public class StrokeCollectionChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectAdded = null;
         try {
             retObjectAdded = classInstance.Get("Added");
-            JCObject val = (JCObject)retObjectAdded;
-            return new StrokeCollection(val);
+            return new StrokeCollection(retObjectAdded);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdded != null ? retObjectAdded.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdded != null ? retObjectAdded.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -232,10 +231,9 @@ public class StrokeCollectionChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectRemoved = null;
         try {
             retObjectRemoved = classInstance.Get("Removed");
-            JCObject val = (JCObject)retObjectRemoved;
-            return new StrokeCollection(val);
+            return new StrokeCollection(retObjectRemoved);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoved != null ? retObjectRemoved.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoved != null ? retObjectRemoved.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

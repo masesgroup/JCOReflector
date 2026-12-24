@@ -269,10 +269,9 @@ public class TextRunBounds extends NetObject  {
         java.lang.Object retObjectTextRun = null;
         try {
             retObjectTextRun = classInstance.Get("TextRun");
-            JCObject val = (JCObject)retObjectTextRun;
-            return new TextRun(val);
+            return new TextRun(retObjectTextRun);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextRun != null ? retObjectTextRun.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextRun != null ? retObjectTextRun.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -291,10 +290,9 @@ public class TextRunBounds extends NetObject  {
         java.lang.Object retObjectRectangle = null;
         try {
             retObjectRectangle = classInstance.Get("Rectangle");
-            JCObject val = (JCObject)retObjectRectangle;
-            return new Rect(val);
+            return new Rect(retObjectRectangle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRectangle != null ? retObjectRectangle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRectangle != null ? retObjectRectangle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

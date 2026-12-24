@@ -240,10 +240,9 @@ public class MaskInputRejectedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectRejectionHint = null;
         try {
             retObjectRejectionHint = classInstance.Get("RejectionHint");
-            JCObject val = (JCObject)retObjectRejectionHint;
-            return new MaskedTextResultHint(val);
+            return new MaskedTextResultHint(retObjectRejectionHint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRejectionHint != null ? retObjectRejectionHint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRejectionHint != null ? retObjectRejectionHint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

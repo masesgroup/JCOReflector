@@ -597,10 +597,9 @@ public class MachineKeySection extends system.configuration.ConfigurationSection
         java.lang.Object retObjectCompatibilityMode = null;
         try {
             retObjectCompatibilityMode = classInstance.Get("CompatibilityMode");
-            JCObject val = (JCObject)retObjectCompatibilityMode;
-            return new MachineKeyCompatibilityMode(val);
+            return new MachineKeyCompatibilityMode(retObjectCompatibilityMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompatibilityMode != null ? retObjectCompatibilityMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompatibilityMode != null ? retObjectCompatibilityMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -662,10 +661,9 @@ public class MachineKeySection extends system.configuration.ConfigurationSection
         java.lang.Object retObjectValidation = null;
         try {
             retObjectValidation = classInstance.Get("Validation");
-            JCObject val = (JCObject)retObjectValidation;
-            return new MachineKeyValidation(val);
+            return new MachineKeyValidation(retObjectValidation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidation != null ? retObjectValidation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidation != null ? retObjectValidation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

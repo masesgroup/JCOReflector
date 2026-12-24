@@ -182,10 +182,9 @@ public class IDesignerDataSchemaImplementation extends NetObject implements IDes
         java.lang.Object retObjectGetSchemaItems = null;
         try {
             retObjectGetSchemaItems = classInstance.Invoke("GetSchemaItems", schemaClass == null ? null : schemaClass.getJCOInstance());
-            JCObject objGetSchemaItems = (JCObject)retObjectGetSchemaItems;
-            return new ICollectionImplementation(objGetSchemaItems);
+            return new ICollectionImplementation(retObjectGetSchemaItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSchemaItems != null ? retObjectGetSchemaItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSchemaItems != null ? retObjectGetSchemaItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

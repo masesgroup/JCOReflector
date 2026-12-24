@@ -258,10 +258,9 @@ public class ArrayWithOffset extends system.ValueType  {
         java.lang.Object retObjectGetArray = null;
         try {
             retObjectGetArray = classInstance.Invoke("GetArray");
-            JCObject objGetArray = (JCObject)retObjectGetArray;
-            return new NetObject(objGetArray);
+            return new NetObject(retObjectGetArray);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetArray != null ? retObjectGetArray.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetArray != null ? retObjectGetArray.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

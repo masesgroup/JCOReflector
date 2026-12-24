@@ -164,10 +164,9 @@ public class IInteractiveChannelInitializerImplementation extends NetObject impl
         java.lang.Object retObjectBeginDisplayInitializationUI = null;
         try {
             retObjectBeginDisplayInitializationUI = classInstance.Invoke("BeginDisplayInitializationUI", channel == null ? null : channel.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginDisplayInitializationUI = (JCObject)retObjectBeginDisplayInitializationUI;
-            return new IAsyncResultImplementation(objBeginDisplayInitializationUI);
+            return new IAsyncResultImplementation(retObjectBeginDisplayInitializationUI);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginDisplayInitializationUI != null ? retObjectBeginDisplayInitializationUI.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginDisplayInitializationUI != null ? retObjectBeginDisplayInitializationUI.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

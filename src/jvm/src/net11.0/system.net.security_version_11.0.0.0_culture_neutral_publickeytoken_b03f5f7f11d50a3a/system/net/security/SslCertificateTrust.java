@@ -182,10 +182,9 @@ public class SslCertificateTrust extends NetObject  {
         java.lang.Object retObjectCreateForX509Collection = null;
         try {
             retObjectCreateForX509Collection = classType.Invoke("CreateForX509Collection", trustList == null ? null : trustList.getJCOInstance(), sendTrustInHandshake);
-            JCObject objCreateForX509Collection = (JCObject)retObjectCreateForX509Collection;
-            return new SslCertificateTrust(objCreateForX509Collection);
+            return new SslCertificateTrust(retObjectCreateForX509Collection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateForX509Collection != null ? retObjectCreateForX509Collection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateForX509Collection != null ? retObjectCreateForX509Collection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -218,10 +217,9 @@ public class SslCertificateTrust extends NetObject  {
         java.lang.Object retObjectCreateForX509Store = null;
         try {
             retObjectCreateForX509Store = classType.Invoke("CreateForX509Store", store == null ? null : store.getJCOInstance(), sendTrustInHandshake);
-            JCObject objCreateForX509Store = (JCObject)retObjectCreateForX509Store;
-            return new SslCertificateTrust(objCreateForX509Store);
+            return new SslCertificateTrust(retObjectCreateForX509Store);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateForX509Store != null ? retObjectCreateForX509Store.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateForX509Store != null ? retObjectCreateForX509Store.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

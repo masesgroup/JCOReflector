@@ -186,10 +186,9 @@ public class FormatterServices extends NetObject  {
         java.lang.Object retObjectGetSafeUninitializedObject = null;
         try {
             retObjectGetSafeUninitializedObject = classType.Invoke("GetSafeUninitializedObject", type == null ? null : type.getJCOInstance());
-            JCObject objGetSafeUninitializedObject = (JCObject)retObjectGetSafeUninitializedObject;
-            return new NetObject(objGetSafeUninitializedObject);
+            return new NetObject(retObjectGetSafeUninitializedObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSafeUninitializedObject != null ? retObjectGetSafeUninitializedObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSafeUninitializedObject != null ? retObjectGetSafeUninitializedObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -221,10 +220,9 @@ public class FormatterServices extends NetObject  {
         java.lang.Object retObjectGetUninitializedObject = null;
         try {
             retObjectGetUninitializedObject = classType.Invoke("GetUninitializedObject", type == null ? null : type.getJCOInstance());
-            JCObject objGetUninitializedObject = (JCObject)retObjectGetUninitializedObject;
-            return new NetObject(objGetUninitializedObject);
+            return new NetObject(retObjectGetUninitializedObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUninitializedObject != null ? retObjectGetUninitializedObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUninitializedObject != null ? retObjectGetUninitializedObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -259,10 +257,9 @@ public class FormatterServices extends NetObject  {
         java.lang.Object retObjectPopulateObjectMembers = null;
         try {
             retObjectPopulateObjectMembers = classType.Invoke("PopulateObjectMembers", obj == null ? null : obj.getJCOInstance(), toObjectFromArray(members), toObjectFromArray(data));
-            JCObject objPopulateObjectMembers = (JCObject)retObjectPopulateObjectMembers;
-            return new NetObject(objPopulateObjectMembers);
+            return new NetObject(retObjectPopulateObjectMembers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPopulateObjectMembers != null ? retObjectPopulateObjectMembers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPopulateObjectMembers != null ? retObjectPopulateObjectMembers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -411,10 +408,9 @@ public class FormatterServices extends NetObject  {
         java.lang.Object retObjectGetSurrogateForCyclicalReference = null;
         try {
             retObjectGetSurrogateForCyclicalReference = classType.Invoke("GetSurrogateForCyclicalReference", innerSurrogate == null ? null : innerSurrogate.getJCOInstance());
-            JCObject objGetSurrogateForCyclicalReference = (JCObject)retObjectGetSurrogateForCyclicalReference;
-            return new ISerializationSurrogateImplementation(objGetSurrogateForCyclicalReference);
+            return new ISerializationSurrogateImplementation(retObjectGetSurrogateForCyclicalReference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSurrogateForCyclicalReference != null ? retObjectGetSurrogateForCyclicalReference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSurrogateForCyclicalReference != null ? retObjectGetSurrogateForCyclicalReference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -437,10 +433,9 @@ public class FormatterServices extends NetObject  {
         java.lang.Object retObjectGetTypeFromAssembly = null;
         try {
             retObjectGetTypeFromAssembly = classType.Invoke("GetTypeFromAssembly", assem == null ? null : assem.getJCOInstance(), name);
-            JCObject objGetTypeFromAssembly = (JCObject)retObjectGetTypeFromAssembly;
-            return new NetType(objGetTypeFromAssembly);
+            return new NetType(retObjectGetTypeFromAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTypeFromAssembly != null ? retObjectGetTypeFromAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTypeFromAssembly != null ? retObjectGetTypeFromAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -230,10 +230,9 @@ public class SecurityTokenHandlerCollectionManager extends NetObject  {
         java.lang.Object retObjectCreateDefaultSecurityTokenHandlerCollectionManager = null;
         try {
             retObjectCreateDefaultSecurityTokenHandlerCollectionManager = classType.Invoke("CreateDefaultSecurityTokenHandlerCollectionManager");
-            JCObject objCreateDefaultSecurityTokenHandlerCollectionManager = (JCObject)retObjectCreateDefaultSecurityTokenHandlerCollectionManager;
-            return new SecurityTokenHandlerCollectionManager(objCreateDefaultSecurityTokenHandlerCollectionManager);
+            return new SecurityTokenHandlerCollectionManager(retObjectCreateDefaultSecurityTokenHandlerCollectionManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDefaultSecurityTokenHandlerCollectionManager != null ? retObjectCreateDefaultSecurityTokenHandlerCollectionManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDefaultSecurityTokenHandlerCollectionManager != null ? retObjectCreateDefaultSecurityTokenHandlerCollectionManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -264,10 +263,9 @@ public class SecurityTokenHandlerCollectionManager extends NetObject  {
         java.lang.Object retObjectCreateEmptySecurityTokenHandlerCollectionManager = null;
         try {
             retObjectCreateEmptySecurityTokenHandlerCollectionManager = classType.Invoke("CreateEmptySecurityTokenHandlerCollectionManager");
-            JCObject objCreateEmptySecurityTokenHandlerCollectionManager = (JCObject)retObjectCreateEmptySecurityTokenHandlerCollectionManager;
-            return new SecurityTokenHandlerCollectionManager(objCreateEmptySecurityTokenHandlerCollectionManager);
+            return new SecurityTokenHandlerCollectionManager(retObjectCreateEmptySecurityTokenHandlerCollectionManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateEmptySecurityTokenHandlerCollectionManager != null ? retObjectCreateEmptySecurityTokenHandlerCollectionManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateEmptySecurityTokenHandlerCollectionManager != null ? retObjectCreateEmptySecurityTokenHandlerCollectionManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -338,10 +336,9 @@ public class SecurityTokenHandlerCollectionManager extends NetObject  {
         java.lang.Object retObjectSecurityTokenHandlerCollections = null;
         try {
             retObjectSecurityTokenHandlerCollections = classInstance.Get("SecurityTokenHandlerCollections");
-            JCObject val = (JCObject)retObjectSecurityTokenHandlerCollections;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectSecurityTokenHandlerCollections);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityTokenHandlerCollections != null ? retObjectSecurityTokenHandlerCollections.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityTokenHandlerCollections != null ? retObjectSecurityTokenHandlerCollections.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

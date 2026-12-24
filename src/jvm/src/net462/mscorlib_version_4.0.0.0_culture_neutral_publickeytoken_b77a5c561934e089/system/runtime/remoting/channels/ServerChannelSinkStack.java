@@ -193,10 +193,9 @@ public class ServerChannelSinkStack extends NetObject  {
         java.lang.Object retObjectGetResponseStream = null;
         try {
             retObjectGetResponseStream = classInstance.Invoke("GetResponseStream", msg == null ? null : msg.getJCOInstance(), headers == null ? null : headers.getJCOInstance());
-            JCObject objGetResponseStream = (JCObject)retObjectGetResponseStream;
-            return new Stream(objGetResponseStream);
+            return new Stream(retObjectGetResponseStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetResponseStream != null ? retObjectGetResponseStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetResponseStream != null ? retObjectGetResponseStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +216,9 @@ public class ServerChannelSinkStack extends NetObject  {
         java.lang.Object retObjectPop = null;
         try {
             retObjectPop = classInstance.Invoke("Pop", sink == null ? null : sink.getJCOInstance());
-            JCObject objPop = (JCObject)retObjectPop;
-            return new NetObject(objPop);
+            return new NetObject(retObjectPop);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPop != null ? retObjectPop.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPop != null ? retObjectPop.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

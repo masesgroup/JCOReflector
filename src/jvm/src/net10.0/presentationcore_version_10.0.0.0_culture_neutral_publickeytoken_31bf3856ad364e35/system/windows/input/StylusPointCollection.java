@@ -341,10 +341,9 @@ public class StylusPointCollection extends system.collections.objectmodel.Collec
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new StylusPointCollection(objClone);
+            return new StylusPointCollection(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -373,10 +372,9 @@ public class StylusPointCollection extends system.collections.objectmodel.Collec
         java.lang.Object retObjectReformat = null;
         try {
             retObjectReformat = classInstance.Invoke("Reformat", subsetToReformatTo == null ? null : subsetToReformatTo.getJCOInstance());
-            JCObject objReformat = (JCObject)retObjectReformat;
-            return new StylusPointCollection(objReformat);
+            return new StylusPointCollection(retObjectReformat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReformat != null ? retObjectReformat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReformat != null ? retObjectReformat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -425,10 +423,9 @@ public class StylusPointCollection extends system.collections.objectmodel.Collec
         java.lang.Object retObjectDescription = null;
         try {
             retObjectDescription = classInstance.Get("Description");
-            JCObject val = (JCObject)retObjectDescription;
-            return new StylusPointDescription(val);
+            return new StylusPointDescription(retObjectDescription);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDescription != null ? retObjectDescription.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDescription != null ? retObjectDescription.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -182,10 +182,9 @@ public class DesignerAutoFormat extends NetObject  {
         java.lang.Object retObjectGetPreviewControl = null;
         try {
             retObjectGetPreviewControl = classInstance.Invoke("GetPreviewControl", runtimeControl == null ? null : runtimeControl.getJCOInstance());
-            JCObject objGetPreviewControl = (JCObject)retObjectGetPreviewControl;
-            return new Control(objGetPreviewControl);
+            return new Control(retObjectGetPreviewControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPreviewControl != null ? retObjectGetPreviewControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPreviewControl != null ? retObjectGetPreviewControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -247,10 +246,9 @@ public class DesignerAutoFormat extends NetObject  {
         java.lang.Object retObjectStyle = null;
         try {
             retObjectStyle = classInstance.Get("Style");
-            JCObject val = (JCObject)retObjectStyle;
-            return new DesignerAutoFormatStyle(val);
+            return new DesignerAutoFormatStyle(retObjectStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStyle != null ? retObjectStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStyle != null ? retObjectStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

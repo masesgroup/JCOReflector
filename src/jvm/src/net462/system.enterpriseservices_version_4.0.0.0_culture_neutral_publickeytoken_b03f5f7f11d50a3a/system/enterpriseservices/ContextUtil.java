@@ -238,10 +238,9 @@ public class ContextUtil extends NetObject  {
         java.lang.Object retObjectGetNamedProperty = null;
         try {
             retObjectGetNamedProperty = classType.Invoke("GetNamedProperty", name);
-            JCObject objGetNamedProperty = (JCObject)retObjectGetNamedProperty;
-            return new NetObject(objGetNamedProperty);
+            return new NetObject(retObjectGetNamedProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNamedProperty != null ? retObjectGetNamedProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNamedProperty != null ? retObjectGetNamedProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -448,10 +447,9 @@ public class ContextUtil extends NetObject  {
         java.lang.Object retObjectMyTransactionVote = null;
         try {
             retObjectMyTransactionVote = classType.Get("MyTransactionVote");
-            JCObject val = (JCObject)retObjectMyTransactionVote;
-            return new TransactionVote(val);
+            return new TransactionVote(retObjectMyTransactionVote);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMyTransactionVote != null ? retObjectMyTransactionVote.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMyTransactionVote != null ? retObjectMyTransactionVote.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -498,10 +496,9 @@ public class ContextUtil extends NetObject  {
         java.lang.Object retObjectActivityId = null;
         try {
             retObjectActivityId = classType.Get("ActivityId");
-            JCObject val = (JCObject)retObjectActivityId;
-            return new Guid(val);
+            return new Guid(retObjectActivityId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivityId != null ? retObjectActivityId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivityId != null ? retObjectActivityId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -531,10 +528,9 @@ public class ContextUtil extends NetObject  {
         java.lang.Object retObjectApplicationId = null;
         try {
             retObjectApplicationId = classType.Get("ApplicationId");
-            JCObject val = (JCObject)retObjectApplicationId;
-            return new Guid(val);
+            return new Guid(retObjectApplicationId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplicationId != null ? retObjectApplicationId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplicationId != null ? retObjectApplicationId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -564,10 +560,9 @@ public class ContextUtil extends NetObject  {
         java.lang.Object retObjectApplicationInstanceId = null;
         try {
             retObjectApplicationInstanceId = classType.Get("ApplicationInstanceId");
-            JCObject val = (JCObject)retObjectApplicationInstanceId;
-            return new Guid(val);
+            return new Guid(retObjectApplicationInstanceId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplicationInstanceId != null ? retObjectApplicationInstanceId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplicationInstanceId != null ? retObjectApplicationInstanceId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -597,10 +592,9 @@ public class ContextUtil extends NetObject  {
         java.lang.Object retObjectContextId = null;
         try {
             retObjectContextId = classType.Get("ContextId");
-            JCObject val = (JCObject)retObjectContextId;
-            return new Guid(val);
+            return new Guid(retObjectContextId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextId != null ? retObjectContextId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextId != null ? retObjectContextId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -630,10 +624,9 @@ public class ContextUtil extends NetObject  {
         java.lang.Object retObjectPartitionId = null;
         try {
             retObjectPartitionId = classType.Get("PartitionId");
-            JCObject val = (JCObject)retObjectPartitionId;
-            return new Guid(val);
+            return new Guid(retObjectPartitionId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPartitionId != null ? retObjectPartitionId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPartitionId != null ? retObjectPartitionId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -652,10 +645,9 @@ public class ContextUtil extends NetObject  {
         java.lang.Object retObjectTransactionId = null;
         try {
             retObjectTransactionId = classType.Get("TransactionId");
-            JCObject val = (JCObject)retObjectTransactionId;
-            return new Guid(val);
+            return new Guid(retObjectTransactionId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransactionId != null ? retObjectTransactionId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransactionId != null ? retObjectTransactionId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -674,10 +666,9 @@ public class ContextUtil extends NetObject  {
         java.lang.Object retObjectTransaction = null;
         try {
             retObjectTransaction = classType.Get("Transaction");
-            JCObject val = (JCObject)retObjectTransaction;
-            return new NetObject(val);
+            return new NetObject(retObjectTransaction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransaction != null ? retObjectTransaction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransaction != null ? retObjectTransaction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -721,10 +712,9 @@ public class ContextUtil extends NetObject  {
         java.lang.Object retObjectSystemTransaction = null;
         try {
             retObjectSystemTransaction = classType.Get("SystemTransaction");
-            JCObject val = (JCObject)retObjectSystemTransaction;
-            return new Transaction(val);
+            return new Transaction(retObjectSystemTransaction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSystemTransaction != null ? retObjectSystemTransaction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSystemTransaction != null ? retObjectSystemTransaction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

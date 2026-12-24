@@ -40,7 +40,6 @@ import java.util.ArrayList;
 // Import section
 import system.diagnostics.tracing.DiagnosticCounter;
 import system.diagnostics.tracing.EventSource;
-import system.Single;
 
 
 /**
@@ -212,7 +211,7 @@ public class EventCounter extends system.diagnostics.tracing.DiagnosticCounter  
     /**
      * Invokes the .NET member WriteMetric.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
      * @throws system.NotSupportedException if the .NET member raises it
@@ -221,11 +220,11 @@ public class EventCounter extends system.diagnostics.tracing.DiagnosticCounter  
      * @throws system.PlatformNotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Diagnostics.Tracing.EventCounter.WriteMetric" target="_top">.NET documentation</a>
      */
-    public void WriteMetric(Single value) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException {
+    public void WriteMetric(float value) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("WriteMetric", value == null ? null : value.getJCOInstance());
+            classInstance.Invoke("WriteMetric", value);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

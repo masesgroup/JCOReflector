@@ -164,10 +164,9 @@ public class IControlDesignerViewImplementation extends NetObject implements ICo
         java.lang.Object retObjectGetBounds = null;
         try {
             retObjectGetBounds = classInstance.Invoke("GetBounds", region == null ? null : region.getJCOInstance());
-            JCObject objGetBounds = (JCObject)retObjectGetBounds;
-            return new Rectangle(objGetBounds);
+            return new Rectangle(retObjectGetBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +279,9 @@ public class IControlDesignerViewImplementation extends NetObject implements ICo
         java.lang.Object retObjectNamingContainerDesigner = null;
         try {
             retObjectNamingContainerDesigner = classInstance.Get("NamingContainerDesigner");
-            JCObject val = (JCObject)retObjectNamingContainerDesigner;
-            return new IDesignerImplementation(val);
+            return new IDesignerImplementation(retObjectNamingContainerDesigner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNamingContainerDesigner != null ? retObjectNamingContainerDesigner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNamingContainerDesigner != null ? retObjectNamingContainerDesigner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -302,10 +300,9 @@ public class IControlDesignerViewImplementation extends NetObject implements ICo
         java.lang.Object retObjectContainingRegion = null;
         try {
             retObjectContainingRegion = classInstance.Get("ContainingRegion");
-            JCObject val = (JCObject)retObjectContainingRegion;
-            return new DesignerRegion(val);
+            return new DesignerRegion(retObjectContainingRegion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContainingRegion != null ? retObjectContainingRegion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContainingRegion != null ? retObjectContainingRegion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -318,10 +318,9 @@ public class Transaction extends NetObject implements AutoCloseable {
         java.lang.Object retObjectDependentClone = null;
         try {
             retObjectDependentClone = classInstance.Invoke("DependentClone", cloneOption == null ? null : cloneOption.getJCOInstance());
-            JCObject objDependentClone = (JCObject)retObjectDependentClone;
-            return new DependentTransaction(objDependentClone);
+            return new DependentTransaction(retObjectDependentClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDependentClone != null ? retObjectDependentClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDependentClone != null ? retObjectDependentClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -357,10 +356,9 @@ public class Transaction extends NetObject implements AutoCloseable {
         java.lang.Object retObjectEnlistDurable = null;
         try {
             retObjectEnlistDurable = classInstance.Invoke("EnlistDurable", resourceManagerIdentifier == null ? null : resourceManagerIdentifier.getJCOInstance(), enlistmentNotification == null ? null : enlistmentNotification.getJCOInstance(), enlistmentOptions == null ? null : enlistmentOptions.getJCOInstance());
-            JCObject objEnlistDurable = (JCObject)retObjectEnlistDurable;
-            return new Enlistment(objEnlistDurable);
+            return new Enlistment(retObjectEnlistDurable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnlistDurable != null ? retObjectEnlistDurable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnlistDurable != null ? retObjectEnlistDurable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -396,10 +394,9 @@ public class Transaction extends NetObject implements AutoCloseable {
         java.lang.Object retObjectEnlistDurable = null;
         try {
             retObjectEnlistDurable = classInstance.Invoke("EnlistDurable", resourceManagerIdentifier == null ? null : resourceManagerIdentifier.getJCOInstance(), singlePhaseNotification == null ? null : singlePhaseNotification.getJCOInstance(), enlistmentOptions == null ? null : enlistmentOptions.getJCOInstance());
-            JCObject objEnlistDurable = (JCObject)retObjectEnlistDurable;
-            return new Enlistment(objEnlistDurable);
+            return new Enlistment(retObjectEnlistDurable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnlistDurable != null ? retObjectEnlistDurable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnlistDurable != null ? retObjectEnlistDurable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -434,10 +431,9 @@ public class Transaction extends NetObject implements AutoCloseable {
         java.lang.Object retObjectEnlistVolatile = null;
         try {
             retObjectEnlistVolatile = classInstance.Invoke("EnlistVolatile", enlistmentNotification == null ? null : enlistmentNotification.getJCOInstance(), enlistmentOptions == null ? null : enlistmentOptions.getJCOInstance());
-            JCObject objEnlistVolatile = (JCObject)retObjectEnlistVolatile;
-            return new Enlistment(objEnlistVolatile);
+            return new Enlistment(retObjectEnlistVolatile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnlistVolatile != null ? retObjectEnlistVolatile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnlistVolatile != null ? retObjectEnlistVolatile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -472,10 +468,9 @@ public class Transaction extends NetObject implements AutoCloseable {
         java.lang.Object retObjectEnlistVolatile = null;
         try {
             retObjectEnlistVolatile = classInstance.Invoke("EnlistVolatile", singlePhaseNotification == null ? null : singlePhaseNotification.getJCOInstance(), enlistmentOptions == null ? null : enlistmentOptions.getJCOInstance());
-            JCObject objEnlistVolatile = (JCObject)retObjectEnlistVolatile;
-            return new Enlistment(objEnlistVolatile);
+            return new Enlistment(retObjectEnlistVolatile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnlistVolatile != null ? retObjectEnlistVolatile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnlistVolatile != null ? retObjectEnlistVolatile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -512,10 +507,9 @@ public class Transaction extends NetObject implements AutoCloseable {
         java.lang.Object retObjectPromoteAndEnlistDurable = null;
         try {
             retObjectPromoteAndEnlistDurable = classInstance.Invoke("PromoteAndEnlistDurable", resourceManagerIdentifier == null ? null : resourceManagerIdentifier.getJCOInstance(), promotableNotification == null ? null : promotableNotification.getJCOInstance(), enlistmentNotification == null ? null : enlistmentNotification.getJCOInstance(), enlistmentOptions == null ? null : enlistmentOptions.getJCOInstance());
-            JCObject objPromoteAndEnlistDurable = (JCObject)retObjectPromoteAndEnlistDurable;
-            return new Enlistment(objPromoteAndEnlistDurable);
+            return new Enlistment(retObjectPromoteAndEnlistDurable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPromoteAndEnlistDurable != null ? retObjectPromoteAndEnlistDurable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPromoteAndEnlistDurable != null ? retObjectPromoteAndEnlistDurable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -547,10 +541,9 @@ public class Transaction extends NetObject implements AutoCloseable {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new Transaction(objClone);
+            return new Transaction(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -735,10 +728,9 @@ public class Transaction extends NetObject implements AutoCloseable {
         java.lang.Object retObjectPromoterType = null;
         try {
             retObjectPromoterType = classInstance.Get("PromoterType");
-            JCObject val = (JCObject)retObjectPromoterType;
-            return new Guid(val);
+            return new Guid(retObjectPromoterType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPromoterType != null ? retObjectPromoterType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPromoterType != null ? retObjectPromoterType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -770,10 +762,9 @@ public class Transaction extends NetObject implements AutoCloseable {
         java.lang.Object retObjectIsolationLevel = null;
         try {
             retObjectIsolationLevel = classInstance.Get("IsolationLevel");
-            JCObject val = (JCObject)retObjectIsolationLevel;
-            return new IsolationLevel(val);
+            return new IsolationLevel(retObjectIsolationLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsolationLevel != null ? retObjectIsolationLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsolationLevel != null ? retObjectIsolationLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -809,10 +800,9 @@ public class Transaction extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCurrent = null;
         try {
             retObjectCurrent = classType.Get("Current");
-            JCObject val = (JCObject)retObjectCurrent;
-            return new Transaction(val);
+            return new Transaction(retObjectCurrent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrent != null ? retObjectCurrent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrent != null ? retObjectCurrent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -873,10 +863,9 @@ public class Transaction extends NetObject implements AutoCloseable {
         java.lang.Object retObjectTransactionInformation = null;
         try {
             retObjectTransactionInformation = classInstance.Get("TransactionInformation");
-            JCObject val = (JCObject)retObjectTransactionInformation;
-            return new TransactionInformation(val);
+            return new TransactionInformation(retObjectTransactionInformation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransactionInformation != null ? retObjectTransactionInformation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransactionInformation != null ? retObjectTransactionInformation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

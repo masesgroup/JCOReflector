@@ -492,10 +492,9 @@ public class WSSecurityTokenSerializer extends system.identitymodel.selectors.Se
         java.lang.Object retObjectCreateKeyIdentifierClauseFromTokenXml = null;
         try {
             retObjectCreateKeyIdentifierClauseFromTokenXml = classInstance.Invoke("CreateKeyIdentifierClauseFromTokenXml", element == null ? null : element.getJCOInstance(), tokenReferenceStyle == null ? null : tokenReferenceStyle.getJCOInstance());
-            JCObject objCreateKeyIdentifierClauseFromTokenXml = (JCObject)retObjectCreateKeyIdentifierClauseFromTokenXml;
-            return new SecurityKeyIdentifierClause(objCreateKeyIdentifierClauseFromTokenXml);
+            return new SecurityKeyIdentifierClause(retObjectCreateKeyIdentifierClauseFromTokenXml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateKeyIdentifierClauseFromTokenXml != null ? retObjectCreateKeyIdentifierClauseFromTokenXml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateKeyIdentifierClauseFromTokenXml != null ? retObjectCreateKeyIdentifierClauseFromTokenXml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -680,10 +679,9 @@ public class WSSecurityTokenSerializer extends system.identitymodel.selectors.Se
         java.lang.Object retObjectSecurityVersion = null;
         try {
             retObjectSecurityVersion = classInstance.Get("SecurityVersion");
-            JCObject val = (JCObject)retObjectSecurityVersion;
-            return new SecurityVersion(val);
+            return new SecurityVersion(retObjectSecurityVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityVersion != null ? retObjectSecurityVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityVersion != null ? retObjectSecurityVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -707,10 +705,9 @@ public class WSSecurityTokenSerializer extends system.identitymodel.selectors.Se
         java.lang.Object retObjectDefaultInstance = null;
         try {
             retObjectDefaultInstance = classType.Get("DefaultInstance");
-            JCObject val = (JCObject)retObjectDefaultInstance;
-            return new WSSecurityTokenSerializer(val);
+            return new WSSecurityTokenSerializer(retObjectDefaultInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultInstance != null ? retObjectDefaultInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultInstance != null ? retObjectDefaultInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

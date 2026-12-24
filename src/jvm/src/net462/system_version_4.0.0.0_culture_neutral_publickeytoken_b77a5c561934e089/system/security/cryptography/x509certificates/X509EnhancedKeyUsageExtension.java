@@ -298,10 +298,9 @@ public class X509EnhancedKeyUsageExtension extends system.security.cryptography.
         java.lang.Object retObjectEnhancedKeyUsages = null;
         try {
             retObjectEnhancedKeyUsages = classInstance.Get("EnhancedKeyUsages");
-            JCObject val = (JCObject)retObjectEnhancedKeyUsages;
-            return new OidCollection(val);
+            return new OidCollection(retObjectEnhancedKeyUsages);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnhancedKeyUsages != null ? retObjectEnhancedKeyUsages.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnhancedKeyUsages != null ? retObjectEnhancedKeyUsages.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

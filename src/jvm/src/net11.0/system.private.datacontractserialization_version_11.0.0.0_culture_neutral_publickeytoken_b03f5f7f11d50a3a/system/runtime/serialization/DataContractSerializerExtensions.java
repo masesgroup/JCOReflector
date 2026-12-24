@@ -171,10 +171,9 @@ public class DataContractSerializerExtensions extends NetObject  {
         java.lang.Object retObjectGetSerializationSurrogateProvider = null;
         try {
             retObjectGetSerializationSurrogateProvider = classType.Invoke("GetSerializationSurrogateProvider", serializer == null ? null : serializer.getJCOInstance());
-            JCObject objGetSerializationSurrogateProvider = (JCObject)retObjectGetSerializationSurrogateProvider;
-            return new ISerializationSurrogateProviderImplementation(objGetSerializationSurrogateProvider);
+            return new ISerializationSurrogateProviderImplementation(retObjectGetSerializationSurrogateProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSerializationSurrogateProvider != null ? retObjectGetSerializationSurrogateProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSerializationSurrogateProvider != null ? retObjectGetSerializationSurrogateProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

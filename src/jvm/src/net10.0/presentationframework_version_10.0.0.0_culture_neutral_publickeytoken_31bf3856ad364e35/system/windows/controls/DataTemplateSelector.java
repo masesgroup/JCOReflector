@@ -185,10 +185,9 @@ public class DataTemplateSelector extends NetObject  {
         java.lang.Object retObjectSelectTemplate = null;
         try {
             retObjectSelectTemplate = classInstance.Invoke("SelectTemplate", item == null ? null : item.getJCOInstance(), container == null ? null : container.getJCOInstance());
-            JCObject objSelectTemplate = (JCObject)retObjectSelectTemplate;
-            return new DataTemplate(objSelectTemplate);
+            return new DataTemplate(retObjectSelectTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectTemplate != null ? retObjectSelectTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectTemplate != null ? retObjectSelectTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

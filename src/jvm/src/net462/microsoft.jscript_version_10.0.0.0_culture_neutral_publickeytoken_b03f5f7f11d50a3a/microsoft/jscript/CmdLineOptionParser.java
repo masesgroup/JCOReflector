@@ -223,10 +223,9 @@ public class CmdLineOptionParser extends NetObject  {
         java.lang.Object retObjectIsBooleanOption = null;
         try {
             retObjectIsBooleanOption = classType.Invoke("IsBooleanOption", option, prefix);
-            JCObject objIsBooleanOption = (JCObject)retObjectIsBooleanOption;
-            return new NetObject(objIsBooleanOption);
+            return new NetObject(retObjectIsBooleanOption);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsBooleanOption != null ? retObjectIsBooleanOption.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsBooleanOption != null ? retObjectIsBooleanOption.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -255,10 +254,9 @@ public class CmdLineOptionParser extends NetObject  {
         java.lang.Object retObjectIsBooleanOption = null;
         try {
             retObjectIsBooleanOption = classType.Invoke("IsBooleanOption", option, shortPrefix, longPrefix);
-            JCObject objIsBooleanOption = (JCObject)retObjectIsBooleanOption;
-            return new NetObject(objIsBooleanOption);
+            return new NetObject(retObjectIsBooleanOption);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsBooleanOption != null ? retObjectIsBooleanOption.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsBooleanOption != null ? retObjectIsBooleanOption.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

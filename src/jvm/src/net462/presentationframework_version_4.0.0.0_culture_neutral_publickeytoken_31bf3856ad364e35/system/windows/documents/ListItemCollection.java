@@ -180,10 +180,9 @@ public class ListItemCollection extends system.windows.documents.TextElementColl
         java.lang.Object retObjectFirstListItem = null;
         try {
             retObjectFirstListItem = classInstance.Get("FirstListItem");
-            JCObject val = (JCObject)retObjectFirstListItem;
-            return new ListItem(val);
+            return new ListItem(retObjectFirstListItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFirstListItem != null ? retObjectFirstListItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFirstListItem != null ? retObjectFirstListItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -207,10 +206,9 @@ public class ListItemCollection extends system.windows.documents.TextElementColl
         java.lang.Object retObjectLastListItem = null;
         try {
             retObjectLastListItem = classInstance.Get("LastListItem");
-            JCObject val = (JCObject)retObjectLastListItem;
-            return new ListItem(val);
+            return new ListItem(retObjectLastListItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastListItem != null ? retObjectLastListItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastListItem != null ? retObjectLastListItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

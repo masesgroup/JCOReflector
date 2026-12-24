@@ -170,10 +170,9 @@ public class DiscoveryReference extends NetObject  {
         java.lang.Object retObjectReadDocument = null;
         try {
             retObjectReadDocument = classInstance.Invoke("ReadDocument", stream == null ? null : stream.getJCOInstance());
-            JCObject objReadDocument = (JCObject)retObjectReadDocument;
-            return new NetObject(objReadDocument);
+            return new NetObject(retObjectReadDocument);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadDocument != null ? retObjectReadDocument.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadDocument != null ? retObjectReadDocument.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -341,10 +340,9 @@ public class DiscoveryReference extends NetObject  {
         java.lang.Object retObjectClientProtocol = null;
         try {
             retObjectClientProtocol = classInstance.Get("ClientProtocol");
-            JCObject val = (JCObject)retObjectClientProtocol;
-            return new DiscoveryClientProtocol(val);
+            return new DiscoveryClientProtocol(retObjectClientProtocol);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientProtocol != null ? retObjectClientProtocol.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientProtocol != null ? retObjectClientProtocol.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

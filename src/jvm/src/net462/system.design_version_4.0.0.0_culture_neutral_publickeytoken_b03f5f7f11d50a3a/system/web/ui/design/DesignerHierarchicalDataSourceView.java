@@ -174,10 +174,9 @@ public class DesignerHierarchicalDataSourceView extends NetObject  {
         java.lang.Object retObjectGetDesignTimeData = null;
         try {
             retObjectGetDesignTimeData = classInstance.Invoke("GetDesignTimeData", isSampleData.getJCRefOut());
-            JCObject objGetDesignTimeData = (JCObject)retObjectGetDesignTimeData;
-            return new IHierarchicalEnumerableImplementation(objGetDesignTimeData);
+            return new IHierarchicalEnumerableImplementation(retObjectGetDesignTimeData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDesignTimeData != null ? retObjectGetDesignTimeData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDesignTimeData != null ? retObjectGetDesignTimeData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -221,10 +220,9 @@ public class DesignerHierarchicalDataSourceView extends NetObject  {
         java.lang.Object retObjectSchema = null;
         try {
             retObjectSchema = classInstance.Get("Schema");
-            JCObject val = (JCObject)retObjectSchema;
-            return new IDataSourceSchemaImplementation(val);
+            return new IDataSourceSchemaImplementation(retObjectSchema);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchema != null ? retObjectSchema.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchema != null ? retObjectSchema.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +241,9 @@ public class DesignerHierarchicalDataSourceView extends NetObject  {
         java.lang.Object retObjectDataSourceDesigner = null;
         try {
             retObjectDataSourceDesigner = classInstance.Get("DataSourceDesigner");
-            JCObject val = (JCObject)retObjectDataSourceDesigner;
-            return new IHierarchicalDataSourceDesignerImplementation(val);
+            return new IHierarchicalDataSourceDesignerImplementation(retObjectDataSourceDesigner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataSourceDesigner != null ? retObjectDataSourceDesigner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataSourceDesigner != null ? retObjectDataSourceDesigner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -233,10 +233,9 @@ public class PrintCapabilities extends NetObject  {
         java.lang.Object retObjectPagesPerSheetCapability = null;
         try {
             retObjectPagesPerSheetCapability = classInstance.Get("PagesPerSheetCapability");
-            JCObject val = (JCObject)retObjectPagesPerSheetCapability;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectPagesPerSheetCapability);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPagesPerSheetCapability != null ? retObjectPagesPerSheetCapability.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPagesPerSheetCapability != null ? retObjectPagesPerSheetCapability.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -264,10 +263,9 @@ public class PrintCapabilities extends NetObject  {
         java.lang.Object retObjectCollationCapability = null;
         try {
             retObjectCollationCapability = classInstance.Get("CollationCapability");
-            JCObject val = (JCObject)retObjectCollationCapability;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectCollationCapability);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCollationCapability != null ? retObjectCollationCapability.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCollationCapability != null ? retObjectCollationCapability.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -295,10 +293,9 @@ public class PrintCapabilities extends NetObject  {
         java.lang.Object retObjectDeviceFontSubstitutionCapability = null;
         try {
             retObjectDeviceFontSubstitutionCapability = classInstance.Get("DeviceFontSubstitutionCapability");
-            JCObject val = (JCObject)retObjectDeviceFontSubstitutionCapability;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectDeviceFontSubstitutionCapability);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeviceFontSubstitutionCapability != null ? retObjectDeviceFontSubstitutionCapability.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeviceFontSubstitutionCapability != null ? retObjectDeviceFontSubstitutionCapability.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -326,10 +323,9 @@ public class PrintCapabilities extends NetObject  {
         java.lang.Object retObjectDuplexingCapability = null;
         try {
             retObjectDuplexingCapability = classInstance.Get("DuplexingCapability");
-            JCObject val = (JCObject)retObjectDuplexingCapability;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectDuplexingCapability);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDuplexingCapability != null ? retObjectDuplexingCapability.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDuplexingCapability != null ? retObjectDuplexingCapability.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -357,10 +353,9 @@ public class PrintCapabilities extends NetObject  {
         java.lang.Object retObjectInputBinCapability = null;
         try {
             retObjectInputBinCapability = classInstance.Get("InputBinCapability");
-            JCObject val = (JCObject)retObjectInputBinCapability;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectInputBinCapability);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInputBinCapability != null ? retObjectInputBinCapability.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInputBinCapability != null ? retObjectInputBinCapability.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -388,10 +383,9 @@ public class PrintCapabilities extends NetObject  {
         java.lang.Object retObjectOutputColorCapability = null;
         try {
             retObjectOutputColorCapability = classInstance.Get("OutputColorCapability");
-            JCObject val = (JCObject)retObjectOutputColorCapability;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectOutputColorCapability);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutputColorCapability != null ? retObjectOutputColorCapability.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutputColorCapability != null ? retObjectOutputColorCapability.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -419,10 +413,9 @@ public class PrintCapabilities extends NetObject  {
         java.lang.Object retObjectOutputQualityCapability = null;
         try {
             retObjectOutputQualityCapability = classInstance.Get("OutputQualityCapability");
-            JCObject val = (JCObject)retObjectOutputQualityCapability;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectOutputQualityCapability);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutputQualityCapability != null ? retObjectOutputQualityCapability.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutputQualityCapability != null ? retObjectOutputQualityCapability.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -450,10 +443,9 @@ public class PrintCapabilities extends NetObject  {
         java.lang.Object retObjectPageBorderlessCapability = null;
         try {
             retObjectPageBorderlessCapability = classInstance.Get("PageBorderlessCapability");
-            JCObject val = (JCObject)retObjectPageBorderlessCapability;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectPageBorderlessCapability);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPageBorderlessCapability != null ? retObjectPageBorderlessCapability.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPageBorderlessCapability != null ? retObjectPageBorderlessCapability.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -481,10 +473,9 @@ public class PrintCapabilities extends NetObject  {
         java.lang.Object retObjectPageMediaSizeCapability = null;
         try {
             retObjectPageMediaSizeCapability = classInstance.Get("PageMediaSizeCapability");
-            JCObject val = (JCObject)retObjectPageMediaSizeCapability;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectPageMediaSizeCapability);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPageMediaSizeCapability != null ? retObjectPageMediaSizeCapability.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPageMediaSizeCapability != null ? retObjectPageMediaSizeCapability.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -512,10 +503,9 @@ public class PrintCapabilities extends NetObject  {
         java.lang.Object retObjectPageMediaTypeCapability = null;
         try {
             retObjectPageMediaTypeCapability = classInstance.Get("PageMediaTypeCapability");
-            JCObject val = (JCObject)retObjectPageMediaTypeCapability;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectPageMediaTypeCapability);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPageMediaTypeCapability != null ? retObjectPageMediaTypeCapability.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPageMediaTypeCapability != null ? retObjectPageMediaTypeCapability.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -543,10 +533,9 @@ public class PrintCapabilities extends NetObject  {
         java.lang.Object retObjectPageOrderCapability = null;
         try {
             retObjectPageOrderCapability = classInstance.Get("PageOrderCapability");
-            JCObject val = (JCObject)retObjectPageOrderCapability;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectPageOrderCapability);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPageOrderCapability != null ? retObjectPageOrderCapability.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPageOrderCapability != null ? retObjectPageOrderCapability.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -574,10 +563,9 @@ public class PrintCapabilities extends NetObject  {
         java.lang.Object retObjectPageOrientationCapability = null;
         try {
             retObjectPageOrientationCapability = classInstance.Get("PageOrientationCapability");
-            JCObject val = (JCObject)retObjectPageOrientationCapability;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectPageOrientationCapability);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPageOrientationCapability != null ? retObjectPageOrientationCapability.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPageOrientationCapability != null ? retObjectPageOrientationCapability.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -605,10 +593,9 @@ public class PrintCapabilities extends NetObject  {
         java.lang.Object retObjectPageResolutionCapability = null;
         try {
             retObjectPageResolutionCapability = classInstance.Get("PageResolutionCapability");
-            JCObject val = (JCObject)retObjectPageResolutionCapability;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectPageResolutionCapability);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPageResolutionCapability != null ? retObjectPageResolutionCapability.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPageResolutionCapability != null ? retObjectPageResolutionCapability.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -636,10 +623,9 @@ public class PrintCapabilities extends NetObject  {
         java.lang.Object retObjectPagesPerSheetDirectionCapability = null;
         try {
             retObjectPagesPerSheetDirectionCapability = classInstance.Get("PagesPerSheetDirectionCapability");
-            JCObject val = (JCObject)retObjectPagesPerSheetDirectionCapability;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectPagesPerSheetDirectionCapability);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPagesPerSheetDirectionCapability != null ? retObjectPagesPerSheetDirectionCapability.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPagesPerSheetDirectionCapability != null ? retObjectPagesPerSheetDirectionCapability.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -667,10 +653,9 @@ public class PrintCapabilities extends NetObject  {
         java.lang.Object retObjectPhotoPrintingIntentCapability = null;
         try {
             retObjectPhotoPrintingIntentCapability = classInstance.Get("PhotoPrintingIntentCapability");
-            JCObject val = (JCObject)retObjectPhotoPrintingIntentCapability;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectPhotoPrintingIntentCapability);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPhotoPrintingIntentCapability != null ? retObjectPhotoPrintingIntentCapability.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPhotoPrintingIntentCapability != null ? retObjectPhotoPrintingIntentCapability.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -698,10 +683,9 @@ public class PrintCapabilities extends NetObject  {
         java.lang.Object retObjectStaplingCapability = null;
         try {
             retObjectStaplingCapability = classInstance.Get("StaplingCapability");
-            JCObject val = (JCObject)retObjectStaplingCapability;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectStaplingCapability);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStaplingCapability != null ? retObjectStaplingCapability.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStaplingCapability != null ? retObjectStaplingCapability.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -729,10 +713,9 @@ public class PrintCapabilities extends NetObject  {
         java.lang.Object retObjectTrueTypeFontModeCapability = null;
         try {
             retObjectTrueTypeFontModeCapability = classInstance.Get("TrueTypeFontModeCapability");
-            JCObject val = (JCObject)retObjectTrueTypeFontModeCapability;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectTrueTypeFontModeCapability);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrueTypeFontModeCapability != null ? retObjectTrueTypeFontModeCapability.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrueTypeFontModeCapability != null ? retObjectTrueTypeFontModeCapability.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -760,10 +743,9 @@ public class PrintCapabilities extends NetObject  {
         java.lang.Object retObjectOrientedPageMediaHeight = null;
         try {
             retObjectOrientedPageMediaHeight = classInstance.Get("OrientedPageMediaHeight");
-            JCObject val = (JCObject)retObjectOrientedPageMediaHeight;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectOrientedPageMediaHeight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrientedPageMediaHeight != null ? retObjectOrientedPageMediaHeight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrientedPageMediaHeight != null ? retObjectOrientedPageMediaHeight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -791,10 +773,9 @@ public class PrintCapabilities extends NetObject  {
         java.lang.Object retObjectOrientedPageMediaWidth = null;
         try {
             retObjectOrientedPageMediaWidth = classInstance.Get("OrientedPageMediaWidth");
-            JCObject val = (JCObject)retObjectOrientedPageMediaWidth;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectOrientedPageMediaWidth);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrientedPageMediaWidth != null ? retObjectOrientedPageMediaWidth.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrientedPageMediaWidth != null ? retObjectOrientedPageMediaWidth.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -822,10 +803,9 @@ public class PrintCapabilities extends NetObject  {
         java.lang.Object retObjectMaxCopyCount = null;
         try {
             retObjectMaxCopyCount = classInstance.Get("MaxCopyCount");
-            JCObject val = (JCObject)retObjectMaxCopyCount;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectMaxCopyCount);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxCopyCount != null ? retObjectMaxCopyCount.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxCopyCount != null ? retObjectMaxCopyCount.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -853,10 +833,9 @@ public class PrintCapabilities extends NetObject  {
         java.lang.Object retObjectPageImageableArea = null;
         try {
             retObjectPageImageableArea = classInstance.Get("PageImageableArea");
-            JCObject val = (JCObject)retObjectPageImageableArea;
-            return new PageImageableArea(val);
+            return new PageImageableArea(retObjectPageImageableArea);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPageImageableArea != null ? retObjectPageImageableArea.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPageImageableArea != null ? retObjectPageImageableArea.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -884,10 +863,9 @@ public class PrintCapabilities extends NetObject  {
         java.lang.Object retObjectPageScalingFactorRange = null;
         try {
             retObjectPageScalingFactorRange = classInstance.Get("PageScalingFactorRange");
-            JCObject val = (JCObject)retObjectPageScalingFactorRange;
-            return new PageScalingFactorRange(val);
+            return new PageScalingFactorRange(retObjectPageScalingFactorRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPageScalingFactorRange != null ? retObjectPageScalingFactorRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPageScalingFactorRange != null ? retObjectPageScalingFactorRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

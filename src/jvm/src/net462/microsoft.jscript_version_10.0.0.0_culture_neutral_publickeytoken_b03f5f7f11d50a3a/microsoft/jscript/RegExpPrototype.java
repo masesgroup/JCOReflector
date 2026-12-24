@@ -231,10 +231,9 @@ public class RegExpPrototype extends microsoft.jscript.JSObject  {
         java.lang.Object retObjectcompile = null;
         try {
             retObjectcompile = classType.Invoke("compile", thisob == null ? null : thisob.getJCOInstance(), source == null ? null : source.getJCOInstance(), flags == null ? null : flags.getJCOInstance());
-            JCObject objcompile = (JCObject)retObjectcompile;
-            return new RegExpObject(objcompile);
+            return new RegExpObject(retObjectcompile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectcompile != null ? retObjectcompile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectcompile != null ? retObjectcompile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -272,10 +271,9 @@ public class RegExpPrototype extends microsoft.jscript.JSObject  {
         java.lang.Object retObjectexec = null;
         try {
             retObjectexec = classType.Invoke("exec", thisob == null ? null : thisob.getJCOInstance(), input == null ? null : input.getJCOInstance());
-            JCObject objexec = (JCObject)retObjectexec;
-            return new NetObject(objexec);
+            return new NetObject(retObjectexec);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectexec != null ? retObjectexec.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectexec != null ? retObjectexec.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -321,10 +319,9 @@ public class RegExpPrototype extends microsoft.jscript.JSObject  {
         java.lang.Object retObjectconstructor = null;
         try {
             retObjectconstructor = classType.Get("constructor");
-            JCObject val = (JCObject)retObjectconstructor;
-            return new RegExpConstructor(val);
+            return new RegExpConstructor(retObjectconstructor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectconstructor != null ? retObjectconstructor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectconstructor != null ? retObjectconstructor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

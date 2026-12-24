@@ -195,10 +195,9 @@ public class ModelValidatingEventArgs extends system.componentmodel.CancelEventA
         java.lang.Object retObjectModelBindingExecutionContext = null;
         try {
             retObjectModelBindingExecutionContext = classInstance.Get("ModelBindingExecutionContext");
-            JCObject val = (JCObject)retObjectModelBindingExecutionContext;
-            return new ModelBindingExecutionContext(val);
+            return new ModelBindingExecutionContext(retObjectModelBindingExecutionContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModelBindingExecutionContext != null ? retObjectModelBindingExecutionContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModelBindingExecutionContext != null ? retObjectModelBindingExecutionContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -234,10 +233,9 @@ public class ModelValidatingEventArgs extends system.componentmodel.CancelEventA
         java.lang.Object retObjectParentNode = null;
         try {
             retObjectParentNode = classInstance.Get("ParentNode");
-            JCObject val = (JCObject)retObjectParentNode;
-            return new ModelValidationNode(val);
+            return new ModelValidationNode(retObjectParentNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParentNode != null ? retObjectParentNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParentNode != null ? retObjectParentNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

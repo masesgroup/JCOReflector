@@ -175,10 +175,9 @@ public class AttributeInfoAttribute extends system.Attribute  {
         java.lang.Object retObjectAttributeInfo = null;
         try {
             retObjectAttributeInfo = classInstance.Get("AttributeInfo");
-            JCObject val = (JCObject)retObjectAttributeInfo;
-            return new AttributeInfo(val);
+            return new AttributeInfo(retObjectAttributeInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributeInfo != null ? retObjectAttributeInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributeInfo != null ? retObjectAttributeInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

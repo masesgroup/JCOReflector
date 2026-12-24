@@ -420,10 +420,9 @@ public class ExceptionHandlingClause extends NetObject  {
         java.lang.Object retObjectFlags = null;
         try {
             retObjectFlags = classInstance.Get("Flags");
-            JCObject val = (JCObject)retObjectFlags;
-            return new ExceptionHandlingClauseOptions(val);
+            return new ExceptionHandlingClauseOptions(retObjectFlags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlags != null ? retObjectFlags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlags != null ? retObjectFlags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -442,10 +441,9 @@ public class ExceptionHandlingClause extends NetObject  {
         java.lang.Object retObjectCatchType = null;
         try {
             retObjectCatchType = classInstance.Get("CatchType");
-            JCObject val = (JCObject)retObjectCatchType;
-            return new NetType(val);
+            return new NetType(retObjectCatchType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCatchType != null ? retObjectCatchType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCatchType != null ? retObjectCatchType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

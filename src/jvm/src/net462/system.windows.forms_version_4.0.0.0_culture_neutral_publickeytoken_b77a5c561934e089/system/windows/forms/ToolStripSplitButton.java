@@ -394,10 +394,9 @@ public class ToolStripSplitButton extends system.windows.forms.ToolStripDropDown
         java.lang.Object retObjectGetPreferredSize = null;
         try {
             retObjectGetPreferredSize = classInstance.Invoke("GetPreferredSize", constrainingSize == null ? null : constrainingSize.getJCOInstance());
-            JCObject objGetPreferredSize = (JCObject)retObjectGetPreferredSize;
-            return new Size(objGetPreferredSize);
+            return new Size(retObjectGetPreferredSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPreferredSize != null ? retObjectGetPreferredSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPreferredSize != null ? retObjectGetPreferredSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -759,10 +758,9 @@ public class ToolStripSplitButton extends system.windows.forms.ToolStripDropDown
         java.lang.Object retObjectButtonBounds = null;
         try {
             retObjectButtonBounds = classInstance.Get("ButtonBounds");
-            JCObject val = (JCObject)retObjectButtonBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectButtonBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonBounds != null ? retObjectButtonBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonBounds != null ? retObjectButtonBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -781,10 +779,9 @@ public class ToolStripSplitButton extends system.windows.forms.ToolStripDropDown
         java.lang.Object retObjectDropDownButtonBounds = null;
         try {
             retObjectDropDownButtonBounds = classInstance.Get("DropDownButtonBounds");
-            JCObject val = (JCObject)retObjectDropDownButtonBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectDropDownButtonBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDropDownButtonBounds != null ? retObjectDropDownButtonBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDropDownButtonBounds != null ? retObjectDropDownButtonBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -803,10 +800,9 @@ public class ToolStripSplitButton extends system.windows.forms.ToolStripDropDown
         java.lang.Object retObjectSplitterBounds = null;
         try {
             retObjectSplitterBounds = classInstance.Get("SplitterBounds");
-            JCObject val = (JCObject)retObjectSplitterBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectSplitterBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSplitterBounds != null ? retObjectSplitterBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSplitterBounds != null ? retObjectSplitterBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -825,10 +821,9 @@ public class ToolStripSplitButton extends system.windows.forms.ToolStripDropDown
         java.lang.Object retObjectDefaultItem = null;
         try {
             retObjectDefaultItem = classInstance.Get("DefaultItem");
-            JCObject val = (JCObject)retObjectDefaultItem;
-            return new ToolStripItem(val);
+            return new ToolStripItem(retObjectDefaultItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultItem != null ? retObjectDefaultItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultItem != null ? retObjectDefaultItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

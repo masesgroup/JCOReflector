@@ -43,7 +43,6 @@ import system.TypeCode;
 import microsoft.jscript.vsa.IJSVsaEngine;
 import microsoft.jscript.vsa.IJSVsaEngineImplementation;
 import system.SByte;
-import system.Single;
 import system.UInt32;
 
 
@@ -153,7 +152,7 @@ public interface IDebugConvert extends IJCOBridgeReflected {
 
     public java.lang.String SByteToString(SByte value, int radix) throws Throwable;
 
-    public java.lang.String SingleToString(Single value) throws Throwable;
+    public java.lang.String SingleToString(float value) throws Throwable;
 
     public java.lang.String StringToPrintable(java.lang.String source) throws Throwable;
 

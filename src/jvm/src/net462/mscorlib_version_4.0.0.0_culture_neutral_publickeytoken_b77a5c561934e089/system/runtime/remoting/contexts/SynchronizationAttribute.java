@@ -284,10 +284,9 @@ public class SynchronizationAttribute extends system.runtime.remoting.contexts.C
         java.lang.Object retObjectGetClientContextSink = null;
         try {
             retObjectGetClientContextSink = classInstance.Invoke("GetClientContextSink", nextSink == null ? null : nextSink.getJCOInstance());
-            JCObject objGetClientContextSink = (JCObject)retObjectGetClientContextSink;
-            return new IMessageSinkImplementation(objGetClientContextSink);
+            return new IMessageSinkImplementation(retObjectGetClientContextSink);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetClientContextSink != null ? retObjectGetClientContextSink.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetClientContextSink != null ? retObjectGetClientContextSink.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -322,10 +321,9 @@ public class SynchronizationAttribute extends system.runtime.remoting.contexts.C
         java.lang.Object retObjectGetServerContextSink = null;
         try {
             retObjectGetServerContextSink = classInstance.Invoke("GetServerContextSink", nextSink == null ? null : nextSink.getJCOInstance());
-            JCObject objGetServerContextSink = (JCObject)retObjectGetServerContextSink;
-            return new IMessageSinkImplementation(objGetServerContextSink);
+            return new IMessageSinkImplementation(retObjectGetServerContextSink);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetServerContextSink != null ? retObjectGetServerContextSink.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetServerContextSink != null ? retObjectGetServerContextSink.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

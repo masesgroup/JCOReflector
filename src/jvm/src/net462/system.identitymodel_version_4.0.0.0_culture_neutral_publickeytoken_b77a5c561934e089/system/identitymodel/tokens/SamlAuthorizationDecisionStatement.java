@@ -358,10 +358,9 @@ public class SamlAuthorizationDecisionStatement extends system.identitymodel.tok
         java.lang.Object retObjectSamlActions = null;
         try {
             retObjectSamlActions = classInstance.Get("SamlActions");
-            JCObject val = (JCObject)retObjectSamlActions;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectSamlActions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSamlActions != null ? retObjectSamlActions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSamlActions != null ? retObjectSamlActions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -380,10 +379,9 @@ public class SamlAuthorizationDecisionStatement extends system.identitymodel.tok
         java.lang.Object retObjectAccessDecision = null;
         try {
             retObjectAccessDecision = classInstance.Get("AccessDecision");
-            JCObject val = (JCObject)retObjectAccessDecision;
-            return new SamlAccessDecision(val);
+            return new SamlAccessDecision(retObjectAccessDecision);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccessDecision != null ? retObjectAccessDecision.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccessDecision != null ? retObjectAccessDecision.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -434,10 +432,9 @@ public class SamlAuthorizationDecisionStatement extends system.identitymodel.tok
         java.lang.Object retObjectEvidence = null;
         try {
             retObjectEvidence = classInstance.Get("Evidence");
-            JCObject val = (JCObject)retObjectEvidence;
-            return new SamlEvidence(val);
+            return new SamlEvidence(retObjectEvidence);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEvidence != null ? retObjectEvidence.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEvidence != null ? retObjectEvidence.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

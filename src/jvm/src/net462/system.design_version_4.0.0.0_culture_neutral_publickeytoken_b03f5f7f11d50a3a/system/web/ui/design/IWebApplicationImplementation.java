@@ -162,10 +162,9 @@ public class IWebApplicationImplementation extends NetObject implements IWebAppl
         java.lang.Object retObjectOpenWebConfiguration = null;
         try {
             retObjectOpenWebConfiguration = classInstance.Invoke("OpenWebConfiguration", isReadOnly);
-            JCObject objOpenWebConfiguration = (JCObject)retObjectOpenWebConfiguration;
-            return new Configuration(objOpenWebConfiguration);
+            return new Configuration(retObjectOpenWebConfiguration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenWebConfiguration != null ? retObjectOpenWebConfiguration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenWebConfiguration != null ? retObjectOpenWebConfiguration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -185,10 +184,9 @@ public class IWebApplicationImplementation extends NetObject implements IWebAppl
         java.lang.Object retObjectGetService = null;
         try {
             retObjectGetService = classInstance.Invoke("GetService", serviceType == null ? null : serviceType.getJCOInstance());
-            JCObject objGetService = (JCObject)retObjectGetService;
-            return new NetObject(objGetService);
+            return new NetObject(retObjectGetService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetService != null ? retObjectGetService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetService != null ? retObjectGetService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -208,10 +206,9 @@ public class IWebApplicationImplementation extends NetObject implements IWebAppl
         java.lang.Object retObjectGetProjectItemFromUrl = null;
         try {
             retObjectGetProjectItemFromUrl = classInstance.Invoke("GetProjectItemFromUrl", appRelativeUrl);
-            JCObject objGetProjectItemFromUrl = (JCObject)retObjectGetProjectItemFromUrl;
-            return new IProjectItemImplementation(objGetProjectItemFromUrl);
+            return new IProjectItemImplementation(retObjectGetProjectItemFromUrl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProjectItemFromUrl != null ? retObjectGetProjectItemFromUrl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProjectItemFromUrl != null ? retObjectGetProjectItemFromUrl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -234,10 +231,9 @@ public class IWebApplicationImplementation extends NetObject implements IWebAppl
         java.lang.Object retObjectRootProjectItem = null;
         try {
             retObjectRootProjectItem = classInstance.Get("RootProjectItem");
-            JCObject val = (JCObject)retObjectRootProjectItem;
-            return new IProjectItemImplementation(val);
+            return new IProjectItemImplementation(retObjectRootProjectItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRootProjectItem != null ? retObjectRootProjectItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRootProjectItem != null ? retObjectRootProjectItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

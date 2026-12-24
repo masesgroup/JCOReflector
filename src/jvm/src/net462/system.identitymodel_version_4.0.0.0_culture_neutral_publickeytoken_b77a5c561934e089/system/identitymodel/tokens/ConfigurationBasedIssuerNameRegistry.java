@@ -289,10 +289,9 @@ public class ConfigurationBasedIssuerNameRegistry extends system.identitymodel.t
         java.lang.Object retObjectConfiguredTrustedIssuers = null;
         try {
             retObjectConfiguredTrustedIssuers = classInstance.Get("ConfiguredTrustedIssuers");
-            JCObject val = (JCObject)retObjectConfiguredTrustedIssuers;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectConfiguredTrustedIssuers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConfiguredTrustedIssuers != null ? retObjectConfiguredTrustedIssuers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConfiguredTrustedIssuers != null ? retObjectConfiguredTrustedIssuers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

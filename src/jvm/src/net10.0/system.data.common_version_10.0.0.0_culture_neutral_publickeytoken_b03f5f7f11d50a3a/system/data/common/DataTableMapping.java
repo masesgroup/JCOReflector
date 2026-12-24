@@ -254,10 +254,9 @@ public class DataTableMapping extends system.MarshalByRefObject  {
         java.lang.Object retObjectGetColumnMappingBySchemaAction = null;
         try {
             retObjectGetColumnMappingBySchemaAction = classInstance.Invoke("GetColumnMappingBySchemaAction", sourceColumn, mappingAction == null ? null : mappingAction.getJCOInstance());
-            JCObject objGetColumnMappingBySchemaAction = (JCObject)retObjectGetColumnMappingBySchemaAction;
-            return new DataColumnMapping(objGetColumnMappingBySchemaAction);
+            return new DataColumnMapping(retObjectGetColumnMappingBySchemaAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetColumnMappingBySchemaAction != null ? retObjectGetColumnMappingBySchemaAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetColumnMappingBySchemaAction != null ? retObjectGetColumnMappingBySchemaAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -289,10 +288,9 @@ public class DataTableMapping extends system.MarshalByRefObject  {
         java.lang.Object retObjectGetDataColumn = null;
         try {
             retObjectGetDataColumn = classInstance.Invoke("GetDataColumn", sourceColumn, dataType == null ? null : dataType.getJCOInstance(), dataTable == null ? null : dataTable.getJCOInstance(), mappingAction == null ? null : mappingAction.getJCOInstance(), schemaAction == null ? null : schemaAction.getJCOInstance());
-            JCObject objGetDataColumn = (JCObject)retObjectGetDataColumn;
-            return new DataColumn(objGetDataColumn);
+            return new DataColumn(retObjectGetDataColumn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDataColumn != null ? retObjectGetDataColumn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDataColumn != null ? retObjectGetDataColumn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -325,10 +323,9 @@ public class DataTableMapping extends system.MarshalByRefObject  {
         java.lang.Object retObjectGetDataTableBySchemaAction = null;
         try {
             retObjectGetDataTableBySchemaAction = classInstance.Invoke("GetDataTableBySchemaAction", dataSet == null ? null : dataSet.getJCOInstance(), schemaAction == null ? null : schemaAction.getJCOInstance());
-            JCObject objGetDataTableBySchemaAction = (JCObject)retObjectGetDataTableBySchemaAction;
-            return new DataTable(objGetDataTableBySchemaAction);
+            return new DataTable(retObjectGetDataTableBySchemaAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDataTableBySchemaAction != null ? retObjectGetDataTableBySchemaAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDataTableBySchemaAction != null ? retObjectGetDataTableBySchemaAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -364,10 +361,9 @@ public class DataTableMapping extends system.MarshalByRefObject  {
         java.lang.Object retObjectColumnMappings = null;
         try {
             retObjectColumnMappings = classInstance.Get("ColumnMappings");
-            JCObject val = (JCObject)retObjectColumnMappings;
-            return new DataColumnMappingCollection(val);
+            return new DataColumnMappingCollection(retObjectColumnMappings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumnMappings != null ? retObjectColumnMappings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumnMappings != null ? retObjectColumnMappings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

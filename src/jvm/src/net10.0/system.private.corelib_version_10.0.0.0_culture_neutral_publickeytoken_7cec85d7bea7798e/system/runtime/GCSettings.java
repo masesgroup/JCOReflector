@@ -194,10 +194,9 @@ public class GCSettings extends NetObject  {
         java.lang.Object retObjectLargeObjectHeapCompactionMode = null;
         try {
             retObjectLargeObjectHeapCompactionMode = classType.Get("LargeObjectHeapCompactionMode");
-            JCObject val = (JCObject)retObjectLargeObjectHeapCompactionMode;
-            return new GCLargeObjectHeapCompactionMode(val);
+            return new GCLargeObjectHeapCompactionMode(retObjectLargeObjectHeapCompactionMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLargeObjectHeapCompactionMode != null ? retObjectLargeObjectHeapCompactionMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLargeObjectHeapCompactionMode != null ? retObjectLargeObjectHeapCompactionMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -242,10 +241,9 @@ public class GCSettings extends NetObject  {
         java.lang.Object retObjectLatencyMode = null;
         try {
             retObjectLatencyMode = classType.Get("LatencyMode");
-            JCObject val = (JCObject)retObjectLatencyMode;
-            return new GCLatencyMode(val);
+            return new GCLatencyMode(retObjectLatencyMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLatencyMode != null ? retObjectLatencyMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLatencyMode != null ? retObjectLatencyMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -174,10 +174,9 @@ public class WindowsRuntimeMetadata extends NetObject  {
         java.lang.Object retObjectResolveNamespace = null;
         try {
             retObjectResolveNamespace = classType.Invoke("ResolveNamespace", namespaceName, packageGraphFilePaths == null ? null : packageGraphFilePaths.getJCOInstance());
-            JCObject objResolveNamespace = (JCObject)retObjectResolveNamespace;
-            return new IEnumerable_1Implementation(objResolveNamespace);
+            return new IEnumerable_1Implementation(retObjectResolveNamespace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveNamespace != null ? retObjectResolveNamespace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveNamespace != null ? retObjectResolveNamespace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -202,10 +201,9 @@ public class WindowsRuntimeMetadata extends NetObject  {
         java.lang.Object retObjectResolveNamespace = null;
         try {
             retObjectResolveNamespace = classType.Invoke("ResolveNamespace", namespaceName, windowsSdkFilePath, packageGraphFilePaths == null ? null : packageGraphFilePaths.getJCOInstance());
-            JCObject objResolveNamespace = (JCObject)retObjectResolveNamespace;
-            return new IEnumerable_1Implementation(objResolveNamespace);
+            return new IEnumerable_1Implementation(retObjectResolveNamespace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveNamespace != null ? retObjectResolveNamespace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveNamespace != null ? retObjectResolveNamespace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

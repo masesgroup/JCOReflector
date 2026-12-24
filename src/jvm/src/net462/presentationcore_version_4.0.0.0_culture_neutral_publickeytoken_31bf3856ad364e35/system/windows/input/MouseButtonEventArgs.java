@@ -307,10 +307,9 @@ public class MouseButtonEventArgs extends system.windows.input.MouseEventArgs  {
         java.lang.Object retObjectChangedButton = null;
         try {
             retObjectChangedButton = classInstance.Get("ChangedButton");
-            JCObject val = (JCObject)retObjectChangedButton;
-            return new MouseButton(val);
+            return new MouseButton(retObjectChangedButton);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChangedButton != null ? retObjectChangedButton.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChangedButton != null ? retObjectChangedButton.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -329,10 +328,9 @@ public class MouseButtonEventArgs extends system.windows.input.MouseEventArgs  {
         java.lang.Object retObjectButtonState = null;
         try {
             retObjectButtonState = classInstance.Get("ButtonState");
-            JCObject val = (JCObject)retObjectButtonState;
-            return new MouseButtonState(val);
+            return new MouseButtonState(retObjectButtonState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonState != null ? retObjectButtonState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonState != null ? retObjectButtonState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

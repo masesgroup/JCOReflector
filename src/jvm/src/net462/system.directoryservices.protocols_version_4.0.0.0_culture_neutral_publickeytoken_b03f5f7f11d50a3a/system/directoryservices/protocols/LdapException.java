@@ -385,10 +385,9 @@ public class LdapException extends system.directoryservices.protocols.DirectoryE
         java.lang.Object retObjectPartialResults = null;
         try {
             retObjectPartialResults = classInstance.Get("PartialResults");
-            JCObject val = (JCObject)retObjectPartialResults;
-            return new PartialResultsCollection(val);
+            return new PartialResultsCollection(retObjectPartialResults);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPartialResults != null ? retObjectPartialResults.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPartialResults != null ? retObjectPartialResults.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

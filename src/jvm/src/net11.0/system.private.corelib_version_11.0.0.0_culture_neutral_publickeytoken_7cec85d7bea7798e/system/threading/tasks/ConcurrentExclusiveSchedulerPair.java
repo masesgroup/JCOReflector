@@ -329,10 +329,9 @@ public class ConcurrentExclusiveSchedulerPair extends NetObject  {
         java.lang.Object retObjectCompletion = null;
         try {
             retObjectCompletion = classInstance.Get("Completion");
-            JCObject val = (JCObject)retObjectCompletion;
-            return new Task(val);
+            return new Task(retObjectCompletion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompletion != null ? retObjectCompletion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompletion != null ? retObjectCompletion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -351,10 +350,9 @@ public class ConcurrentExclusiveSchedulerPair extends NetObject  {
         java.lang.Object retObjectConcurrentScheduler = null;
         try {
             retObjectConcurrentScheduler = classInstance.Get("ConcurrentScheduler");
-            JCObject val = (JCObject)retObjectConcurrentScheduler;
-            return new TaskScheduler(val);
+            return new TaskScheduler(retObjectConcurrentScheduler);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConcurrentScheduler != null ? retObjectConcurrentScheduler.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConcurrentScheduler != null ? retObjectConcurrentScheduler.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -373,10 +371,9 @@ public class ConcurrentExclusiveSchedulerPair extends NetObject  {
         java.lang.Object retObjectExclusiveScheduler = null;
         try {
             retObjectExclusiveScheduler = classInstance.Get("ExclusiveScheduler");
-            JCObject val = (JCObject)retObjectExclusiveScheduler;
-            return new TaskScheduler(val);
+            return new TaskScheduler(retObjectExclusiveScheduler);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExclusiveScheduler != null ? retObjectExclusiveScheduler.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExclusiveScheduler != null ? retObjectExclusiveScheduler.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

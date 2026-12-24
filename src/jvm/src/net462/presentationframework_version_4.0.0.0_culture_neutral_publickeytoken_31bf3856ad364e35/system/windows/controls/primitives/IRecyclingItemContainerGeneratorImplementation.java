@@ -215,10 +215,9 @@ public class IRecyclingItemContainerGeneratorImplementation extends NetObject im
         java.lang.Object retObjectStartAt = null;
         try {
             retObjectStartAt = classInstance.Invoke("StartAt", position == null ? null : position.getJCOInstance(), direction == null ? null : direction.getJCOInstance());
-            JCObject objStartAt = (JCObject)retObjectStartAt;
-            return new IDisposableImplementation(objStartAt);
+            return new IDisposableImplementation(retObjectStartAt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartAt != null ? retObjectStartAt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartAt != null ? retObjectStartAt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -240,10 +239,9 @@ public class IRecyclingItemContainerGeneratorImplementation extends NetObject im
         java.lang.Object retObjectStartAt = null;
         try {
             retObjectStartAt = classInstance.Invoke("StartAt", position == null ? null : position.getJCOInstance(), direction == null ? null : direction.getJCOInstance(), allowStartAtRealizedItem);
-            JCObject objStartAt = (JCObject)retObjectStartAt;
-            return new IDisposableImplementation(objStartAt);
+            return new IDisposableImplementation(retObjectStartAt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartAt != null ? retObjectStartAt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartAt != null ? retObjectStartAt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -263,10 +261,9 @@ public class IRecyclingItemContainerGeneratorImplementation extends NetObject im
         java.lang.Object retObjectGetItemContainerGeneratorForPanel = null;
         try {
             retObjectGetItemContainerGeneratorForPanel = classInstance.Invoke("GetItemContainerGeneratorForPanel", panel == null ? null : panel.getJCOInstance());
-            JCObject objGetItemContainerGeneratorForPanel = (JCObject)retObjectGetItemContainerGeneratorForPanel;
-            return new ItemContainerGenerator(objGetItemContainerGeneratorForPanel);
+            return new ItemContainerGenerator(retObjectGetItemContainerGeneratorForPanel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetItemContainerGeneratorForPanel != null ? retObjectGetItemContainerGeneratorForPanel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetItemContainerGeneratorForPanel != null ? retObjectGetItemContainerGeneratorForPanel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +283,9 @@ public class IRecyclingItemContainerGeneratorImplementation extends NetObject im
         java.lang.Object retObjectGeneratorPositionFromIndex = null;
         try {
             retObjectGeneratorPositionFromIndex = classInstance.Invoke("GeneratorPositionFromIndex", itemIndex);
-            JCObject objGeneratorPositionFromIndex = (JCObject)retObjectGeneratorPositionFromIndex;
-            return new GeneratorPosition(objGeneratorPositionFromIndex);
+            return new GeneratorPosition(retObjectGeneratorPositionFromIndex);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeneratorPositionFromIndex != null ? retObjectGeneratorPositionFromIndex.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeneratorPositionFromIndex != null ? retObjectGeneratorPositionFromIndex.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -308,10 +304,9 @@ public class IRecyclingItemContainerGeneratorImplementation extends NetObject im
         java.lang.Object retObjectGenerateNext = null;
         try {
             retObjectGenerateNext = classInstance.Invoke("GenerateNext");
-            JCObject objGenerateNext = (JCObject)retObjectGenerateNext;
-            return new DependencyObject(objGenerateNext);
+            return new DependencyObject(retObjectGenerateNext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGenerateNext != null ? retObjectGenerateNext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGenerateNext != null ? retObjectGenerateNext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -331,10 +326,9 @@ public class IRecyclingItemContainerGeneratorImplementation extends NetObject im
         java.lang.Object retObjectGenerateNext = null;
         try {
             retObjectGenerateNext = classInstance.Invoke("GenerateNext", isNewlyRealized.getJCRefOut());
-            JCObject objGenerateNext = (JCObject)retObjectGenerateNext;
-            return new DependencyObject(objGenerateNext);
+            return new DependencyObject(retObjectGenerateNext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGenerateNext != null ? retObjectGenerateNext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGenerateNext != null ? retObjectGenerateNext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

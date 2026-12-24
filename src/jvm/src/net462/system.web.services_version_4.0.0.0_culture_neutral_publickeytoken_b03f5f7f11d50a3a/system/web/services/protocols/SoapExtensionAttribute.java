@@ -236,10 +236,9 @@ public class SoapExtensionAttribute extends system.Attribute  {
         java.lang.Object retObjectExtensionType = null;
         try {
             retObjectExtensionType = classInstance.Get("ExtensionType");
-            JCObject val = (JCObject)retObjectExtensionType;
-            return new NetType(val);
+            return new NetType(retObjectExtensionType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtensionType != null ? retObjectExtensionType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtensionType != null ? retObjectExtensionType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -192,10 +192,9 @@ public class DefaultDllImportSearchPathsAttribute extends system.Attribute  {
         java.lang.Object retObjectPaths = null;
         try {
             retObjectPaths = classInstance.Get("Paths");
-            JCObject val = (JCObject)retObjectPaths;
-            return new DllImportSearchPath(val);
+            return new DllImportSearchPath(retObjectPaths);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPaths != null ? retObjectPaths.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPaths != null ? retObjectPaths.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

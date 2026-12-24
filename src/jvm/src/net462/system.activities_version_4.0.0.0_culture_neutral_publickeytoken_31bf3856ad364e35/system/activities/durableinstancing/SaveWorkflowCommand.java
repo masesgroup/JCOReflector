@@ -277,10 +277,9 @@ public class SaveWorkflowCommand extends system.runtime.durableinstancing.Instan
         java.lang.Object retObjectInstanceKeysToComplete = null;
         try {
             retObjectInstanceKeysToComplete = classInstance.Get("InstanceKeysToComplete");
-            JCObject val = (JCObject)retObjectInstanceKeysToComplete;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectInstanceKeysToComplete);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstanceKeysToComplete != null ? retObjectInstanceKeysToComplete.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstanceKeysToComplete != null ? retObjectInstanceKeysToComplete.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -299,10 +298,9 @@ public class SaveWorkflowCommand extends system.runtime.durableinstancing.Instan
         java.lang.Object retObjectInstanceKeysToFree = null;
         try {
             retObjectInstanceKeysToFree = classInstance.Get("InstanceKeysToFree");
-            JCObject val = (JCObject)retObjectInstanceKeysToFree;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectInstanceKeysToFree);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstanceKeysToFree != null ? retObjectInstanceKeysToFree.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstanceKeysToFree != null ? retObjectInstanceKeysToFree.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +321,9 @@ public class SaveWorkflowCommand extends system.runtime.durableinstancing.Instan
         java.lang.Object retObjectInstanceKeyMetadataChanges = null;
         try {
             retObjectInstanceKeyMetadataChanges = classInstance.Get("InstanceKeyMetadataChanges");
-            JCObject val = (JCObject)retObjectInstanceKeyMetadataChanges;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectInstanceKeyMetadataChanges);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstanceKeyMetadataChanges != null ? retObjectInstanceKeyMetadataChanges.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstanceKeyMetadataChanges != null ? retObjectInstanceKeyMetadataChanges.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -347,10 +344,9 @@ public class SaveWorkflowCommand extends system.runtime.durableinstancing.Instan
         java.lang.Object retObjectInstanceKeysToAssociate = null;
         try {
             retObjectInstanceKeysToAssociate = classInstance.Get("InstanceKeysToAssociate");
-            JCObject val = (JCObject)retObjectInstanceKeysToAssociate;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectInstanceKeysToAssociate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstanceKeysToAssociate != null ? retObjectInstanceKeysToAssociate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstanceKeysToAssociate != null ? retObjectInstanceKeysToAssociate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -371,10 +367,9 @@ public class SaveWorkflowCommand extends system.runtime.durableinstancing.Instan
         java.lang.Object retObjectInstanceData = null;
         try {
             retObjectInstanceData = classInstance.Get("InstanceData");
-            JCObject val = (JCObject)retObjectInstanceData;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectInstanceData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstanceData != null ? retObjectInstanceData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstanceData != null ? retObjectInstanceData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -395,10 +390,9 @@ public class SaveWorkflowCommand extends system.runtime.durableinstancing.Instan
         java.lang.Object retObjectInstanceMetadataChanges = null;
         try {
             retObjectInstanceMetadataChanges = classInstance.Get("InstanceMetadataChanges");
-            JCObject val = (JCObject)retObjectInstanceMetadataChanges;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectInstanceMetadataChanges);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstanceMetadataChanges != null ? retObjectInstanceMetadataChanges.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstanceMetadataChanges != null ? retObjectInstanceMetadataChanges.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

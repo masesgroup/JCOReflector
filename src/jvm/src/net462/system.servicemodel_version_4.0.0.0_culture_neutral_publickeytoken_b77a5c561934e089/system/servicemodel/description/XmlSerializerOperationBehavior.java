@@ -252,10 +252,9 @@ public class XmlSerializerOperationBehavior extends NetObject  {
         java.lang.Object retObjectGetXmlMappings = null;
         try {
             retObjectGetXmlMappings = classInstance.Invoke("GetXmlMappings");
-            JCObject objGetXmlMappings = (JCObject)retObjectGetXmlMappings;
-            return new Collection_1(objGetXmlMappings);
+            return new Collection_1(retObjectGetXmlMappings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetXmlMappings != null ? retObjectGetXmlMappings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetXmlMappings != null ? retObjectGetXmlMappings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -361,10 +360,9 @@ public class XmlSerializerOperationBehavior extends NetObject  {
         java.lang.Object retObjectXmlSerializerFormatAttribute = null;
         try {
             retObjectXmlSerializerFormatAttribute = classInstance.Get("XmlSerializerFormatAttribute");
-            JCObject val = (JCObject)retObjectXmlSerializerFormatAttribute;
-            return new XmlSerializerFormatAttribute(val);
+            return new XmlSerializerFormatAttribute(retObjectXmlSerializerFormatAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlSerializerFormatAttribute != null ? retObjectXmlSerializerFormatAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlSerializerFormatAttribute != null ? retObjectXmlSerializerFormatAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

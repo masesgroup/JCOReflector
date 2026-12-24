@@ -158,10 +158,9 @@ public class IPinnableImplementation extends NetObject implements IPinnable {
         java.lang.Object retObjectPin = null;
         try {
             retObjectPin = classInstance.Invoke("Pin", elementIndex);
-            JCObject objPin = (JCObject)retObjectPin;
-            return new MemoryHandle(objPin);
+            return new MemoryHandle(retObjectPin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPin != null ? retObjectPin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPin != null ? retObjectPin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

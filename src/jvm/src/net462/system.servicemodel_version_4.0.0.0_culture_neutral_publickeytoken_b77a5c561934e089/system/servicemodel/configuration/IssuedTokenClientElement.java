@@ -420,10 +420,9 @@ public class IssuedTokenClientElement extends system.configuration.Configuration
         java.lang.Object retObjectIssuerChannelBehaviors = null;
         try {
             retObjectIssuerChannelBehaviors = classInstance.Get("IssuerChannelBehaviors");
-            JCObject val = (JCObject)retObjectIssuerChannelBehaviors;
-            return new IssuedTokenClientBehaviorsElementCollection(val);
+            return new IssuedTokenClientBehaviorsElementCollection(retObjectIssuerChannelBehaviors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIssuerChannelBehaviors != null ? retObjectIssuerChannelBehaviors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIssuerChannelBehaviors != null ? retObjectIssuerChannelBehaviors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -459,10 +458,9 @@ public class IssuedTokenClientElement extends system.configuration.Configuration
         java.lang.Object retObjectLocalIssuer = null;
         try {
             retObjectLocalIssuer = classInstance.Get("LocalIssuer");
-            JCObject val = (JCObject)retObjectLocalIssuer;
-            return new IssuedTokenParametersEndpointAddressElement(val);
+            return new IssuedTokenParametersEndpointAddressElement(retObjectLocalIssuer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalIssuer != null ? retObjectLocalIssuer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalIssuer != null ? retObjectLocalIssuer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -498,10 +496,9 @@ public class IssuedTokenClientElement extends system.configuration.Configuration
         java.lang.Object retObjectDefaultKeyEntropyMode = null;
         try {
             retObjectDefaultKeyEntropyMode = classInstance.Get("DefaultKeyEntropyMode");
-            JCObject val = (JCObject)retObjectDefaultKeyEntropyMode;
-            return new SecurityKeyEntropyMode(val);
+            return new SecurityKeyEntropyMode(retObjectDefaultKeyEntropyMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultKeyEntropyMode != null ? retObjectDefaultKeyEntropyMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultKeyEntropyMode != null ? retObjectDefaultKeyEntropyMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -645,10 +642,9 @@ public class IssuedTokenClientElement extends system.configuration.Configuration
         java.lang.Object retObjectMaxIssuedTokenCachingTime = null;
         try {
             retObjectMaxIssuedTokenCachingTime = classInstance.Get("MaxIssuedTokenCachingTime");
-            JCObject val = (JCObject)retObjectMaxIssuedTokenCachingTime;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectMaxIssuedTokenCachingTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxIssuedTokenCachingTime != null ? retObjectMaxIssuedTokenCachingTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxIssuedTokenCachingTime != null ? retObjectMaxIssuedTokenCachingTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

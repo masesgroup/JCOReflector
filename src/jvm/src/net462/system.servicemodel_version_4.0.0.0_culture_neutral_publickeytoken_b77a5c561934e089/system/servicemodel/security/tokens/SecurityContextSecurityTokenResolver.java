@@ -287,10 +287,9 @@ public class SecurityContextSecurityTokenResolver extends system.identitymodel.s
         java.lang.Object retObjectGetAllContexts = null;
         try {
             retObjectGetAllContexts = classInstance.Invoke("GetAllContexts", contextId == null ? null : contextId.getJCOInstance());
-            JCObject objGetAllContexts = (JCObject)retObjectGetAllContexts;
-            return new Collection_1(objGetAllContexts);
+            return new Collection_1(retObjectGetAllContexts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAllContexts != null ? retObjectGetAllContexts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAllContexts != null ? retObjectGetAllContexts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -324,10 +323,9 @@ public class SecurityContextSecurityTokenResolver extends system.identitymodel.s
         java.lang.Object retObjectGetContext = null;
         try {
             retObjectGetContext = classInstance.Invoke("GetContext", contextId == null ? null : contextId.getJCOInstance(), generation == null ? null : generation.getJCOInstance());
-            JCObject objGetContext = (JCObject)retObjectGetContext;
-            return new SecurityContextSecurityToken(objGetContext);
+            return new SecurityContextSecurityToken(retObjectGetContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetContext != null ? retObjectGetContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetContext != null ? retObjectGetContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -548,10 +546,9 @@ public class SecurityContextSecurityTokenResolver extends system.identitymodel.s
         java.lang.Object retObjectClockSkew = null;
         try {
             retObjectClockSkew = classInstance.Get("ClockSkew");
-            JCObject val = (JCObject)retObjectClockSkew;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectClockSkew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClockSkew != null ? retObjectClockSkew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClockSkew != null ? retObjectClockSkew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -188,10 +188,9 @@ public class ReplicationOperationInformation extends NetObject  {
         java.lang.Object retObjectOperationStartTime = null;
         try {
             retObjectOperationStartTime = classInstance.Get("OperationStartTime");
-            JCObject val = (JCObject)retObjectOperationStartTime;
-            return new DateTime(val);
+            return new DateTime(retObjectOperationStartTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOperationStartTime != null ? retObjectOperationStartTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOperationStartTime != null ? retObjectOperationStartTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -210,10 +209,9 @@ public class ReplicationOperationInformation extends NetObject  {
         java.lang.Object retObjectCurrentOperation = null;
         try {
             retObjectCurrentOperation = classInstance.Get("CurrentOperation");
-            JCObject val = (JCObject)retObjectCurrentOperation;
-            return new ReplicationOperation(val);
+            return new ReplicationOperation(retObjectCurrentOperation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentOperation != null ? retObjectCurrentOperation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentOperation != null ? retObjectCurrentOperation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -232,10 +230,9 @@ public class ReplicationOperationInformation extends NetObject  {
         java.lang.Object retObjectPendingOperations = null;
         try {
             retObjectPendingOperations = classInstance.Get("PendingOperations");
-            JCObject val = (JCObject)retObjectPendingOperations;
-            return new ReplicationOperationCollection(val);
+            return new ReplicationOperationCollection(retObjectPendingOperations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPendingOperations != null ? retObjectPendingOperations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPendingOperations != null ? retObjectPendingOperations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

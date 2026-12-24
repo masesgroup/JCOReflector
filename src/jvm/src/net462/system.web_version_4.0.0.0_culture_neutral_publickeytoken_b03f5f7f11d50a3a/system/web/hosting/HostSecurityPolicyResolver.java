@@ -184,10 +184,9 @@ public class HostSecurityPolicyResolver extends NetObject  {
         java.lang.Object retObjectResolvePolicy = null;
         try {
             retObjectResolvePolicy = classInstance.Invoke("ResolvePolicy", evidence == null ? null : evidence.getJCOInstance());
-            JCObject objResolvePolicy = (JCObject)retObjectResolvePolicy;
-            return new HostSecurityPolicyResults(objResolvePolicy);
+            return new HostSecurityPolicyResults(retObjectResolvePolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolvePolicy != null ? retObjectResolvePolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolvePolicy != null ? retObjectResolvePolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

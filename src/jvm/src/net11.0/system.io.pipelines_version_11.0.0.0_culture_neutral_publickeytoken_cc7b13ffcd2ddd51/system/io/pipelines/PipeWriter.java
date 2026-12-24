@@ -185,10 +185,9 @@ public class PipeWriter extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", stream == null ? null : stream.getJCOInstance(), writerOptions == null ? null : writerOptions.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new PipeWriter(objCreate);
+            return new PipeWriter(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -208,10 +207,9 @@ public class PipeWriter extends NetObject  {
         java.lang.Object retObjectAsStream = null;
         try {
             retObjectAsStream = classInstance.Invoke("AsStream", leaveOpen);
-            JCObject objAsStream = (JCObject)retObjectAsStream;
-            return new Stream(objAsStream);
+            return new Stream(retObjectAsStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsStream != null ? retObjectAsStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsStream != null ? retObjectAsStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -231,10 +229,9 @@ public class PipeWriter extends NetObject  {
         java.lang.Object retObjectGetMemory = null;
         try {
             retObjectGetMemory = classInstance.Invoke("GetMemory", sizeHint);
-            JCObject objGetMemory = (JCObject)retObjectGetMemory;
-            return new Memory_1(objGetMemory);
+            return new Memory_1(retObjectGetMemory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMemory != null ? retObjectGetMemory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMemory != null ? retObjectGetMemory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -263,10 +260,9 @@ public class PipeWriter extends NetObject  {
         java.lang.Object retObjectCompleteAsync = null;
         try {
             retObjectCompleteAsync = classInstance.Invoke("CompleteAsync", exception == null ? null : exception.getJCOInstance());
-            JCObject objCompleteAsync = (JCObject)retObjectCompleteAsync;
-            return new ValueTask(objCompleteAsync);
+            return new ValueTask(retObjectCompleteAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompleteAsync != null ? retObjectCompleteAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompleteAsync != null ? retObjectCompleteAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +282,9 @@ public class PipeWriter extends NetObject  {
         java.lang.Object retObjectFlushAsync = null;
         try {
             retObjectFlushAsync = classInstance.Invoke("FlushAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objFlushAsync = (JCObject)retObjectFlushAsync;
-            return new ValueTask_1(objFlushAsync);
+            return new ValueTask_1(retObjectFlushAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlushAsync != null ? retObjectFlushAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlushAsync != null ? retObjectFlushAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -313,10 +308,9 @@ public class PipeWriter extends NetObject  {
         java.lang.Object retObjectWriteAsync = null;
         try {
             retObjectWriteAsync = classInstance.Invoke("WriteAsync", source == null ? null : source.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objWriteAsync = (JCObject)retObjectWriteAsync;
-            return new ValueTask_1(objWriteAsync);
+            return new ValueTask_1(retObjectWriteAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -293,10 +293,9 @@ public class DataGridBoolColumn extends system.windows.forms.DataGridColumnStyle
         java.lang.Object retObjectFalseValue = null;
         try {
             retObjectFalseValue = classInstance.Get("FalseValue");
-            JCObject val = (JCObject)retObjectFalseValue;
-            return new NetObject(val);
+            return new NetObject(retObjectFalseValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFalseValue != null ? retObjectFalseValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFalseValue != null ? retObjectFalseValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -339,10 +338,9 @@ public class DataGridBoolColumn extends system.windows.forms.DataGridColumnStyle
         java.lang.Object retObjectNullValue = null;
         try {
             retObjectNullValue = classInstance.Get("NullValue");
-            JCObject val = (JCObject)retObjectNullValue;
-            return new NetObject(val);
+            return new NetObject(retObjectNullValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNullValue != null ? retObjectNullValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNullValue != null ? retObjectNullValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -385,10 +383,9 @@ public class DataGridBoolColumn extends system.windows.forms.DataGridColumnStyle
         java.lang.Object retObjectTrueValue = null;
         try {
             retObjectTrueValue = classInstance.Get("TrueValue");
-            JCObject val = (JCObject)retObjectTrueValue;
-            return new NetObject(val);
+            return new NetObject(retObjectTrueValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrueValue != null ? retObjectTrueValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrueValue != null ? retObjectTrueValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

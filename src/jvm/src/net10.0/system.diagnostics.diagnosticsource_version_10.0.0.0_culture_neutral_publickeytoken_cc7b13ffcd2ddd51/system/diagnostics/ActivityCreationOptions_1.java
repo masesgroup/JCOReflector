@@ -181,10 +181,9 @@ public class ActivityCreationOptions_1<T extends IJCOBridgeReflected> extends sy
         java.lang.Object retObjectTags = null;
         try {
             retObjectTags = classInstance.Get("Tags");
-            JCObject val = (JCObject)retObjectTags;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectTags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTags != null ? retObjectTags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTags != null ? retObjectTags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -203,10 +202,9 @@ public class ActivityCreationOptions_1<T extends IJCOBridgeReflected> extends sy
         java.lang.Object retObjectLinks = null;
         try {
             retObjectLinks = classInstance.Get("Links");
-            JCObject val = (JCObject)retObjectLinks;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectLinks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLinks != null ? retObjectLinks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinks != null ? retObjectLinks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -225,10 +223,9 @@ public class ActivityCreationOptions_1<T extends IJCOBridgeReflected> extends sy
         java.lang.Object retObjectKind = null;
         try {
             retObjectKind = classInstance.Get("Kind");
-            JCObject val = (JCObject)retObjectKind;
-            return new ActivityKind(val);
+            return new ActivityKind(retObjectKind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKind != null ? retObjectKind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKind != null ? retObjectKind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -247,10 +244,9 @@ public class ActivityCreationOptions_1<T extends IJCOBridgeReflected> extends sy
         java.lang.Object retObjectSource = null;
         try {
             retObjectSource = classInstance.Get("Source");
-            JCObject val = (JCObject)retObjectSource;
-            return new ActivitySource(val);
+            return new ActivitySource(retObjectSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSource != null ? retObjectSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSource != null ? retObjectSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -279,10 +275,9 @@ public class ActivityCreationOptions_1<T extends IJCOBridgeReflected> extends sy
         java.lang.Object retObjectSamplingTags = null;
         try {
             retObjectSamplingTags = classInstance.Get("SamplingTags");
-            JCObject val = (JCObject)retObjectSamplingTags;
-            return new ActivityTagsCollection(val);
+            return new ActivityTagsCollection(retObjectSamplingTags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSamplingTags != null ? retObjectSamplingTags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSamplingTags != null ? retObjectSamplingTags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -311,10 +306,9 @@ public class ActivityCreationOptions_1<T extends IJCOBridgeReflected> extends sy
         java.lang.Object retObjectTraceId = null;
         try {
             retObjectTraceId = classInstance.Get("TraceId");
-            JCObject val = (JCObject)retObjectTraceId;
-            return new ActivityTraceId(val);
+            return new ActivityTraceId(retObjectTraceId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTraceId != null ? retObjectTraceId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTraceId != null ? retObjectTraceId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

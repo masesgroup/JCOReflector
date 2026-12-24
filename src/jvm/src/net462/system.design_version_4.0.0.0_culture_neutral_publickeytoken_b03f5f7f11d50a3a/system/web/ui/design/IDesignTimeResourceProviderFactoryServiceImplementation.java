@@ -157,10 +157,9 @@ public class IDesignTimeResourceProviderFactoryServiceImplementation extends Net
         java.lang.Object retObjectGetFactory = null;
         try {
             retObjectGetFactory = classInstance.Invoke("GetFactory");
-            JCObject objGetFactory = (JCObject)retObjectGetFactory;
-            return new DesignTimeResourceProviderFactory(objGetFactory);
+            return new DesignTimeResourceProviderFactory(retObjectGetFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFactory != null ? retObjectGetFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFactory != null ? retObjectGetFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

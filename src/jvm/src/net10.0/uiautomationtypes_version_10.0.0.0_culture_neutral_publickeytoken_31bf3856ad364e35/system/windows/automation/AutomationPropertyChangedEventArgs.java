@@ -194,10 +194,9 @@ public class AutomationPropertyChangedEventArgs extends system.windows.automatio
         java.lang.Object retObjectNewValue = null;
         try {
             retObjectNewValue = classInstance.Get("NewValue");
-            JCObject val = (JCObject)retObjectNewValue;
-            return new NetObject(val);
+            return new NetObject(retObjectNewValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewValue != null ? retObjectNewValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewValue != null ? retObjectNewValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class AutomationPropertyChangedEventArgs extends system.windows.automatio
         java.lang.Object retObjectOldValue = null;
         try {
             retObjectOldValue = classInstance.Get("OldValue");
-            JCObject val = (JCObject)retObjectOldValue;
-            return new NetObject(val);
+            return new NetObject(retObjectOldValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOldValue != null ? retObjectOldValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOldValue != null ? retObjectOldValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -238,10 +236,9 @@ public class AutomationPropertyChangedEventArgs extends system.windows.automatio
         java.lang.Object retObjectProperty = null;
         try {
             retObjectProperty = classInstance.Get("Property");
-            JCObject val = (JCObject)retObjectProperty;
-            return new AutomationProperty(val);
+            return new AutomationProperty(retObjectProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperty != null ? retObjectProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperty != null ? retObjectProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

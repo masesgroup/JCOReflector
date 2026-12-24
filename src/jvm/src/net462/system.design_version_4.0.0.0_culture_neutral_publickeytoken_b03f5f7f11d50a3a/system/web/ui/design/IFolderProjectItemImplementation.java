@@ -164,10 +164,9 @@ public class IFolderProjectItemImplementation extends NetObject implements IFold
         java.lang.Object retObjectAddDocument = null;
         try {
             retObjectAddDocument = classInstance.Invoke("AddDocument", name, content);
-            JCObject objAddDocument = (JCObject)retObjectAddDocument;
-            return new IDocumentProjectItemImplementation(objAddDocument);
+            return new IDocumentProjectItemImplementation(retObjectAddDocument);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddDocument != null ? retObjectAddDocument.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddDocument != null ? retObjectAddDocument.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -188,10 +187,9 @@ public class IFolderProjectItemImplementation extends NetObject implements IFold
         java.lang.Object retObjectAddDocument = null;
         try {
             retObjectAddDocument = classInstance.Invoke("AddDocument", dupParam0, dupParam1.getJCRefOut());
-            JCObject objAddDocument = (JCObject)retObjectAddDocument;
-            return new IDocumentProjectItemImplementation(objAddDocument);
+            return new IDocumentProjectItemImplementation(retObjectAddDocument);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddDocument != null ? retObjectAddDocument.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddDocument != null ? retObjectAddDocument.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -211,10 +209,9 @@ public class IFolderProjectItemImplementation extends NetObject implements IFold
         java.lang.Object retObjectAddFolder = null;
         try {
             retObjectAddFolder = classInstance.Invoke("AddFolder", name);
-            JCObject objAddFolder = (JCObject)retObjectAddFolder;
-            return new IFolderProjectItemImplementation(objAddFolder);
+            return new IFolderProjectItemImplementation(retObjectAddFolder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddFolder != null ? retObjectAddFolder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddFolder != null ? retObjectAddFolder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -237,10 +234,9 @@ public class IFolderProjectItemImplementation extends NetObject implements IFold
         java.lang.Object retObjectChildren = null;
         try {
             retObjectChildren = classInstance.Get("Children");
-            JCObject val = (JCObject)retObjectChildren;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectChildren);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChildren != null ? retObjectChildren.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChildren != null ? retObjectChildren.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

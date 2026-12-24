@@ -203,10 +203,9 @@ public class DsmlDirectoryIdentifier extends system.directoryservices.protocols.
         java.lang.Object retObjectServerUri = null;
         try {
             retObjectServerUri = classInstance.Get("ServerUri");
-            JCObject val = (JCObject)retObjectServerUri;
-            return new Uri(val);
+            return new Uri(retObjectServerUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServerUri != null ? retObjectServerUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServerUri != null ? retObjectServerUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

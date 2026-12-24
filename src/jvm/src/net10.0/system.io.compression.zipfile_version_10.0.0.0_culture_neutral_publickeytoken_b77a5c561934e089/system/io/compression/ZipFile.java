@@ -193,10 +193,9 @@ public class ZipFile extends NetObject  {
         java.lang.Object retObjectOpen = null;
         try {
             retObjectOpen = classType.Invoke("Open", archiveFileName, mode == null ? null : mode.getJCOInstance(), entryNameEncoding == null ? null : entryNameEncoding.getJCOInstance());
-            JCObject objOpen = (JCObject)retObjectOpen;
-            return new ZipArchive(objOpen);
+            return new ZipArchive(retObjectOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +229,9 @@ public class ZipFile extends NetObject  {
         java.lang.Object retObjectOpen = null;
         try {
             retObjectOpen = classType.Invoke("Open", archiveFileName, mode == null ? null : mode.getJCOInstance());
-            JCObject objOpen = (JCObject)retObjectOpen;
-            return new ZipArchive(objOpen);
+            return new ZipArchive(retObjectOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -264,10 +262,9 @@ public class ZipFile extends NetObject  {
         java.lang.Object retObjectOpenRead = null;
         try {
             retObjectOpenRead = classType.Invoke("OpenRead", archiveFileName);
-            JCObject objOpenRead = (JCObject)retObjectOpenRead;
-            return new ZipArchive(objOpenRead);
+            return new ZipArchive(retObjectOpenRead);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenRead != null ? retObjectOpenRead.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenRead != null ? retObjectOpenRead.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -296,10 +293,9 @@ public class ZipFile extends NetObject  {
         java.lang.Object retObjectCreateFromDirectoryAsync = null;
         try {
             retObjectCreateFromDirectoryAsync = classType.Invoke("CreateFromDirectoryAsync", sourceDirectoryName, destination == null ? null : destination.getJCOInstance(), compressionLevel == null ? null : compressionLevel.getJCOInstance(), includeBaseDirectory, entryNameEncoding == null ? null : entryNameEncoding.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objCreateFromDirectoryAsync = (JCObject)retObjectCreateFromDirectoryAsync;
-            return new Task(objCreateFromDirectoryAsync);
+            return new Task(retObjectCreateFromDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -327,10 +323,9 @@ public class ZipFile extends NetObject  {
         java.lang.Object retObjectCreateFromDirectoryAsync = null;
         try {
             retObjectCreateFromDirectoryAsync = classType.Invoke("CreateFromDirectoryAsync", sourceDirectoryName, destination == null ? null : destination.getJCOInstance(), compressionLevel == null ? null : compressionLevel.getJCOInstance(), includeBaseDirectory, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objCreateFromDirectoryAsync = (JCObject)retObjectCreateFromDirectoryAsync;
-            return new Task(objCreateFromDirectoryAsync);
+            return new Task(retObjectCreateFromDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -356,10 +351,9 @@ public class ZipFile extends NetObject  {
         java.lang.Object retObjectCreateFromDirectoryAsync = null;
         try {
             retObjectCreateFromDirectoryAsync = classType.Invoke("CreateFromDirectoryAsync", sourceDirectoryName, destination == null ? null : destination.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objCreateFromDirectoryAsync = (JCObject)retObjectCreateFromDirectoryAsync;
-            return new Task(objCreateFromDirectoryAsync);
+            return new Task(retObjectCreateFromDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -388,10 +382,9 @@ public class ZipFile extends NetObject  {
         java.lang.Object retObjectCreateFromDirectoryAsync = null;
         try {
             retObjectCreateFromDirectoryAsync = classType.Invoke("CreateFromDirectoryAsync", sourceDirectoryName, destinationArchiveFileName, compressionLevel == null ? null : compressionLevel.getJCOInstance(), includeBaseDirectory, entryNameEncoding == null ? null : entryNameEncoding.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objCreateFromDirectoryAsync = (JCObject)retObjectCreateFromDirectoryAsync;
-            return new Task(objCreateFromDirectoryAsync);
+            return new Task(retObjectCreateFromDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -419,10 +412,9 @@ public class ZipFile extends NetObject  {
         java.lang.Object retObjectCreateFromDirectoryAsync = null;
         try {
             retObjectCreateFromDirectoryAsync = classType.Invoke("CreateFromDirectoryAsync", sourceDirectoryName, destinationArchiveFileName, compressionLevel == null ? null : compressionLevel.getJCOInstance(), includeBaseDirectory, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objCreateFromDirectoryAsync = (JCObject)retObjectCreateFromDirectoryAsync;
-            return new Task(objCreateFromDirectoryAsync);
+            return new Task(retObjectCreateFromDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -448,10 +440,9 @@ public class ZipFile extends NetObject  {
         java.lang.Object retObjectCreateFromDirectoryAsync = null;
         try {
             retObjectCreateFromDirectoryAsync = classType.Invoke("CreateFromDirectoryAsync", sourceDirectoryName, destinationArchiveFileName, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objCreateFromDirectoryAsync = (JCObject)retObjectCreateFromDirectoryAsync;
-            return new Task(objCreateFromDirectoryAsync);
+            return new Task(retObjectCreateFromDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromDirectoryAsync != null ? retObjectCreateFromDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -478,10 +469,9 @@ public class ZipFile extends NetObject  {
         java.lang.Object retObjectExtractToDirectoryAsync = null;
         try {
             retObjectExtractToDirectoryAsync = classType.Invoke("ExtractToDirectoryAsync", source == null ? null : source.getJCOInstance(), destinationDirectoryName, overwriteFiles, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objExtractToDirectoryAsync = (JCObject)retObjectExtractToDirectoryAsync;
-            return new Task(objExtractToDirectoryAsync);
+            return new Task(retObjectExtractToDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -511,10 +501,9 @@ public class ZipFile extends NetObject  {
         java.lang.Object retObjectExtractToDirectoryAsync = null;
         try {
             retObjectExtractToDirectoryAsync = classType.Invoke("ExtractToDirectoryAsync", source == null ? null : source.getJCOInstance(), destinationDirectoryName, entryNameEncoding == null ? null : entryNameEncoding.getJCOInstance(), overwriteFiles, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objExtractToDirectoryAsync = (JCObject)retObjectExtractToDirectoryAsync;
-            return new Task(objExtractToDirectoryAsync);
+            return new Task(retObjectExtractToDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -541,10 +530,9 @@ public class ZipFile extends NetObject  {
         java.lang.Object retObjectExtractToDirectoryAsync = null;
         try {
             retObjectExtractToDirectoryAsync = classType.Invoke("ExtractToDirectoryAsync", source == null ? null : source.getJCOInstance(), destinationDirectoryName, entryNameEncoding == null ? null : entryNameEncoding.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objExtractToDirectoryAsync = (JCObject)retObjectExtractToDirectoryAsync;
-            return new Task(objExtractToDirectoryAsync);
+            return new Task(retObjectExtractToDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -570,10 +558,9 @@ public class ZipFile extends NetObject  {
         java.lang.Object retObjectExtractToDirectoryAsync = null;
         try {
             retObjectExtractToDirectoryAsync = classType.Invoke("ExtractToDirectoryAsync", source == null ? null : source.getJCOInstance(), destinationDirectoryName, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objExtractToDirectoryAsync = (JCObject)retObjectExtractToDirectoryAsync;
-            return new Task(objExtractToDirectoryAsync);
+            return new Task(retObjectExtractToDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -600,10 +587,9 @@ public class ZipFile extends NetObject  {
         java.lang.Object retObjectExtractToDirectoryAsync = null;
         try {
             retObjectExtractToDirectoryAsync = classType.Invoke("ExtractToDirectoryAsync", sourceArchiveFileName, destinationDirectoryName, overwriteFiles, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objExtractToDirectoryAsync = (JCObject)retObjectExtractToDirectoryAsync;
-            return new Task(objExtractToDirectoryAsync);
+            return new Task(retObjectExtractToDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -633,10 +619,9 @@ public class ZipFile extends NetObject  {
         java.lang.Object retObjectExtractToDirectoryAsync = null;
         try {
             retObjectExtractToDirectoryAsync = classType.Invoke("ExtractToDirectoryAsync", sourceArchiveFileName, destinationDirectoryName, entryNameEncoding == null ? null : entryNameEncoding.getJCOInstance(), overwriteFiles, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objExtractToDirectoryAsync = (JCObject)retObjectExtractToDirectoryAsync;
-            return new Task(objExtractToDirectoryAsync);
+            return new Task(retObjectExtractToDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -663,10 +648,9 @@ public class ZipFile extends NetObject  {
         java.lang.Object retObjectExtractToDirectoryAsync = null;
         try {
             retObjectExtractToDirectoryAsync = classType.Invoke("ExtractToDirectoryAsync", sourceArchiveFileName, destinationDirectoryName, entryNameEncoding == null ? null : entryNameEncoding.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objExtractToDirectoryAsync = (JCObject)retObjectExtractToDirectoryAsync;
-            return new Task(objExtractToDirectoryAsync);
+            return new Task(retObjectExtractToDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -692,10 +676,9 @@ public class ZipFile extends NetObject  {
         java.lang.Object retObjectExtractToDirectoryAsync = null;
         try {
             retObjectExtractToDirectoryAsync = classType.Invoke("ExtractToDirectoryAsync", sourceArchiveFileName, destinationDirectoryName, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objExtractToDirectoryAsync = (JCObject)retObjectExtractToDirectoryAsync;
-            return new Task(objExtractToDirectoryAsync);
+            return new Task(retObjectExtractToDirectoryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtractToDirectoryAsync != null ? retObjectExtractToDirectoryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -724,10 +707,9 @@ public class ZipFile extends NetObject  {
         java.lang.Object retObjectOpenAsync = null;
         try {
             retObjectOpenAsync = classType.Invoke("OpenAsync", archiveFileName, mode == null ? null : mode.getJCOInstance(), entryNameEncoding == null ? null : entryNameEncoding.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objOpenAsync = (JCObject)retObjectOpenAsync;
-            return new Task_1(objOpenAsync);
+            return new Task_1(retObjectOpenAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenAsync != null ? retObjectOpenAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenAsync != null ? retObjectOpenAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -753,10 +735,9 @@ public class ZipFile extends NetObject  {
         java.lang.Object retObjectOpenAsync = null;
         try {
             retObjectOpenAsync = classType.Invoke("OpenAsync", archiveFileName, mode == null ? null : mode.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objOpenAsync = (JCObject)retObjectOpenAsync;
-            return new Task_1(objOpenAsync);
+            return new Task_1(retObjectOpenAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenAsync != null ? retObjectOpenAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenAsync != null ? retObjectOpenAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -779,10 +760,9 @@ public class ZipFile extends NetObject  {
         java.lang.Object retObjectOpenReadAsync = null;
         try {
             retObjectOpenReadAsync = classType.Invoke("OpenReadAsync", archiveFileName, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objOpenReadAsync = (JCObject)retObjectOpenReadAsync;
-            return new Task_1(objOpenReadAsync);
+            return new Task_1(retObjectOpenReadAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenReadAsync != null ? retObjectOpenReadAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenReadAsync != null ? retObjectOpenReadAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

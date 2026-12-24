@@ -42,7 +42,6 @@ import system.io.Stream;
 import system.text.Encoding;
 import system.io.SeekOrigin;
 import system.SByte;
-import system.Single;
 import system.Decimal;
 import system.UInt16;
 import system.UInt32;
@@ -578,15 +577,15 @@ public class BinaryWriter extends NetObject implements AutoCloseable {
     /**
      * Invokes the .NET member Write.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.IO.BinaryWriter.Write" target="_top">.NET documentation</a>
      */
-    public void Write(Single value) throws Throwable {
+    public void Write(float value) throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("Write", value == null ? null : value.getJCOInstance());
+            classInstance.Invoke("Write", value);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -709,10 +708,9 @@ public class BinaryWriter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectBaseStream = null;
         try {
             retObjectBaseStream = classInstance.Get("BaseStream");
-            JCObject val = (JCObject)retObjectBaseStream;
-            return new Stream(val);
+            return new Stream(retObjectBaseStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaseStream != null ? retObjectBaseStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaseStream != null ? retObjectBaseStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

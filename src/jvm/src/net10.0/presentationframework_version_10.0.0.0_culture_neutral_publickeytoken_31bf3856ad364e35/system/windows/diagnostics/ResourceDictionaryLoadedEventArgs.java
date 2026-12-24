@@ -175,10 +175,9 @@ public class ResourceDictionaryLoadedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectResourceDictionaryInfo = null;
         try {
             retObjectResourceDictionaryInfo = classInstance.Get("ResourceDictionaryInfo");
-            JCObject val = (JCObject)retObjectResourceDictionaryInfo;
-            return new ResourceDictionaryInfo(val);
+            return new ResourceDictionaryInfo(retObjectResourceDictionaryInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResourceDictionaryInfo != null ? retObjectResourceDictionaryInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResourceDictionaryInfo != null ? retObjectResourceDictionaryInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

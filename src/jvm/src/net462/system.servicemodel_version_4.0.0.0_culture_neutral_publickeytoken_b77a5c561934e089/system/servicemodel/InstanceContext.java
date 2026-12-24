@@ -323,10 +323,9 @@ public class InstanceContext extends system.servicemodel.channels.CommunicationO
         java.lang.Object retObjectGetServiceInstance = null;
         try {
             retObjectGetServiceInstance = classInstance.Invoke("GetServiceInstance");
-            JCObject objGetServiceInstance = (JCObject)retObjectGetServiceInstance;
-            return new NetObject(objGetServiceInstance);
+            return new NetObject(retObjectGetServiceInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetServiceInstance != null ? retObjectGetServiceInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetServiceInstance != null ? retObjectGetServiceInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -361,10 +360,9 @@ public class InstanceContext extends system.servicemodel.channels.CommunicationO
         java.lang.Object retObjectGetServiceInstance = null;
         try {
             retObjectGetServiceInstance = classInstance.Invoke("GetServiceInstance", message == null ? null : message.getJCOInstance());
-            JCObject objGetServiceInstance = (JCObject)retObjectGetServiceInstance;
-            return new NetObject(objGetServiceInstance);
+            return new NetObject(retObjectGetServiceInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetServiceInstance != null ? retObjectGetServiceInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetServiceInstance != null ? retObjectGetServiceInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -512,10 +510,9 @@ public class InstanceContext extends system.servicemodel.channels.CommunicationO
         java.lang.Object retObjectIncomingChannels = null;
         try {
             retObjectIncomingChannels = classInstance.Get("IncomingChannels");
-            JCObject val = (JCObject)retObjectIncomingChannels;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectIncomingChannels);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIncomingChannels != null ? retObjectIncomingChannels.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIncomingChannels != null ? retObjectIncomingChannels.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -547,10 +544,9 @@ public class InstanceContext extends system.servicemodel.channels.CommunicationO
         java.lang.Object retObjectOutgoingChannels = null;
         try {
             retObjectOutgoingChannels = classInstance.Get("OutgoingChannels");
-            JCObject val = (JCObject)retObjectOutgoingChannels;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectOutgoingChannels);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutgoingChannels != null ? retObjectOutgoingChannels.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutgoingChannels != null ? retObjectOutgoingChannels.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -582,10 +578,9 @@ public class InstanceContext extends system.servicemodel.channels.CommunicationO
         java.lang.Object retObjectExtensions = null;
         try {
             retObjectExtensions = classInstance.Get("Extensions");
-            JCObject val = (JCObject)retObjectExtensions;
-            return new IExtensionCollection_1Implementation(val);
+            return new IExtensionCollection_1Implementation(retObjectExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtensions != null ? retObjectExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtensions != null ? retObjectExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -617,10 +612,9 @@ public class InstanceContext extends system.servicemodel.channels.CommunicationO
         java.lang.Object retObjectHost = null;
         try {
             retObjectHost = classInstance.Get("Host");
-            JCObject val = (JCObject)retObjectHost;
-            return new ServiceHostBase(val);
+            return new ServiceHostBase(retObjectHost);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHost != null ? retObjectHost.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHost != null ? retObjectHost.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -639,10 +633,9 @@ public class InstanceContext extends system.servicemodel.channels.CommunicationO
         java.lang.Object retObjectSynchronizationContext = null;
         try {
             retObjectSynchronizationContext = classInstance.Get("SynchronizationContext");
-            JCObject val = (JCObject)retObjectSynchronizationContext;
-            return new SynchronizationContext(val);
+            return new SynchronizationContext(retObjectSynchronizationContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSynchronizationContext != null ? retObjectSynchronizationContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSynchronizationContext != null ? retObjectSynchronizationContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

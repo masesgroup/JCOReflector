@@ -249,10 +249,9 @@ public class ExpressionBuilderContext extends NetObject  {
         java.lang.Object retObjectTemplateControl = null;
         try {
             retObjectTemplateControl = classInstance.Get("TemplateControl");
-            JCObject val = (JCObject)retObjectTemplateControl;
-            return new TemplateControl(val);
+            return new TemplateControl(retObjectTemplateControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTemplateControl != null ? retObjectTemplateControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTemplateControl != null ? retObjectTemplateControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

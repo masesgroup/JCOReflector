@@ -817,10 +817,9 @@ public class TraceListener extends system.MarshalByRefObject implements AutoClos
         java.lang.Object retObjectAttributes = null;
         try {
             retObjectAttributes = classInstance.Get("Attributes");
-            JCObject val = (JCObject)retObjectAttributes;
-            return new StringDictionary(val);
+            return new StringDictionary(retObjectAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -839,10 +838,9 @@ public class TraceListener extends system.MarshalByRefObject implements AutoClos
         java.lang.Object retObjectFilter = null;
         try {
             retObjectFilter = classInstance.Get("Filter");
-            JCObject val = (JCObject)retObjectFilter;
-            return new TraceFilter(val);
+            return new TraceFilter(retObjectFilter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFilter != null ? retObjectFilter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFilter != null ? retObjectFilter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -878,10 +876,9 @@ public class TraceListener extends system.MarshalByRefObject implements AutoClos
         java.lang.Object retObjectTraceOutputOptions = null;
         try {
             retObjectTraceOutputOptions = classInstance.Get("TraceOutputOptions");
-            JCObject val = (JCObject)retObjectTraceOutputOptions;
-            return new TraceOptions(val);
+            return new TraceOptions(retObjectTraceOutputOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTraceOutputOptions != null ? retObjectTraceOutputOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTraceOutputOptions != null ? retObjectTraceOutputOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

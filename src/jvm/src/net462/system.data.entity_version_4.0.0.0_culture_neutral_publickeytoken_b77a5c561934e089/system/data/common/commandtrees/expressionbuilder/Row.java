@@ -198,10 +198,9 @@ public class Row extends NetObject  {
         java.lang.Object retObjectToExpression = null;
         try {
             retObjectToExpression = classInstance.Invoke("ToExpression");
-            JCObject objToExpression = (JCObject)retObjectToExpression;
-            return new DbNewInstanceExpression(objToExpression);
+            return new DbNewInstanceExpression(retObjectToExpression);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToExpression != null ? retObjectToExpression.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToExpression != null ? retObjectToExpression.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

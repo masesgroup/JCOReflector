@@ -203,10 +203,9 @@ public class AssemblyFoldersExInfo extends NetObject  {
         java.lang.Object retObjectHive = null;
         try {
             retObjectHive = classInstance.Get("Hive");
-            JCObject val = (JCObject)retObjectHive;
-            return new RegistryHive(val);
+            return new RegistryHive(retObjectHive);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHive != null ? retObjectHive.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHive != null ? retObjectHive.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -242,10 +241,9 @@ public class AssemblyFoldersExInfo extends NetObject  {
         java.lang.Object retObjectView = null;
         try {
             retObjectView = classInstance.Get("View");
-            JCObject val = (JCObject)retObjectView;
-            return new RegistryView(val);
+            return new RegistryView(retObjectView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectView != null ? retObjectView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectView != null ? retObjectView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -357,10 +355,9 @@ public class AssemblyFoldersExInfo extends NetObject  {
         java.lang.Object retObjectTargetFrameworkVersion = null;
         try {
             retObjectTargetFrameworkVersion = classInstance.Get("TargetFrameworkVersion");
-            JCObject val = (JCObject)retObjectTargetFrameworkVersion;
-            return new Version(val);
+            return new Version(retObjectTargetFrameworkVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTargetFrameworkVersion != null ? retObjectTargetFrameworkVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTargetFrameworkVersion != null ? retObjectTargetFrameworkVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

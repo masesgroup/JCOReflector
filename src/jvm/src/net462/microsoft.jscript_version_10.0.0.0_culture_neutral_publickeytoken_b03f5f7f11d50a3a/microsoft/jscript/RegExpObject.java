@@ -237,10 +237,9 @@ public class RegExpObject extends microsoft.jscript.JSObject  {
         java.lang.Object retObjectlastIndex = null;
         try {
             retObjectlastIndex = classInstance.Get("lastIndex");
-            JCObject val = (JCObject)retObjectlastIndex;
-            return new NetObject(val);
+            return new NetObject(retObjectlastIndex);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectlastIndex != null ? retObjectlastIndex.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectlastIndex != null ? retObjectlastIndex.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

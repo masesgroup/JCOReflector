@@ -195,10 +195,9 @@ public class DbRelationshipNavigationExpression extends system.data.common.comma
         java.lang.Object retObjectNavigationSource = null;
         try {
             retObjectNavigationSource = classInstance.Get("NavigationSource");
-            JCObject val = (JCObject)retObjectNavigationSource;
-            return new DbExpression(val);
+            return new DbExpression(retObjectNavigationSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNavigationSource != null ? retObjectNavigationSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNavigationSource != null ? retObjectNavigationSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +216,9 @@ public class DbRelationshipNavigationExpression extends system.data.common.comma
         java.lang.Object retObjectNavigateFrom = null;
         try {
             retObjectNavigateFrom = classInstance.Get("NavigateFrom");
-            JCObject val = (JCObject)retObjectNavigateFrom;
-            return new RelationshipEndMember(val);
+            return new RelationshipEndMember(retObjectNavigateFrom);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNavigateFrom != null ? retObjectNavigateFrom.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNavigateFrom != null ? retObjectNavigateFrom.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +237,9 @@ public class DbRelationshipNavigationExpression extends system.data.common.comma
         java.lang.Object retObjectNavigateTo = null;
         try {
             retObjectNavigateTo = classInstance.Get("NavigateTo");
-            JCObject val = (JCObject)retObjectNavigateTo;
-            return new RelationshipEndMember(val);
+            return new RelationshipEndMember(retObjectNavigateTo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNavigateTo != null ? retObjectNavigateTo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNavigateTo != null ? retObjectNavigateTo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -261,10 +258,9 @@ public class DbRelationshipNavigationExpression extends system.data.common.comma
         java.lang.Object retObjectRelationship = null;
         try {
             retObjectRelationship = classInstance.Get("Relationship");
-            JCObject val = (JCObject)retObjectRelationship;
-            return new RelationshipType(val);
+            return new RelationshipType(retObjectRelationship);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRelationship != null ? retObjectRelationship.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRelationship != null ? retObjectRelationship.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

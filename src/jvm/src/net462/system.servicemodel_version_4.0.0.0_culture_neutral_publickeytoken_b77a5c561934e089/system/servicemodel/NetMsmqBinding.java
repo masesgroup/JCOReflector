@@ -300,10 +300,9 @@ public class NetMsmqBinding extends system.servicemodel.MsmqBindingBase  {
         java.lang.Object retObjectCreateBindingElements = null;
         try {
             retObjectCreateBindingElements = classInstance.Invoke("CreateBindingElements");
-            JCObject objCreateBindingElements = (JCObject)retObjectCreateBindingElements;
-            return new BindingElementCollection(objCreateBindingElements);
+            return new BindingElementCollection(retObjectCreateBindingElements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBindingElements != null ? retObjectCreateBindingElements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBindingElements != null ? retObjectCreateBindingElements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -444,10 +443,9 @@ public class NetMsmqBinding extends system.servicemodel.MsmqBindingBase  {
         java.lang.Object retObjectEnvelopeVersion = null;
         try {
             retObjectEnvelopeVersion = classInstance.Get("EnvelopeVersion");
-            JCObject val = (JCObject)retObjectEnvelopeVersion;
-            return new EnvelopeVersion(val);
+            return new EnvelopeVersion(retObjectEnvelopeVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnvelopeVersion != null ? retObjectEnvelopeVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnvelopeVersion != null ? retObjectEnvelopeVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -466,10 +464,9 @@ public class NetMsmqBinding extends system.servicemodel.MsmqBindingBase  {
         java.lang.Object retObjectSecurity = null;
         try {
             retObjectSecurity = classInstance.Get("Security");
-            JCObject val = (JCObject)retObjectSecurity;
-            return new NetMsmqSecurity(val);
+            return new NetMsmqSecurity(retObjectSecurity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurity != null ? retObjectSecurity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurity != null ? retObjectSecurity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -505,10 +502,9 @@ public class NetMsmqBinding extends system.servicemodel.MsmqBindingBase  {
         java.lang.Object retObjectQueueTransferProtocol = null;
         try {
             retObjectQueueTransferProtocol = classInstance.Get("QueueTransferProtocol");
-            JCObject val = (JCObject)retObjectQueueTransferProtocol;
-            return new QueueTransferProtocol(val);
+            return new QueueTransferProtocol(retObjectQueueTransferProtocol);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQueueTransferProtocol != null ? retObjectQueueTransferProtocol.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQueueTransferProtocol != null ? retObjectQueueTransferProtocol.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -558,10 +554,9 @@ public class NetMsmqBinding extends system.servicemodel.MsmqBindingBase  {
         java.lang.Object retObjectReaderQuotas = null;
         try {
             retObjectReaderQuotas = classInstance.Get("ReaderQuotas");
-            JCObject val = (JCObject)retObjectReaderQuotas;
-            return new XmlDictionaryReaderQuotas(val);
+            return new XmlDictionaryReaderQuotas(retObjectReaderQuotas);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReaderQuotas != null ? retObjectReaderQuotas.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReaderQuotas != null ? retObjectReaderQuotas.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -372,10 +372,9 @@ public class StringInfo extends NetObject  {
         java.lang.Object retObjectGetTextElementEnumerator = null;
         try {
             retObjectGetTextElementEnumerator = classType.Invoke("GetTextElementEnumerator", str, index);
-            JCObject objGetTextElementEnumerator = (JCObject)retObjectGetTextElementEnumerator;
-            return new TextElementEnumerator(objGetTextElementEnumerator);
+            return new TextElementEnumerator(retObjectGetTextElementEnumerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTextElementEnumerator != null ? retObjectGetTextElementEnumerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTextElementEnumerator != null ? retObjectGetTextElementEnumerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -402,10 +401,9 @@ public class StringInfo extends NetObject  {
         java.lang.Object retObjectGetTextElementEnumerator = null;
         try {
             retObjectGetTextElementEnumerator = classType.Invoke("GetTextElementEnumerator", str);
-            JCObject objGetTextElementEnumerator = (JCObject)retObjectGetTextElementEnumerator;
-            return new TextElementEnumerator(objGetTextElementEnumerator);
+            return new TextElementEnumerator(retObjectGetTextElementEnumerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTextElementEnumerator != null ? retObjectGetTextElementEnumerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTextElementEnumerator != null ? retObjectGetTextElementEnumerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

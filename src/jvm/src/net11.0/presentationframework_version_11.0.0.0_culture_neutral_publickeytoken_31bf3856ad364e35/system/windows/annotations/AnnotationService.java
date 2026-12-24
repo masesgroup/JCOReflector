@@ -278,10 +278,9 @@ public class AnnotationService extends system.windows.threading.DispatcherObject
         java.lang.Object retObjectGetService = null;
         try {
             retObjectGetService = classType.Invoke("GetService", reader == null ? null : reader.getJCOInstance());
-            JCObject objGetService = (JCObject)retObjectGetService;
-            return new AnnotationService(objGetService);
+            return new AnnotationService(retObjectGetService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetService != null ? retObjectGetService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetService != null ? retObjectGetService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -310,10 +309,9 @@ public class AnnotationService extends system.windows.threading.DispatcherObject
         java.lang.Object retObjectGetService = null;
         try {
             retObjectGetService = classType.Invoke("GetService", viewer == null ? null : viewer.getJCOInstance());
-            JCObject objGetService = (JCObject)retObjectGetService;
-            return new AnnotationService(objGetService);
+            return new AnnotationService(retObjectGetService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetService != null ? retObjectGetService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetService != null ? retObjectGetService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -342,10 +340,9 @@ public class AnnotationService extends system.windows.threading.DispatcherObject
         java.lang.Object retObjectGetService = null;
         try {
             retObjectGetService = classType.Invoke("GetService", viewer == null ? null : viewer.getJCOInstance());
-            JCObject objGetService = (JCObject)retObjectGetService;
-            return new AnnotationService(objGetService);
+            return new AnnotationService(retObjectGetService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetService != null ? retObjectGetService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetService != null ? retObjectGetService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -453,10 +450,9 @@ public class AnnotationService extends system.windows.threading.DispatcherObject
         java.lang.Object retObjectStore = null;
         try {
             retObjectStore = classInstance.Get("Store");
-            JCObject val = (JCObject)retObjectStore;
-            return new AnnotationStore(val);
+            return new AnnotationStore(retObjectStore);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStore != null ? retObjectStore.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStore != null ? retObjectStore.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

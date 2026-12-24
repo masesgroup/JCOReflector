@@ -246,10 +246,9 @@ public class DateTimeValueSerializer extends system.windows.markup.ValueSerializ
         java.lang.Object retObjectConvertFromString = null;
         try {
             retObjectConvertFromString = classInstance.Invoke("ConvertFromString", value, context == null ? null : context.getJCOInstance());
-            JCObject objConvertFromString = (JCObject)retObjectConvertFromString;
-            return new NetObject(objConvertFromString);
+            return new NetObject(retObjectConvertFromString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvertFromString != null ? retObjectConvertFromString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvertFromString != null ? retObjectConvertFromString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

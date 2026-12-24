@@ -202,10 +202,9 @@ public class Message extends system.ValueType  {
         java.lang.Object retObjectGetLParam = null;
         try {
             retObjectGetLParam = classInstance.Invoke("GetLParam", cls == null ? null : cls.getJCOInstance());
-            JCObject objGetLParam = (JCObject)retObjectGetLParam;
-            return new NetObject(objGetLParam);
+            return new NetObject(retObjectGetLParam);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLParam != null ? retObjectGetLParam.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLParam != null ? retObjectGetLParam.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

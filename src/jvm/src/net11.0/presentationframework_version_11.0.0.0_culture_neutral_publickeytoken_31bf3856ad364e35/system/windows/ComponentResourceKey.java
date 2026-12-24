@@ -212,10 +212,9 @@ public class ComponentResourceKey extends system.windows.ResourceKey  {
         java.lang.Object retObjectResourceId = null;
         try {
             retObjectResourceId = classInstance.Get("ResourceId");
-            JCObject val = (JCObject)retObjectResourceId;
-            return new NetObject(val);
+            return new NetObject(retObjectResourceId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResourceId != null ? retObjectResourceId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResourceId != null ? retObjectResourceId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -259,10 +258,9 @@ public class ComponentResourceKey extends system.windows.ResourceKey  {
         java.lang.Object retObjectTypeInTargetAssembly = null;
         try {
             retObjectTypeInTargetAssembly = classInstance.Get("TypeInTargetAssembly");
-            JCObject val = (JCObject)retObjectTypeInTargetAssembly;
-            return new NetType(val);
+            return new NetType(retObjectTypeInTargetAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeInTargetAssembly != null ? retObjectTypeInTargetAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeInTargetAssembly != null ? retObjectTypeInTargetAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

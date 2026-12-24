@@ -227,10 +227,9 @@ public class Versioned extends NetObject  {
         java.lang.Object retObjectCallByName = null;
         try {
             retObjectCallByName = classType.Invoke("CallByName", Instance == null ? null : Instance.getJCOInstance(), MethodName, UseCallType == null ? null : UseCallType.getJCOInstance(), toObjectFromArray(Arguments));
-            JCObject objCallByName = (JCObject)retObjectCallByName;
-            return new NetObject(objCallByName);
+            return new NetObject(retObjectCallByName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCallByName != null ? retObjectCallByName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCallByName != null ? retObjectCallByName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

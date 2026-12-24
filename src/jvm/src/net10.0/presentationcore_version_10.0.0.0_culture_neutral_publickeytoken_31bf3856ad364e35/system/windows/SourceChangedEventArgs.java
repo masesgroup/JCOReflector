@@ -215,10 +215,9 @@ public class SourceChangedEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectElement = null;
         try {
             retObjectElement = classInstance.Get("Element");
-            JCObject val = (JCObject)retObjectElement;
-            return new IInputElementImplementation(val);
+            return new IInputElementImplementation(retObjectElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectElement != null ? retObjectElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectElement != null ? retObjectElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -237,10 +236,9 @@ public class SourceChangedEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectOldParent = null;
         try {
             retObjectOldParent = classInstance.Get("OldParent");
-            JCObject val = (JCObject)retObjectOldParent;
-            return new IInputElementImplementation(val);
+            return new IInputElementImplementation(retObjectOldParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOldParent != null ? retObjectOldParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOldParent != null ? retObjectOldParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -259,10 +257,9 @@ public class SourceChangedEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectNewSource = null;
         try {
             retObjectNewSource = classInstance.Get("NewSource");
-            JCObject val = (JCObject)retObjectNewSource;
-            return new PresentationSource(val);
+            return new PresentationSource(retObjectNewSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewSource != null ? retObjectNewSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewSource != null ? retObjectNewSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -281,10 +278,9 @@ public class SourceChangedEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectOldSource = null;
         try {
             retObjectOldSource = classInstance.Get("OldSource");
-            JCObject val = (JCObject)retObjectOldSource;
-            return new PresentationSource(val);
+            return new PresentationSource(retObjectOldSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOldSource != null ? retObjectOldSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOldSource != null ? retObjectOldSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

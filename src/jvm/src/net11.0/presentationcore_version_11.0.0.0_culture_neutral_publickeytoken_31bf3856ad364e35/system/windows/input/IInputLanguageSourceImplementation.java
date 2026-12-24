@@ -193,10 +193,9 @@ public class IInputLanguageSourceImplementation extends NetObject implements IIn
         java.lang.Object retObjectInputLanguageList = null;
         try {
             retObjectInputLanguageList = classInstance.Get("InputLanguageList");
-            JCObject val = (JCObject)retObjectInputLanguageList;
-            return new IEnumerableImplementation(val);
+            return new IEnumerableImplementation(retObjectInputLanguageList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInputLanguageList != null ? retObjectInputLanguageList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInputLanguageList != null ? retObjectInputLanguageList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -215,10 +214,9 @@ public class IInputLanguageSourceImplementation extends NetObject implements IIn
         java.lang.Object retObjectCurrentInputLanguage = null;
         try {
             retObjectCurrentInputLanguage = classInstance.Get("CurrentInputLanguage");
-            JCObject val = (JCObject)retObjectCurrentInputLanguage;
-            return new CultureInfo(val);
+            return new CultureInfo(retObjectCurrentInputLanguage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentInputLanguage != null ? retObjectCurrentInputLanguage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentInputLanguage != null ? retObjectCurrentInputLanguage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

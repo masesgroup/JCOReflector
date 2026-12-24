@@ -241,10 +241,9 @@ public class EventTask extends NetObject  {
         java.lang.Object retObjectEventGuid = null;
         try {
             retObjectEventGuid = classInstance.Get("EventGuid");
-            JCObject val = (JCObject)retObjectEventGuid;
-            return new Guid(val);
+            return new Guid(retObjectEventGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEventGuid != null ? retObjectEventGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEventGuid != null ? retObjectEventGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

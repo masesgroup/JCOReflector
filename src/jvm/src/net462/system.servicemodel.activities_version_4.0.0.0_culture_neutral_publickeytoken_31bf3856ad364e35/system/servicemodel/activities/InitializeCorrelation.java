@@ -190,10 +190,9 @@ public class InitializeCorrelation extends system.activities.NativeActivity  {
         java.lang.Object retObjectCorrelation = null;
         try {
             retObjectCorrelation = classInstance.Get("Correlation");
-            JCObject val = (JCObject)retObjectCorrelation;
-            return new InArgument_1(val);
+            return new InArgument_1(retObjectCorrelation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCorrelation != null ? retObjectCorrelation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCorrelation != null ? retObjectCorrelation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -229,10 +228,9 @@ public class InitializeCorrelation extends system.activities.NativeActivity  {
         java.lang.Object retObjectCorrelationData = null;
         try {
             retObjectCorrelationData = classInstance.Get("CorrelationData");
-            JCObject val = (JCObject)retObjectCorrelationData;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectCorrelationData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCorrelationData != null ? retObjectCorrelationData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCorrelationData != null ? retObjectCorrelationData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

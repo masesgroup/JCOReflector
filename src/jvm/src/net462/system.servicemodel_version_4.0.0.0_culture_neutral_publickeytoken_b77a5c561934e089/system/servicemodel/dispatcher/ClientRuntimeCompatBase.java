@@ -178,10 +178,9 @@ public class ClientRuntimeCompatBase extends NetObject  {
         java.lang.Object retObjectMessageInspectors = null;
         try {
             retObjectMessageInspectors = classInstance.Get("MessageInspectors");
-            JCObject val = (JCObject)retObjectMessageInspectors;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectMessageInspectors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessageInspectors != null ? retObjectMessageInspectors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessageInspectors != null ? retObjectMessageInspectors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -200,10 +199,9 @@ public class ClientRuntimeCompatBase extends NetObject  {
         java.lang.Object retObjectOperations = null;
         try {
             retObjectOperations = classInstance.Get("Operations");
-            JCObject val = (JCObject)retObjectOperations;
-            return new KeyedCollection_2(val);
+            return new KeyedCollection_2(retObjectOperations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOperations != null ? retObjectOperations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOperations != null ? retObjectOperations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

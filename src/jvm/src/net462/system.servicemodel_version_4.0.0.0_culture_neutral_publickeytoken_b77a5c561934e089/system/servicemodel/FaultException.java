@@ -398,10 +398,9 @@ public class FaultException extends system.servicemodel.CommunicationException {
         java.lang.Object retObjectCreateMessageFault = null;
         try {
             retObjectCreateMessageFault = classInstance.Invoke("CreateMessageFault");
-            JCObject objCreateMessageFault = (JCObject)retObjectCreateMessageFault;
-            return new MessageFault(objCreateMessageFault);
+            return new MessageFault(retObjectCreateMessageFault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMessageFault != null ? retObjectCreateMessageFault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMessageFault != null ? retObjectCreateMessageFault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -438,10 +437,9 @@ public class FaultException extends system.servicemodel.CommunicationException {
         java.lang.Object retObjectCreateFault = null;
         try {
             retObjectCreateFault = classType.Invoke("CreateFault", messageFault == null ? null : messageFault.getJCOInstance(), action, toObjectFromArray(faultDetailTypes));
-            JCObject objCreateFault = (JCObject)retObjectCreateFault;
-            return new FaultException(objCreateFault);
+            return new FaultException(retObjectCreateFault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFault != null ? retObjectCreateFault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFault != null ? retObjectCreateFault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -477,10 +475,9 @@ public class FaultException extends system.servicemodel.CommunicationException {
         java.lang.Object retObjectCreateFault = null;
         try {
             retObjectCreateFault = classType.Invoke("CreateFault", messageFault == null ? null : messageFault.getJCOInstance(), toObjectFromArray(faultDetailTypes));
-            JCObject objCreateFault = (JCObject)retObjectCreateFault;
-            return new FaultException(objCreateFault);
+            return new FaultException(retObjectCreateFault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFault != null ? retObjectCreateFault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFault != null ? retObjectCreateFault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -536,10 +533,9 @@ public class FaultException extends system.servicemodel.CommunicationException {
         java.lang.Object retObjectCode = null;
         try {
             retObjectCode = classInstance.Get("Code");
-            JCObject val = (JCObject)retObjectCode;
-            return new FaultCode(val);
+            return new FaultCode(retObjectCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCode != null ? retObjectCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCode != null ? retObjectCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -558,10 +554,9 @@ public class FaultException extends system.servicemodel.CommunicationException {
         java.lang.Object retObjectReason = null;
         try {
             retObjectReason = classInstance.Get("Reason");
-            JCObject val = (JCObject)retObjectReason;
-            return new FaultReason(val);
+            return new FaultReason(retObjectReason);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReason != null ? retObjectReason.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReason != null ? retObjectReason.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -172,10 +172,9 @@ public class VirtualDirectory extends system.web.hosting.VirtualFileBase  {
         java.lang.Object retObjectChildren = null;
         try {
             retObjectChildren = classInstance.Get("Children");
-            JCObject val = (JCObject)retObjectChildren;
-            return new IEnumerableImplementation(val);
+            return new IEnumerableImplementation(retObjectChildren);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChildren != null ? retObjectChildren.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChildren != null ? retObjectChildren.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -194,10 +193,9 @@ public class VirtualDirectory extends system.web.hosting.VirtualFileBase  {
         java.lang.Object retObjectDirectories = null;
         try {
             retObjectDirectories = classInstance.Get("Directories");
-            JCObject val = (JCObject)retObjectDirectories;
-            return new IEnumerableImplementation(val);
+            return new IEnumerableImplementation(retObjectDirectories);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDirectories != null ? retObjectDirectories.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDirectories != null ? retObjectDirectories.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +214,9 @@ public class VirtualDirectory extends system.web.hosting.VirtualFileBase  {
         java.lang.Object retObjectFiles = null;
         try {
             retObjectFiles = classInstance.Get("Files");
-            JCObject val = (JCObject)retObjectFiles;
-            return new IEnumerableImplementation(val);
+            return new IEnumerableImplementation(retObjectFiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFiles != null ? retObjectFiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFiles != null ? retObjectFiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

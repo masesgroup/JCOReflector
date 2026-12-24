@@ -205,10 +205,9 @@ public class RemovedConditionAction extends system.workflow.activities.rules.Rul
         java.lang.Object retObjectConditionDefinition = null;
         try {
             retObjectConditionDefinition = classInstance.Get("ConditionDefinition");
-            JCObject val = (JCObject)retObjectConditionDefinition;
-            return new RuleCondition(val);
+            return new RuleCondition(retObjectConditionDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConditionDefinition != null ? retObjectConditionDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConditionDefinition != null ? retObjectConditionDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

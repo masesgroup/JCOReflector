@@ -183,10 +183,9 @@ public class SystemFonts extends NetObject  {
         java.lang.Object retObjectGetFontByName = null;
         try {
             retObjectGetFontByName = classType.Invoke("GetFontByName", systemFontName);
-            JCObject objGetFontByName = (JCObject)retObjectGetFontByName;
-            return new Font(objGetFontByName);
+            return new Font(retObjectGetFontByName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFontByName != null ? retObjectGetFontByName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFontByName != null ? retObjectGetFontByName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -221,10 +220,9 @@ public class SystemFonts extends NetObject  {
         java.lang.Object retObjectCaptionFont = null;
         try {
             retObjectCaptionFont = classType.Get("CaptionFont");
-            JCObject val = (JCObject)retObjectCaptionFont;
-            return new Font(val);
+            return new Font(retObjectCaptionFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCaptionFont != null ? retObjectCaptionFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCaptionFont != null ? retObjectCaptionFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -255,10 +253,9 @@ public class SystemFonts extends NetObject  {
         java.lang.Object retObjectDefaultFont = null;
         try {
             retObjectDefaultFont = classType.Get("DefaultFont");
-            JCObject val = (JCObject)retObjectDefaultFont;
-            return new Font(val);
+            return new Font(retObjectDefaultFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultFont != null ? retObjectDefaultFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultFont != null ? retObjectDefaultFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +283,9 @@ public class SystemFonts extends NetObject  {
         java.lang.Object retObjectDialogFont = null;
         try {
             retObjectDialogFont = classType.Get("DialogFont");
-            JCObject val = (JCObject)retObjectDialogFont;
-            return new Font(val);
+            return new Font(retObjectDialogFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDialogFont != null ? retObjectDialogFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDialogFont != null ? retObjectDialogFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -320,10 +316,9 @@ public class SystemFonts extends NetObject  {
         java.lang.Object retObjectIconTitleFont = null;
         try {
             retObjectIconTitleFont = classType.Get("IconTitleFont");
-            JCObject val = (JCObject)retObjectIconTitleFont;
-            return new Font(val);
+            return new Font(retObjectIconTitleFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIconTitleFont != null ? retObjectIconTitleFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIconTitleFont != null ? retObjectIconTitleFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -354,10 +349,9 @@ public class SystemFonts extends NetObject  {
         java.lang.Object retObjectMenuFont = null;
         try {
             retObjectMenuFont = classType.Get("MenuFont");
-            JCObject val = (JCObject)retObjectMenuFont;
-            return new Font(val);
+            return new Font(retObjectMenuFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuFont != null ? retObjectMenuFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuFont != null ? retObjectMenuFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -388,10 +382,9 @@ public class SystemFonts extends NetObject  {
         java.lang.Object retObjectMessageBoxFont = null;
         try {
             retObjectMessageBoxFont = classType.Get("MessageBoxFont");
-            JCObject val = (JCObject)retObjectMessageBoxFont;
-            return new Font(val);
+            return new Font(retObjectMessageBoxFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessageBoxFont != null ? retObjectMessageBoxFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessageBoxFont != null ? retObjectMessageBoxFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -422,10 +415,9 @@ public class SystemFonts extends NetObject  {
         java.lang.Object retObjectSmallCaptionFont = null;
         try {
             retObjectSmallCaptionFont = classType.Get("SmallCaptionFont");
-            JCObject val = (JCObject)retObjectSmallCaptionFont;
-            return new Font(val);
+            return new Font(retObjectSmallCaptionFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSmallCaptionFont != null ? retObjectSmallCaptionFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSmallCaptionFont != null ? retObjectSmallCaptionFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -456,10 +448,9 @@ public class SystemFonts extends NetObject  {
         java.lang.Object retObjectStatusFont = null;
         try {
             retObjectStatusFont = classType.Get("StatusFont");
-            JCObject val = (JCObject)retObjectStatusFont;
-            return new Font(val);
+            return new Font(retObjectStatusFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStatusFont != null ? retObjectStatusFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStatusFont != null ? retObjectStatusFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

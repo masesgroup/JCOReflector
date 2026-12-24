@@ -249,10 +249,9 @@ public class EncryptedSecurityToken extends system.identitymodel.tokens.Security
         java.lang.Object retObjectResolveKeyIdentifierClause = null;
         try {
             retObjectResolveKeyIdentifierClause = classInstance.Invoke("ResolveKeyIdentifierClause", keyIdentifierClause == null ? null : keyIdentifierClause.getJCOInstance());
-            JCObject objResolveKeyIdentifierClause = (JCObject)retObjectResolveKeyIdentifierClause;
-            return new SecurityKey(objResolveKeyIdentifierClause);
+            return new SecurityKey(retObjectResolveKeyIdentifierClause);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveKeyIdentifierClause != null ? retObjectResolveKeyIdentifierClause.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveKeyIdentifierClause != null ? retObjectResolveKeyIdentifierClause.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -275,10 +274,9 @@ public class EncryptedSecurityToken extends system.identitymodel.tokens.Security
         java.lang.Object retObjectEncryptingCredentials = null;
         try {
             retObjectEncryptingCredentials = classInstance.Get("EncryptingCredentials");
-            JCObject val = (JCObject)retObjectEncryptingCredentials;
-            return new EncryptingCredentials(val);
+            return new EncryptingCredentials(retObjectEncryptingCredentials);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncryptingCredentials != null ? retObjectEncryptingCredentials.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncryptingCredentials != null ? retObjectEncryptingCredentials.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -297,10 +295,9 @@ public class EncryptedSecurityToken extends system.identitymodel.tokens.Security
         java.lang.Object retObjectToken = null;
         try {
             retObjectToken = classInstance.Get("Token");
-            JCObject val = (JCObject)retObjectToken;
-            return new SecurityToken(val);
+            return new SecurityToken(retObjectToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToken != null ? retObjectToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToken != null ? retObjectToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

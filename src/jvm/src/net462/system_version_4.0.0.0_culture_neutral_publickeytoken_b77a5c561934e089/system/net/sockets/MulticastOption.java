@@ -296,10 +296,9 @@ public class MulticastOption extends NetObject  {
         java.lang.Object retObjectGroup = null;
         try {
             retObjectGroup = classInstance.Get("Group");
-            JCObject val = (JCObject)retObjectGroup;
-            return new IPAddress(val);
+            return new IPAddress(retObjectGroup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroup != null ? retObjectGroup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroup != null ? retObjectGroup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -335,10 +334,9 @@ public class MulticastOption extends NetObject  {
         java.lang.Object retObjectLocalAddress = null;
         try {
             retObjectLocalAddress = classInstance.Get("LocalAddress");
-            JCObject val = (JCObject)retObjectLocalAddress;
-            return new IPAddress(val);
+            return new IPAddress(retObjectLocalAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalAddress != null ? retObjectLocalAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalAddress != null ? retObjectLocalAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

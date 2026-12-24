@@ -203,10 +203,9 @@ public class OSPlatform extends system.ValueType  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", osPlatform);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new OSPlatform(objCreate);
+            return new OSPlatform(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -229,10 +228,9 @@ public class OSPlatform extends system.ValueType  {
         java.lang.Object retObjectLinux = null;
         try {
             retObjectLinux = classType.Get("Linux");
-            JCObject val = (JCObject)retObjectLinux;
-            return new OSPlatform(val);
+            return new OSPlatform(retObjectLinux);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLinux != null ? retObjectLinux.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinux != null ? retObjectLinux.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -251,10 +249,9 @@ public class OSPlatform extends system.ValueType  {
         java.lang.Object retObjectOSX = null;
         try {
             retObjectOSX = classType.Get("OSX");
-            JCObject val = (JCObject)retObjectOSX;
-            return new OSPlatform(val);
+            return new OSPlatform(retObjectOSX);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOSX != null ? retObjectOSX.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOSX != null ? retObjectOSX.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -273,10 +270,9 @@ public class OSPlatform extends system.ValueType  {
         java.lang.Object retObjectWindows = null;
         try {
             retObjectWindows = classType.Get("Windows");
-            JCObject val = (JCObject)retObjectWindows;
-            return new OSPlatform(val);
+            return new OSPlatform(retObjectWindows);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWindows != null ? retObjectWindows.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWindows != null ? retObjectWindows.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

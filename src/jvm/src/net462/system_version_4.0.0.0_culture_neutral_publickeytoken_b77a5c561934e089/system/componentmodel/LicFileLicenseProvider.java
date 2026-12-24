@@ -208,10 +208,9 @@ public class LicFileLicenseProvider extends system.componentmodel.LicenseProvide
         java.lang.Object retObjectGetLicense = null;
         try {
             retObjectGetLicense = classInstance.Invoke("GetLicense", context == null ? null : context.getJCOInstance(), type == null ? null : type.getJCOInstance(), instance == null ? null : instance.getJCOInstance(), allowExceptions);
-            JCObject objGetLicense = (JCObject)retObjectGetLicense;
-            return new License(objGetLicense);
+            return new License(retObjectGetLicense);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLicense != null ? retObjectGetLicense.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLicense != null ? retObjectGetLicense.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

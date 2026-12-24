@@ -179,10 +179,9 @@ public class OleDbFactory extends system.data.common.DbProviderFactory  {
         java.lang.Object retObjectCreateCommand = null;
         try {
             retObjectCreateCommand = classInstance.Invoke("CreateCommand");
-            JCObject objCreateCommand = (JCObject)retObjectCreateCommand;
-            return new DbCommand(objCreateCommand);
+            return new DbCommand(retObjectCreateCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCommand != null ? retObjectCreateCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCommand != null ? retObjectCreateCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -202,10 +201,9 @@ public class OleDbFactory extends system.data.common.DbProviderFactory  {
         java.lang.Object retObjectCreateCommandBuilder = null;
         try {
             retObjectCreateCommandBuilder = classInstance.Invoke("CreateCommandBuilder");
-            JCObject objCreateCommandBuilder = (JCObject)retObjectCreateCommandBuilder;
-            return new DbCommandBuilder(objCreateCommandBuilder);
+            return new DbCommandBuilder(retObjectCreateCommandBuilder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCommandBuilder != null ? retObjectCreateCommandBuilder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCommandBuilder != null ? retObjectCreateCommandBuilder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -225,10 +223,9 @@ public class OleDbFactory extends system.data.common.DbProviderFactory  {
         java.lang.Object retObjectCreateConnection = null;
         try {
             retObjectCreateConnection = classInstance.Invoke("CreateConnection");
-            JCObject objCreateConnection = (JCObject)retObjectCreateConnection;
-            return new DbConnection(objCreateConnection);
+            return new DbConnection(retObjectCreateConnection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateConnection != null ? retObjectCreateConnection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateConnection != null ? retObjectCreateConnection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +255,9 @@ public class OleDbFactory extends system.data.common.DbProviderFactory  {
         java.lang.Object retObjectCreateConnectionStringBuilder = null;
         try {
             retObjectCreateConnectionStringBuilder = classInstance.Invoke("CreateConnectionStringBuilder");
-            JCObject objCreateConnectionStringBuilder = (JCObject)retObjectCreateConnectionStringBuilder;
-            return new DbConnectionStringBuilder(objCreateConnectionStringBuilder);
+            return new DbConnectionStringBuilder(retObjectCreateConnectionStringBuilder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateConnectionStringBuilder != null ? retObjectCreateConnectionStringBuilder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateConnectionStringBuilder != null ? retObjectCreateConnectionStringBuilder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -281,10 +277,9 @@ public class OleDbFactory extends system.data.common.DbProviderFactory  {
         java.lang.Object retObjectCreateDataAdapter = null;
         try {
             retObjectCreateDataAdapter = classInstance.Invoke("CreateDataAdapter");
-            JCObject objCreateDataAdapter = (JCObject)retObjectCreateDataAdapter;
-            return new DbDataAdapter(objCreateDataAdapter);
+            return new DbDataAdapter(retObjectCreateDataAdapter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDataAdapter != null ? retObjectCreateDataAdapter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDataAdapter != null ? retObjectCreateDataAdapter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -303,10 +298,9 @@ public class OleDbFactory extends system.data.common.DbProviderFactory  {
         java.lang.Object retObjectCreateParameter = null;
         try {
             retObjectCreateParameter = classInstance.Invoke("CreateParameter");
-            JCObject objCreateParameter = (JCObject)retObjectCreateParameter;
-            return new DbParameter(objCreateParameter);
+            return new DbParameter(retObjectCreateParameter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateParameter != null ? retObjectCreateParameter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateParameter != null ? retObjectCreateParameter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -334,10 +328,9 @@ public class OleDbFactory extends system.data.common.DbProviderFactory  {
         java.lang.Object retObjectCreatePermission = null;
         try {
             retObjectCreatePermission = classInstance.Invoke("CreatePermission", state == null ? null : state.getJCOInstance());
-            JCObject objCreatePermission = (JCObject)retObjectCreatePermission;
-            return new CodeAccessPermission(objCreatePermission);
+            return new CodeAccessPermission(retObjectCreatePermission);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePermission != null ? retObjectCreatePermission.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePermission != null ? retObjectCreatePermission.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

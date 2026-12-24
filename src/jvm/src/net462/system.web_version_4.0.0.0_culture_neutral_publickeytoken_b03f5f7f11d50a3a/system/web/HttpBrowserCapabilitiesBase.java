@@ -299,10 +299,9 @@ public class HttpBrowserCapabilitiesBase extends NetObject  {
         java.lang.Object retObjectCreateHtmlTextWriter = null;
         try {
             retObjectCreateHtmlTextWriter = classInstance.Invoke("CreateHtmlTextWriter", w == null ? null : w.getJCOInstance());
-            JCObject objCreateHtmlTextWriter = (JCObject)retObjectCreateHtmlTextWriter;
-            return new HtmlTextWriter(objCreateHtmlTextWriter);
+            return new HtmlTextWriter(retObjectCreateHtmlTextWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateHtmlTextWriter != null ? retObjectCreateHtmlTextWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateHtmlTextWriter != null ? retObjectCreateHtmlTextWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2617,10 +2616,9 @@ public class HttpBrowserCapabilitiesBase extends NetObject  {
         java.lang.Object retObjectBrowsers = null;
         try {
             retObjectBrowsers = classInstance.Get("Browsers");
-            JCObject val = (JCObject)retObjectBrowsers;
-            return new NetArrayList(val);
+            return new NetArrayList(retObjectBrowsers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBrowsers != null ? retObjectBrowsers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBrowsers != null ? retObjectBrowsers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2640,10 +2638,9 @@ public class HttpBrowserCapabilitiesBase extends NetObject  {
         java.lang.Object retObjectAdapters = null;
         try {
             retObjectAdapters = classInstance.Get("Adapters");
-            JCObject val = (JCObject)retObjectAdapters;
-            return new IDictionaryImplementation(val);
+            return new IDictionaryImplementation(retObjectAdapters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdapters != null ? retObjectAdapters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdapters != null ? retObjectAdapters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2663,10 +2660,9 @@ public class HttpBrowserCapabilitiesBase extends NetObject  {
         java.lang.Object retObjectCapabilities = null;
         try {
             retObjectCapabilities = classInstance.Get("Capabilities");
-            JCObject val = (JCObject)retObjectCapabilities;
-            return new IDictionaryImplementation(val);
+            return new IDictionaryImplementation(retObjectCapabilities);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCapabilities != null ? retObjectCapabilities.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCapabilities != null ? retObjectCapabilities.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3096,10 +3092,9 @@ public class HttpBrowserCapabilitiesBase extends NetObject  {
         java.lang.Object retObjectTagWriter = null;
         try {
             retObjectTagWriter = classInstance.Get("TagWriter");
-            JCObject val = (JCObject)retObjectTagWriter;
-            return new NetType(val);
+            return new NetType(retObjectTagWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTagWriter != null ? retObjectTagWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTagWriter != null ? retObjectTagWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3119,10 +3114,9 @@ public class HttpBrowserCapabilitiesBase extends NetObject  {
         java.lang.Object retObjectClrVersion = null;
         try {
             retObjectClrVersion = classInstance.Get("ClrVersion");
-            JCObject val = (JCObject)retObjectClrVersion;
-            return new Version(val);
+            return new Version(retObjectClrVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClrVersion != null ? retObjectClrVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClrVersion != null ? retObjectClrVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3142,10 +3136,9 @@ public class HttpBrowserCapabilitiesBase extends NetObject  {
         java.lang.Object retObjectEcmaScriptVersion = null;
         try {
             retObjectEcmaScriptVersion = classInstance.Get("EcmaScriptVersion");
-            JCObject val = (JCObject)retObjectEcmaScriptVersion;
-            return new Version(val);
+            return new Version(retObjectEcmaScriptVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEcmaScriptVersion != null ? retObjectEcmaScriptVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEcmaScriptVersion != null ? retObjectEcmaScriptVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3165,10 +3158,9 @@ public class HttpBrowserCapabilitiesBase extends NetObject  {
         java.lang.Object retObjectJScriptVersion = null;
         try {
             retObjectJScriptVersion = classInstance.Get("JScriptVersion");
-            JCObject val = (JCObject)retObjectJScriptVersion;
-            return new Version(val);
+            return new Version(retObjectJScriptVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectJScriptVersion != null ? retObjectJScriptVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectJScriptVersion != null ? retObjectJScriptVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3188,10 +3180,9 @@ public class HttpBrowserCapabilitiesBase extends NetObject  {
         java.lang.Object retObjectMSDomVersion = null;
         try {
             retObjectMSDomVersion = classInstance.Get("MSDomVersion");
-            JCObject val = (JCObject)retObjectMSDomVersion;
-            return new Version(val);
+            return new Version(retObjectMSDomVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMSDomVersion != null ? retObjectMSDomVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMSDomVersion != null ? retObjectMSDomVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3211,10 +3202,9 @@ public class HttpBrowserCapabilitiesBase extends NetObject  {
         java.lang.Object retObjectW3CDomVersion = null;
         try {
             retObjectW3CDomVersion = classInstance.Get("W3CDomVersion");
-            JCObject val = (JCObject)retObjectW3CDomVersion;
-            return new Version(val);
+            return new Version(retObjectW3CDomVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectW3CDomVersion != null ? retObjectW3CDomVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectW3CDomVersion != null ? retObjectW3CDomVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

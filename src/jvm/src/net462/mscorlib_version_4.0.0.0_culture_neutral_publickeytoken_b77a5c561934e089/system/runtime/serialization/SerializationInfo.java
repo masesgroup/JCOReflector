@@ -41,7 +41,6 @@ import java.util.ArrayList;
 import system.runtime.serialization.IFormatterConverter;
 import system.runtime.serialization.IFormatterConverterImplementation;
 import system.SByte;
-import system.Single;
 import system.DateTime;
 import system.Decimal;
 import system.runtime.serialization.SerializationInfoEnumerator;
@@ -589,10 +588,9 @@ public class SerializationInfo extends NetObject  {
         java.lang.Object retObjectGetSByte = null;
         try {
             retObjectGetSByte = classInstance.Invoke("GetSByte", name);
-            JCObject objGetSByte = (JCObject)retObjectGetSByte;
-            return new SByte(objGetSByte);
+            return new SByte(retObjectGetSByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSByte != null ? retObjectGetSByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSByte != null ? retObjectGetSByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -616,16 +614,41 @@ public class SerializationInfo extends NetObject  {
      * @throws system.runtime.serialization.SerializationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Runtime.Serialization.SerializationInfo.GetSingle" target="_top">.NET documentation</a>
      */
-    public Single GetSingle(java.lang.String name) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.globalization.CultureNotFoundException, system.ArgumentOutOfRangeException, system.OutOfMemoryException, system.FormatException, system.runtime.serialization.SerializationException {
+    public float GetSingle(java.lang.String name) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.globalization.CultureNotFoundException, system.ArgumentOutOfRangeException, system.OutOfMemoryException, system.FormatException, system.runtime.serialization.SerializationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectGetSingle = null;
         try {
             retObjectGetSingle = classInstance.Invoke("GetSingle", name);
-            JCObject objGetSingle = (JCObject)retObjectGetSingle;
-            return new Single(objGetSingle);
+            return (float)retObjectGetSingle;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSingle != null ? retObjectGetSingle.getClass() : "null"), cce);
+            boolean reportGetSingleError = true;
+            java.lang.String retObjectGetSingle_ToString = retObjectGetSingle == null ? "null" : retObjectGetSingle.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectGetSingle != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectGetSingleClass = retObjectGetSingle.getClass();
+                    // java.lang.reflect.Method retObjectGetSingleMethod = retObjectGetSingleClass.getMethod("floatValue");
+                    // return (float)retObjectGetSingleMethod.invoke(retObjectGetSingle);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectGetSingleNumber = java.text.NumberFormat.getInstance().parse(retObjectGetSingle_ToString);
+                    return retObjectGetSingleNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportGetSingleError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectGetSingle != null ? retObjectGetSingle.getClass() : "null", retObjectGetSingle_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportGetSingleError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -655,10 +678,9 @@ public class SerializationInfo extends NetObject  {
         java.lang.Object retObjectGetDateTime = null;
         try {
             retObjectGetDateTime = classInstance.Invoke("GetDateTime", name);
-            JCObject objGetDateTime = (JCObject)retObjectGetDateTime;
-            return new DateTime(objGetDateTime);
+            return new DateTime(retObjectGetDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDateTime != null ? retObjectGetDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDateTime != null ? retObjectGetDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -688,10 +710,9 @@ public class SerializationInfo extends NetObject  {
         java.lang.Object retObjectGetDecimal = null;
         try {
             retObjectGetDecimal = classInstance.Invoke("GetDecimal", name);
-            JCObject objGetDecimal = (JCObject)retObjectGetDecimal;
-            return new Decimal(objGetDecimal);
+            return new Decimal(retObjectGetDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDecimal != null ? retObjectGetDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDecimal != null ? retObjectGetDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -722,10 +743,9 @@ public class SerializationInfo extends NetObject  {
         java.lang.Object retObjectGetValue = null;
         try {
             retObjectGetValue = classInstance.Invoke("GetValue", name, type == null ? null : type.getJCOInstance());
-            JCObject objGetValue = (JCObject)retObjectGetValue;
-            return new NetObject(objGetValue);
+            return new NetObject(retObjectGetValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValue != null ? retObjectGetValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValue != null ? retObjectGetValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -744,10 +764,9 @@ public class SerializationInfo extends NetObject  {
         java.lang.Object retObjectGetEnumerator = null;
         try {
             retObjectGetEnumerator = classInstance.Invoke("GetEnumerator");
-            JCObject objGetEnumerator = (JCObject)retObjectGetEnumerator;
-            return new SerializationInfoEnumerator(objGetEnumerator);
+            return new SerializationInfoEnumerator(retObjectGetEnumerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEnumerator != null ? retObjectGetEnumerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEnumerator != null ? retObjectGetEnumerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -809,10 +828,9 @@ public class SerializationInfo extends NetObject  {
         java.lang.Object retObjectGetUInt16 = null;
         try {
             retObjectGetUInt16 = classInstance.Invoke("GetUInt16", name);
-            JCObject objGetUInt16 = (JCObject)retObjectGetUInt16;
-            return new UInt16(objGetUInt16);
+            return new UInt16(retObjectGetUInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUInt16 != null ? retObjectGetUInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUInt16 != null ? retObjectGetUInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -842,10 +860,9 @@ public class SerializationInfo extends NetObject  {
         java.lang.Object retObjectGetUInt32 = null;
         try {
             retObjectGetUInt32 = classInstance.Invoke("GetUInt32", name);
-            JCObject objGetUInt32 = (JCObject)retObjectGetUInt32;
-            return new UInt32(objGetUInt32);
+            return new UInt32(retObjectGetUInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUInt32 != null ? retObjectGetUInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUInt32 != null ? retObjectGetUInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -875,10 +892,9 @@ public class SerializationInfo extends NetObject  {
         java.lang.Object retObjectGetUInt64 = null;
         try {
             retObjectGetUInt64 = classInstance.Invoke("GetUInt64", name);
-            JCObject objGetUInt64 = (JCObject)retObjectGetUInt64;
-            return new UInt64(objGetUInt64);
+            return new UInt64(retObjectGetUInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUInt64 != null ? retObjectGetUInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUInt64 != null ? retObjectGetUInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1064,7 +1080,7 @@ public class SerializationInfo extends NetObject  {
      * Invokes the .NET member AddValue.
      *
      * @param name the argument of type {@code java.lang.String}
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.runtime.serialization.SerializationException if the .NET member raises it
@@ -1072,11 +1088,11 @@ public class SerializationInfo extends NetObject  {
      * @throws system.ArgumentOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Runtime.Serialization.SerializationInfo.AddValue" target="_top">.NET documentation</a>
      */
-    public void AddValue(java.lang.String name, Single value) throws Throwable, system.ArgumentNullException, system.runtime.serialization.SerializationException, system.ArgumentException, system.ArgumentOutOfRangeException {
+    public void AddValue(java.lang.String name, float value) throws Throwable, system.ArgumentNullException, system.runtime.serialization.SerializationException, system.ArgumentException, system.ArgumentOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("AddValue", name, value == null ? null : value.getJCOInstance());
+            classInstance.Invoke("AddValue", name, value);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1450,10 +1466,9 @@ public class SerializationInfo extends NetObject  {
         java.lang.Object retObjectObjectType = null;
         try {
             retObjectObjectType = classInstance.Get("ObjectType");
-            JCObject val = (JCObject)retObjectObjectType;
-            return new NetType(val);
+            return new NetType(retObjectObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectObjectType != null ? retObjectObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectObjectType != null ? retObjectObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

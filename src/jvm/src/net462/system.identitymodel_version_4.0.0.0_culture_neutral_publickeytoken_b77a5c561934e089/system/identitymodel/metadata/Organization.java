@@ -230,10 +230,9 @@ public class Organization extends NetObject  {
         java.lang.Object retObjectDisplayNames = null;
         try {
             retObjectDisplayNames = classInstance.Get("DisplayNames");
-            JCObject val = (JCObject)retObjectDisplayNames;
-            return new LocalizedEntryCollection_1(val);
+            return new LocalizedEntryCollection_1(retObjectDisplayNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisplayNames != null ? retObjectDisplayNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisplayNames != null ? retObjectDisplayNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -252,10 +251,9 @@ public class Organization extends NetObject  {
         java.lang.Object retObjectNames = null;
         try {
             retObjectNames = classInstance.Get("Names");
-            JCObject val = (JCObject)retObjectNames;
-            return new LocalizedEntryCollection_1(val);
+            return new LocalizedEntryCollection_1(retObjectNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNames != null ? retObjectNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNames != null ? retObjectNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +272,9 @@ public class Organization extends NetObject  {
         java.lang.Object retObjectUrls = null;
         try {
             retObjectUrls = classInstance.Get("Urls");
-            JCObject val = (JCObject)retObjectUrls;
-            return new LocalizedEntryCollection_1(val);
+            return new LocalizedEntryCollection_1(retObjectUrls);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUrls != null ? retObjectUrls.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUrls != null ? retObjectUrls.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -480,10 +480,9 @@ public class PageSetupDialog extends system.windows.forms.CommonDialog  {
         java.lang.Object retObjectMinMargins = null;
         try {
             retObjectMinMargins = classInstance.Get("MinMargins");
-            JCObject val = (JCObject)retObjectMinMargins;
-            return new Margins(val);
+            return new Margins(retObjectMinMargins);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinMargins != null ? retObjectMinMargins.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinMargins != null ? retObjectMinMargins.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -528,10 +527,9 @@ public class PageSetupDialog extends system.windows.forms.CommonDialog  {
         java.lang.Object retObjectPageSettings = null;
         try {
             retObjectPageSettings = classInstance.Get("PageSettings");
-            JCObject val = (JCObject)retObjectPageSettings;
-            return new PageSettings(val);
+            return new PageSettings(retObjectPageSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPageSettings != null ? retObjectPageSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPageSettings != null ? retObjectPageSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -567,10 +565,9 @@ public class PageSetupDialog extends system.windows.forms.CommonDialog  {
         java.lang.Object retObjectDocument = null;
         try {
             retObjectDocument = classInstance.Get("Document");
-            JCObject val = (JCObject)retObjectDocument;
-            return new PrintDocument(val);
+            return new PrintDocument(retObjectDocument);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocument != null ? retObjectDocument.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocument != null ? retObjectDocument.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -606,10 +603,9 @@ public class PageSetupDialog extends system.windows.forms.CommonDialog  {
         java.lang.Object retObjectPrinterSettings = null;
         try {
             retObjectPrinterSettings = classInstance.Get("PrinterSettings");
-            JCObject val = (JCObject)retObjectPrinterSettings;
-            return new PrinterSettings(val);
+            return new PrinterSettings(retObjectPrinterSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrinterSettings != null ? retObjectPrinterSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrinterSettings != null ? retObjectPrinterSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

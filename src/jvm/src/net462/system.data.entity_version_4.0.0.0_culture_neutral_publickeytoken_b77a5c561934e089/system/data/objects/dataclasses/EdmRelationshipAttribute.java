@@ -245,10 +245,9 @@ public class EdmRelationshipAttribute extends system.Attribute  {
         java.lang.Object retObjectRole1Multiplicity = null;
         try {
             retObjectRole1Multiplicity = classInstance.Get("Role1Multiplicity");
-            JCObject val = (JCObject)retObjectRole1Multiplicity;
-            return new RelationshipMultiplicity(val);
+            return new RelationshipMultiplicity(retObjectRole1Multiplicity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRole1Multiplicity != null ? retObjectRole1Multiplicity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRole1Multiplicity != null ? retObjectRole1Multiplicity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -267,10 +266,9 @@ public class EdmRelationshipAttribute extends system.Attribute  {
         java.lang.Object retObjectRole2Multiplicity = null;
         try {
             retObjectRole2Multiplicity = classInstance.Get("Role2Multiplicity");
-            JCObject val = (JCObject)retObjectRole2Multiplicity;
-            return new RelationshipMultiplicity(val);
+            return new RelationshipMultiplicity(retObjectRole2Multiplicity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRole2Multiplicity != null ? retObjectRole2Multiplicity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRole2Multiplicity != null ? retObjectRole2Multiplicity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -373,10 +371,9 @@ public class EdmRelationshipAttribute extends system.Attribute  {
         java.lang.Object retObjectRole1Type = null;
         try {
             retObjectRole1Type = classInstance.Get("Role1Type");
-            JCObject val = (JCObject)retObjectRole1Type;
-            return new NetType(val);
+            return new NetType(retObjectRole1Type);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRole1Type != null ? retObjectRole1Type.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRole1Type != null ? retObjectRole1Type.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -395,10 +392,9 @@ public class EdmRelationshipAttribute extends system.Attribute  {
         java.lang.Object retObjectRole2Type = null;
         try {
             retObjectRole2Type = classInstance.Get("Role2Type");
-            JCObject val = (JCObject)retObjectRole2Type;
-            return new NetType(val);
+            return new NetType(retObjectRole2Type);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRole2Type != null ? retObjectRole2Type.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRole2Type != null ? retObjectRole2Type.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

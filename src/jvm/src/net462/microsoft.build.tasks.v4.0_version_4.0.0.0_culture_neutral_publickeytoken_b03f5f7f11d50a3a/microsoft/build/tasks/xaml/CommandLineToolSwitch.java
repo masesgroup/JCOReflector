@@ -631,10 +631,9 @@ public class CommandLineToolSwitch extends NetObject  {
         java.lang.Object retObjectType = null;
         try {
             retObjectType = classInstance.Get("Type");
-            JCObject val = (JCObject)retObjectType;
-            return new CommandLineToolSwitchType(val);
+            return new CommandLineToolSwitchType(retObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectType != null ? retObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectType != null ? retObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -670,10 +669,9 @@ public class CommandLineToolSwitch extends NetObject  {
         java.lang.Object retObjectArguments = null;
         try {
             retObjectArguments = classInstance.Get("Arguments");
-            JCObject val = (JCObject)retObjectArguments;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectArguments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectArguments != null ? retObjectArguments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectArguments != null ? retObjectArguments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -709,10 +707,9 @@ public class CommandLineToolSwitch extends NetObject  {
         java.lang.Object retObjectOverrides = null;
         try {
             retObjectOverrides = classInstance.Get("Overrides");
-            JCObject val = (JCObject)retObjectOverrides;
-            return new LinkedList_1(val);
+            return new LinkedList_1(retObjectOverrides);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOverrides != null ? retObjectOverrides.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOverrides != null ? retObjectOverrides.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -731,10 +728,9 @@ public class CommandLineToolSwitch extends NetObject  {
         java.lang.Object retObjectParents = null;
         try {
             retObjectParents = classInstance.Get("Parents");
-            JCObject val = (JCObject)retObjectParents;
-            return new LinkedList_1(val);
+            return new LinkedList_1(retObjectParents);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParents != null ? retObjectParents.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParents != null ? retObjectParents.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

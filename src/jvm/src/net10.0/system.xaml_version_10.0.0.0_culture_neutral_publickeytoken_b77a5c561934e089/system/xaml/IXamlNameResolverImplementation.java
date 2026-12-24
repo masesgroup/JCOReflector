@@ -159,10 +159,9 @@ public class IXamlNameResolverImplementation extends NetObject implements IXamlN
         java.lang.Object retObjectGetAllNamesAndValuesInScope = null;
         try {
             retObjectGetAllNamesAndValuesInScope = classInstance.Invoke("GetAllNamesAndValuesInScope");
-            JCObject objGetAllNamesAndValuesInScope = (JCObject)retObjectGetAllNamesAndValuesInScope;
-            return new IEnumerable_1Implementation(objGetAllNamesAndValuesInScope);
+            return new IEnumerable_1Implementation(retObjectGetAllNamesAndValuesInScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAllNamesAndValuesInScope != null ? retObjectGetAllNamesAndValuesInScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAllNamesAndValuesInScope != null ? retObjectGetAllNamesAndValuesInScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -183,10 +182,9 @@ public class IXamlNameResolverImplementation extends NetObject implements IXamlN
         java.lang.Object retObjectGetFixupToken = null;
         try {
             retObjectGetFixupToken = classInstance.Invoke("GetFixupToken", names == null ? null : names.getJCOInstance(), canAssignDirectly);
-            JCObject objGetFixupToken = (JCObject)retObjectGetFixupToken;
-            return new NetObject(objGetFixupToken);
+            return new NetObject(retObjectGetFixupToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFixupToken != null ? retObjectGetFixupToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFixupToken != null ? retObjectGetFixupToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -206,10 +204,9 @@ public class IXamlNameResolverImplementation extends NetObject implements IXamlN
         java.lang.Object retObjectGetFixupToken = null;
         try {
             retObjectGetFixupToken = classInstance.Invoke("GetFixupToken", names == null ? null : names.getJCOInstance());
-            JCObject objGetFixupToken = (JCObject)retObjectGetFixupToken;
-            return new NetObject(objGetFixupToken);
+            return new NetObject(retObjectGetFixupToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFixupToken != null ? retObjectGetFixupToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFixupToken != null ? retObjectGetFixupToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +227,9 @@ public class IXamlNameResolverImplementation extends NetObject implements IXamlN
         java.lang.Object retObjectResolve = null;
         try {
             retObjectResolve = classInstance.Invoke("Resolve", name, isFullyInitialized.getJCRefOut());
-            JCObject objResolve = (JCObject)retObjectResolve;
-            return new NetObject(objResolve);
+            return new NetObject(retObjectResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +249,9 @@ public class IXamlNameResolverImplementation extends NetObject implements IXamlN
         java.lang.Object retObjectResolve = null;
         try {
             retObjectResolve = classInstance.Invoke("Resolve", name);
-            JCObject objResolve = (JCObject)retObjectResolve;
-            return new NetObject(objResolve);
+            return new NetObject(retObjectResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -277,10 +277,9 @@ public class RuleExecution extends NetObject  {
         java.lang.Object retObjectThisObject = null;
         try {
             retObjectThisObject = classInstance.Get("ThisObject");
-            JCObject val = (JCObject)retObjectThisObject;
-            return new NetObject(val);
+            return new NetObject(retObjectThisObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectThisObject != null ? retObjectThisObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThisObject != null ? retObjectThisObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -299,10 +298,9 @@ public class RuleExecution extends NetObject  {
         java.lang.Object retObjectValidation = null;
         try {
             retObjectValidation = classInstance.Get("Validation");
-            JCObject val = (JCObject)retObjectValidation;
-            return new RuleValidation(val);
+            return new RuleValidation(retObjectValidation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidation != null ? retObjectValidation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidation != null ? retObjectValidation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -353,10 +351,9 @@ public class RuleExecution extends NetObject  {
         java.lang.Object retObjectActivity = null;
         try {
             retObjectActivity = classInstance.Get("Activity");
-            JCObject val = (JCObject)retObjectActivity;
-            return new Activity(val);
+            return new Activity(retObjectActivity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivity != null ? retObjectActivity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivity != null ? retObjectActivity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -375,10 +372,9 @@ public class RuleExecution extends NetObject  {
         java.lang.Object retObjectActivityExecutionContext = null;
         try {
             retObjectActivityExecutionContext = classInstance.Get("ActivityExecutionContext");
-            JCObject val = (JCObject)retObjectActivityExecutionContext;
-            return new ActivityExecutionContext(val);
+            return new ActivityExecutionContext(retObjectActivityExecutionContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivityExecutionContext != null ? retObjectActivityExecutionContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivityExecutionContext != null ? retObjectActivityExecutionContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

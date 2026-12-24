@@ -183,10 +183,9 @@ public class LoopExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectUpdate = null;
         try {
             retObjectUpdate = classInstance.Invoke("Update", breakLabel == null ? null : breakLabel.getJCOInstance(), continueLabel == null ? null : continueLabel.getJCOInstance(), body == null ? null : body.getJCOInstance());
-            JCObject objUpdate = (JCObject)retObjectUpdate;
-            return new LoopExpression(objUpdate);
+            return new LoopExpression(retObjectUpdate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUpdate != null ? retObjectUpdate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUpdate != null ? retObjectUpdate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -209,10 +208,9 @@ public class LoopExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectBody = null;
         try {
             retObjectBody = classInstance.Get("Body");
-            JCObject val = (JCObject)retObjectBody;
-            return new Expression(val);
+            return new Expression(retObjectBody);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBody != null ? retObjectBody.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBody != null ? retObjectBody.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -231,10 +229,9 @@ public class LoopExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectBreakLabel = null;
         try {
             retObjectBreakLabel = classInstance.Get("BreakLabel");
-            JCObject val = (JCObject)retObjectBreakLabel;
-            return new LabelTarget(val);
+            return new LabelTarget(retObjectBreakLabel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBreakLabel != null ? retObjectBreakLabel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBreakLabel != null ? retObjectBreakLabel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +250,9 @@ public class LoopExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectContinueLabel = null;
         try {
             retObjectContinueLabel = classInstance.Get("ContinueLabel");
-            JCObject val = (JCObject)retObjectContinueLabel;
-            return new LabelTarget(val);
+            return new LabelTarget(retObjectContinueLabel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContinueLabel != null ? retObjectContinueLabel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContinueLabel != null ? retObjectContinueLabel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

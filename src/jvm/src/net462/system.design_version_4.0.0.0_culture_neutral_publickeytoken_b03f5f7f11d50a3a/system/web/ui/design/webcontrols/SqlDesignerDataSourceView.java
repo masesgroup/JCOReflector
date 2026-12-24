@@ -211,10 +211,9 @@ public class SqlDesignerDataSourceView extends system.web.ui.design.DesignerData
         java.lang.Object retObjectGetDesignTimeData = null;
         try {
             retObjectGetDesignTimeData = classInstance.Invoke("GetDesignTimeData", minimumRows, isSampleData.getJCRefOut());
-            JCObject objGetDesignTimeData = (JCObject)retObjectGetDesignTimeData;
-            return new IEnumerableImplementation(objGetDesignTimeData);
+            return new IEnumerableImplementation(retObjectGetDesignTimeData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDesignTimeData != null ? retObjectGetDesignTimeData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDesignTimeData != null ? retObjectGetDesignTimeData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

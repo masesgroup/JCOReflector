@@ -175,10 +175,9 @@ public class EventArrivedEventArgs extends system.management.ManagementEventArgs
         java.lang.Object retObjectNewEvent = null;
         try {
             retObjectNewEvent = classInstance.Get("NewEvent");
-            JCObject val = (JCObject)retObjectNewEvent;
-            return new ManagementBaseObject(val);
+            return new ManagementBaseObject(retObjectNewEvent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewEvent != null ? retObjectNewEvent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewEvent != null ? retObjectNewEvent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

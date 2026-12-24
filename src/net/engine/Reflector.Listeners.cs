@@ -23,31 +23,43 @@
  */
 
 using System;
+using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
-using System.Reflection;
 using System.Text;
 
 namespace MASES.JCOReflector.Engine
 {
     static partial class Reflector
     {
-        // Each name stops the generation if it cannot be honoured: a listener silently missing
-        // would be noticed only when the code which uses it fails to compile
-        static void ExportListeners(IEnumerable<string> interfaceNames)
-        {
-            foreach (var name in interfaceNames ?? Enumerable.Empty<string>())
-            {
-                var type = AppDomain.CurrentDomain.GetAssemblies().Select(a => a.GetType(name)).FirstOrDefault(t => t != null);
-                if (type == null) throw new InvalidOperationException($"InterfaceListeners: type {name} not found in the reflected assemblies.");
-                if (!type.IsInterface || !type.IsPublic) throw new InvalidOperationException($"InterfaceListeners: {name} is not a public interface.");
-                if (type.IsGenericType && !EnableGenerics) throw new InvalidOperationException($"InterfaceListeners: {name} is generic and generics are disabled.");
+        // the names asked for, and those found while exporting the interfaces (also in parallel)
+        static HashSet<string> RequestedListeners = new HashSet<string>();
+        static ConcurrentDictionary<string, bool> ExportedListeners = new ConcurrentDictionary<string, bool>();
 
-                var destFolder = assemblyDestinationFolder(SourceDestinationFolder, new AssemblyName(type.Assembly.FullName), SplitByAssembly);
-                var folder = Path.Combine(destFolder, type.ToPackageName().Replace('.', '\\'));
-                var fileName = Path.Combine(folder, type.GetJavaClassName(type.Assembly) + "Listener.java");
-                writeFile(fileName, BuildListener(type));
+        static void PrepareListeners(IEnumerable<string> interfaceNames)
+        {
+            RequestedListeners = new HashSet<string>(interfaceNames ?? Enumerable.Empty<string>());
+            ExportedListeners = new ConcurrentDictionary<string, bool>();
+        }
+
+        // Invoked for every exported interface, which has its folder already
+        static void ExportListener(this Type type, string folder)
+        {
+            if (!RequestedListeners.Contains(type.FullName)) return;
+            if (type.IsGenericType && !EnableGenerics) throw new InvalidOperationException($"InterfaceListeners: {type.FullName} is generic and generics are disabled.");
+
+            writeFile(Path.Combine(folder, type.GetJavaClassName(type.Assembly) + "Listener.java"), BuildListener(type));
+            ExportedListeners[type.FullName] = true;
+        }
+
+        // A wrong name is never met among the interfaces: it stops the generation at the end
+        static void CheckListeners()
+        {
+            var missing = RequestedListeners.Where(name => !ExportedListeners.ContainsKey(name)).ToArray();
+            if (missing.Length != 0)
+            {
+                throw new InvalidOperationException($"InterfaceListeners: {string.Join(", ", missing)} not found among the exported interfaces.");
             }
         }
 

@@ -226,6 +226,7 @@ namespace MASES.JCOReflector.Engine
             AvoidDisableInternalNamespace = args.AvoidDisableInternalNamespace;
 
             PrepareExclusion();
+            PrepareListeners(args.InterfaceListeners);
             WriteExtraClasses(args);
 
             string reportStr = string.Empty;
@@ -248,7 +249,7 @@ namespace MASES.JCOReflector.Engine
                     await ExportAssemblyWithReferences(assemblyReferenced, assemblyParsed, assembly, new AssemblyName(assembly.FullName), SourceDestinationFolder, SplitByAssembly, ForceRebuild);
                 }
 
-                ExportListeners(args.InterfaceListeners);
+                CheckListeners();
 
                 if (!args.AvoidReportAndStatistics)
                 {

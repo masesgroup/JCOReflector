@@ -180,6 +180,8 @@ namespace MASES.JCOReflector.Engine
             fileName = Path.Combine(pathToSaveTo, string.Format("{0}" + Const.SpecialNames.ImplementationTrailer + ".java", javaInterfaceName));
             writeFile(fileName, reflectorInterfaceClassTemplate);
 
+            item.ExportListener(pathToSaveTo);
+
             Interlocked.Increment(ref implementedInterfaces);
         }
     }

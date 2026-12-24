@@ -43,13 +43,18 @@ jobs:
                 echo "run_job=true" >> $GITHUB_OUTPUT
                 break
               fi
-              if [[ $added_modified_file == "src/net/engine/JCOPOMJCOReflector.template"* ]]; then
+              if [[ $added_modified_file == "src/net/engine/POMExtension/"* ]]; then
+                echo "$added_modified_file is the POM template."
+                echo "run_job=true" >> $GITHUB_OUTPUT
+                break
+              fi
+              if [[ $added_modified_file == "src/net/engine/POMJCOReflector/"* ]]; then
                 echo "$added_modified_file is the POM template."
                 echo "run_job=true" >> $GITHUB_OUTPUT
                 break
               fi
               # the version of the artifacts comes from the engine project (see update_version.yaml)
-              if [[ $added_modified_file == "src/net/engine/JCOReflectorEngine.csproj" ]]; then
+              if [[ $added_modified_file == "src/net/Common/Common.props" ]]; then
                 echo "$added_modified_file defines the version of the artifacts."
                 echo "run_job=true" >> $GITHUB_OUTPUT
                 break

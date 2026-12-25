@@ -179,6 +179,22 @@ namespace MASES.JCOReflector.Engine
             return code;
         }
 
+        // A static generic method whose type arguments can all be deduced from the arguments
+        static bool IsInferable(Type type, MethodInfo method)
+        {
+            if (!method.IsStatic || !method.IsGenericMethodDefinition || type.IsGenericTypeDefinition) return false;
+            var parameters = method.GetParameters();
+            return parameters.Length <= 6 && !parameters.Any(p => p.ParameterType.IsByRef)
+                   && method.GetGenericArguments().All(argument => parameters.Any(p => Mentions(p.ParameterType, argument)));
+        }
+
+        static bool Mentions(Type type, Type argument)
+        {
+            if (type == argument) return true;
+            if (type.HasElementType) return Mentions(type.GetElementType(), argument);
+            return type.IsGenericType && type.GetGenericArguments().Any(t => Mentions(t, argument));
+        }
+
         static string ExportMethods(this Type type, IList<Type> imports, IList<Type> implementableInterfaces, bool withInheritance, string destFolder, string assemblyname, out string returnEnumeratorType, out string returnInterfaceSection)
         {
             bool isInterface = false;
@@ -703,6 +719,12 @@ namespace MASES.JCOReflector.Engine
                                                  .Replace(Const.Methods.METHOD_INVOKE_PARAMETERS, execParamStr)
                                                  .Replace(Const.Methods.METHOD_OBJECT, item.IsStatic ? Const.Class.STATIC_CLASS_NAME : Const.Class.INSTANCE_CLASS_NAME)
                                                  .Replace(Const.Exceptions.THROWABLE_TEMPLATE, exceptionStr);
+                        if (IsInferable(type, item))
+                        {
+                            // the binder of the bridge does not infer the type arguments of a method
+                            methodStr = methodStr.Replace($"{Const.Class.STATIC_CLASS_NAME}.Invoke(\"{methodName}\"",
+                                                          $"NetGenericMethod.invoke(className, assemblyFullName, \"{methodName}\"");
+                        }
                         // --- GENERICS INJECTION FOR PURE INTERFACE METHOD SIGNATURE ---
                         if (withInheritance ? (isInterface && (item.GetBaseDefinition().DeclaringType == type)) : isInterface)
                         {

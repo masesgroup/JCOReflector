@@ -20,7 +20,7 @@
             // "new PROPERTY_OUTPUTTYPE[...]" is never legal Java when PROPERTY_OUTPUTTYPE is a
             // class-level generic parameter (erasure); build it reflectively instead.
             @SuppressWarnings("unchecked")
-            PROPERTY_OUTPUTTYPE[] resultingArray = (PROPERTY_OUTPUTTYPE[]) java.lang.reflect.Array.newInstance(genericArgumentClasses[GENERIC_ARGUMENT_INDEX], resultingArrayList.size());
+            PROPERTY_OUTPUTTYPE[] resultingArray = (PROPERTY_OUTPUTTYPE[]) java.lang.reflect.Array.newInstance(getGenericArgumentClass(GENERIC_ARGUMENT_INDEX), resultingArrayList.size());
             resultingArray = resultingArrayList.toArray(resultingArray);
             return resultingArray;
         } catch (java.lang.ClassCastException cce) {

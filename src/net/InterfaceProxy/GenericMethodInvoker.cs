@@ -45,6 +45,64 @@ namespace MASES.JCOReflector.Proxy
         public static object InvokeStatic(string typeName, string methodName, object a0, object a1, object a2, object a3, object a4) => Run(typeName, methodName, a0, a1, a2, a3, a4);
         public static object InvokeStatic(string typeName, string methodName, object a0, object a1, object a2, object a3, object a4, object a5) => Run(typeName, methodName, a0, a1, a2, a3, a4, a5);
 
+        public static object InvokeStaticWithTypes(string typeName, string methodName, string typeArguments) => RunWithTypes(typeName, methodName, typeArguments);
+        public static object InvokeStaticWithTypes(string typeName, string methodName, string typeArguments, object a0) => RunWithTypes(typeName, methodName, typeArguments, a0);
+        public static object InvokeStaticWithTypes(string typeName, string methodName, string typeArguments, object a0, object a1) => RunWithTypes(typeName, methodName, typeArguments, a0, a1);
+        public static object InvokeStaticWithTypes(string typeName, string methodName, string typeArguments, object a0, object a1, object a2) => RunWithTypes(typeName, methodName, typeArguments, a0, a1, a2);
+        public static object InvokeStaticWithTypes(string typeName, string methodName, string typeArguments, object a0, object a1, object a2, object a3) => RunWithTypes(typeName, methodName, typeArguments, a0, a1, a2, a3);
+        public static object InvokeStaticWithTypes(string typeName, string methodName, string typeArguments, object a0, object a1, object a2, object a3, object a4) => RunWithTypes(typeName, methodName, typeArguments, a0, a1, a2, a3, a4);
+        public static object InvokeStaticWithTypes(string typeName, string methodName, string typeArguments, object a0, object a1, object a2, object a3, object a4, object a5) => RunWithTypes(typeName, methodName, typeArguments, a0, a1, a2, a3, a4, a5);
+
+        static readonly ConcurrentDictionary<Tuple<string, string, string, int>, MethodInfo[]> _explicit = new();
+
+        static object RunWithTypes(string typeName, string methodName, string typeArguments, params object[] args)
+        {
+            var candidates = _explicit.GetOrAdd(Tuple.Create(typeName, methodName, typeArguments, args.Length), key =>
+            {
+                var types = key.Item3.Split('|').Select(name => Type.GetType(name, true)).ToArray();
+                return Type.GetType(key.Item1, true).GetMethods(BindingFlags.Public | BindingFlags.Static)
+                    .Where(m => m.Name == key.Item2 && m.IsGenericMethodDefinition
+                                && m.GetParameters().Length == key.Item4 && m.GetGenericArguments().Length == types.Length)
+                    .Select(m => m.MakeGenericMethod(types))
+                    .ToArray();
+            });
+
+            var matches = candidates.Where(m => Accepts(m, args)).ToArray();
+            if (matches.Length != 1)
+            {
+                throw new MissingMethodException($"{matches.Length} methods {methodName}<{typeArguments}> of {typeName} accept the arguments.");
+            }
+            return InvokeMethod(matches[0], args);
+        }
+
+        static bool Accepts(MethodInfo method, object[] args)
+        {
+            var parameters = method.GetParameters();
+            for (int i = 0; i < args.Length; i++)
+            {
+                var parameterType = parameters[i].ParameterType;
+                if (args[i] == null)
+                {
+                    if (parameterType.IsValueType && Nullable.GetUnderlyingType(parameterType) == null) return false;
+                }
+                else if (!parameterType.IsInstanceOfType(args[i])) return false;
+            }
+            return true;
+        }
+
+        static object InvokeMethod(MethodInfo method, object[] args)
+        {
+            try
+            {
+                return method.Invoke(null, args);
+            }
+            catch (TargetInvocationException e) when (e.InnerException != null)
+            {
+                ExceptionDispatchInfo.Capture(e.InnerException).Throw();
+                throw;
+            }
+        }
+
         // the generic definitions with a name and a number of parameters
         static readonly ConcurrentDictionary<Tuple<string, string, int>, MethodInfo[]> _definitions = new();
         // the closed method depends only on the types of the arguments, so it is inferred once for them
@@ -91,15 +149,7 @@ namespace MASES.JCOReflector.Proxy
         {
             var call = new Call(typeName, methodName, args);
             var method = _closed.GetOrAdd(call, key => Resolve(key, args));
-            try
-            {
-                return method.Invoke(null, args);
-            }
-            catch (TargetInvocationException e) when (e.InnerException != null)
-            {
-                ExceptionDispatchInfo.Capture(e.InnerException).Throw();
-                throw;
-            }
+            return InvokeMethod(method, args);
         }
 
         // returns the method closed over the inferred types, or null if it does not accept the arguments
@@ -123,17 +173,7 @@ namespace MASES.JCOReflector.Proxy
                 return null; // a constraint is not satisfied
             }
 
-            var expected = closed.GetParameters();
-            for (int i = 0; i < args.Length; i++)
-            {
-                var parameterType = expected[i].ParameterType;
-                if (args[i] == null)
-                {
-                    if (parameterType.IsValueType && Nullable.GetUnderlyingType(parameterType) == null) return null;
-                }
-                else if (!parameterType.IsInstanceOfType(args[i])) return null;
-            }
-            return closed;
+            return Accepts(closed, args) ? closed : null;
         }
 
         static bool Unify(Type parameter, Type argument, Type[] bindings)

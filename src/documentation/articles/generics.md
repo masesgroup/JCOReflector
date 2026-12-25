@@ -78,6 +78,9 @@ The inference applies when:
 - the method has no `ref` or `out` parameter, and at most six parameters;
 - the class which declares the method is not generic.
 
+> [!NOTE]
+> The parameters of these methods are raw (`IEnumerable_1`, `Func_2`), so the **Kotlin** compiler cannot deduce the Java type arguments: write them, as in `Enumerable.Where<UInt32>(source, greaterThanOne)`. They satisfy the compiler only, .NET still infers its own from the arguments.
+
 It is based on the runtime types of the arguments, so a delegate has to declare its own type arguments, as `Func_2<UInt32, system.Boolean>` does. A call which matches no method throws `MissingMethodException`, and a call which matches more than one throws `AmbiguousMatchException`.
 
 A method whose type parameters cannot be deduced, such as `Enumerable.OfType<TResult>` or `Enumerable.Empty<TResult>`, has an overload which receives their classes first:

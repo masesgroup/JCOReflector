@@ -71,5 +71,6 @@ public class GenericReturnedObjects {
         numbers.Add(UInt32.Parse("7"));
         IEnumerable_1 source = new IEnumerable_1Implementation(numbers.getJCOInstance());
         if (Enumerable.Count(Enumerable.OfType(UInt32.class, source)) != 1) throw new AssertionError("OfType");
+        if (Enumerable.Count(Enumerable.Cast(UInt32.class, source)) != 1) throw new AssertionError("Cast");
     }
 }

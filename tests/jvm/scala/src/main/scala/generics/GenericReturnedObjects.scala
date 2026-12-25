@@ -66,6 +66,7 @@ object GenericReturnedObjects {
     numbers.Add(UInt32.Parse("7"))
     val source = new IEnumerable_1Implementation[UInt32](numbers.getJCOInstance)
     check(Enumerable.Count[UInt32](Enumerable.OfType[UInt32](classOf[UInt32], source)) == 1, "OfType")
+    check(Enumerable.Count[UInt32](Enumerable.Cast[UInt32](classOf[UInt32], source)) == 1, "Cast")
   }
 
   private def check(condition: Boolean, message: String): Unit =

@@ -52,7 +52,8 @@
           ^IEnumerable_1 source (IEnumerable_1Implementation. (.getJCOInstance numbers))
           ^IEnumerable_1 filtered (Enumerable/OfType system.UInt32 source)]
       (check (zero? (Enumerable/Count empty-source)) "Empty")
-      (check (= 1 (Enumerable/Count filtered)) "OfType"))))
+      (check (= 1 (Enumerable/Count filtered)) "OfType")
+      (check (= 1 (Enumerable/Count ^IEnumerable_1 (Enumerable/Cast system.UInt32 source))) "Cast"))))
 
 (defn -main [& args]
   (JCOReflector/init (into-array String args))

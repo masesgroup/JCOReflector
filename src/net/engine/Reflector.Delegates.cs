@@ -251,7 +251,8 @@ namespace MASES.JCOReflector.Engine
             }
             else if (invokeMethod.ReturnType.IsGenericParameter)
             {
-                strReturnStatement = $"return (retVal == null) ? null : ({returnType})retVal;";
+                // flagged as primitive above, but it is a reflected object: .NET needs what it holds
+                strReturnStatement = Const.Delegates.DELEGATE_RETURN_STATEMENT_OBJECT;
             }
             // SEPARATE COMPUTATION FOR GENERIC PARAMETERS AND ARGUMENTS (FIX BUG #2)
             string classParameters = string.Empty;

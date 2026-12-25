@@ -179,6 +179,30 @@ namespace MASES.JCOReflector.Engine
             return code;
         }
 
+        // A static generic method whose type arguments can all be deduced from the arguments
+        static bool IsInferable(Type type, MethodInfo method)
+        {
+            if (!method.IsStatic || !method.IsGenericMethodDefinition || type.IsGenericTypeDefinition) return false;
+            var parameters = method.GetParameters();
+            return parameters.Length <= 6 && !parameters.Any(p => p.ParameterType.IsByRef)
+                   && method.GetGenericArguments().All(argument => parameters.Any(p => Mentions(p.ParameterType, argument)));
+        }
+
+        // A static generic method with a type argument which cannot be deduced
+        static bool NeedsTypeArguments(Type type, MethodInfo method)
+        {
+            if (!EnableGenerics || !method.IsStatic || !method.IsGenericMethodDefinition || type.IsGenericTypeDefinition) return false;
+            var parameters = method.GetParameters();
+            return parameters.Length <= 6 && !parameters.Any(p => p.ParameterType.IsByRef) && !IsInferable(type, method);
+        }
+
+        static bool Mentions(Type type, Type argument)
+        {
+            if (type == argument) return true;
+            if (type.HasElementType) return Mentions(type.GetElementType(), argument);
+            return type.IsGenericType && type.GetGenericArguments().Any(t => Mentions(t, argument));
+        }
+
         static string ExportMethods(this Type type, IList<Type> imports, IList<Type> implementableInterfaces, bool withInheritance, string destFolder, string assemblyname, out string returnEnumeratorType, out string returnInterfaceSection)
         {
             bool isInterface = false;
@@ -330,6 +354,7 @@ namespace MASES.JCOReflector.Engine
                     string methodInterfaceStr = string.Empty;
                     string dupMethodInterfaceStr = string.Empty;
                     string methodStr = string.Empty;
+                    string explicitStr = string.Empty;
                     string dupMethodStr = string.Empty;
                     string dupMethodSignature = string.Empty;
 
@@ -694,15 +719,35 @@ namespace MASES.JCOReflector.Engine
                         // --- REPLACEMENT PIPELINE FOR METHOD TEMPLATE TAGS ---
                         string modifierKeyword = item.IsStatic ? Const.SpecialNames.STATIC_KEYWORD : string.Empty;
                         string finalModifier = modifierKeyword + methodGenericMarker;
-                        methodStr = templateToUse.Replace(Const.Methods.METHOD_MODIFIER_KEYWORD, finalModifier)
-                                                 .Replace(Const.Methods.METHOD_JAVA_NAME, isNewMethodVal ? newMethodName : methodName)
-                                                 .Replace(Const.Methods.METHOD_NAME, methodName)
-                                                 .Replace(Const.Methods.METHOD_RETURN_TYPE, returnType)
-                                                 .Replace(Const.Methods.METHOD_IMPLEMENTATION_RETURN_TYPE, implementationReturnType)
-                                                 .Replace(Const.Methods.METHOD_PARAMETERS, inputParamStr)
-                                                 .Replace(Const.Methods.METHOD_INVOKE_PARAMETERS, execParamStr)
-                                                 .Replace(Const.Methods.METHOD_OBJECT, item.IsStatic ? Const.Class.STATIC_CLASS_NAME : Const.Class.INSTANCE_CLASS_NAME)
-                                                 .Replace(Const.Exceptions.THROWABLE_TEMPLATE, exceptionStr);
+                        // one pipeline for every member built from the template, so that none misses a tag
+                        Func<string, string> fillTemplate = parameterList =>
+                            templateToUse.Replace(Const.Methods.METHOD_MODIFIER_KEYWORD, finalModifier)
+                                         .Replace(Const.Methods.METHOD_JAVA_NAME, isNewMethodVal ? newMethodName : methodName)
+                                         .Replace(Const.Methods.METHOD_NAME, methodName)
+                                         .Replace(Const.Methods.METHOD_RETURN_TYPE, returnType)
+                                         .Replace(Const.Methods.METHOD_IMPLEMENTATION_RETURN_TYPE, implementationReturnType)
+                                         .Replace(Const.Methods.METHOD_PARAMETERS, parameterList)
+                                         .Replace(Const.Methods.METHOD_INVOKE_PARAMETERS, execParamStr)
+                                         .Replace(Const.Methods.METHOD_OBJECT, item.IsStatic ? Const.Class.STATIC_CLASS_NAME : Const.Class.INSTANCE_CLASS_NAME)
+                                         .Replace(Const.Exceptions.THROWABLE_TEMPLATE, exceptionStr);
+                        // the invocation which the template writes for a static member
+                        var bridgeInvocation = $"{Const.Class.STATIC_CLASS_NAME}.Invoke(\"{methodName}\"";
+
+                        methodStr = fillTemplate(inputParamStr);
+                        if (IsInferable(type, item))
+                        {
+                            // the binder of the bridge does not infer the type arguments of a method
+                            methodStr = methodStr.Replace(bridgeInvocation, $"NetGenericMethod.invoke(className, assemblyFullName, \"{methodName}\"");
+                        }
+                        if (NeedsTypeArguments(type, item))
+                        {
+                            // the classes of the type arguments come before the parameters
+                            var typeArguments = item.GetGenericArguments().Select(t => "typeArgument" + t.Name).ToArray();
+                            var classParameters = string.Join(", ", item.GetGenericArguments().Select(t => $"java.lang.Class<{t.Name}> typeArgument{t.Name}"));
+                            var invocation = $"NetGenericMethod.invokeWithTypes(className, assemblyFullName, \"{methodName}\", new java.lang.Class<?>[] {{ {string.Join(", ", typeArguments)} }}";
+                            explicitStr = fillTemplate(inputParamStr.Length == 0 ? classParameters : classParameters + ", " + inputParamStr)
+                                              .Replace(bridgeInvocation, invocation);
+                        }
                         // --- GENERICS INJECTION FOR PURE INTERFACE METHOD SIGNATURE ---
                         if (withInheritance ? (isInterface && (item.GetBaseDefinition().DeclaringType == type)) : isInterface)
                         {
@@ -888,6 +933,10 @@ namespace MASES.JCOReflector.Engine
                     }
 
                     methodBuilder.AppendLine(CompleteMemberJavadoc(methodStr, type));
+                    if (!string.IsNullOrEmpty(explicitStr))
+                    {
+                        methodBuilder.AppendLine(CompleteMemberJavadoc(explicitStr, type));
+                    }
                     if (EnableDuplicateMethodNativeArrayWithJCRefOut && !string.IsNullOrEmpty(dupMethodStr) && !methodsDuplicatedCreated.Contains(dupMethodSignature))
                     {
                         methodBuilder.AppendLine(CompleteMemberJavadoc(dupMethodStr, type));

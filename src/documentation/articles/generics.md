@@ -80,7 +80,15 @@ The inference applies when:
 
 It is based on the runtime types of the arguments, so a delegate has to declare its own type arguments, as `Func_2<UInt32, system.Boolean>` does. A call which matches no method throws `MissingMethodException`, and a call which matches more than one throws `AmbiguousMatchException`.
 
-A method whose type parameters cannot be deduced, such as `Enumerable.OfType<TResult>` or `Enumerable.Empty<TResult>`, cannot be invoked yet.
+A method whose type parameters cannot be deduced, such as `Enumerable.OfType<TResult>` or `Enumerable.Empty<TResult>`, has an overload which receives their classes first:
+
+```java
+IEnumerable_1 numbers = Enumerable.OfType(system.UInt32.class, source);
+```
+
+## Generic objects returned by .NET
+
+An object created by .NET, such as the list returned by `List<T>.GetRange` or `Enumerable.ToList`, finds the classes of its type arguments from its .NET type, the first time it has to build a `T`. This works for type arguments which have a Java class: the primitive wrappers, `NetString` and the reflected classes, but not nested .NET types.
 
 ## Implementing generic interfaces
 
@@ -268,10 +276,6 @@ Members:
 `SyndicationElementExtensionCollection.Add`, `ImmutableArray<T>.AddRange`, `Sse41.Extract` and `TryFormat` are genuine Java erasure collisions between distinct .NET overloads or members (an array next to a `params T[]`, or an inherited explicit-interface member next to a real public one). They cannot be fixed without misrepresenting the .NET API and are expected to stay, unless a better approach turns up.
 
 A whole-type entry (one without a member list) also stops the type itself from being exported as its own file. Skipping only its members would leave the type's `Implementation` class generated anyway, still missing members inherited from non-excluded interfaces such as `IComparable` or `IFormattable`.
-
-### Returned generic objects
-
-An object returned by a member, for example the list returned by `List<T>.GetRange` or by `Enumerable.ToList`, does not receive the classes of the type arguments. Its members which have to build a `T`, such as `ToArray`, fail. The static factories above set them.
 
 ### Interfaces without a listener
 

@@ -110,7 +110,28 @@ public class NetObject implements IJCOBridgeReflected {
      * @throws Throwable if the constructor of the type argument fails
      */
     @SuppressWarnings("unchecked")
+    // an object created by .NET does not have the classes yet, and .NET knows its type arguments
+    private void resolveGenericArgumentClasses() throws Throwable {
+        if (genericArgumentClasses == null) {
+            genericArgumentClasses = NetGenericTypes.resolve(this);
+        }
+    }
+
+    /**
+     * @param index the position of a type argument of the class
+     * @return the reflected class of the type argument
+     * @throws Throwable if the type arguments cannot be found
+     */
+    protected Class<?> getGenericArgumentClass(int index) throws Throwable {
+        resolveGenericArgumentClasses();
+        if (genericArgumentClasses == null || index >= genericArgumentClasses.length) {
+            throw new IllegalStateException("JCOReflector Error: no class for the generic argument " + index + " of " + getJCOClassName() + ".");
+        }
+        return genericArgumentClasses[index];
+    }
+
     protected <X> X instantiateGenericArgument(int index, Object nativeHandle) throws Throwable {
+        resolveGenericArgumentClasses();
         if (genericArgumentClasses == null || index >= genericArgumentClasses.length) {
             throw new IllegalStateException(
                 "JCOReflector Error: generic argument classes were never resolved (was initializeGenericArguments called?).");

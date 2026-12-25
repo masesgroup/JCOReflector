@@ -45,6 +45,23 @@ public final class NetGenericMethod {
         }
     }
 
+    /** As invoke, for a method whose type arguments cannot be inferred and are given by their classes. */
+    public static java.lang.Object invokeWithTypes(java.lang.String typeName, java.lang.String assemblyName, java.lang.String method,
+            Class<?>[] typeArguments, java.lang.Object... args) throws Throwable {
+        StringBuilder names = new StringBuilder();
+        for (Class<?> typeArgument : typeArguments) {
+            if (names.length() != 0) names.append('|');
+            names.append((java.lang.String) typeArgument.getField("className").get(null)).append(", ")
+                    .append((java.lang.String) typeArgument.getField("assemblyFullName").get(null));
+        }
+        java.lang.Object[] all = new java.lang.Object[args.length + 3];
+        all[0] = typeName + ", " + assemblyName;
+        all[1] = method;
+        all[2] = names.toString();
+        java.lang.System.arraycopy(args, 0, all, 3, args.length);
+        return Invoker.TYPE.Invoke("InvokeStaticWithTypes", all);
+    }
+
     public static java.lang.Object invoke(java.lang.String typeName, java.lang.String assemblyName, java.lang.String method,
             java.lang.Object... args) throws Throwable {
         java.lang.Object[] all = new java.lang.Object[args.length + 2];

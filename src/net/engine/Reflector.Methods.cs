@@ -188,6 +188,14 @@ namespace MASES.JCOReflector.Engine
                    && method.GetGenericArguments().All(argument => parameters.Any(p => Mentions(p.ParameterType, argument)));
         }
 
+        // A static generic method with a type argument which cannot be deduced
+        static bool NeedsTypeArguments(Type type, MethodInfo method)
+        {
+            if (!EnableGenerics || !method.IsStatic || !method.IsGenericMethodDefinition || type.IsGenericTypeDefinition) return false;
+            var parameters = method.GetParameters();
+            return parameters.Length <= 6 && !parameters.Any(p => p.ParameterType.IsByRef) && !IsInferable(type, method);
+        }
+
         static bool Mentions(Type type, Type argument)
         {
             if (type == argument) return true;
@@ -346,6 +354,7 @@ namespace MASES.JCOReflector.Engine
                     string methodInterfaceStr = string.Empty;
                     string dupMethodInterfaceStr = string.Empty;
                     string methodStr = string.Empty;
+                    string explicitStr = string.Empty;
                     string dupMethodStr = string.Empty;
                     string dupMethodSignature = string.Empty;
 
@@ -725,6 +734,22 @@ namespace MASES.JCOReflector.Engine
                             methodStr = methodStr.Replace($"{Const.Class.STATIC_CLASS_NAME}.Invoke(\"{methodName}\"",
                                                           $"NetGenericMethod.invoke(className, assemblyFullName, \"{methodName}\"");
                         }
+                        if (NeedsTypeArguments(type, item))
+                        {
+                            // the same template, with the classes of the type arguments before the parameters
+                            var typeArguments = item.GetGenericArguments().Select(t => "typeArgument" + t.Name).ToArray();
+                            var classParameters = string.Join(", ", item.GetGenericArguments().Select(t => $"java.lang.Class<{t.Name}> typeArgument{t.Name}"));
+                            var invocation = $"NetGenericMethod.invokeWithTypes(className, assemblyFullName, \"{methodName}\", new java.lang.Class<?>[] {{ {string.Join(", ", typeArguments)} }}";
+                            explicitStr = templateToUse.Replace($"{Const.Methods.METHOD_OBJECT}.Invoke(\"{Const.Methods.METHOD_NAME}\"", invocation)
+                                                       .Replace(Const.Methods.METHOD_MODIFIER_KEYWORD, finalModifier)
+                                                       .Replace(Const.Methods.METHOD_JAVA_NAME, isNewMethodVal ? newMethodName : methodName)
+                                                       .Replace(Const.Methods.METHOD_NAME, methodName)
+                                                       .Replace(Const.Methods.METHOD_RETURN_TYPE, returnType)
+                                                       .Replace(Const.Methods.METHOD_IMPLEMENTATION_RETURN_TYPE, implementationReturnType)
+                                                       .Replace(Const.Methods.METHOD_PARAMETERS, inputParamStr.Length == 0 ? classParameters : classParameters + ", " + inputParamStr)
+                                                       .Replace(Const.Methods.METHOD_INVOKE_PARAMETERS, execParamStr)
+                                                       .Replace(Const.Exceptions.THROWABLE_TEMPLATE, exceptionStr);
+                        }
                         // --- GENERICS INJECTION FOR PURE INTERFACE METHOD SIGNATURE ---
                         if (withInheritance ? (isInterface && (item.GetBaseDefinition().DeclaringType == type)) : isInterface)
                         {
@@ -910,6 +935,10 @@ namespace MASES.JCOReflector.Engine
                     }
 
                     methodBuilder.AppendLine(CompleteMemberJavadoc(methodStr, type));
+                    if (!string.IsNullOrEmpty(explicitStr))
+                    {
+                        methodBuilder.AppendLine(CompleteMemberJavadoc(explicitStr, type));
+                    }
                     if (EnableDuplicateMethodNativeArrayWithJCRefOut && !string.IsNullOrEmpty(dupMethodStr) && !methodsDuplicatedCreated.Contains(dupMethodSignature))
                     {
                         methodBuilder.AppendLine(CompleteMemberJavadoc(dupMethodStr, type));

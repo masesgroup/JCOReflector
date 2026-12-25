@@ -10,6 +10,16 @@ on:
     branches: 'master'
   workflow_dispatch:
     inputs:
+      UseSpecialSettings:
+        description: 'Use special settings: not available in forks'
+        required: false
+        default: false
+        type: boolean
+      SpecialSettingsSource:
+        description: 'Name of special settings file: not available in forks'
+        required: false
+        default: 'source.zip'
+        type: string
 
 # A workflow run is made up of one or more jobs that can run sequentially or in parallel
 jobs:
@@ -38,7 +48,7 @@ jobs:
         run: |
           mapfile -d ',' -t added_modified_files < <(printf '%s,' '${{ steps.get_changed_files.outputs.added_modified }}')
           for added_modified_file in "${added_modified_files[@]}"; do
-              if [[ $added_modified_file == ".github/workflows/maven.yaml"* || $added_modified_file == ".github/workflows/maven_common.yaml"* ]]; then
+              if [[ $added_modified_file == ".github/workflows/maven.yaml"* || $added_modified_file == ".github/workflows/maven_common.yaml"* || $added_modified_file == ".github/actions/setup-special-settings/"* ]]; then
                 echo "$added_modified_file is under the directory '.github/workflows'."
                 echo "run_job=true" >> $GITHUB_OUTPUT
                 break
@@ -78,4 +88,7 @@ jobs:
       framework: ${{ matrix.framework }}
       release: false
       publish: true
+      # on push the inputs are empty
+      UseSpecialSettings: ${{ inputs.UseSpecialSettings == true }}
+      SpecialSettingsSource: ${{ inputs.SpecialSettingsSource || 'source.zip' }}
     secrets: inherit

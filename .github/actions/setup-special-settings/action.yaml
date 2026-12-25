@@ -1,0 +1,47 @@
+name: Setup special settings
+description: 'Downloads the special settings via SFTP and adds their NuGet packages as a local source (Windows only, not available in forks)'
+
+inputs:
+  source-file:
+    description: 'Name of special settings file'
+    required: false
+    default: 'source.zip'
+  sftp-server:
+    required: true
+  sftp-username:
+    required: true
+  sftp-password:
+    required: true
+  sftp-host-key:
+    required: true
+  first-password:
+    required: true
+  password:
+    required: true
+
+runs:
+  using: composite
+  steps:
+    - name: Download pscp directly
+      shell: cmd
+      run: |
+        curl -L -o "%RUNNER_TEMP%\pscp.exe" https://the.earth.li/~sgtatham/putty/latest/w64/pscp.exe
+
+    - name: Download ${{ inputs.source-file }} via SFTP
+      shell: cmd
+      run: |
+        %RUNNER_TEMP%\pscp.exe -hostkey "${{ inputs.sftp-host-key }}" -pw ${{ inputs.sftp-password }} -batch ${{ inputs.sftp-username }}@${{ inputs.sftp-server }}:/source-files/${{ inputs.source-file }} "${{ github.workspace }}\${{ inputs.source-file }}"
+
+    - name: Prepare other files
+      shell: cmd
+      run: |
+        7z e ${{ github.workspace }}\${{ inputs.source-file }} -o"${{ github.workspace }}\" -p${{ inputs.first-password }}
+        7z x ${{ github.workspace }}\source.info -o"${{ github.workspace }}\Deploy\" -p${{ inputs.password }} -y
+
+    - name: List NuGet packages downloaded
+      shell: cmd
+      run: dir .\Deploy\*nupkg
+
+    - name: Add special repo
+      shell: cmd
+      run: dotnet nuget add source "${{ github.workspace }}\Deploy" --name localDeployNuGet

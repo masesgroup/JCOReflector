@@ -23,6 +23,7 @@
  */
 
 using System;
+using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
@@ -44,20 +45,55 @@ namespace MASES.JCOReflector.Proxy
         public static object InvokeStatic(string typeName, string methodName, object a0, object a1, object a2, object a3, object a4) => Run(typeName, methodName, a0, a1, a2, a3, a4);
         public static object InvokeStatic(string typeName, string methodName, object a0, object a1, object a2, object a3, object a4, object a5) => Run(typeName, methodName, a0, a1, a2, a3, a4, a5);
 
+        // the generic definitions with a name and a number of parameters
+        static readonly ConcurrentDictionary<Tuple<string, string, int>, MethodInfo[]> _definitions = new();
+        // the closed method depends only on the types of the arguments, so it is inferred once for them
+        static readonly ConcurrentDictionary<Call, MethodInfo> _closed = new();
+
+        sealed class Call : IEquatable<Call>
+        {
+            public readonly string TypeName;
+            public readonly string MethodName;
+            public readonly Type[] ArgumentTypes; // null for a null argument
+
+            public Call(string typeName, string methodName, object[] args)
+            {
+                TypeName = typeName;
+                MethodName = methodName;
+                ArgumentTypes = args.Select(a => a?.GetType()).ToArray();
+            }
+
+            public bool Equals(Call other) => other != null && TypeName == other.TypeName && MethodName == other.MethodName
+                                              && ArgumentTypes.SequenceEqual(other.ArgumentTypes);
+
+            public override bool Equals(object obj) => Equals(obj as Call);
+
+            public override int GetHashCode() => ArgumentTypes.Aggregate(unchecked(TypeName.GetHashCode() * 31 + MethodName.GetHashCode()),
+                                                                         (hash, type) => unchecked(hash * 31 + (type?.GetHashCode() ?? 0)));
+        }
+
+        static MethodInfo Resolve(Call call, object[] args)
+        {
+            var definitions = _definitions.GetOrAdd(Tuple.Create(call.TypeName, call.MethodName, args.Length), key =>
+                Type.GetType(key.Item1, true).GetMethods(BindingFlags.Public | BindingFlags.Static)
+                    .Where(m => m.Name == key.Item2 && m.IsGenericMethodDefinition && m.GetParameters().Length == key.Item3)
+                    .ToArray());
+
+            var matches = definitions.Select(m => Close(m, args)).Where(m => m != null).ToArray();
+            if (matches.Length == 1) return matches[0];
+
+            var shown = $"{call.TypeName}: {call.MethodName}({string.Join(", ", call.ArgumentTypes.Select(t => t?.ToString() ?? "null"))})";
+            if (matches.Length == 0) throw new MissingMethodException($"No generic method can be inferred for {shown}.");
+            throw new AmbiguousMatchException($"{shown} matches: {string.Join("; ", matches.Select(m => m.ToString()))}.");
+        }
+
         static object Run(string typeName, string methodName, params object[] args)
         {
-            var type = Type.GetType(typeName, true);
-            var matches = type.GetMethods(BindingFlags.Public | BindingFlags.Static)
-                              .Where(m => m.Name == methodName && m.IsGenericMethodDefinition && m.GetParameters().Length == args.Length)
-                              .Select(m => Close(m, args))
-                              .Where(m => m != null)
-                              .ToArray();
-            var shown = $"{type.FullName}.{methodName}({string.Join(", ", args.Select(a => a?.GetType().ToString() ?? "null"))})";
-            if (matches.Length == 0) throw new MissingMethodException($"No generic method can be inferred for {shown}.");
-            if (matches.Length > 1) throw new AmbiguousMatchException($"{shown} matches: {string.Join("; ", matches.Select(m => m.ToString()))}.");
+            var call = new Call(typeName, methodName, args);
+            var method = _closed.GetOrAdd(call, key => Resolve(key, args));
             try
             {
-                return matches[0].Invoke(null, args);
+                return method.Invoke(null, args);
             }
             catch (TargetInvocationException e) when (e.InnerException != null)
             {

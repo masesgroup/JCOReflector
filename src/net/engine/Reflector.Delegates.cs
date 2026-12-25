@@ -249,6 +249,11 @@ namespace MASES.JCOReflector.Engine
             {
                 strReturnStatement = Const.Delegates.DELEGATE_RETURN_STATEMENT_OBJECT_ARRAY.Replace(Const.Delegates.DELEGATE_RETURN_STATEMENTTYPE, returnType);
             }
+            else if (invokeMethod.ReturnType.IsGenericParameter)
+            {
+                // flagged as primitive above, but it is a reflected object: .NET needs what it holds
+                strReturnStatement = Const.Delegates.DELEGATE_RETURN_STATEMENT_OBJECT;
+            }
             // SEPARATE COMPUTATION FOR GENERIC PARAMETERS AND ARGUMENTS (FIX BUG #2)
             string classParameters = string.Empty;
             string methodArguments = string.Empty;

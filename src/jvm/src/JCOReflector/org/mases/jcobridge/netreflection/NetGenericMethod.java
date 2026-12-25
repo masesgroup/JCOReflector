@@ -31,14 +31,26 @@ public final class NetGenericMethod {
     private NetGenericMethod() {
     }
 
+    // resolved on the first invocation, then shared
+    private static final class Invoker {
+        static final JCType TYPE = load();
+
+        private static JCType load() {
+            try {
+                return JavaInterfaceHandler.bridge.GetType(
+                        "MASES.JCOReflector.Proxy.GenericMethodInvoker, " + JavaInterfaceHandler.ASSEMBLY);
+            } catch (Throwable e) {
+                throw new IllegalStateException("Cannot load the generic method invoker", e);
+            }
+        }
+    }
+
     public static java.lang.Object invoke(java.lang.String typeName, java.lang.String assemblyName, java.lang.String method,
             java.lang.Object... args) throws Throwable {
-        JCType invoker = JavaInterfaceHandler.bridge.GetType(
-                "MASES.JCOReflector.Proxy.GenericMethodInvoker, " + JavaInterfaceHandler.ASSEMBLY);
         java.lang.Object[] all = new java.lang.Object[args.length + 2];
         all[0] = typeName + ", " + assemblyName;
         all[1] = method;
         java.lang.System.arraycopy(args, 0, all, 2, args.length);
-        return invoker.Invoke("InvokeStatic", all);
+        return Invoker.TYPE.Invoke("InvokeStatic", all);
     }
 }

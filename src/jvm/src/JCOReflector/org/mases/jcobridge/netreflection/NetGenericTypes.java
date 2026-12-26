@@ -49,13 +49,16 @@ final class NetGenericTypes {
             new java.util.concurrent.ConcurrentHashMap<>();
 
     static Class<?>[] resolve(NetObject object) throws Throwable {
-        java.lang.String names = (java.lang.String) Inspector.TYPE.Invoke("GetTypeArguments",
-                object.getJCOInstance(), object.getJCOClassName());
+        return resolve(object.getJCOInstance(), object.getJCOClassName(), object.getClass().getClassLoader());
+    }
+
+    static Class<?>[] resolve(java.lang.Object instance, java.lang.String definitionName, ClassLoader loader) throws Throwable {
+        java.lang.String names = (java.lang.String) Inspector.TYPE.Invoke("GetTypeArguments", instance, definitionName);
         if (names == null) return null;
         java.lang.String[] clrNames = names.split("\\|");
         Class<?>[] result = new Class<?>[clrNames.length];
         for (int i = 0; i < clrNames.length; i++) {
-            result[i] = classOf(clrNames[i], object.getClass().getClassLoader());
+            result[i] = classOf(clrNames[i], loader);
         }
         return result;
     }

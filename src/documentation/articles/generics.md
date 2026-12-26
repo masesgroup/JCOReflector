@@ -282,7 +282,7 @@ A whole-type entry (one without a member list) also stops the type itself from b
 
 ### Interfaces without a listener
 
-A Java class which only implements a generated interface has no .NET object, so it cannot be passed to .NET. Interfaces are implemented through their [listeners](#implementing-generic-interfaces), and not every interface can have one: `IEnumerable<T>`, for example, is not supported yet.
+A Java class which only implements a generated interface has no .NET object, so it cannot be passed to .NET. Interfaces are implemented through their [listeners](#implementing-generic-interfaces), and not every interface can have one. `IEnumerable<T>` has one written by hand, see [Enumerables](usage.md#enumerables).
 
 ### Root causes still open
 

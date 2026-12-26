@@ -33,28 +33,12 @@ public final class NetEnumerables {
 
     private static final java.lang.String DEFINITION = "System.Collections.Generic.IEnumerable`1";
 
-    private static final class Cursor {
-        static final JCType TYPE = load();
-
-        private static JCType load() {
-            try {
-                return JavaInterfaceHandler.bridge.GetType(
-                        "MASES.JCOReflector.Proxy.EnumeratorCursor, " + JavaInterfaceHandler.ASSEMBLY);
-            } catch (Throwable e) {
-                throw new IllegalStateException("Cannot load the enumerator cursor", e);
-            }
-        }
-    }
-
-    public static <T> NetIterable<T> typed(final IJCOBridgeReflected source) {
-        return new NetIterable<T>() {
-            private final java.util.Set<JCObject> open =
-                    java.util.Collections.newSetFromMap(new java.util.IdentityHashMap<JCObject, java.lang.Boolean>());
+    public static <T> java.lang.Iterable<T> typed(final IJCOBridgeReflected source) {
+        return new java.lang.Iterable<T>() {
             private Class<?> elementClass;
 
             @Override
             public java.util.Iterator<T> iterator() {
-                final JCObject cursor;
                 try {
                     if (elementClass == null) {
                         Class<?>[] classes = NetGenericTypes.resolve(source.getJCOInstance(), DEFINITION,
@@ -62,41 +46,23 @@ public final class NetEnumerables {
                         if (classes == null) throw new IllegalStateException("The object is not an " + DEFINITION);
                         elementClass = classes[0];
                     }
-                    cursor = (JCObject) Cursor.TYPE.Invoke("Open", source.getJCOInstance());
                 } catch (Throwable e) {
                     throw failure(e);
                 }
-                open.add(cursor);
+                // the iterator of the bridge drives the .NET enumerator: here only the type is added
+                final java.util.Iterator<?> items = ((JCObject) source.getJCOInstance()).iterator();
 
                 return new java.util.Iterator<T>() {
-                    private java.lang.Boolean available; // null until the cursor has been moved
-                    private boolean finished;
-
                     @Override
                     public boolean hasNext() {
-                        if (finished) return false;
-                        if (available == null) {
-                            if (!open.contains(cursor)) throw new IllegalStateException("The enumeration was closed");
-                            try {
-                                available = (java.lang.Boolean) cursor.Invoke("MoveNext");
-                            } catch (Throwable e) {
-                                throw failure(e);
-                            }
-                            if (!available) {
-                                finished = true;
-                                dispose(cursor);
-                            }
-                        }
-                        return !finished;
+                        return items.hasNext();
                     }
 
                     @Override
                     @SuppressWarnings("unchecked")
                     public T next() {
-                        if (!hasNext()) throw new java.util.NoSuchElementException();
-                        available = null;
+                        java.lang.Object value = items.next();
                         try {
-                            java.lang.Object value = cursor.Get("Current");
                             return value == null ? null
                                     : (T) elementClass.getConstructor(java.lang.Object.class).newInstance(value);
                         } catch (Throwable e) {
@@ -104,22 +70,6 @@ public final class NetEnumerables {
                         }
                     }
                 };
-            }
-
-            private void dispose(JCObject cursor) {
-                if (!open.remove(cursor)) return;
-                try {
-                    cursor.Invoke("Dispose");
-                } catch (Throwable e) {
-                    throw failure(e);
-                }
-            }
-
-            @Override
-            public void close() {
-                for (JCObject cursor : new java.util.ArrayList<>(open)) {
-                    dispose(cursor);
-                }
             }
         };
     }

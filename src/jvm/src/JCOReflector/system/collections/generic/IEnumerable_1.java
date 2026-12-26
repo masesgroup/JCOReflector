@@ -40,11 +40,8 @@ public interface IEnumerable_1<T extends IJCOBridgeReflected> extends IJCOBridge
         return new IEnumerable_1Implementation(from.getJCOInstance());
     }
 
-    /**
-     * The elements as {@code T}: iterating this object itself gives {@link NetObject}.
-     * Use it in a try-with-resources statement if the loop may not reach the end.
-     */
-    default NetIterable<T> asIterable() {
+    /** The elements as {@code T}: iterating this object itself gives {@link NetObject}. */
+    default java.lang.Iterable<T> asIterable() {
         return NetEnumerables.typed(this);
     }
 }

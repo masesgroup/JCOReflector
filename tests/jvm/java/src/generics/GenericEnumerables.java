@@ -25,7 +25,6 @@
 package generics;
 
 import org.mases.jcobridge.netreflection.JCOReflector;
-import org.mases.jcobridge.netreflection.NetIterable;
 import org.mases.jcobridge.netreflection.NetString;
 
 import system.Console;
@@ -62,12 +61,6 @@ public class GenericEnumerables {
         int sum = 0;
         for (Int32 item : numbers.asIterable()) sum += item.getValue();
         if (sum != 6) throw new AssertionError("Typed iteration: " + sum);
-
-        try (NetIterable<Int32> items = numbers.asIterable()) {
-            for (Int32 item : items) {
-                if (item.getValue() == 2) break;
-            }
-        }
 
         // the result of a LINQ query
         IEnumerable_1<Int32> all = Enumerable.Concat(numbers, numbers);

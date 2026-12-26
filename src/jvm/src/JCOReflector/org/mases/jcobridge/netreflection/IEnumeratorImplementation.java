@@ -38,7 +38,7 @@ public class IEnumeratorImplementation extends NetObject implements IEnumerator 
     static JCOBridge bridge = JCOBridgeInstance.getInstance(assemblyFullName);
     public static JCType classType = createType();
     static JCEnum enumInstance = null;
-    java.util.Iterator<JCObject> classInstance = null;
+    java.util.Iterator<?> classInstance = null;
 
     static JCType createType() {
         try {
@@ -68,6 +68,15 @@ public class IEnumeratorImplementation extends NetObject implements IEnumerator 
     public IEnumeratorImplementation(Object instance) {
         if (instance instanceof JCObject) {
             classInstance = ((JCObject) instance).iterator();
+            if (classInstance == null) {
+                // the bridge returns no iterator for some objects, as the results of LINQ
+                try {
+                    classInstance = NetEnumerables.cursor(instance);
+                } catch (RuntimeException e) {
+                    // the object is not an enumerable: it stays without iterator, as before
+                    JCOReflector.writeLog(e);
+                }
+            }
         }
     }
 

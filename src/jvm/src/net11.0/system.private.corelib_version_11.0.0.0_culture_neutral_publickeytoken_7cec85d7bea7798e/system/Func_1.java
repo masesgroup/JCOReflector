@@ -121,7 +121,7 @@ public class Func_1<TResult extends IJCOBridgeReflected> extends JCDelegate impl
             } else {
                 retVal = Invoke();
             }
-return (retVal == null) ? null : (TResult)retVal;
+            return (retVal == null) ? null : retVal.getJCOInstance();
         }
         catch (Throwable throwableFromJCEvent)
         {
@@ -141,7 +141,7 @@ return (retVal == null) ? null : (TResult)retVal;
             } else {
                 retVal = Invoke();
             }
-return (retVal == null) ? null : (TResult)retVal;
+            return (retVal == null) ? null : retVal.getJCOInstance();
         }
         catch (Throwable throwableFromJCEvent)
         {

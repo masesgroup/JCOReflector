@@ -186,7 +186,7 @@ public class ImmutableArray extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectBinarySearch = null;
         try {
-            retObjectBinarySearch = classType.Invoke("BinarySearch", array == null ? null : array.getJCOInstance(), index, length, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectBinarySearch = NetGenericMethod.invoke(className, assemblyFullName, "BinarySearch", array == null ? null : array.getJCOInstance(), index, length, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return (int)retObjectBinarySearch;
         } catch (java.lang.ClassCastException cce) {
             boolean reportBinarySearchError = true;
@@ -243,7 +243,7 @@ public class ImmutableArray extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectBinarySearch = null;
         try {
-            retObjectBinarySearch = classType.Invoke("BinarySearch", array == null ? null : array.getJCOInstance(), index, length, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectBinarySearch = NetGenericMethod.invoke(className, assemblyFullName, "BinarySearch", array == null ? null : array.getJCOInstance(), index, length, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return (int)retObjectBinarySearch;
         } catch (java.lang.ClassCastException cce) {
             boolean reportBinarySearchError = true;
@@ -301,7 +301,7 @@ public class ImmutableArray extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectBinarySearch = null;
         try {
-            retObjectBinarySearch = classType.Invoke("BinarySearch", array == null ? null : array.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectBinarySearch = NetGenericMethod.invoke(className, assemblyFullName, "BinarySearch", array == null ? null : array.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return (int)retObjectBinarySearch;
         } catch (java.lang.ClassCastException cce) {
             boolean reportBinarySearchError = true;
@@ -358,7 +358,7 @@ public class ImmutableArray extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectBinarySearch = null;
         try {
-            retObjectBinarySearch = classType.Invoke("BinarySearch", array == null ? null : array.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectBinarySearch = NetGenericMethod.invoke(className, assemblyFullName, "BinarySearch", array == null ? null : array.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return (int)retObjectBinarySearch;
         } catch (java.lang.ClassCastException cce) {
             boolean reportBinarySearchError = true;
@@ -419,6 +419,29 @@ public class ImmutableArray extends NetObject  {
      * Invokes the .NET member Create.
      *
      * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Collections.Immutable.ImmutableArray.Create" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> ImmutableArray_1 Create(java.lang.Class<T> typeArgumentT) throws Throwable {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreate = null;
+        try {
+            retObjectCreate = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "Create", new java.lang.Class<?>[] { typeArgumentT });
+            return new ImmutableArray_1(retObjectCreate);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member Create.
+     *
+     * @param <T> the type of the generic argument T
      * @param items the argument of type {@code ImmutableArray_1}
      * @param start the argument of type {@code int}
      * @param length the argument of type {@code int}
@@ -437,7 +460,7 @@ public class ImmutableArray extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", items == null ? null : items.getJCOInstance(), start, length);
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", items == null ? null : items.getJCOInstance(), start, length);
             return new ImmutableArray_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
@@ -463,7 +486,7 @@ public class ImmutableArray extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", item1 == null ? null : ((IJCOBridgeReflected)item1).getJCOInstance(), item2 == null ? null : ((IJCOBridgeReflected)item2).getJCOInstance(), item3 == null ? null : ((IJCOBridgeReflected)item3).getJCOInstance(), item4 == null ? null : ((IJCOBridgeReflected)item4).getJCOInstance());
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", item1 == null ? null : ((IJCOBridgeReflected)item1).getJCOInstance(), item2 == null ? null : ((IJCOBridgeReflected)item2).getJCOInstance(), item3 == null ? null : ((IJCOBridgeReflected)item3).getJCOInstance(), item4 == null ? null : ((IJCOBridgeReflected)item4).getJCOInstance());
             return new ImmutableArray_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
@@ -488,7 +511,7 @@ public class ImmutableArray extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", item1 == null ? null : ((IJCOBridgeReflected)item1).getJCOInstance(), item2 == null ? null : ((IJCOBridgeReflected)item2).getJCOInstance(), item3 == null ? null : ((IJCOBridgeReflected)item3).getJCOInstance());
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", item1 == null ? null : ((IJCOBridgeReflected)item1).getJCOInstance(), item2 == null ? null : ((IJCOBridgeReflected)item2).getJCOInstance(), item3 == null ? null : ((IJCOBridgeReflected)item3).getJCOInstance());
             return new ImmutableArray_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
@@ -512,7 +535,7 @@ public class ImmutableArray extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", item1 == null ? null : ((IJCOBridgeReflected)item1).getJCOInstance(), item2 == null ? null : ((IJCOBridgeReflected)item2).getJCOInstance());
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", item1 == null ? null : ((IJCOBridgeReflected)item1).getJCOInstance(), item2 == null ? null : ((IJCOBridgeReflected)item2).getJCOInstance());
             return new ImmutableArray_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
@@ -535,7 +558,7 @@ public class ImmutableArray extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
             return new ImmutableArray_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
@@ -567,7 +590,7 @@ public class ImmutableArray extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", items == null ? null : toObjectFromArray(items), start, length);
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", items == null ? null : toObjectFromArray(items), start, length);
             return new ImmutableArray_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
@@ -600,7 +623,7 @@ public class ImmutableArray extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", items == null ? null : toObjectFromArray(items));
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", items == null ? null : toObjectFromArray(items));
             return new ImmutableArray_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
@@ -632,7 +655,7 @@ public class ImmutableArray extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateRange = null;
         try {
-            retObjectCreateRange = classType.Invoke("CreateRange", items == null ? null : items.getJCOInstance());
+            retObjectCreateRange = NetGenericMethod.invoke(className, assemblyFullName, "CreateRange", items == null ? null : items.getJCOInstance());
             return new ImmutableArray_1(retObjectCreateRange);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
@@ -668,7 +691,7 @@ public class ImmutableArray extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateRange = null;
         try {
-            retObjectCreateRange = classType.Invoke("CreateRange", items == null ? null : items.getJCOInstance(), start, length, selector, arg == null ? null : ((IJCOBridgeReflected)arg).getJCOInstance());
+            retObjectCreateRange = NetGenericMethod.invoke(className, assemblyFullName, "CreateRange", items == null ? null : items.getJCOInstance(), start, length, selector, arg == null ? null : ((IJCOBridgeReflected)arg).getJCOInstance());
             return new ImmutableArray_1(retObjectCreateRange);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
@@ -702,7 +725,7 @@ public class ImmutableArray extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateRange = null;
         try {
-            retObjectCreateRange = classType.Invoke("CreateRange", items == null ? null : items.getJCOInstance(), selector, arg == null ? null : ((IJCOBridgeReflected)arg).getJCOInstance());
+            retObjectCreateRange = NetGenericMethod.invoke(className, assemblyFullName, "CreateRange", items == null ? null : items.getJCOInstance(), selector, arg == null ? null : ((IJCOBridgeReflected)arg).getJCOInstance());
             return new ImmutableArray_1(retObjectCreateRange);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
@@ -736,7 +759,7 @@ public class ImmutableArray extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateRange = null;
         try {
-            retObjectCreateRange = classType.Invoke("CreateRange", items == null ? null : items.getJCOInstance(), start, length, selector);
+            retObjectCreateRange = NetGenericMethod.invoke(className, assemblyFullName, "CreateRange", items == null ? null : items.getJCOInstance(), start, length, selector);
             return new ImmutableArray_1(retObjectCreateRange);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
@@ -768,7 +791,7 @@ public class ImmutableArray extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateRange = null;
         try {
-            retObjectCreateRange = classType.Invoke("CreateRange", items == null ? null : items.getJCOInstance(), selector);
+            retObjectCreateRange = NetGenericMethod.invoke(className, assemblyFullName, "CreateRange", items == null ? null : items.getJCOInstance(), selector);
             return new ImmutableArray_1(retObjectCreateRange);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
@@ -800,7 +823,7 @@ public class ImmutableArray extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToImmutableArray = null;
         try {
-            retObjectToImmutableArray = classType.Invoke("ToImmutableArray", items == null ? null : items.getJCOInstance());
+            retObjectToImmutableArray = NetGenericMethod.invoke(className, assemblyFullName, "ToImmutableArray", items == null ? null : items.getJCOInstance());
             return new ImmutableArray_1(retObjectToImmutableArray);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToImmutableArray != null ? retObjectToImmutableArray.getClass() : "null"), cce);

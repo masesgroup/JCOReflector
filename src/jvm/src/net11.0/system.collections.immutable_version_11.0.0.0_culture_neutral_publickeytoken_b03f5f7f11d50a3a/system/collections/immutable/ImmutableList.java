@@ -185,7 +185,7 @@ public class ImmutableList extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIndexOf = null;
         try {
-            retObjectIndexOf = classType.Invoke("IndexOf", list == null ? null : list.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance(), startIndex, count);
+            retObjectIndexOf = NetGenericMethod.invoke(className, assemblyFullName, "IndexOf", list == null ? null : list.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance(), startIndex, count);
             return (int)retObjectIndexOf;
         } catch (java.lang.ClassCastException cce) {
             boolean reportIndexOfError = true;
@@ -243,7 +243,7 @@ public class ImmutableList extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIndexOf = null;
         try {
-            retObjectIndexOf = classType.Invoke("IndexOf", list == null ? null : list.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance(), startIndex);
+            retObjectIndexOf = NetGenericMethod.invoke(className, assemblyFullName, "IndexOf", list == null ? null : list.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance(), startIndex);
             return (int)retObjectIndexOf;
         } catch (java.lang.ClassCastException cce) {
             boolean reportIndexOfError = true;
@@ -301,7 +301,7 @@ public class ImmutableList extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIndexOf = null;
         try {
-            retObjectIndexOf = classType.Invoke("IndexOf", list == null ? null : list.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance(), equalityComparer == null ? null : equalityComparer.getJCOInstance());
+            retObjectIndexOf = NetGenericMethod.invoke(className, assemblyFullName, "IndexOf", list == null ? null : list.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance(), equalityComparer == null ? null : equalityComparer.getJCOInstance());
             return (int)retObjectIndexOf;
         } catch (java.lang.ClassCastException cce) {
             boolean reportIndexOfError = true;
@@ -358,7 +358,7 @@ public class ImmutableList extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIndexOf = null;
         try {
-            retObjectIndexOf = classType.Invoke("IndexOf", list == null ? null : list.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
+            retObjectIndexOf = NetGenericMethod.invoke(className, assemblyFullName, "IndexOf", list == null ? null : list.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
             return (int)retObjectIndexOf;
         } catch (java.lang.ClassCastException cce) {
             boolean reportIndexOfError = true;
@@ -417,7 +417,7 @@ public class ImmutableList extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLastIndexOf = null;
         try {
-            retObjectLastIndexOf = classType.Invoke("LastIndexOf", list == null ? null : list.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance(), startIndex, count);
+            retObjectLastIndexOf = NetGenericMethod.invoke(className, assemblyFullName, "LastIndexOf", list == null ? null : list.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance(), startIndex, count);
             return (int)retObjectLastIndexOf;
         } catch (java.lang.ClassCastException cce) {
             boolean reportLastIndexOfError = true;
@@ -475,7 +475,7 @@ public class ImmutableList extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLastIndexOf = null;
         try {
-            retObjectLastIndexOf = classType.Invoke("LastIndexOf", list == null ? null : list.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance(), startIndex);
+            retObjectLastIndexOf = NetGenericMethod.invoke(className, assemblyFullName, "LastIndexOf", list == null ? null : list.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance(), startIndex);
             return (int)retObjectLastIndexOf;
         } catch (java.lang.ClassCastException cce) {
             boolean reportLastIndexOfError = true;
@@ -533,7 +533,7 @@ public class ImmutableList extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLastIndexOf = null;
         try {
-            retObjectLastIndexOf = classType.Invoke("LastIndexOf", list == null ? null : list.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance(), equalityComparer == null ? null : equalityComparer.getJCOInstance());
+            retObjectLastIndexOf = NetGenericMethod.invoke(className, assemblyFullName, "LastIndexOf", list == null ? null : list.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance(), equalityComparer == null ? null : equalityComparer.getJCOInstance());
             return (int)retObjectLastIndexOf;
         } catch (java.lang.ClassCastException cce) {
             boolean reportLastIndexOfError = true;
@@ -590,7 +590,7 @@ public class ImmutableList extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLastIndexOf = null;
         try {
-            retObjectLastIndexOf = classType.Invoke("LastIndexOf", list == null ? null : list.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
+            retObjectLastIndexOf = NetGenericMethod.invoke(className, assemblyFullName, "LastIndexOf", list == null ? null : list.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
             return (int)retObjectLastIndexOf;
         } catch (java.lang.ClassCastException cce) {
             boolean reportLastIndexOfError = true;
@@ -647,7 +647,7 @@ public class ImmutableList extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectRemove = null;
         try {
-            retObjectRemove = classType.Invoke("Remove", list == null ? null : list.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectRemove = NetGenericMethod.invoke(className, assemblyFullName, "Remove", list == null ? null : list.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return new IImmutableList_1Implementation(retObjectRemove);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemove != null ? retObjectRemove.getClass() : "null"), cce);
@@ -678,7 +678,7 @@ public class ImmutableList extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectRemoveRange = null;
         try {
-            retObjectRemoveRange = classType.Invoke("RemoveRange", list == null ? null : list.getJCOInstance(), items == null ? null : items.getJCOInstance());
+            retObjectRemoveRange = NetGenericMethod.invoke(className, assemblyFullName, "RemoveRange", list == null ? null : list.getJCOInstance(), items == null ? null : items.getJCOInstance());
             return new IImmutableList_1Implementation(retObjectRemoveRange);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveRange != null ? retObjectRemoveRange.getClass() : "null"), cce);
@@ -710,7 +710,7 @@ public class ImmutableList extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectReplace = null;
         try {
-            retObjectReplace = classType.Invoke("Replace", list == null ? null : list.getJCOInstance(), oldValue == null ? null : ((IJCOBridgeReflected)oldValue).getJCOInstance(), newValue == null ? null : ((IJCOBridgeReflected)newValue).getJCOInstance());
+            retObjectReplace = NetGenericMethod.invoke(className, assemblyFullName, "Replace", list == null ? null : list.getJCOInstance(), oldValue == null ? null : ((IJCOBridgeReflected)oldValue).getJCOInstance(), newValue == null ? null : ((IJCOBridgeReflected)newValue).getJCOInstance());
             return new IImmutableList_1Implementation(retObjectReplace);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReplace != null ? retObjectReplace.getClass() : "null"), cce);
@@ -745,6 +745,29 @@ public class ImmutableList extends NetObject  {
      * Invokes the .NET member Create.
      *
      * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Collections.Immutable.ImmutableList.Create" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> ImmutableList_1 Create(java.lang.Class<T> typeArgumentT) throws Throwable {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreate = null;
+        try {
+            retObjectCreate = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "Create", new java.lang.Class<?>[] { typeArgumentT });
+            return new ImmutableList_1(retObjectCreate);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member Create.
+     *
+     * @param <T> the type of the generic argument T
      * @param item the argument of type {@code T}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -756,7 +779,7 @@ public class ImmutableList extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
             return new ImmutableList_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
@@ -787,7 +810,7 @@ public class ImmutableList extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", items == null ? null : toObjectFromArray(items));
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", items == null ? null : toObjectFromArray(items));
             return new ImmutableList_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
@@ -815,7 +838,7 @@ public class ImmutableList extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateRange = null;
         try {
-            retObjectCreateRange = classType.Invoke("CreateRange", items == null ? null : items.getJCOInstance());
+            retObjectCreateRange = NetGenericMethod.invoke(className, assemblyFullName, "CreateRange", items == null ? null : items.getJCOInstance());
             return new ImmutableList_1(retObjectCreateRange);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
@@ -843,7 +866,7 @@ public class ImmutableList extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToImmutableList = null;
         try {
-            retObjectToImmutableList = classType.Invoke("ToImmutableList", source == null ? null : source.getJCOInstance());
+            retObjectToImmutableList = NetGenericMethod.invoke(className, assemblyFullName, "ToImmutableList", source == null ? null : source.getJCOInstance());
             return new ImmutableList_1(retObjectToImmutableList);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToImmutableList != null ? retObjectToImmutableList.getClass() : "null"), cce);

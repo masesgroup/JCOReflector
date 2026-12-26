@@ -219,7 +219,7 @@ public class WindowsRuntimeMarshal extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("AddEventHandler", addMethod, removeMethod, handler == null ? null : ((IJCOBridgeReflected)handler).getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "AddEventHandler", addMethod, removeMethod, handler == null ? null : ((IJCOBridgeReflected)handler).getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -288,7 +288,7 @@ public class WindowsRuntimeMarshal extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("RemoveEventHandler", removeMethod, handler == null ? null : ((IJCOBridgeReflected)handler).getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "RemoveEventHandler", removeMethod, handler == null ? null : ((IJCOBridgeReflected)handler).getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

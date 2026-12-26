@@ -324,7 +324,7 @@ public class Partitioner extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", source == null ? null : source.getJCOInstance(), partitionerOptions == null ? null : partitionerOptions.getJCOInstance());
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", source == null ? null : source.getJCOInstance(), partitionerOptions == null ? null : partitionerOptions.getJCOInstance());
             return new OrderablePartitioner_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
@@ -352,7 +352,7 @@ public class Partitioner extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", source == null ? null : source.getJCOInstance());
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", source == null ? null : source.getJCOInstance());
             return new OrderablePartitioner_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
@@ -385,7 +385,7 @@ public class Partitioner extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", list == null ? null : list.getJCOInstance(), loadBalance);
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", list == null ? null : list.getJCOInstance(), loadBalance);
             return new OrderablePartitioner_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
@@ -418,7 +418,7 @@ public class Partitioner extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", array == null ? null : toObjectFromArray(array), loadBalance);
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", array == null ? null : toObjectFromArray(array), loadBalance);
             return new OrderablePartitioner_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);

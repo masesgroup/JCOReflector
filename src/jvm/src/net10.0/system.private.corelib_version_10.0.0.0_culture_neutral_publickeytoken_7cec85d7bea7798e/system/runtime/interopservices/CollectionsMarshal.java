@@ -178,7 +178,7 @@ public class CollectionsMarshal extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("SetCount", list == null ? null : list.getJCOInstance(), count);
+            NetGenericMethod.invoke(className, assemblyFullName, "SetCount", list == null ? null : list.getJCOInstance(), count);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

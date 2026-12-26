@@ -314,7 +314,7 @@ public T[] ToArray() throws Throwable, system.ArgumentOutOfRangeException, syste
             // "new T[...]" is never legal Java when T is a
             // class-level generic parameter (erasure); build it reflectively instead.
             @SuppressWarnings("unchecked")
-            T[] resultingArray = (T[]) java.lang.reflect.Array.newInstance(genericArgumentClasses[0], resultingArrayList.size());
+            T[] resultingArray = (T[]) java.lang.reflect.Array.newInstance(getGenericArgumentClass(0), resultingArrayList.size());
             resultingArray = resultingArrayList.toArray(resultingArray);
             return resultingArray;
         } catch (java.lang.ClassCastException cce) {

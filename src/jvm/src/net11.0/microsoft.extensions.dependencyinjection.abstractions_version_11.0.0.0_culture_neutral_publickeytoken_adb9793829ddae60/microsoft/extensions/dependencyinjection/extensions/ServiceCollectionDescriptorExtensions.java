@@ -283,6 +283,35 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member RemoveAll.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @param collection the argument of type {@code IServiceCollection}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.Extensions.ServiceCollectionDescriptorExtensions.RemoveAll" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> IServiceCollection RemoveAll(java.lang.Class<T> typeArgumentT, IServiceCollection collection) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectRemoveAll = null;
+        try {
+            retObjectRemoveAll = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "RemoveAll", new java.lang.Class<?>[] { typeArgumentT }, collection == null ? null : collection.getJCOInstance());
+            return new IServiceCollectionImplementation(retObjectRemoveAll);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveAll != null ? retObjectRemoveAll.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member RemoveAllKeyed.
      *
      * @param collection the argument of type {@code IServiceCollection}
@@ -334,6 +363,36 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
         java.lang.Object retObjectRemoveAllKeyed = null;
         try {
             retObjectRemoveAllKeyed = classType.Invoke("RemoveAllKeyed", collection == null ? null : collection.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance());
+            return new IServiceCollectionImplementation(retObjectRemoveAllKeyed);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveAllKeyed != null ? retObjectRemoveAllKeyed.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member RemoveAllKeyed.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @param collection the argument of type {@code IServiceCollection}
+     * @param serviceKey the argument of type {@code NetObject}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.Extensions.ServiceCollectionDescriptorExtensions.RemoveAllKeyed" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> IServiceCollection RemoveAllKeyed(java.lang.Class<T> typeArgumentT, IServiceCollection collection, NetObject serviceKey) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectRemoveAllKeyed = null;
+        try {
+            retObjectRemoveAllKeyed = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "RemoveAllKeyed", new java.lang.Class<?>[] { typeArgumentT }, collection == null ? null : collection.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance());
             return new IServiceCollectionImplementation(retObjectRemoveAllKeyed);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveAllKeyed != null ? retObjectRemoveAllKeyed.getClass() : "null"), cce);
@@ -587,6 +646,35 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
      * Invokes the .NET member TryAddKeyedScoped.
      *
      * @param <TService> the type of the generic argument TService
+     * @param <TImplementation> the type of the generic argument TImplementation
+     * @param typeArgumentTService the argument of type {@code java.lang.Class<TService>}
+     * @param typeArgumentTImplementation the argument of type {@code java.lang.Class<TImplementation>}
+     * @param collection the argument of type {@code IServiceCollection}
+     * @param serviceKey the argument of type {@code NetObject}
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.Extensions.ServiceCollectionDescriptorExtensions.TryAddKeyedScoped" target="_top">.NET documentation</a>
+     */
+    public static <TService extends IJCOBridgeReflected, TImplementation extends IJCOBridgeReflected> void TryAddKeyedScoped(java.lang.Class<TService> typeArgumentTService, java.lang.Class<TImplementation> typeArgumentTImplementation, IServiceCollection collection, NetObject serviceKey) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentNullException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        try {
+            NetGenericMethod.invokeWithTypes(className, assemblyFullName, "TryAddKeyedScoped", new java.lang.Class<?>[] { typeArgumentTService, typeArgumentTImplementation }, collection == null ? null : collection.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance());
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member TryAddKeyedScoped.
+     *
+     * @param <TService> the type of the generic argument TService
      * @param services the argument of type {@code IServiceCollection}
      * @param serviceKey the argument of type {@code NetObject}
      * @param implementationFactory the argument of type {@code Func_3}
@@ -602,7 +690,7 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("TryAddKeyedScoped", services == null ? null : services.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance(), implementationFactory);
+            NetGenericMethod.invoke(className, assemblyFullName, "TryAddKeyedScoped", services == null ? null : services.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance(), implementationFactory);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -719,6 +807,35 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
      * Invokes the .NET member TryAddKeyedSingleton.
      *
      * @param <TService> the type of the generic argument TService
+     * @param <TImplementation> the type of the generic argument TImplementation
+     * @param typeArgumentTService the argument of type {@code java.lang.Class<TService>}
+     * @param typeArgumentTImplementation the argument of type {@code java.lang.Class<TImplementation>}
+     * @param collection the argument of type {@code IServiceCollection}
+     * @param serviceKey the argument of type {@code NetObject}
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.Extensions.ServiceCollectionDescriptorExtensions.TryAddKeyedSingleton" target="_top">.NET documentation</a>
+     */
+    public static <TService extends IJCOBridgeReflected, TImplementation extends IJCOBridgeReflected> void TryAddKeyedSingleton(java.lang.Class<TService> typeArgumentTService, java.lang.Class<TImplementation> typeArgumentTImplementation, IServiceCollection collection, NetObject serviceKey) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentNullException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        try {
+            NetGenericMethod.invokeWithTypes(className, assemblyFullName, "TryAddKeyedSingleton", new java.lang.Class<?>[] { typeArgumentTService, typeArgumentTImplementation }, collection == null ? null : collection.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance());
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member TryAddKeyedSingleton.
+     *
+     * @param <TService> the type of the generic argument TService
      * @param services the argument of type {@code IServiceCollection}
      * @param serviceKey the argument of type {@code NetObject}
      * @param implementationFactory the argument of type {@code Func_3}
@@ -734,7 +851,7 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("TryAddKeyedSingleton", services == null ? null : services.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance(), implementationFactory);
+            NetGenericMethod.invoke(className, assemblyFullName, "TryAddKeyedSingleton", services == null ? null : services.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance(), implementationFactory);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -761,7 +878,7 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("TryAddKeyedSingleton", collection == null ? null : collection.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance(), instance == null ? null : ((IJCOBridgeReflected)instance).getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "TryAddKeyedSingleton", collection == null ? null : collection.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance(), instance == null ? null : ((IJCOBridgeReflected)instance).getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -878,6 +995,35 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
      * Invokes the .NET member TryAddKeyedTransient.
      *
      * @param <TService> the type of the generic argument TService
+     * @param <TImplementation> the type of the generic argument TImplementation
+     * @param typeArgumentTService the argument of type {@code java.lang.Class<TService>}
+     * @param typeArgumentTImplementation the argument of type {@code java.lang.Class<TImplementation>}
+     * @param collection the argument of type {@code IServiceCollection}
+     * @param serviceKey the argument of type {@code NetObject}
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.Extensions.ServiceCollectionDescriptorExtensions.TryAddKeyedTransient" target="_top">.NET documentation</a>
+     */
+    public static <TService extends IJCOBridgeReflected, TImplementation extends IJCOBridgeReflected> void TryAddKeyedTransient(java.lang.Class<TService> typeArgumentTService, java.lang.Class<TImplementation> typeArgumentTImplementation, IServiceCollection collection, NetObject serviceKey) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentNullException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        try {
+            NetGenericMethod.invokeWithTypes(className, assemblyFullName, "TryAddKeyedTransient", new java.lang.Class<?>[] { typeArgumentTService, typeArgumentTImplementation }, collection == null ? null : collection.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance());
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member TryAddKeyedTransient.
+     *
+     * @param <TService> the type of the generic argument TService
      * @param services the argument of type {@code IServiceCollection}
      * @param serviceKey the argument of type {@code NetObject}
      * @param implementationFactory the argument of type {@code Func_3}
@@ -893,7 +1039,7 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("TryAddKeyedTransient", services == null ? null : services.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance(), implementationFactory);
+            NetGenericMethod.invoke(className, assemblyFullName, "TryAddKeyedTransient", services == null ? null : services.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance(), implementationFactory);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1006,6 +1152,34 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
      * Invokes the .NET member TryAddScoped.
      *
      * @param <TService> the type of the generic argument TService
+     * @param <TImplementation> the type of the generic argument TImplementation
+     * @param typeArgumentTService the argument of type {@code java.lang.Class<TService>}
+     * @param typeArgumentTImplementation the argument of type {@code java.lang.Class<TImplementation>}
+     * @param collection the argument of type {@code IServiceCollection}
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.Extensions.ServiceCollectionDescriptorExtensions.TryAddScoped" target="_top">.NET documentation</a>
+     */
+    public static <TService extends IJCOBridgeReflected, TImplementation extends IJCOBridgeReflected> void TryAddScoped(java.lang.Class<TService> typeArgumentTService, java.lang.Class<TImplementation> typeArgumentTImplementation, IServiceCollection collection) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentNullException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        try {
+            NetGenericMethod.invokeWithTypes(className, assemblyFullName, "TryAddScoped", new java.lang.Class<?>[] { typeArgumentTService, typeArgumentTImplementation }, collection == null ? null : collection.getJCOInstance());
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member TryAddScoped.
+     *
+     * @param <TService> the type of the generic argument TService
      * @param services the argument of type {@code IServiceCollection}
      * @param implementationFactory the argument of type {@code Func_2}
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -1020,7 +1194,7 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("TryAddScoped", services == null ? null : services.getJCOInstance(), implementationFactory);
+            NetGenericMethod.invoke(className, assemblyFullName, "TryAddScoped", services == null ? null : services.getJCOInstance(), implementationFactory);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1133,6 +1307,34 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
      * Invokes the .NET member TryAddSingleton.
      *
      * @param <TService> the type of the generic argument TService
+     * @param <TImplementation> the type of the generic argument TImplementation
+     * @param typeArgumentTService the argument of type {@code java.lang.Class<TService>}
+     * @param typeArgumentTImplementation the argument of type {@code java.lang.Class<TImplementation>}
+     * @param collection the argument of type {@code IServiceCollection}
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.Extensions.ServiceCollectionDescriptorExtensions.TryAddSingleton" target="_top">.NET documentation</a>
+     */
+    public static <TService extends IJCOBridgeReflected, TImplementation extends IJCOBridgeReflected> void TryAddSingleton(java.lang.Class<TService> typeArgumentTService, java.lang.Class<TImplementation> typeArgumentTImplementation, IServiceCollection collection) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentNullException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        try {
+            NetGenericMethod.invokeWithTypes(className, assemblyFullName, "TryAddSingleton", new java.lang.Class<?>[] { typeArgumentTService, typeArgumentTImplementation }, collection == null ? null : collection.getJCOInstance());
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member TryAddSingleton.
+     *
+     * @param <TService> the type of the generic argument TService
      * @param services the argument of type {@code IServiceCollection}
      * @param implementationFactory the argument of type {@code Func_2}
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -1147,7 +1349,7 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("TryAddSingleton", services == null ? null : services.getJCOInstance(), implementationFactory);
+            NetGenericMethod.invoke(className, assemblyFullName, "TryAddSingleton", services == null ? null : services.getJCOInstance(), implementationFactory);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1173,7 +1375,7 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("TryAddSingleton", collection == null ? null : collection.getJCOInstance(), instance == null ? null : ((IJCOBridgeReflected)instance).getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "TryAddSingleton", collection == null ? null : collection.getJCOInstance(), instance == null ? null : ((IJCOBridgeReflected)instance).getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1286,6 +1488,34 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
      * Invokes the .NET member TryAddTransient.
      *
      * @param <TService> the type of the generic argument TService
+     * @param <TImplementation> the type of the generic argument TImplementation
+     * @param typeArgumentTService the argument of type {@code java.lang.Class<TService>}
+     * @param typeArgumentTImplementation the argument of type {@code java.lang.Class<TImplementation>}
+     * @param collection the argument of type {@code IServiceCollection}
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.Extensions.ServiceCollectionDescriptorExtensions.TryAddTransient" target="_top">.NET documentation</a>
+     */
+    public static <TService extends IJCOBridgeReflected, TImplementation extends IJCOBridgeReflected> void TryAddTransient(java.lang.Class<TService> typeArgumentTService, java.lang.Class<TImplementation> typeArgumentTImplementation, IServiceCollection collection) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentNullException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        try {
+            NetGenericMethod.invokeWithTypes(className, assemblyFullName, "TryAddTransient", new java.lang.Class<?>[] { typeArgumentTService, typeArgumentTImplementation }, collection == null ? null : collection.getJCOInstance());
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member TryAddTransient.
+     *
+     * @param <TService> the type of the generic argument TService
      * @param services the argument of type {@code IServiceCollection}
      * @param implementationFactory the argument of type {@code Func_2}
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -1300,7 +1530,7 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("TryAddTransient", services == null ? null : services.getJCOInstance(), implementationFactory);
+            NetGenericMethod.invoke(className, assemblyFullName, "TryAddTransient", services == null ? null : services.getJCOInstance(), implementationFactory);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

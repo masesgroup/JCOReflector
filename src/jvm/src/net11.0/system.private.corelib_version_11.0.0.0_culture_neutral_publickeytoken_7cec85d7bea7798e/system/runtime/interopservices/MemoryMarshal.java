@@ -344,7 +344,7 @@ public class MemoryMarshal extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToEnumerable = null;
         try {
-            retObjectToEnumerable = classType.Invoke("ToEnumerable", memory == null ? null : memory.getJCOInstance());
+            retObjectToEnumerable = NetGenericMethod.invoke(className, assemblyFullName, "ToEnumerable", memory == null ? null : memory.getJCOInstance());
             return new IEnumerable_1Implementation(retObjectToEnumerable);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToEnumerable != null ? retObjectToEnumerable.getClass() : "null"), cce);
@@ -367,7 +367,7 @@ public class MemoryMarshal extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsMemory = null;
         try {
-            retObjectAsMemory = classType.Invoke("AsMemory", memory == null ? null : memory.getJCOInstance());
+            retObjectAsMemory = NetGenericMethod.invoke(className, assemblyFullName, "AsMemory", memory == null ? null : memory.getJCOInstance());
             return new Memory_1(retObjectAsMemory);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsMemory != null ? retObjectAsMemory.getClass() : "null"), cce);
@@ -401,7 +401,7 @@ public class MemoryMarshal extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateFromPinnedArray = null;
         try {
-            retObjectCreateFromPinnedArray = classType.Invoke("CreateFromPinnedArray", array == null ? null : toObjectFromArray(array), start, length);
+            retObjectCreateFromPinnedArray = NetGenericMethod.invoke(className, assemblyFullName, "CreateFromPinnedArray", array == null ? null : toObjectFromArray(array), start, length);
             return new Memory_1(retObjectCreateFromPinnedArray);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromPinnedArray != null ? retObjectCreateFromPinnedArray.getClass() : "null"), cce);

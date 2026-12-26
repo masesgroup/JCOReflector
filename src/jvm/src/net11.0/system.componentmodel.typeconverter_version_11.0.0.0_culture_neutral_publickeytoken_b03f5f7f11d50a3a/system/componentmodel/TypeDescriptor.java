@@ -2156,6 +2156,37 @@ public class TypeDescriptor extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member RegisterType.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.RankException if the .NET member raises it
+     * @throws system.ArrayTypeMismatchException if the .NET member raises it
+     * @throws system.TypeLoadException if the .NET member raises it
+     * @throws system.io.FileLoadException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.MissingMethodException if the .NET member raises it
+     * @throws system.reflection.TargetInvocationException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.ComponentModel.TypeDescriptor.RegisterType" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> void RegisterType(java.lang.Class<T> typeArgumentT) throws Throwable, system.ArgumentNullException, system.PlatformNotSupportedException, system.InvalidOperationException, system.ArgumentException, system.IndexOutOfRangeException, system.RankException, system.ArrayTypeMismatchException, system.TypeLoadException, system.io.FileLoadException, system.NotSupportedException, system.MissingMethodException, system.reflection.TargetInvocationException, system.ArgumentOutOfRangeException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        try {
+            NetGenericMethod.invokeWithTypes(className, assemblyFullName, "RegisterType", new java.lang.Class<?>[] { typeArgumentT });
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member RemoveAssociation.
      *
      * @param primary the argument of type {@code NetObject}

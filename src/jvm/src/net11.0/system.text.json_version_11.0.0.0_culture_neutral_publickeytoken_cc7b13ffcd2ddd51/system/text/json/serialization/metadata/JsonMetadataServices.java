@@ -226,6 +226,41 @@ public class JsonMetadataServices extends NetObject  {
      * Invokes the .NET member GetNullableConverter.
      *
      * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.NullReferenceException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.globalization.CultureNotFoundException if the .NET member raises it
+     * @throws system.collections.generic.KeyNotFoundException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Serialization.Metadata.JsonMetadataServices.GetNullableConverter" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> JsonConverter_1 GetNullableConverter(java.lang.Class<T> typeArgumentT, JsonSerializerOptions options) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentNullException, system.NullReferenceException, system.IndexOutOfRangeException, system.globalization.CultureNotFoundException, system.collections.generic.KeyNotFoundException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectGetNullableConverter = null;
+        try {
+            retObjectGetNullableConverter = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "GetNullableConverter", new java.lang.Class<?>[] { typeArgumentT }, options == null ? null : options.getJCOInstance());
+            return new JsonConverter_1(retObjectGetNullableConverter);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNullableConverter != null ? retObjectGetNullableConverter.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member GetNullableConverter.
+     *
+     * @param <T> the type of the generic argument T
      * @param underlyingTypeInfo the argument of type {@code JsonTypeInfo_1}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -245,7 +280,7 @@ public class JsonMetadataServices extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGetNullableConverter = null;
         try {
-            retObjectGetNullableConverter = classType.Invoke("GetNullableConverter", underlyingTypeInfo == null ? null : underlyingTypeInfo.getJCOInstance());
+            retObjectGetNullableConverter = NetGenericMethod.invoke(className, assemblyFullName, "GetNullableConverter", underlyingTypeInfo == null ? null : underlyingTypeInfo.getJCOInstance());
             return new JsonConverter_1(retObjectGetNullableConverter);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNullableConverter != null ? retObjectGetNullableConverter.getClass() : "null"), cce);
@@ -290,6 +325,42 @@ public class JsonMetadataServices extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member GetEnumConverter.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.reflection.AmbiguousMatchException if the .NET member raises it
+     * @throws system.collections.generic.KeyNotFoundException if the .NET member raises it
+     * @throws system.globalization.CultureNotFoundException if the .NET member raises it
+     * @throws system.diagnostics.UnreachableException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Serialization.Metadata.JsonMetadataServices.GetEnumConverter" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> JsonConverter_1 GetEnumConverter(java.lang.Class<T> typeArgumentT, JsonSerializerOptions options) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentNullException, system.IndexOutOfRangeException, system.reflection.AmbiguousMatchException, system.collections.generic.KeyNotFoundException, system.globalization.CultureNotFoundException, system.diagnostics.UnreachableException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectGetEnumConverter = null;
+        try {
+            retObjectGetEnumConverter = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "GetEnumConverter", new java.lang.Class<?>[] { typeArgumentT }, options == null ? null : options.getJCOInstance());
+            return new JsonConverter_1(retObjectGetEnumConverter);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEnumConverter != null ? retObjectGetEnumConverter.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member GetUnsupportedTypeConverter.
      *
      * @param <T> the type of the generic argument T
@@ -304,6 +375,30 @@ public class JsonMetadataServices extends NetObject  {
         java.lang.Object retObjectGetUnsupportedTypeConverter = null;
         try {
             retObjectGetUnsupportedTypeConverter = classType.Invoke("GetUnsupportedTypeConverter");
+            return new JsonConverter_1(retObjectGetUnsupportedTypeConverter);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUnsupportedTypeConverter != null ? retObjectGetUnsupportedTypeConverter.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member GetUnsupportedTypeConverter.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Serialization.Metadata.JsonMetadataServices.GetUnsupportedTypeConverter" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> JsonConverter_1 GetUnsupportedTypeConverter(java.lang.Class<T> typeArgumentT) throws Throwable, system.PlatformNotSupportedException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectGetUnsupportedTypeConverter = null;
+        try {
+            retObjectGetUnsupportedTypeConverter = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "GetUnsupportedTypeConverter", new java.lang.Class<?>[] { typeArgumentT });
             return new JsonConverter_1(retObjectGetUnsupportedTypeConverter);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUnsupportedTypeConverter != null ? retObjectGetUnsupportedTypeConverter.getClass() : "null"), cce);
@@ -336,7 +431,7 @@ public class JsonMetadataServices extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreatePropertyInfo = null;
         try {
-            retObjectCreatePropertyInfo = classType.Invoke("CreatePropertyInfo", options == null ? null : options.getJCOInstance(), propertyInfo == null ? null : propertyInfo.getJCOInstance());
+            retObjectCreatePropertyInfo = NetGenericMethod.invoke(className, assemblyFullName, "CreatePropertyInfo", options == null ? null : options.getJCOInstance(), propertyInfo == null ? null : propertyInfo.getJCOInstance());
             return new JsonPropertyInfo(retObjectCreatePropertyInfo);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePropertyInfo != null ? retObjectCreatePropertyInfo.getClass() : "null"), cce);
@@ -367,7 +462,7 @@ public class JsonMetadataServices extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateMemoryInfo = null;
         try {
-            retObjectCreateMemoryInfo = classType.Invoke("CreateMemoryInfo", options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
+            retObjectCreateMemoryInfo = NetGenericMethod.invoke(className, assemblyFullName, "CreateMemoryInfo", options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
             return new JsonTypeInfo_1(retObjectCreateMemoryInfo);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMemoryInfo != null ? retObjectCreateMemoryInfo.getClass() : "null"), cce);
@@ -398,7 +493,7 @@ public class JsonMetadataServices extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateReadOnlyMemoryInfo = null;
         try {
-            retObjectCreateReadOnlyMemoryInfo = classType.Invoke("CreateReadOnlyMemoryInfo", options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
+            retObjectCreateReadOnlyMemoryInfo = NetGenericMethod.invoke(className, assemblyFullName, "CreateReadOnlyMemoryInfo", options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
             return new JsonTypeInfo_1(retObjectCreateReadOnlyMemoryInfo);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateReadOnlyMemoryInfo != null ? retObjectCreateReadOnlyMemoryInfo.getClass() : "null"), cce);
@@ -431,7 +526,7 @@ public class JsonMetadataServices extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateObjectInfo = null;
         try {
-            retObjectCreateObjectInfo = classType.Invoke("CreateObjectInfo", options == null ? null : options.getJCOInstance(), objectInfo == null ? null : objectInfo.getJCOInstance());
+            retObjectCreateObjectInfo = NetGenericMethod.invoke(className, assemblyFullName, "CreateObjectInfo", options == null ? null : options.getJCOInstance(), objectInfo == null ? null : objectInfo.getJCOInstance());
             return new JsonTypeInfo_1(retObjectCreateObjectInfo);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateObjectInfo != null ? retObjectCreateObjectInfo.getClass() : "null"), cce);
@@ -464,7 +559,7 @@ public class JsonMetadataServices extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateUnionInfo = null;
         try {
-            retObjectCreateUnionInfo = classType.Invoke("CreateUnionInfo", options == null ? null : options.getJCOInstance(), unionInfo == null ? null : unionInfo.getJCOInstance());
+            retObjectCreateUnionInfo = NetGenericMethod.invoke(className, assemblyFullName, "CreateUnionInfo", options == null ? null : options.getJCOInstance(), unionInfo == null ? null : unionInfo.getJCOInstance());
             return new JsonTypeInfo_1(retObjectCreateUnionInfo);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUnionInfo != null ? retObjectCreateUnionInfo.getClass() : "null"), cce);
@@ -506,6 +601,39 @@ public class JsonMetadataServices extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member CreateValueInfo.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param converter the argument of type {@code JsonConverter}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.reflection.AmbiguousMatchException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Serialization.Metadata.JsonMetadataServices.CreateValueInfo" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> JsonTypeInfo_1 CreateValueInfo(java.lang.Class<T> typeArgumentT, JsonSerializerOptions options, JsonConverter converter) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentNullException, system.reflection.AmbiguousMatchException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateValueInfo = null;
+        try {
+            retObjectCreateValueInfo = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateValueInfo", new java.lang.Class<?>[] { typeArgumentT }, options == null ? null : options.getJCOInstance(), converter == null ? null : converter.getJCOInstance());
+            return new JsonTypeInfo_1(retObjectCreateValueInfo);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateValueInfo != null ? retObjectCreateValueInfo.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member CreateConcurrentQueueInfo.
      *
      * @param <TCollection> the type of the generic argument TCollection
@@ -538,6 +666,40 @@ public class JsonMetadataServices extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member CreateConcurrentQueueInfo.
+     *
+     * @param <TCollection> the type of the generic argument TCollection
+     * @param <TElement> the type of the generic argument TElement
+     * @param typeArgumentTCollection the argument of type {@code java.lang.Class<TCollection>}
+     * @param typeArgumentTElement the argument of type {@code java.lang.Class<TElement>}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param collectionInfo the argument of type {@code JsonCollectionInfoValues_1}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.reflection.AmbiguousMatchException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Serialization.Metadata.JsonMetadataServices.CreateConcurrentQueueInfo" target="_top">.NET documentation</a>
+     */
+    public static <TCollection extends IJCOBridgeReflected, TElement extends IJCOBridgeReflected> JsonTypeInfo_1 CreateConcurrentQueueInfo(java.lang.Class<TCollection> typeArgumentTCollection, java.lang.Class<TElement> typeArgumentTElement, JsonSerializerOptions options, JsonCollectionInfoValues_1 collectionInfo) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.reflection.AmbiguousMatchException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateConcurrentQueueInfo = null;
+        try {
+            retObjectCreateConcurrentQueueInfo = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateConcurrentQueueInfo", new java.lang.Class<?>[] { typeArgumentTCollection, typeArgumentTElement }, options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
+            return new JsonTypeInfo_1(retObjectCreateConcurrentQueueInfo);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateConcurrentQueueInfo != null ? retObjectCreateConcurrentQueueInfo.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member CreateConcurrentStackInfo.
      *
      * @param <TCollection> the type of the generic argument TCollection
@@ -561,6 +723,40 @@ public class JsonMetadataServices extends NetObject  {
         java.lang.Object retObjectCreateConcurrentStackInfo = null;
         try {
             retObjectCreateConcurrentStackInfo = classType.Invoke("CreateConcurrentStackInfo", options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
+            return new JsonTypeInfo_1(retObjectCreateConcurrentStackInfo);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateConcurrentStackInfo != null ? retObjectCreateConcurrentStackInfo.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member CreateConcurrentStackInfo.
+     *
+     * @param <TCollection> the type of the generic argument TCollection
+     * @param <TElement> the type of the generic argument TElement
+     * @param typeArgumentTCollection the argument of type {@code java.lang.Class<TCollection>}
+     * @param typeArgumentTElement the argument of type {@code java.lang.Class<TElement>}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param collectionInfo the argument of type {@code JsonCollectionInfoValues_1}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.reflection.AmbiguousMatchException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Serialization.Metadata.JsonMetadataServices.CreateConcurrentStackInfo" target="_top">.NET documentation</a>
+     */
+    public static <TCollection extends IJCOBridgeReflected, TElement extends IJCOBridgeReflected> JsonTypeInfo_1 CreateConcurrentStackInfo(java.lang.Class<TCollection> typeArgumentTCollection, java.lang.Class<TElement> typeArgumentTElement, JsonSerializerOptions options, JsonCollectionInfoValues_1 collectionInfo) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.reflection.AmbiguousMatchException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateConcurrentStackInfo = null;
+        try {
+            retObjectCreateConcurrentStackInfo = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateConcurrentStackInfo", new java.lang.Class<?>[] { typeArgumentTCollection, typeArgumentTElement }, options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
             return new JsonTypeInfo_1(retObjectCreateConcurrentStackInfo);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateConcurrentStackInfo != null ? retObjectCreateConcurrentStackInfo.getClass() : "null"), cce);
@@ -603,6 +799,42 @@ public class JsonMetadataServices extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member CreateDictionaryInfo.
+     *
+     * @param <TCollection> the type of the generic argument TCollection
+     * @param <TKey> the type of the generic argument TKey
+     * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTCollection the argument of type {@code java.lang.Class<TCollection>}
+     * @param typeArgumentTKey the argument of type {@code java.lang.Class<TKey>}
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param collectionInfo the argument of type {@code JsonCollectionInfoValues_1}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.reflection.AmbiguousMatchException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Serialization.Metadata.JsonMetadataServices.CreateDictionaryInfo" target="_top">.NET documentation</a>
+     */
+    public static <TCollection extends IJCOBridgeReflected, TKey extends IJCOBridgeReflected, TValue extends IJCOBridgeReflected> JsonTypeInfo_1 CreateDictionaryInfo(java.lang.Class<TCollection> typeArgumentTCollection, java.lang.Class<TKey> typeArgumentTKey, java.lang.Class<TValue> typeArgumentTValue, JsonSerializerOptions options, JsonCollectionInfoValues_1 collectionInfo) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.reflection.AmbiguousMatchException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateDictionaryInfo = null;
+        try {
+            retObjectCreateDictionaryInfo = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateDictionaryInfo", new java.lang.Class<?>[] { typeArgumentTCollection, typeArgumentTKey, typeArgumentTValue }, options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
+            return new JsonTypeInfo_1(retObjectCreateDictionaryInfo);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDictionaryInfo != null ? retObjectCreateDictionaryInfo.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member CreateIAsyncEnumerableInfo.
      *
      * @param <TCollection> the type of the generic argument TCollection
@@ -635,6 +867,40 @@ public class JsonMetadataServices extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member CreateIAsyncEnumerableInfo.
+     *
+     * @param <TCollection> the type of the generic argument TCollection
+     * @param <TElement> the type of the generic argument TElement
+     * @param typeArgumentTCollection the argument of type {@code java.lang.Class<TCollection>}
+     * @param typeArgumentTElement the argument of type {@code java.lang.Class<TElement>}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param collectionInfo the argument of type {@code JsonCollectionInfoValues_1}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.reflection.AmbiguousMatchException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Serialization.Metadata.JsonMetadataServices.CreateIAsyncEnumerableInfo" target="_top">.NET documentation</a>
+     */
+    public static <TCollection extends IJCOBridgeReflected, TElement extends IJCOBridgeReflected> JsonTypeInfo_1 CreateIAsyncEnumerableInfo(java.lang.Class<TCollection> typeArgumentTCollection, java.lang.Class<TElement> typeArgumentTElement, JsonSerializerOptions options, JsonCollectionInfoValues_1 collectionInfo) throws Throwable, system.PlatformNotSupportedException, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.reflection.AmbiguousMatchException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateIAsyncEnumerableInfo = null;
+        try {
+            retObjectCreateIAsyncEnumerableInfo = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateIAsyncEnumerableInfo", new java.lang.Class<?>[] { typeArgumentTCollection, typeArgumentTElement }, options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
+            return new JsonTypeInfo_1(retObjectCreateIAsyncEnumerableInfo);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateIAsyncEnumerableInfo != null ? retObjectCreateIAsyncEnumerableInfo.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member CreateICollectionInfo.
      *
      * @param <TCollection> the type of the generic argument TCollection
@@ -658,6 +924,40 @@ public class JsonMetadataServices extends NetObject  {
         java.lang.Object retObjectCreateICollectionInfo = null;
         try {
             retObjectCreateICollectionInfo = classType.Invoke("CreateICollectionInfo", options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
+            return new JsonTypeInfo_1(retObjectCreateICollectionInfo);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateICollectionInfo != null ? retObjectCreateICollectionInfo.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member CreateICollectionInfo.
+     *
+     * @param <TCollection> the type of the generic argument TCollection
+     * @param <TElement> the type of the generic argument TElement
+     * @param typeArgumentTCollection the argument of type {@code java.lang.Class<TCollection>}
+     * @param typeArgumentTElement the argument of type {@code java.lang.Class<TElement>}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param collectionInfo the argument of type {@code JsonCollectionInfoValues_1}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.reflection.AmbiguousMatchException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Serialization.Metadata.JsonMetadataServices.CreateICollectionInfo" target="_top">.NET documentation</a>
+     */
+    public static <TCollection extends IJCOBridgeReflected, TElement extends IJCOBridgeReflected> JsonTypeInfo_1 CreateICollectionInfo(java.lang.Class<TCollection> typeArgumentTCollection, java.lang.Class<TElement> typeArgumentTElement, JsonSerializerOptions options, JsonCollectionInfoValues_1 collectionInfo) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.reflection.AmbiguousMatchException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateICollectionInfo = null;
+        try {
+            retObjectCreateICollectionInfo = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateICollectionInfo", new java.lang.Class<?>[] { typeArgumentTCollection, typeArgumentTElement }, options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
             return new JsonTypeInfo_1(retObjectCreateICollectionInfo);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateICollectionInfo != null ? retObjectCreateICollectionInfo.getClass() : "null"), cce);
@@ -700,6 +1000,42 @@ public class JsonMetadataServices extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member CreateIDictionaryInfo.
+     *
+     * @param <TCollection> the type of the generic argument TCollection
+     * @param <TKey> the type of the generic argument TKey
+     * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTCollection the argument of type {@code java.lang.Class<TCollection>}
+     * @param typeArgumentTKey the argument of type {@code java.lang.Class<TKey>}
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param collectionInfo the argument of type {@code JsonCollectionInfoValues_1}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.reflection.AmbiguousMatchException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Serialization.Metadata.JsonMetadataServices.CreateIDictionaryInfo" target="_top">.NET documentation</a>
+     */
+    public static <TCollection extends IJCOBridgeReflected, TKey extends IJCOBridgeReflected, TValue extends IJCOBridgeReflected> JsonTypeInfo_1 CreateIDictionaryInfo(java.lang.Class<TCollection> typeArgumentTCollection, java.lang.Class<TKey> typeArgumentTKey, java.lang.Class<TValue> typeArgumentTValue, JsonSerializerOptions options, JsonCollectionInfoValues_1 collectionInfo) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.reflection.AmbiguousMatchException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateIDictionaryInfo = null;
+        try {
+            retObjectCreateIDictionaryInfo = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateIDictionaryInfo", new java.lang.Class<?>[] { typeArgumentTCollection, typeArgumentTKey, typeArgumentTValue }, options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
+            return new JsonTypeInfo_1(retObjectCreateIDictionaryInfo);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateIDictionaryInfo != null ? retObjectCreateIDictionaryInfo.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member CreateIEnumerableInfo.
      *
      * @param <TCollection> the type of the generic argument TCollection
@@ -723,6 +1059,40 @@ public class JsonMetadataServices extends NetObject  {
         java.lang.Object retObjectCreateIEnumerableInfo = null;
         try {
             retObjectCreateIEnumerableInfo = classType.Invoke("CreateIEnumerableInfo", options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
+            return new JsonTypeInfo_1(retObjectCreateIEnumerableInfo);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateIEnumerableInfo != null ? retObjectCreateIEnumerableInfo.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member CreateIEnumerableInfo.
+     *
+     * @param <TCollection> the type of the generic argument TCollection
+     * @param <TElement> the type of the generic argument TElement
+     * @param typeArgumentTCollection the argument of type {@code java.lang.Class<TCollection>}
+     * @param typeArgumentTElement the argument of type {@code java.lang.Class<TElement>}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param collectionInfo the argument of type {@code JsonCollectionInfoValues_1}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.reflection.AmbiguousMatchException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Serialization.Metadata.JsonMetadataServices.CreateIEnumerableInfo" target="_top">.NET documentation</a>
+     */
+    public static <TCollection extends IJCOBridgeReflected, TElement extends IJCOBridgeReflected> JsonTypeInfo_1 CreateIEnumerableInfo(java.lang.Class<TCollection> typeArgumentTCollection, java.lang.Class<TElement> typeArgumentTElement, JsonSerializerOptions options, JsonCollectionInfoValues_1 collectionInfo) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.reflection.AmbiguousMatchException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateIEnumerableInfo = null;
+        try {
+            retObjectCreateIEnumerableInfo = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateIEnumerableInfo", new java.lang.Class<?>[] { typeArgumentTCollection, typeArgumentTElement }, options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
             return new JsonTypeInfo_1(retObjectCreateIEnumerableInfo);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateIEnumerableInfo != null ? retObjectCreateIEnumerableInfo.getClass() : "null"), cce);
@@ -764,6 +1134,40 @@ public class JsonMetadataServices extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member CreateIListInfo.
+     *
+     * @param <TCollection> the type of the generic argument TCollection
+     * @param <TElement> the type of the generic argument TElement
+     * @param typeArgumentTCollection the argument of type {@code java.lang.Class<TCollection>}
+     * @param typeArgumentTElement the argument of type {@code java.lang.Class<TElement>}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param collectionInfo the argument of type {@code JsonCollectionInfoValues_1}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.reflection.AmbiguousMatchException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Serialization.Metadata.JsonMetadataServices.CreateIListInfo" target="_top">.NET documentation</a>
+     */
+    public static <TCollection extends IJCOBridgeReflected, TElement extends IJCOBridgeReflected> JsonTypeInfo_1 CreateIListInfo(java.lang.Class<TCollection> typeArgumentTCollection, java.lang.Class<TElement> typeArgumentTElement, JsonSerializerOptions options, JsonCollectionInfoValues_1 collectionInfo) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.reflection.AmbiguousMatchException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateIListInfo = null;
+        try {
+            retObjectCreateIListInfo = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateIListInfo", new java.lang.Class<?>[] { typeArgumentTCollection, typeArgumentTElement }, options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
+            return new JsonTypeInfo_1(retObjectCreateIListInfo);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateIListInfo != null ? retObjectCreateIListInfo.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member CreateImmutableDictionaryInfo.
      *
      * @param <TCollection> the type of the generic argument TCollection
@@ -789,7 +1193,7 @@ public class JsonMetadataServices extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateImmutableDictionaryInfo = null;
         try {
-            retObjectCreateImmutableDictionaryInfo = classType.Invoke("CreateImmutableDictionaryInfo", options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance(), createRangeFunc);
+            retObjectCreateImmutableDictionaryInfo = NetGenericMethod.invoke(className, assemblyFullName, "CreateImmutableDictionaryInfo", options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance(), createRangeFunc);
             return new JsonTypeInfo_1(retObjectCreateImmutableDictionaryInfo);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateImmutableDictionaryInfo != null ? retObjectCreateImmutableDictionaryInfo.getClass() : "null"), cce);
@@ -823,7 +1227,7 @@ public class JsonMetadataServices extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateImmutableEnumerableInfo = null;
         try {
-            retObjectCreateImmutableEnumerableInfo = classType.Invoke("CreateImmutableEnumerableInfo", options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance(), createRangeFunc);
+            retObjectCreateImmutableEnumerableInfo = NetGenericMethod.invoke(className, assemblyFullName, "CreateImmutableEnumerableInfo", options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance(), createRangeFunc);
             return new JsonTypeInfo_1(retObjectCreateImmutableEnumerableInfo);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateImmutableEnumerableInfo != null ? retObjectCreateImmutableEnumerableInfo.getClass() : "null"), cce);
@@ -866,6 +1270,42 @@ public class JsonMetadataServices extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member CreateIReadOnlyDictionaryInfo.
+     *
+     * @param <TCollection> the type of the generic argument TCollection
+     * @param <TKey> the type of the generic argument TKey
+     * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTCollection the argument of type {@code java.lang.Class<TCollection>}
+     * @param typeArgumentTKey the argument of type {@code java.lang.Class<TKey>}
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param collectionInfo the argument of type {@code JsonCollectionInfoValues_1}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.reflection.AmbiguousMatchException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Serialization.Metadata.JsonMetadataServices.CreateIReadOnlyDictionaryInfo" target="_top">.NET documentation</a>
+     */
+    public static <TCollection extends IJCOBridgeReflected, TKey extends IJCOBridgeReflected, TValue extends IJCOBridgeReflected> JsonTypeInfo_1 CreateIReadOnlyDictionaryInfo(java.lang.Class<TCollection> typeArgumentTCollection, java.lang.Class<TKey> typeArgumentTKey, java.lang.Class<TValue> typeArgumentTValue, JsonSerializerOptions options, JsonCollectionInfoValues_1 collectionInfo) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.reflection.AmbiguousMatchException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateIReadOnlyDictionaryInfo = null;
+        try {
+            retObjectCreateIReadOnlyDictionaryInfo = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateIReadOnlyDictionaryInfo", new java.lang.Class<?>[] { typeArgumentTCollection, typeArgumentTKey, typeArgumentTValue }, options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
+            return new JsonTypeInfo_1(retObjectCreateIReadOnlyDictionaryInfo);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateIReadOnlyDictionaryInfo != null ? retObjectCreateIReadOnlyDictionaryInfo.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member CreateIReadOnlySetInfo.
      *
      * @param <TCollection> the type of the generic argument TCollection
@@ -889,6 +1329,40 @@ public class JsonMetadataServices extends NetObject  {
         java.lang.Object retObjectCreateIReadOnlySetInfo = null;
         try {
             retObjectCreateIReadOnlySetInfo = classType.Invoke("CreateIReadOnlySetInfo", options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
+            return new JsonTypeInfo_1(retObjectCreateIReadOnlySetInfo);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateIReadOnlySetInfo != null ? retObjectCreateIReadOnlySetInfo.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member CreateIReadOnlySetInfo.
+     *
+     * @param <TCollection> the type of the generic argument TCollection
+     * @param <TElement> the type of the generic argument TElement
+     * @param typeArgumentTCollection the argument of type {@code java.lang.Class<TCollection>}
+     * @param typeArgumentTElement the argument of type {@code java.lang.Class<TElement>}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param collectionInfo the argument of type {@code JsonCollectionInfoValues_1}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.reflection.AmbiguousMatchException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Serialization.Metadata.JsonMetadataServices.CreateIReadOnlySetInfo" target="_top">.NET documentation</a>
+     */
+    public static <TCollection extends IJCOBridgeReflected, TElement extends IJCOBridgeReflected> JsonTypeInfo_1 CreateIReadOnlySetInfo(java.lang.Class<TCollection> typeArgumentTCollection, java.lang.Class<TElement> typeArgumentTElement, JsonSerializerOptions options, JsonCollectionInfoValues_1 collectionInfo) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.reflection.AmbiguousMatchException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateIReadOnlySetInfo = null;
+        try {
+            retObjectCreateIReadOnlySetInfo = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateIReadOnlySetInfo", new java.lang.Class<?>[] { typeArgumentTCollection, typeArgumentTElement }, options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
             return new JsonTypeInfo_1(retObjectCreateIReadOnlySetInfo);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateIReadOnlySetInfo != null ? retObjectCreateIReadOnlySetInfo.getClass() : "null"), cce);
@@ -930,6 +1404,40 @@ public class JsonMetadataServices extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member CreateISetInfo.
+     *
+     * @param <TCollection> the type of the generic argument TCollection
+     * @param <TElement> the type of the generic argument TElement
+     * @param typeArgumentTCollection the argument of type {@code java.lang.Class<TCollection>}
+     * @param typeArgumentTElement the argument of type {@code java.lang.Class<TElement>}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param collectionInfo the argument of type {@code JsonCollectionInfoValues_1}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.reflection.AmbiguousMatchException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Serialization.Metadata.JsonMetadataServices.CreateISetInfo" target="_top">.NET documentation</a>
+     */
+    public static <TCollection extends IJCOBridgeReflected, TElement extends IJCOBridgeReflected> JsonTypeInfo_1 CreateISetInfo(java.lang.Class<TCollection> typeArgumentTCollection, java.lang.Class<TElement> typeArgumentTElement, JsonSerializerOptions options, JsonCollectionInfoValues_1 collectionInfo) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.reflection.AmbiguousMatchException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateISetInfo = null;
+        try {
+            retObjectCreateISetInfo = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateISetInfo", new java.lang.Class<?>[] { typeArgumentTCollection, typeArgumentTElement }, options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
+            return new JsonTypeInfo_1(retObjectCreateISetInfo);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateISetInfo != null ? retObjectCreateISetInfo.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member CreateListInfo.
      *
      * @param <TCollection> the type of the generic argument TCollection
@@ -953,6 +1461,40 @@ public class JsonMetadataServices extends NetObject  {
         java.lang.Object retObjectCreateListInfo = null;
         try {
             retObjectCreateListInfo = classType.Invoke("CreateListInfo", options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
+            return new JsonTypeInfo_1(retObjectCreateListInfo);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateListInfo != null ? retObjectCreateListInfo.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member CreateListInfo.
+     *
+     * @param <TCollection> the type of the generic argument TCollection
+     * @param <TElement> the type of the generic argument TElement
+     * @param typeArgumentTCollection the argument of type {@code java.lang.Class<TCollection>}
+     * @param typeArgumentTElement the argument of type {@code java.lang.Class<TElement>}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param collectionInfo the argument of type {@code JsonCollectionInfoValues_1}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.reflection.AmbiguousMatchException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Serialization.Metadata.JsonMetadataServices.CreateListInfo" target="_top">.NET documentation</a>
+     */
+    public static <TCollection extends IJCOBridgeReflected, TElement extends IJCOBridgeReflected> JsonTypeInfo_1 CreateListInfo(java.lang.Class<TCollection> typeArgumentTCollection, java.lang.Class<TElement> typeArgumentTElement, JsonSerializerOptions options, JsonCollectionInfoValues_1 collectionInfo) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.reflection.AmbiguousMatchException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateListInfo = null;
+        try {
+            retObjectCreateListInfo = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateListInfo", new java.lang.Class<?>[] { typeArgumentTCollection, typeArgumentTElement }, options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
             return new JsonTypeInfo_1(retObjectCreateListInfo);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateListInfo != null ? retObjectCreateListInfo.getClass() : "null"), cce);
@@ -997,6 +1539,40 @@ public class JsonMetadataServices extends NetObject  {
      * Invokes the .NET member CreateQueueInfo.
      *
      * @param <TCollection> the type of the generic argument TCollection
+     * @param <TElement> the type of the generic argument TElement
+     * @param typeArgumentTCollection the argument of type {@code java.lang.Class<TCollection>}
+     * @param typeArgumentTElement the argument of type {@code java.lang.Class<TElement>}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param collectionInfo the argument of type {@code JsonCollectionInfoValues_1}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.reflection.AmbiguousMatchException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Serialization.Metadata.JsonMetadataServices.CreateQueueInfo" target="_top">.NET documentation</a>
+     */
+    public static <TCollection extends IJCOBridgeReflected, TElement extends IJCOBridgeReflected> JsonTypeInfo_1 CreateQueueInfo(java.lang.Class<TCollection> typeArgumentTCollection, java.lang.Class<TElement> typeArgumentTElement, JsonSerializerOptions options, JsonCollectionInfoValues_1 collectionInfo) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.reflection.AmbiguousMatchException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateQueueInfo = null;
+        try {
+            retObjectCreateQueueInfo = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateQueueInfo", new java.lang.Class<?>[] { typeArgumentTCollection, typeArgumentTElement }, options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
+            return new JsonTypeInfo_1(retObjectCreateQueueInfo);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateQueueInfo != null ? retObjectCreateQueueInfo.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member CreateQueueInfo.
+     *
+     * @param <TCollection> the type of the generic argument TCollection
      * @param options the argument of type {@code JsonSerializerOptions}
      * @param collectionInfo the argument of type {@code JsonCollectionInfoValues_1}
      * @param addFunc the argument of type {@code Action_2}
@@ -1016,7 +1592,7 @@ public class JsonMetadataServices extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateQueueInfo = null;
         try {
-            retObjectCreateQueueInfo = classType.Invoke("CreateQueueInfo", options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance(), addFunc);
+            retObjectCreateQueueInfo = NetGenericMethod.invoke(className, assemblyFullName, "CreateQueueInfo", options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance(), addFunc);
             return new JsonTypeInfo_1(retObjectCreateQueueInfo);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateQueueInfo != null ? retObjectCreateQueueInfo.getClass() : "null"), cce);
@@ -1061,6 +1637,40 @@ public class JsonMetadataServices extends NetObject  {
      * Invokes the .NET member CreateStackInfo.
      *
      * @param <TCollection> the type of the generic argument TCollection
+     * @param <TElement> the type of the generic argument TElement
+     * @param typeArgumentTCollection the argument of type {@code java.lang.Class<TCollection>}
+     * @param typeArgumentTElement the argument of type {@code java.lang.Class<TElement>}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param collectionInfo the argument of type {@code JsonCollectionInfoValues_1}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.reflection.AmbiguousMatchException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Serialization.Metadata.JsonMetadataServices.CreateStackInfo" target="_top">.NET documentation</a>
+     */
+    public static <TCollection extends IJCOBridgeReflected, TElement extends IJCOBridgeReflected> JsonTypeInfo_1 CreateStackInfo(java.lang.Class<TCollection> typeArgumentTCollection, java.lang.Class<TElement> typeArgumentTElement, JsonSerializerOptions options, JsonCollectionInfoValues_1 collectionInfo) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.reflection.AmbiguousMatchException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateStackInfo = null;
+        try {
+            retObjectCreateStackInfo = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateStackInfo", new java.lang.Class<?>[] { typeArgumentTCollection, typeArgumentTElement }, options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
+            return new JsonTypeInfo_1(retObjectCreateStackInfo);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateStackInfo != null ? retObjectCreateStackInfo.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member CreateStackInfo.
+     *
+     * @param <TCollection> the type of the generic argument TCollection
      * @param options the argument of type {@code JsonSerializerOptions}
      * @param collectionInfo the argument of type {@code JsonCollectionInfoValues_1}
      * @param addFunc the argument of type {@code Action_2}
@@ -1080,7 +1690,7 @@ public class JsonMetadataServices extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateStackInfo = null;
         try {
-            retObjectCreateStackInfo = classType.Invoke("CreateStackInfo", options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance(), addFunc);
+            retObjectCreateStackInfo = NetGenericMethod.invoke(className, assemblyFullName, "CreateStackInfo", options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance(), addFunc);
             return new JsonTypeInfo_1(retObjectCreateStackInfo);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateStackInfo != null ? retObjectCreateStackInfo.getClass() : "null"), cce);
@@ -1111,7 +1721,7 @@ public class JsonMetadataServices extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateArrayInfo = null;
         try {
-            retObjectCreateArrayInfo = classType.Invoke("CreateArrayInfo", options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
+            retObjectCreateArrayInfo = NetGenericMethod.invoke(className, assemblyFullName, "CreateArrayInfo", options == null ? null : options.getJCOInstance(), collectionInfo == null ? null : collectionInfo.getJCOInstance());
             return new JsonTypeInfo_1(retObjectCreateArrayInfo);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateArrayInfo != null ? retObjectCreateArrayInfo.getClass() : "null"), cce);

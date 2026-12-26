@@ -245,6 +245,50 @@ public class ActivatorUtilities extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member CreateFactory.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @param argumentTypes the argument of type {@code NetType[]}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.reflection.AmbiguousMatchException if the .NET member raises it
+     * @throws system.MissingMemberException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.reflection.TargetParameterCountException if the .NET member raises it
+     * @throws system.MemberAccessException if the .NET member raises it
+     * @throws system.reflection.TargetException if the .NET member raises it
+     * @throws system.runtime.serialization.SerializationException if the .NET member raises it
+     * @throws system.OutOfMemoryException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArrayTypeMismatchException if the .NET member raises it
+     * @throws system.NullReferenceException if the .NET member raises it
+     * @throws system.InvalidProgramException if the .NET member raises it
+     * @throws system.collections.generic.KeyNotFoundException if the .NET member raises it
+     * @throws system.InsufficientExecutionStackException if the .NET member raises it
+     * @throws system.threading.tasks.TaskSchedulerException if the .NET member raises it
+     * @throws system.threading.AbandonedMutexException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateFactory" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> ObjectFactory_1 CreateFactory(java.lang.Class<T> typeArgumentT, NetType[] argumentTypes) throws Throwable, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentException, system.reflection.AmbiguousMatchException, system.MissingMemberException, system.InvalidOperationException, system.NotSupportedException, system.reflection.TargetParameterCountException, system.MemberAccessException, system.reflection.TargetException, system.runtime.serialization.SerializationException, system.OutOfMemoryException, system.ArgumentOutOfRangeException, system.ArrayTypeMismatchException, system.NullReferenceException, system.InvalidProgramException, system.collections.generic.KeyNotFoundException, system.InsufficientExecutionStackException, system.threading.tasks.TaskSchedulerException, system.threading.AbandonedMutexException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateFactory = null;
+        try {
+            retObjectCreateFactory = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateFactory", new java.lang.Class<?>[] { typeArgumentT }, (java.lang.Object)toObjectFromArray(argumentTypes));
+            return (ObjectFactory_1)retObjectCreateFactory;
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into ObjectFactory_1", retObjectCreateFactory != null ? retObjectCreateFactory.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member CreateInstance.
      *
      * @param provider the argument of type {@code IServiceProvider}

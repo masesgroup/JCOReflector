@@ -280,6 +280,41 @@ public class JsonTypeInfo extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member CreateJsonTypeInfo.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.FormatException if the .NET member raises it
+     * @throws system.OutOfMemoryException if the .NET member raises it
+     * @throws system.MissingMethodException if the .NET member raises it
+     * @throws system.reflection.TargetInvocationException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Serialization.Metadata.JsonTypeInfo.CreateJsonTypeInfo" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> JsonTypeInfo_1 CreateJsonTypeInfo(java.lang.Class<T> typeArgumentT, JsonSerializerOptions options) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentNullException, system.FormatException, system.OutOfMemoryException, system.MissingMethodException, system.reflection.TargetInvocationException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateJsonTypeInfo = null;
+        try {
+            retObjectCreateJsonTypeInfo = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateJsonTypeInfo", new java.lang.Class<?>[] { typeArgumentT }, options == null ? null : options.getJCOInstance());
+            return new JsonTypeInfo_1(retObjectCreateJsonTypeInfo);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateJsonTypeInfo != null ? retObjectCreateJsonTypeInfo.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member MakeReadOnly.
      *
      * @throws Throwable if the call fails in the bridge or in the CLR

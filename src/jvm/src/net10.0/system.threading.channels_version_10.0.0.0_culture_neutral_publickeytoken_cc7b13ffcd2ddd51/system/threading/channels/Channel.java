@@ -195,6 +195,39 @@ public class Channel extends NetObject  {
      * Invokes the .NET member CreateBounded.
      *
      * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @param capacity the argument of type {@code int}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ArrayTypeMismatchException if the .NET member raises it
+     * @throws system.globalization.CultureNotFoundException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Threading.Channels.Channel.CreateBounded" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> Channel_1 CreateBounded(java.lang.Class<T> typeArgumentT, int capacity) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.NotSupportedException, system.ArrayTypeMismatchException, system.globalization.CultureNotFoundException, system.ObjectDisposedException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateBounded = null;
+        try {
+            retObjectCreateBounded = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateBounded", new java.lang.Class<?>[] { typeArgumentT }, capacity);
+            return new Channel_1(retObjectCreateBounded);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBounded != null ? retObjectCreateBounded.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member CreateBounded.
+     *
+     * @param <T> the type of the generic argument T
      * @param options the argument of type {@code BoundedChannelOptions}
      * @param itemDropped the argument of type {@code Action_1}
      * @return the value returned by the .NET member
@@ -215,7 +248,7 @@ public class Channel extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateBounded = null;
         try {
-            retObjectCreateBounded = classType.Invoke("CreateBounded", options == null ? null : options.getJCOInstance(), itemDropped);
+            retObjectCreateBounded = NetGenericMethod.invoke(className, assemblyFullName, "CreateBounded", options == null ? null : options.getJCOInstance(), itemDropped);
             return new Channel_1(retObjectCreateBounded);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBounded != null ? retObjectCreateBounded.getClass() : "null"), cce);
@@ -253,6 +286,35 @@ public class Channel extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member CreateBounded.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @param options the argument of type {@code BoundedChannelOptions}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Threading.Channels.Channel.CreateBounded" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> Channel_1 CreateBounded(java.lang.Class<T> typeArgumentT, BoundedChannelOptions options) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateBounded = null;
+        try {
+            retObjectCreateBounded = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateBounded", new java.lang.Class<?>[] { typeArgumentT }, options == null ? null : options.getJCOInstance());
+            return new Channel_1(retObjectCreateBounded);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBounded != null ? retObjectCreateBounded.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member CreateUnbounded.
      *
      * @param <T> the type of the generic argument T
@@ -269,6 +331,32 @@ public class Channel extends NetObject  {
         java.lang.Object retObjectCreateUnbounded = null;
         try {
             retObjectCreateUnbounded = classType.Invoke("CreateUnbounded");
+            return new Channel_1(retObjectCreateUnbounded);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUnbounded != null ? retObjectCreateUnbounded.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member CreateUnbounded.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Threading.Channels.Channel.CreateUnbounded" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> Channel_1 CreateUnbounded(java.lang.Class<T> typeArgumentT) throws Throwable, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateUnbounded = null;
+        try {
+            retObjectCreateUnbounded = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateUnbounded", new java.lang.Class<?>[] { typeArgumentT });
             return new Channel_1(retObjectCreateUnbounded);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUnbounded != null ? retObjectCreateUnbounded.getClass() : "null"), cce);
@@ -310,6 +398,39 @@ public class Channel extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member CreateUnbounded.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @param options the argument of type {@code UnboundedChannelOptions}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.RankException if the .NET member raises it
+     * @throws system.ArrayTypeMismatchException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Threading.Channels.Channel.CreateUnbounded" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> Channel_1 CreateUnbounded(java.lang.Class<T> typeArgumentT, UnboundedChannelOptions options) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.RankException, system.ArrayTypeMismatchException, system.ArgumentNullException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateUnbounded = null;
+        try {
+            retObjectCreateUnbounded = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateUnbounded", new java.lang.Class<?>[] { typeArgumentT }, options == null ? null : options.getJCOInstance());
+            return new Channel_1(retObjectCreateUnbounded);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUnbounded != null ? retObjectCreateUnbounded.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member CreateUnboundedPrioritized.
      *
      * @param <T> the type of the generic argument T
@@ -326,6 +447,32 @@ public class Channel extends NetObject  {
         java.lang.Object retObjectCreateUnboundedPrioritized = null;
         try {
             retObjectCreateUnboundedPrioritized = classType.Invoke("CreateUnboundedPrioritized");
+            return new Channel_1(retObjectCreateUnboundedPrioritized);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUnboundedPrioritized != null ? retObjectCreateUnboundedPrioritized.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member CreateUnboundedPrioritized.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Threading.Channels.Channel.CreateUnboundedPrioritized" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> Channel_1 CreateUnboundedPrioritized(java.lang.Class<T> typeArgumentT) throws Throwable, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateUnboundedPrioritized = null;
+        try {
+            retObjectCreateUnboundedPrioritized = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateUnboundedPrioritized", new java.lang.Class<?>[] { typeArgumentT });
             return new Channel_1(retObjectCreateUnboundedPrioritized);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUnboundedPrioritized != null ? retObjectCreateUnboundedPrioritized.getClass() : "null"), cce);
@@ -357,7 +504,7 @@ public class Channel extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateUnboundedPrioritized = null;
         try {
-            retObjectCreateUnboundedPrioritized = classType.Invoke("CreateUnboundedPrioritized", options == null ? null : options.getJCOInstance());
+            retObjectCreateUnboundedPrioritized = NetGenericMethod.invoke(className, assemblyFullName, "CreateUnboundedPrioritized", options == null ? null : options.getJCOInstance());
             return new Channel_1(retObjectCreateUnboundedPrioritized);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUnboundedPrioritized != null ? retObjectCreateUnboundedPrioritized.getClass() : "null"), cce);

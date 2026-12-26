@@ -2629,7 +2629,7 @@ public class DbExpressionBuilder extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectJoin = null;
         try {
-            retObjectJoin = classType.Invoke("Join", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKey, innerKey, selector);
+            retObjectJoin = NetGenericMethod.invoke(className, assemblyFullName, "Join", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKey, innerKey, selector);
             return new DbProjectExpression(retObjectJoin);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectJoin != null ? retObjectJoin.getClass() : "null"), cce);
@@ -2695,7 +2695,7 @@ public class DbExpressionBuilder extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSelect = null;
         try {
-            retObjectSelect = classType.Invoke("Select", source == null ? null : source.getJCOInstance(), projection);
+            retObjectSelect = NetGenericMethod.invoke(className, assemblyFullName, "Select", source == null ? null : source.getJCOInstance(), projection);
             return new DbProjectExpression(retObjectSelect);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
@@ -2767,7 +2767,7 @@ public class DbExpressionBuilder extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSelectMany = null;
         try {
-            retObjectSelectMany = classType.Invoke("SelectMany", source == null ? null : source.getJCOInstance(), apply, selector);
+            retObjectSelectMany = NetGenericMethod.invoke(className, assemblyFullName, "SelectMany", source == null ? null : source.getJCOInstance(), apply, selector);
             return new DbProjectExpression(retObjectSelectMany);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectMany != null ? retObjectSelectMany.getClass() : "null"), cce);

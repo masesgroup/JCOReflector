@@ -185,7 +185,7 @@ public class EnumerableRowCollectionExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSelect = null;
         try {
-            retObjectSelect = classType.Invoke("Select", source == null ? null : source.getJCOInstance(), selector);
+            retObjectSelect = NetGenericMethod.invoke(className, assemblyFullName, "Select", source == null ? null : source.getJCOInstance(), selector);
             return new EnumerableRowCollection_1(retObjectSelect);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
@@ -227,6 +227,39 @@ public class EnumerableRowCollectionExtensions extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member Cast.
+     *
+     * @param <TResult> the type of the generic argument TResult
+     * @param typeArgumentTResult the argument of type {@code java.lang.Class<TResult>}
+     * @param source the argument of type {@code EnumerableRowCollection}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.RankException if the .NET member raises it
+     * @throws system.ArrayTypeMismatchException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Data.EnumerableRowCollectionExtensions.Cast" target="_top">.NET documentation</a>
+     */
+    public static <TResult extends IJCOBridgeReflected> EnumerableRowCollection_1 Cast(java.lang.Class<TResult> typeArgumentTResult, EnumerableRowCollection source) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.RankException, system.ArrayTypeMismatchException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCast = null;
+        try {
+            retObjectCast = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "Cast", new java.lang.Class<?>[] { typeArgumentTResult }, source == null ? null : source.getJCOInstance());
+            return new EnumerableRowCollection_1(retObjectCast);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCast != null ? retObjectCast.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member Where.
      *
      * @param <TRow> the type of the generic argument TRow
@@ -250,7 +283,7 @@ public class EnumerableRowCollectionExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectWhere = null;
         try {
-            retObjectWhere = classType.Invoke("Where", source == null ? null : source.getJCOInstance(), predicate);
+            retObjectWhere = NetGenericMethod.invoke(className, assemblyFullName, "Where", source == null ? null : source.getJCOInstance(), predicate);
             return new EnumerableRowCollection_1(retObjectWhere);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWhere != null ? retObjectWhere.getClass() : "null"), cce);
@@ -282,7 +315,7 @@ public class EnumerableRowCollectionExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOrderBy = null;
         try {
-            retObjectOrderBy = classType.Invoke("OrderBy", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectOrderBy = NetGenericMethod.invoke(className, assemblyFullName, "OrderBy", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
             return new OrderedEnumerableRowCollection_1(retObjectOrderBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderBy != null ? retObjectOrderBy.getClass() : "null"), cce);
@@ -313,7 +346,7 @@ public class EnumerableRowCollectionExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOrderBy = null;
         try {
-            retObjectOrderBy = classType.Invoke("OrderBy", source == null ? null : source.getJCOInstance(), keySelector);
+            retObjectOrderBy = NetGenericMethod.invoke(className, assemblyFullName, "OrderBy", source == null ? null : source.getJCOInstance(), keySelector);
             return new OrderedEnumerableRowCollection_1(retObjectOrderBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderBy != null ? retObjectOrderBy.getClass() : "null"), cce);
@@ -345,7 +378,7 @@ public class EnumerableRowCollectionExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOrderByDescending = null;
         try {
-            retObjectOrderByDescending = classType.Invoke("OrderByDescending", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectOrderByDescending = NetGenericMethod.invoke(className, assemblyFullName, "OrderByDescending", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
             return new OrderedEnumerableRowCollection_1(retObjectOrderByDescending);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderByDescending != null ? retObjectOrderByDescending.getClass() : "null"), cce);
@@ -376,7 +409,7 @@ public class EnumerableRowCollectionExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOrderByDescending = null;
         try {
-            retObjectOrderByDescending = classType.Invoke("OrderByDescending", source == null ? null : source.getJCOInstance(), keySelector);
+            retObjectOrderByDescending = NetGenericMethod.invoke(className, assemblyFullName, "OrderByDescending", source == null ? null : source.getJCOInstance(), keySelector);
             return new OrderedEnumerableRowCollection_1(retObjectOrderByDescending);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderByDescending != null ? retObjectOrderByDescending.getClass() : "null"), cce);
@@ -411,7 +444,7 @@ public class EnumerableRowCollectionExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectThenBy = null;
         try {
-            retObjectThenBy = classType.Invoke("ThenBy", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectThenBy = NetGenericMethod.invoke(className, assemblyFullName, "ThenBy", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
             return new OrderedEnumerableRowCollection_1(retObjectThenBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThenBy != null ? retObjectThenBy.getClass() : "null"), cce);
@@ -445,7 +478,7 @@ public class EnumerableRowCollectionExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectThenBy = null;
         try {
-            retObjectThenBy = classType.Invoke("ThenBy", source == null ? null : source.getJCOInstance(), keySelector);
+            retObjectThenBy = NetGenericMethod.invoke(className, assemblyFullName, "ThenBy", source == null ? null : source.getJCOInstance(), keySelector);
             return new OrderedEnumerableRowCollection_1(retObjectThenBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThenBy != null ? retObjectThenBy.getClass() : "null"), cce);
@@ -480,7 +513,7 @@ public class EnumerableRowCollectionExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectThenByDescending = null;
         try {
-            retObjectThenByDescending = classType.Invoke("ThenByDescending", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectThenByDescending = NetGenericMethod.invoke(className, assemblyFullName, "ThenByDescending", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
             return new OrderedEnumerableRowCollection_1(retObjectThenByDescending);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThenByDescending != null ? retObjectThenByDescending.getClass() : "null"), cce);
@@ -514,7 +547,7 @@ public class EnumerableRowCollectionExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectThenByDescending = null;
         try {
-            retObjectThenByDescending = classType.Invoke("ThenByDescending", source == null ? null : source.getJCOInstance(), keySelector);
+            retObjectThenByDescending = NetGenericMethod.invoke(className, assemblyFullName, "ThenByDescending", source == null ? null : source.getJCOInstance(), keySelector);
             return new OrderedEnumerableRowCollection_1(retObjectThenByDescending);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThenByDescending != null ? retObjectThenByDescending.getClass() : "null"), cce);

@@ -368,7 +368,7 @@ public class AsyncHelpers extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("AwaitAwaiter", awaiter == null ? null : ((IJCOBridgeReflected)awaiter).getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "AwaitAwaiter", awaiter == null ? null : ((IJCOBridgeReflected)awaiter).getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -425,7 +425,7 @@ public class AsyncHelpers extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("UnsafeAwaitAwaiter", awaiter == null ? null : ((IJCOBridgeReflected)awaiter).getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "UnsafeAwaitAwaiter", awaiter == null ? null : ((IJCOBridgeReflected)awaiter).getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

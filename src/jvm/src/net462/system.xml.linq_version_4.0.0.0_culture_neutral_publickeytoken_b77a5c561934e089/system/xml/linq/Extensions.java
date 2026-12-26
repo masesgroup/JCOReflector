@@ -222,7 +222,7 @@ public class Extensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAncestors = null;
         try {
-            retObjectAncestors = classType.Invoke("Ancestors", source == null ? null : source.getJCOInstance());
+            retObjectAncestors = NetGenericMethod.invoke(className, assemblyFullName, "Ancestors", source == null ? null : source.getJCOInstance());
             return new IEnumerable_1Implementation(retObjectAncestors);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAncestors != null ? retObjectAncestors.getClass() : "null"), cce);
@@ -247,7 +247,7 @@ public class Extensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAncestors = null;
         try {
-            retObjectAncestors = classType.Invoke("Ancestors", source == null ? null : source.getJCOInstance(), name == null ? null : name.getJCOInstance());
+            retObjectAncestors = NetGenericMethod.invoke(className, assemblyFullName, "Ancestors", source == null ? null : source.getJCOInstance(), name == null ? null : name.getJCOInstance());
             return new IEnumerable_1Implementation(retObjectAncestors);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAncestors != null ? retObjectAncestors.getClass() : "null"), cce);
@@ -318,7 +318,7 @@ public class Extensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDescendants = null;
         try {
-            retObjectDescendants = classType.Invoke("Descendants", source == null ? null : source.getJCOInstance());
+            retObjectDescendants = NetGenericMethod.invoke(className, assemblyFullName, "Descendants", source == null ? null : source.getJCOInstance());
             return new IEnumerable_1Implementation(retObjectDescendants);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDescendants != null ? retObjectDescendants.getClass() : "null"), cce);
@@ -343,7 +343,7 @@ public class Extensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDescendants = null;
         try {
-            retObjectDescendants = classType.Invoke("Descendants", source == null ? null : source.getJCOInstance(), name == null ? null : name.getJCOInstance());
+            retObjectDescendants = NetGenericMethod.invoke(className, assemblyFullName, "Descendants", source == null ? null : source.getJCOInstance(), name == null ? null : name.getJCOInstance());
             return new IEnumerable_1Implementation(retObjectDescendants);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDescendants != null ? retObjectDescendants.getClass() : "null"), cce);
@@ -414,7 +414,7 @@ public class Extensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectElements = null;
         try {
-            retObjectElements = classType.Invoke("Elements", source == null ? null : source.getJCOInstance());
+            retObjectElements = NetGenericMethod.invoke(className, assemblyFullName, "Elements", source == null ? null : source.getJCOInstance());
             return new IEnumerable_1Implementation(retObjectElements);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectElements != null ? retObjectElements.getClass() : "null"), cce);
@@ -439,7 +439,7 @@ public class Extensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectElements = null;
         try {
-            retObjectElements = classType.Invoke("Elements", source == null ? null : source.getJCOInstance(), name == null ? null : name.getJCOInstance());
+            retObjectElements = NetGenericMethod.invoke(className, assemblyFullName, "Elements", source == null ? null : source.getJCOInstance(), name == null ? null : name.getJCOInstance());
             return new IEnumerable_1Implementation(retObjectElements);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectElements != null ? retObjectElements.getClass() : "null"), cce);
@@ -463,7 +463,7 @@ public class Extensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDescendantNodes = null;
         try {
-            retObjectDescendantNodes = classType.Invoke("DescendantNodes", source == null ? null : source.getJCOInstance());
+            retObjectDescendantNodes = NetGenericMethod.invoke(className, assemblyFullName, "DescendantNodes", source == null ? null : source.getJCOInstance());
             return new IEnumerable_1Implementation(retObjectDescendantNodes);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDescendantNodes != null ? retObjectDescendantNodes.getClass() : "null"), cce);
@@ -509,7 +509,7 @@ public class Extensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectNodes = null;
         try {
-            retObjectNodes = classType.Invoke("Nodes", source == null ? null : source.getJCOInstance());
+            retObjectNodes = NetGenericMethod.invoke(className, assemblyFullName, "Nodes", source == null ? null : source.getJCOInstance());
             return new IEnumerable_1Implementation(retObjectNodes);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNodes != null ? retObjectNodes.getClass() : "null"), cce);
@@ -532,7 +532,7 @@ public class Extensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectInDocumentOrder = null;
         try {
-            retObjectInDocumentOrder = classType.Invoke("InDocumentOrder", source == null ? null : source.getJCOInstance());
+            retObjectInDocumentOrder = NetGenericMethod.invoke(className, assemblyFullName, "InDocumentOrder", source == null ? null : source.getJCOInstance());
             return new IEnumerable_1Implementation(retObjectInDocumentOrder);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInDocumentOrder != null ? retObjectInDocumentOrder.getClass() : "null"), cce);

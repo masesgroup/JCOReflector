@@ -215,7 +215,7 @@ public class CallSiteOps extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateMatchmaker = null;
         try {
-            retObjectCreateMatchmaker = classType.Invoke("CreateMatchmaker", site == null ? null : site.getJCOInstance());
+            retObjectCreateMatchmaker = NetGenericMethod.invoke(className, assemblyFullName, "CreateMatchmaker", site == null ? null : site.getJCOInstance());
             return new CallSite_1(retObjectCreateMatchmaker);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMatchmaker != null ? retObjectCreateMatchmaker.getClass() : "null"), cce);
@@ -249,7 +249,7 @@ public class CallSiteOps extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGetRuleCache = null;
         try {
-            retObjectGetRuleCache = classType.Invoke("GetRuleCache", site == null ? null : site.getJCOInstance());
+            retObjectGetRuleCache = NetGenericMethod.invoke(className, assemblyFullName, "GetRuleCache", site == null ? null : site.getJCOInstance());
             return new RuleCache_1(retObjectGetRuleCache);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRuleCache != null ? retObjectGetRuleCache.getClass() : "null"), cce);
@@ -279,7 +279,7 @@ public class CallSiteOps extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("AddRule", site == null ? null : site.getJCOInstance(), rule == null ? null : ((IJCOBridgeReflected)rule).getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "AddRule", site == null ? null : site.getJCOInstance(), rule == null ? null : ((IJCOBridgeReflected)rule).getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -325,7 +325,7 @@ public class CallSiteOps extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("MoveRule", cache == null ? null : cache.getJCOInstance(), rule == null ? null : ((IJCOBridgeReflected)rule).getJCOInstance(), i);
+            NetGenericMethod.invoke(className, assemblyFullName, "MoveRule", cache == null ? null : cache.getJCOInstance(), rule == null ? null : ((IJCOBridgeReflected)rule).getJCOInstance(), i);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -344,7 +344,7 @@ public class CallSiteOps extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("UpdateRules", _this == null ? null : _this.getJCOInstance(), matched);
+            NetGenericMethod.invoke(className, assemblyFullName, "UpdateRules", _this == null ? null : _this.getJCOInstance(), matched);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

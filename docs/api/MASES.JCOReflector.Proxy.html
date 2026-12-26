@@ -101,6 +101,23 @@
 Classes
 </h3>
     <dl class="jumplist">
+      <dt><a class="xref" href="MASES.JCOReflector.Proxy.EnumeratorCursor.html">EnumeratorCursor</a></dt>
+      <dd><p>A .NET enumerator held by Java. The enumerator itself may be a struct or a private class,
+which the bridge cannot drive reliably, so Java drives this class.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="MASES.JCOReflector.Proxy.GenericMethodInvoker.html">GenericMethodInvoker</a></dt>
+      <dd><p>Invokes static generic methods inferring their type arguments from the arguments, which the
+binder of the bridge does not do. Each argument is a separate parameter so that the bridge unwraps it.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="MASES.JCOReflector.Proxy.GenericTypeInspector.html">GenericTypeInspector</a></dt>
+      <dd><p>Tells Java the type arguments of an object which .NET created.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
       <dt><a class="xref" href="MASES.JCOReflector.Proxy.JavaImplementationException.html">JavaImplementationException</a></dt>
       <dd><p>Thrown to the .NET caller when the Java implementation of a member fails.</p>
 </dd>

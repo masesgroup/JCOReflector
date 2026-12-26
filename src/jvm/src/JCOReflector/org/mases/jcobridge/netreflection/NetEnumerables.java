@@ -33,12 +33,27 @@ public final class NetEnumerables {
 
     private static final java.lang.String DEFINITION = "System.Collections.Generic.IEnumerable`1";
 
+    // JCObject.iterator() returns null for some objects, as the results of LINQ: a .NET cursor is used
+    private static final class Cursor {
+        static final JCType TYPE = load();
+
+        private static JCType load() {
+            try {
+                return JavaInterfaceHandler.bridge.GetType(
+                        "MASES.JCOReflector.Proxy.EnumeratorCursor, " + JavaInterfaceHandler.ASSEMBLY);
+            } catch (Throwable e) {
+                throw new IllegalStateException("Cannot load the enumerator cursor", e);
+            }
+        }
+    }
+
     public static <T> java.lang.Iterable<T> typed(final IJCOBridgeReflected source) {
         return new java.lang.Iterable<T>() {
             private Class<?> elementClass;
 
             @Override
             public java.util.Iterator<T> iterator() {
+                final JCObject cursor;
                 try {
                     if (elementClass == null) {
                         Class<?>[] classes = NetGenericTypes.resolve(source.getJCOInstance(), DEFINITION,
@@ -46,23 +61,39 @@ public final class NetEnumerables {
                         if (classes == null) throw new IllegalStateException("The object is not an " + DEFINITION);
                         elementClass = classes[0];
                     }
+                    cursor = (JCObject) Cursor.TYPE.Invoke("Open", source.getJCOInstance());
                 } catch (Throwable e) {
                     throw failure(e);
                 }
-                // the iterator of the bridge drives the .NET enumerator: here only the type is added
-                final java.util.Iterator<?> items = ((JCObject) source.getJCOInstance()).iterator();
 
                 return new java.util.Iterator<T>() {
+                    private java.lang.Boolean available; // null until the cursor has been moved
+                    private boolean finished;
+
                     @Override
                     public boolean hasNext() {
-                        return items.hasNext();
+                        if (finished) return false;
+                        if (available == null) {
+                            try {
+                                available = (java.lang.Boolean) cursor.Invoke("MoveNext");
+                                if (!available) {
+                                    finished = true;
+                                    cursor.Invoke("Dispose");
+                                }
+                            } catch (Throwable e) {
+                                throw failure(e);
+                            }
+                        }
+                        return !finished;
                     }
 
                     @Override
                     @SuppressWarnings("unchecked")
                     public T next() {
-                        java.lang.Object value = items.next();
+                        if (!hasNext()) throw new java.util.NoSuchElementException();
+                        available = null;
                         try {
+                            java.lang.Object value = cursor.Get("Current");
                             return value == null ? null
                                     : (T) elementClass.getConstructor(java.lang.Object.class).newInstance(value);
                         } catch (Throwable e) {

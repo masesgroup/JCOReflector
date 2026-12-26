@@ -457,7 +457,39 @@ A generic listener has to be written with the anonymous subclass syntax, or as a
 
 The listeners generated in the published libraries are `IComparer<T>`, `IEqualityComparer<T>` and `IDisposable`.
 
-When you reflect your own libraries, list the CLR names of the interfaces in the `InterfaceListeners` property of the job. A name which cannot be honoured stops the generation. In this version an interface cannot have inherited members, properties, events or generic methods, and its members can use only its type arguments, primitive types and strings: `IEnumerable<T>` is therefore not supported yet.
+When you reflect your own libraries, list the CLR names of the interfaces in the `InterfaceListeners` property of the job. A name which cannot be honoured stops the generation. In this version an interface cannot have inherited members, properties, events or generic methods, and its members can use only its type arguments, primitive types and strings. `IEnumerable<T>` has a listener written by hand, described below.
+
+## Enumerables
+
+### Iterating a generic enumerable
+
+`IEnumerable_1<T>` is an `IEnumerable`, so iterating it directly gives `NetObject` elements. Use `asIterable()` to get elements of type `T`:
+
+```java
+IEnumerable_1<system.Int32> numbers = new IEnumerable_1Implementation<system.Int32>(list.getJCOInstance());
+
+for (NetObject item : numbers) { }                    // untyped
+for (system.Int32 item : numbers.asIterable()) {      // typed
+    int value = item.getValue();
+}
+```
+
+- The elements are not copied: they are read from .NET while the loop runs.
+- Each loop asks .NET for a new enumerator, so the source is enumerated again. A LINQ query, for example, is executed again.
+- Changing a collection while you iterate it fails, as it does in .NET.
+- The .NET enumerator is disposed when a loop reaches the end, not when you leave it earlier.
+- A generic class such as `List_1<T>` does not declare `IEnumerable_1<T>`: wrap its .NET object, as above.
+- A LINQ method returns a raw `IEnumerable_1`: assign it to an `IEnumerable_1<T>` variable to have typed elements.
+
+### Passing a Java collection to .NET
+
+`IEnumerable_1Listener<T>` makes a `java.lang.Iterable<T>` an `IEnumerable<T>`. Create it with the anonymous subclass syntax, which tells the type of the elements:
+
+```java
+list.AddRange(new IEnumerable_1Listener<system.Int32>(javaList) {});
+```
+
+The elements are read while .NET enumerates, and each enumeration asks the Java collection for a new iterator. An exception thrown in Java reaches the .NET caller.
 
 ## Reflecting assemblies with the JCOReflector tool
 

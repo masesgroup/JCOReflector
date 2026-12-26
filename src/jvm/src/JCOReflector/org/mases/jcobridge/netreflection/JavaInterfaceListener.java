@@ -43,7 +43,19 @@ public abstract class JavaInterfaceListener implements IJCOBridgeReflected, Auto
      */
     protected JavaInterfaceListener(boolean isGeneric) {
         typeArguments = isGeneric ? NetGenericHelper.resolveTypeArguments(getClass()) : new Class<?>[0];
-        handler = new JavaInterfaceHandler() {
+        handler = createHandler();
+    }
+
+    /**
+     * @param typeArguments the reflected classes of the type arguments, for a listener created by another one
+     */
+    protected JavaInterfaceListener(Class<?>[] typeArguments) {
+        this.typeArguments = typeArguments;
+        handler = createHandler();
+    }
+
+    private JavaInterfaceHandler createHandler() {
+        return new JavaInterfaceHandler() {
             @Override
             protected java.lang.Object invoke(java.lang.String signature, java.lang.Object[] args) throws Throwable {
                 return JavaInterfaceListener.this.invoke(signature, args);
@@ -59,6 +71,11 @@ public abstract class JavaInterfaceListener implements IJCOBridgeReflected, Auto
     protected final <T> T toArgument(int position, java.lang.Object value) throws Throwable {
         if (value == null) return null;
         return (T) typeArguments[position].getConstructor(java.lang.Object.class).newInstance(value);
+    }
+
+    /** Returns the class of the type argument in the given position. */
+    protected final Class<?> getTypeArgument(int position) {
+        return typeArguments[position];
     }
 
     private java.lang.String getInterfaceName() throws Throwable {

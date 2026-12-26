@@ -60,7 +60,7 @@ Looking for expertise in applications mixing .NET and JVM™-enabled languages? 
 - [Why JCOReflector?](#why-jcoreflector): calling .NET libraries from any Java version, Java 8 included.
 - [History of the project](#history-of-the-project): how the project started and evolved.
 - [Simple example](#simple-example): a basic example in Java, Scala and Kotlin.
-- [Current state](#current-state): what the reflector implements and its limitations, including the [generics support](#generics-support) with a worked example.
+- [Current state](#current-state): what the reflector implements and its limitations, including the [generics support](#generics-support) with a worked example, and how [Java is called back from .NET](#interfaces-linq-and-enumerables).
 - [Java 8 Integration Use Cases](#java-8-integration-use-cases): machine learning, Azure and PDF processing from legacy Java.
 - [How to use the generator tool](#how-to-use-the-generator-tool-jcoreflector): building the reflection tool.
 - [Reflected Assemblies](#reflected-assemblies): the reflected classes and their coverage statistics.
@@ -68,7 +68,7 @@ Looking for expertise in applications mixing .NET and JVM™-enabled languages? 
 
 Articles:
 
-- [Using JCOReflector](src/documentation/articles/usage.md): the artifacts published on Maven Central, how the runtime is initialized, and how to run the reflection tool with job files.
+- [Using JCOReflector](src/documentation/articles/usage.md): the artifacts published on Maven Central, how the runtime is initialized, native types, .NET interfaces implemented in Java, enumerables, and how to run the reflection tool with job files.
 - [Generics support](src/documentation/articles/generics.md): how .NET generics are reflected, what is intentionally skipped, the known gaps, and how to use them from Java and Clojure.
 
 
@@ -235,7 +235,8 @@ The reflector executables, available for both Framework and CoreCLR, is limited 
 - Arrays: partial support
 - Inheritance
 - Out/Ref parameters
-- Native types managed from JCOBridge are directly mapped to native Java™ type
+- Native types managed from JCOBridge are directly mapped to native Java™ type, and can be used as type arguments of the generic types through their wrappers
+- Some .NET interfaces can be implemented in Java, and .NET enumerables can be iterated with their element type
 - Base types (System.Object, System.Type, System.Enum, System.Exception, System.Collections.ArrayList) are mapped to specific type into a support library (**JCOReflector.jar**)
 - Management of thrown declaration as expected in Java™: a generic Throwable is used with all exceptions found in code (used the algorithm in https://stackoverflow.com/questions/986180/how-can-i-determine-which-exceptions-can-be-thrown-by-a-given-method and code from https://docs.microsoft.com/en-us/archive/blogs/haibo_luo/)
 - Documentation
@@ -246,9 +247,15 @@ The reflector executables, available for both Framework and CoreCLR, is limited 
 - Unsafe methods
 - Fields
 
+### Interfaces, LINQ and enumerables
+
+- [Implementing .NET interfaces in Java](src/documentation/articles/usage.md#implementing-net-interfaces-in-java): pass a Java comparer, equality comparer or disposable where .NET expects the interface.
+- [Enumerables](src/documentation/articles/usage.md#enumerables): iterate a .NET enumerable with typed elements, and pass a Java collection as `IEnumerable<T>`.
+- [Static generic methods](src/documentation/articles/generics.md#static-generic-methods): call methods such as `Enumerable.Where`, `Select` or `OfType`.
+
 ### Generics support
 
-.NET generic types and members (classes, interfaces, delegates) can optionally be reflected into parameterized Java generics, instead of being discarded as before. The feature is opt-in and has known limitations driven by real differences between .NET's reified generics and Java's type erasure (some .NET generic APIs — `ref struct`s, "generic math" interfaces, method-level type parameters — have no representable Java equivalent and are intentionally skipped). See [Generics support](src/documentation/articles/generics.md) for the full picture.
+.NET generic types and members (classes, interfaces, delegates) can optionally be reflected into parameterized Java generics, instead of being discarded as before. The feature is opt-in and has known limitations driven by real differences between .NET's reified generics and Java's type erasure (some .NET generic APIs — `ref struct`s, "generic math" interfaces, some members with method-level type parameters — have no representable Java equivalent and are intentionally skipped). See [Generics support](src/documentation/articles/generics.md) for the full picture.
 
 A generic class is created with the anonymous subclass syntax, note the trailing `{}`: this is how the type arguments are recovered at runtime despite Java type erasure. The following example does two things with generics: it creates a `List<T>` and it passes a generic delegate, `Comparison<T>`, to `List<T>.Sort`. The full code is in the project test folder (`tests/jvm/java/src/generics/GenericComparisonDelegateSortsAList.java`).
 

@@ -476,8 +476,8 @@ for (system.Int32 item : numbers.asIterable()) {      // typed
 
 - The elements are not copied: they are read from .NET while the loop runs.
 - Each loop asks .NET for a new enumerator, so the source is enumerated again. A LINQ query, for example, is executed again.
-- Changing a collection while you iterate it with `asIterable()` fails, as it does in .NET. The untyped loop uses the iterator of JCOBridge, which may end without an exception.
-- The .NET enumerator is disposed when a loop reaches the end, not when you leave it earlier.
+- A failure in .NET while enumerating, for example a collection changed during the loop, reaches Java as a `RuntimeException`, with and without `asIterable()`.
+- The .NET enumerator is disposed when the loop reaches the end or fails. If you leave the loop earlier, it is disposed when the Java garbage collector finalizes the iterator.
 - A generic class such as `List_1<T>` does not declare `IEnumerable_1<T>`: wrap its .NET object, as above.
 - A LINQ method returns a raw `IEnumerable_1`: assign it to an `IEnumerable_1<T>` variable to have typed elements.
 

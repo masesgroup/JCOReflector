@@ -45,6 +45,7 @@ public class GenericEnumerables {
             testTypedIteration();
             testJavaSource();
             testJavaFailure();
+            testEnumerationFailure();
             Console.WriteLine("Exiting with success");
             Environment.Exit(0);
         } catch (Throwable tre) {
@@ -86,6 +87,30 @@ public class GenericEnumerables {
         List_1<NetString> names = new List_1<NetString>() {};
         names.AddRange(new IEnumerable_1Listener<NetString>(java.util.Collections.singletonList(NetString.valueOf("abc"))) {});
         if (!"abc".equals(names.ToArray()[0].getValue())) throw new AssertionError("String element");
+    }
+
+    // a failure of the .NET enumerator must not look like the end of the elements
+    static void testEnumerationFailure() throws Throwable {
+        List_1<Int32> list = new List_1<Int32>() {};
+        list.Add(Int32.valueOf(1));
+        list.Add(Int32.valueOf(2));
+        IEnumerable_1<Int32> numbers = new IEnumerable_1Implementation<Int32>(list.getJCOInstance());
+
+        boolean failed = false;
+        try {
+            for (Int32 item : numbers.asIterable()) list.Add(item);
+        } catch (RuntimeException expected) {
+            failed = true;
+        }
+        if (!failed) throw new AssertionError("Typed loop: the change of the list was not reported");
+
+        failed = false;
+        try {
+            for (org.mases.jcobridge.netreflection.NetObject item : numbers) list.Add(Int32.valueOf(3));
+        } catch (RuntimeException expected) {
+            failed = true;
+        }
+        if (!failed) throw new AssertionError("Untyped loop: the change of the list was not reported");
     }
 
     static void testJavaFailure() throws Throwable {

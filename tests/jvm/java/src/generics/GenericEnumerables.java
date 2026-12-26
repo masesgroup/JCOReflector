@@ -64,12 +64,13 @@ public class GenericEnumerables {
 
         // the result of a LINQ query
         IEnumerable_1<Int32> all = Enumerable.Concat(numbers, numbers);
-        org.mases.jcobridge.JCObject handle = (org.mases.jcobridge.JCObject) all.getJCOInstance();
-        System.out.println(".NET type: " + handle.Invoke("GetType").toString());
-        System.out.println("iterator: " + handle.iterator());
         int count = 0;
         for (Int32 item : all.asIterable()) count++;
         if (count != 6) throw new AssertionError("LINQ result: " + count);
+
+        int raw = 0;
+        for (org.mases.jcobridge.netreflection.NetObject item : all) raw++;
+        if (raw != 6) throw new AssertionError("Untyped LINQ result: " + raw);
     }
 
     static void testJavaSource() throws Throwable {

@@ -53,7 +53,6 @@ public final class NetEnumerables {
 
             @Override
             public java.util.Iterator<T> iterator() {
-                final JCObject cursor;
                 try {
                     if (elementClass == null) {
                         Class<?>[] classes = NetGenericTypes.resolve(source.getJCOInstance(), DEFINITION,
@@ -61,39 +60,22 @@ public final class NetEnumerables {
                         if (classes == null) throw new IllegalStateException("The object is not an " + DEFINITION);
                         elementClass = classes[0];
                     }
-                    cursor = (JCObject) Cursor.TYPE.Invoke("Open", source.getJCOInstance());
                 } catch (Throwable e) {
                     throw failure(e);
                 }
+                final java.util.Iterator<java.lang.Object> items = cursor(source.getJCOInstance());
 
                 return new java.util.Iterator<T>() {
-                    private java.lang.Boolean available; // null until the cursor has been moved
-                    private boolean finished;
-
                     @Override
                     public boolean hasNext() {
-                        if (finished) return false;
-                        if (available == null) {
-                            try {
-                                available = (java.lang.Boolean) cursor.Invoke("MoveNext");
-                                if (!available) {
-                                    finished = true;
-                                    cursor.Invoke("Dispose");
-                                }
-                            } catch (Throwable e) {
-                                throw failure(e);
-                            }
-                        }
-                        return !finished;
+                        return items.hasNext();
                     }
 
                     @Override
                     @SuppressWarnings("unchecked")
                     public T next() {
-                        if (!hasNext()) throw new java.util.NoSuchElementException();
-                        available = null;
+                        java.lang.Object value = items.next();
                         try {
-                            java.lang.Object value = cursor.Get("Current");
                             return value == null ? null
                                     : (T) elementClass.getConstructor(java.lang.Object.class).newInstance(value);
                         } catch (Throwable e) {
@@ -101,6 +83,49 @@ public final class NetEnumerables {
                         }
                     }
                 };
+            }
+        };
+    }
+
+    // the elements of a .NET enumerable as the bridge returns them
+    static java.util.Iterator<java.lang.Object> cursor(java.lang.Object source) {
+        final JCObject cursor;
+        try {
+            cursor = (JCObject) Cursor.TYPE.Invoke("Open", source);
+        } catch (Throwable e) {
+            throw failure(e);
+        }
+
+        return new java.util.Iterator<java.lang.Object>() {
+            private java.lang.Boolean available; // null until the cursor has been moved
+            private boolean finished;
+
+            @Override
+            public boolean hasNext() {
+                if (finished) return false;
+                if (available == null) {
+                    try {
+                        available = (java.lang.Boolean) cursor.Invoke("MoveNext");
+                        if (!available) {
+                            finished = true;
+                            cursor.Invoke("Dispose");
+                        }
+                    } catch (Throwable e) {
+                        throw failure(e);
+                    }
+                }
+                return !finished;
+            }
+
+            @Override
+            public java.lang.Object next() {
+                if (!hasNext()) throw new java.util.NoSuchElementException();
+                available = null;
+                try {
+                    return cursor.Get("Current");
+                } catch (Throwable e) {
+                    throw failure(e);
+                }
             }
         };
     }

@@ -64,7 +64,7 @@ public class GenericEnumerables {
 
         // the result of a LINQ query
         IEnumerable_1<Int32> all = Enumerable.Concat(numbers, numbers);
-        JCObject handle = (JCObject) all.getJCOInstance();
+        org.mases.jcobridge.JCObject handle = (org.mases.jcobridge.JCObject) all.getJCOInstance();
         System.out.println(".NET type: " + handle.Invoke("GetType").toString());
         System.out.println("iterator: " + handle.iterator());
         int count = 0;

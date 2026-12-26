@@ -4209,6 +4209,235 @@ references:
   commentId: N:MASES.JCOReflector.Proxy
   fullName: MASES.JCOReflector.Proxy
   nameWithType: MASES.JCOReflector.Proxy
+- uid: MASES.JCOReflector.Proxy.EnumeratorCursor
+  name: EnumeratorCursor
+  href: api/MASES.JCOReflector.Proxy.EnumeratorCursor.html
+  commentId: T:MASES.JCOReflector.Proxy.EnumeratorCursor
+  fullName: MASES.JCOReflector.Proxy.EnumeratorCursor
+  nameWithType: EnumeratorCursor
+- uid: MASES.JCOReflector.Proxy.EnumeratorCursor.Current
+  name: Current
+  href: api/MASES.JCOReflector.Proxy.EnumeratorCursor.html#MASES_JCOReflector_Proxy_EnumeratorCursor_Current
+  commentId: P:MASES.JCOReflector.Proxy.EnumeratorCursor.Current
+  fullName: MASES.JCOReflector.Proxy.EnumeratorCursor.Current
+  nameWithType: EnumeratorCursor.Current
+- uid: MASES.JCOReflector.Proxy.EnumeratorCursor.Current*
+  name: Current
+  href: api/MASES.JCOReflector.Proxy.EnumeratorCursor.html#MASES_JCOReflector_Proxy_EnumeratorCursor_Current_
+  commentId: Overload:MASES.JCOReflector.Proxy.EnumeratorCursor.Current
+  isSpec: "True"
+  fullName: MASES.JCOReflector.Proxy.EnumeratorCursor.Current
+  nameWithType: EnumeratorCursor.Current
+- uid: MASES.JCOReflector.Proxy.EnumeratorCursor.Dispose
+  name: Dispose()
+  href: api/MASES.JCOReflector.Proxy.EnumeratorCursor.html#MASES_JCOReflector_Proxy_EnumeratorCursor_Dispose
+  commentId: M:MASES.JCOReflector.Proxy.EnumeratorCursor.Dispose
+  fullName: MASES.JCOReflector.Proxy.EnumeratorCursor.Dispose()
+  nameWithType: EnumeratorCursor.Dispose()
+- uid: MASES.JCOReflector.Proxy.EnumeratorCursor.Dispose*
+  name: Dispose
+  href: api/MASES.JCOReflector.Proxy.EnumeratorCursor.html#MASES_JCOReflector_Proxy_EnumeratorCursor_Dispose_
+  commentId: Overload:MASES.JCOReflector.Proxy.EnumeratorCursor.Dispose
+  isSpec: "True"
+  fullName: MASES.JCOReflector.Proxy.EnumeratorCursor.Dispose
+  nameWithType: EnumeratorCursor.Dispose
+- uid: MASES.JCOReflector.Proxy.EnumeratorCursor.MoveNext
+  name: MoveNext()
+  href: api/MASES.JCOReflector.Proxy.EnumeratorCursor.html#MASES_JCOReflector_Proxy_EnumeratorCursor_MoveNext
+  commentId: M:MASES.JCOReflector.Proxy.EnumeratorCursor.MoveNext
+  fullName: MASES.JCOReflector.Proxy.EnumeratorCursor.MoveNext()
+  nameWithType: EnumeratorCursor.MoveNext()
+- uid: MASES.JCOReflector.Proxy.EnumeratorCursor.MoveNext*
+  name: MoveNext
+  href: api/MASES.JCOReflector.Proxy.EnumeratorCursor.html#MASES_JCOReflector_Proxy_EnumeratorCursor_MoveNext_
+  commentId: Overload:MASES.JCOReflector.Proxy.EnumeratorCursor.MoveNext
+  isSpec: "True"
+  fullName: MASES.JCOReflector.Proxy.EnumeratorCursor.MoveNext
+  nameWithType: EnumeratorCursor.MoveNext
+- uid: MASES.JCOReflector.Proxy.EnumeratorCursor.Open(System.Object)
+  name: Open(object)
+  href: api/MASES.JCOReflector.Proxy.EnumeratorCursor.html#MASES_JCOReflector_Proxy_EnumeratorCursor_Open_System_Object_
+  commentId: M:MASES.JCOReflector.Proxy.EnumeratorCursor.Open(System.Object)
+  name.vb: Open(Object)
+  fullName: MASES.JCOReflector.Proxy.EnumeratorCursor.Open(object)
+  fullName.vb: MASES.JCOReflector.Proxy.EnumeratorCursor.Open(Object)
+  nameWithType: EnumeratorCursor.Open(object)
+  nameWithType.vb: EnumeratorCursor.Open(Object)
+- uid: MASES.JCOReflector.Proxy.EnumeratorCursor.Open*
+  name: Open
+  href: api/MASES.JCOReflector.Proxy.EnumeratorCursor.html#MASES_JCOReflector_Proxy_EnumeratorCursor_Open_
+  commentId: Overload:MASES.JCOReflector.Proxy.EnumeratorCursor.Open
+  isSpec: "True"
+  fullName: MASES.JCOReflector.Proxy.EnumeratorCursor.Open
+  nameWithType: EnumeratorCursor.Open
+- uid: MASES.JCOReflector.Proxy.GenericMethodInvoker
+  name: GenericMethodInvoker
+  href: api/MASES.JCOReflector.Proxy.GenericMethodInvoker.html
+  commentId: T:MASES.JCOReflector.Proxy.GenericMethodInvoker
+  fullName: MASES.JCOReflector.Proxy.GenericMethodInvoker
+  nameWithType: GenericMethodInvoker
+- uid: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(System.String,System.String)
+  name: InvokeStatic(string, string)
+  href: api/MASES.JCOReflector.Proxy.GenericMethodInvoker.html#MASES_JCOReflector_Proxy_GenericMethodInvoker_InvokeStatic_System_String_System_String_
+  commentId: M:MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(System.String,System.String)
+  name.vb: InvokeStatic(String, String)
+  fullName: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(string, string)
+  fullName.vb: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(String, String)
+  nameWithType: GenericMethodInvoker.InvokeStatic(string, string)
+  nameWithType.vb: GenericMethodInvoker.InvokeStatic(String, String)
+- uid: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(System.String,System.String,System.Object)
+  name: InvokeStatic(string, string, object)
+  href: api/MASES.JCOReflector.Proxy.GenericMethodInvoker.html#MASES_JCOReflector_Proxy_GenericMethodInvoker_InvokeStatic_System_String_System_String_System_Object_
+  commentId: M:MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(System.String,System.String,System.Object)
+  name.vb: InvokeStatic(String, String, Object)
+  fullName: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(string, string, object)
+  fullName.vb: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(String, String, Object)
+  nameWithType: GenericMethodInvoker.InvokeStatic(string, string, object)
+  nameWithType.vb: GenericMethodInvoker.InvokeStatic(String, String, Object)
+- uid: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(System.String,System.String,System.Object,System.Object)
+  name: InvokeStatic(string, string, object, object)
+  href: api/MASES.JCOReflector.Proxy.GenericMethodInvoker.html#MASES_JCOReflector_Proxy_GenericMethodInvoker_InvokeStatic_System_String_System_String_System_Object_System_Object_
+  commentId: M:MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(System.String,System.String,System.Object,System.Object)
+  name.vb: InvokeStatic(String, String, Object, Object)
+  fullName: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(string, string, object, object)
+  fullName.vb: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(String, String, Object, Object)
+  nameWithType: GenericMethodInvoker.InvokeStatic(string, string, object, object)
+  nameWithType.vb: GenericMethodInvoker.InvokeStatic(String, String, Object, Object)
+- uid: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(System.String,System.String,System.Object,System.Object,System.Object)
+  name: InvokeStatic(string, string, object, object, object)
+  href: api/MASES.JCOReflector.Proxy.GenericMethodInvoker.html#MASES_JCOReflector_Proxy_GenericMethodInvoker_InvokeStatic_System_String_System_String_System_Object_System_Object_System_Object_
+  commentId: M:MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(System.String,System.String,System.Object,System.Object,System.Object)
+  name.vb: InvokeStatic(String, String, Object, Object, Object)
+  fullName: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(string, string, object, object, object)
+  fullName.vb: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(String, String, Object, Object, Object)
+  nameWithType: GenericMethodInvoker.InvokeStatic(string, string, object, object, object)
+  nameWithType.vb: GenericMethodInvoker.InvokeStatic(String, String, Object, Object, Object)
+- uid: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(System.String,System.String,System.Object,System.Object,System.Object,System.Object)
+  name: InvokeStatic(string, string, object, object, object, object)
+  href: api/MASES.JCOReflector.Proxy.GenericMethodInvoker.html#MASES_JCOReflector_Proxy_GenericMethodInvoker_InvokeStatic_System_String_System_String_System_Object_System_Object_System_Object_System_Object_
+  commentId: M:MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(System.String,System.String,System.Object,System.Object,System.Object,System.Object)
+  name.vb: InvokeStatic(String, String, Object, Object, Object, Object)
+  fullName: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(string, string, object, object, object, object)
+  fullName.vb: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(String, String, Object, Object, Object, Object)
+  nameWithType: GenericMethodInvoker.InvokeStatic(string, string, object, object, object, object)
+  nameWithType.vb: GenericMethodInvoker.InvokeStatic(String, String, Object, Object, Object, Object)
+- uid: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(System.String,System.String,System.Object,System.Object,System.Object,System.Object,System.Object)
+  name: InvokeStatic(string, string, object, object, object, object, object)
+  href: api/MASES.JCOReflector.Proxy.GenericMethodInvoker.html#MASES_JCOReflector_Proxy_GenericMethodInvoker_InvokeStatic_System_String_System_String_System_Object_System_Object_System_Object_System_Object_System_Object_
+  commentId: M:MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(System.String,System.String,System.Object,System.Object,System.Object,System.Object,System.Object)
+  name.vb: InvokeStatic(String, String, Object, Object, Object, Object, Object)
+  fullName: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(string, string, object, object, object, object, object)
+  fullName.vb: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(String, String, Object, Object, Object, Object, Object)
+  nameWithType: GenericMethodInvoker.InvokeStatic(string, string, object, object, object, object, object)
+  nameWithType.vb: GenericMethodInvoker.InvokeStatic(String, String, Object, Object, Object, Object, Object)
+- uid: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(System.String,System.String,System.Object,System.Object,System.Object,System.Object,System.Object,System.Object)
+  name: InvokeStatic(string, string, object, object, object, object, object, object)
+  href: api/MASES.JCOReflector.Proxy.GenericMethodInvoker.html#MASES_JCOReflector_Proxy_GenericMethodInvoker_InvokeStatic_System_String_System_String_System_Object_System_Object_System_Object_System_Object_System_Object_System_Object_
+  commentId: M:MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(System.String,System.String,System.Object,System.Object,System.Object,System.Object,System.Object,System.Object)
+  name.vb: InvokeStatic(String, String, Object, Object, Object, Object, Object, Object)
+  fullName: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(string, string, object, object, object, object, object, object)
+  fullName.vb: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic(String, String, Object, Object, Object, Object, Object, Object)
+  nameWithType: GenericMethodInvoker.InvokeStatic(string, string, object, object, object, object, object, object)
+  nameWithType.vb: GenericMethodInvoker.InvokeStatic(String, String, Object, Object, Object, Object, Object, Object)
+- uid: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic*
+  name: InvokeStatic
+  href: api/MASES.JCOReflector.Proxy.GenericMethodInvoker.html#MASES_JCOReflector_Proxy_GenericMethodInvoker_InvokeStatic_
+  commentId: Overload:MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic
+  isSpec: "True"
+  fullName: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStatic
+  nameWithType: GenericMethodInvoker.InvokeStatic
+- uid: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(System.String,System.String,System.String)
+  name: InvokeStaticWithTypes(string, string, string)
+  href: api/MASES.JCOReflector.Proxy.GenericMethodInvoker.html#MASES_JCOReflector_Proxy_GenericMethodInvoker_InvokeStaticWithTypes_System_String_System_String_System_String_
+  commentId: M:MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(System.String,System.String,System.String)
+  name.vb: InvokeStaticWithTypes(String, String, String)
+  fullName: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(string, string, string)
+  fullName.vb: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(String, String, String)
+  nameWithType: GenericMethodInvoker.InvokeStaticWithTypes(string, string, string)
+  nameWithType.vb: GenericMethodInvoker.InvokeStaticWithTypes(String, String, String)
+- uid: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(System.String,System.String,System.String,System.Object)
+  name: InvokeStaticWithTypes(string, string, string, object)
+  href: api/MASES.JCOReflector.Proxy.GenericMethodInvoker.html#MASES_JCOReflector_Proxy_GenericMethodInvoker_InvokeStaticWithTypes_System_String_System_String_System_String_System_Object_
+  commentId: M:MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(System.String,System.String,System.String,System.Object)
+  name.vb: InvokeStaticWithTypes(String, String, String, Object)
+  fullName: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(string, string, string, object)
+  fullName.vb: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(String, String, String, Object)
+  nameWithType: GenericMethodInvoker.InvokeStaticWithTypes(string, string, string, object)
+  nameWithType.vb: GenericMethodInvoker.InvokeStaticWithTypes(String, String, String, Object)
+- uid: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(System.String,System.String,System.String,System.Object,System.Object)
+  name: InvokeStaticWithTypes(string, string, string, object, object)
+  href: api/MASES.JCOReflector.Proxy.GenericMethodInvoker.html#MASES_JCOReflector_Proxy_GenericMethodInvoker_InvokeStaticWithTypes_System_String_System_String_System_String_System_Object_System_Object_
+  commentId: M:MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(System.String,System.String,System.String,System.Object,System.Object)
+  name.vb: InvokeStaticWithTypes(String, String, String, Object, Object)
+  fullName: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(string, string, string, object, object)
+  fullName.vb: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(String, String, String, Object, Object)
+  nameWithType: GenericMethodInvoker.InvokeStaticWithTypes(string, string, string, object, object)
+  nameWithType.vb: GenericMethodInvoker.InvokeStaticWithTypes(String, String, String, Object, Object)
+- uid: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(System.String,System.String,System.String,System.Object,System.Object,System.Object)
+  name: InvokeStaticWithTypes(string, string, string, object, object, object)
+  href: api/MASES.JCOReflector.Proxy.GenericMethodInvoker.html#MASES_JCOReflector_Proxy_GenericMethodInvoker_InvokeStaticWithTypes_System_String_System_String_System_String_System_Object_System_Object_System_Object_
+  commentId: M:MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(System.String,System.String,System.String,System.Object,System.Object,System.Object)
+  name.vb: InvokeStaticWithTypes(String, String, String, Object, Object, Object)
+  fullName: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(string, string, string, object, object, object)
+  fullName.vb: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(String, String, String, Object, Object, Object)
+  nameWithType: GenericMethodInvoker.InvokeStaticWithTypes(string, string, string, object, object, object)
+  nameWithType.vb: GenericMethodInvoker.InvokeStaticWithTypes(String, String, String, Object, Object, Object)
+- uid: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(System.String,System.String,System.String,System.Object,System.Object,System.Object,System.Object)
+  name: InvokeStaticWithTypes(string, string, string, object, object, object, object)
+  href: api/MASES.JCOReflector.Proxy.GenericMethodInvoker.html#MASES_JCOReflector_Proxy_GenericMethodInvoker_InvokeStaticWithTypes_System_String_System_String_System_String_System_Object_System_Object_System_Object_System_Object_
+  commentId: M:MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(System.String,System.String,System.String,System.Object,System.Object,System.Object,System.Object)
+  name.vb: InvokeStaticWithTypes(String, String, String, Object, Object, Object, Object)
+  fullName: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(string, string, string, object, object, object, object)
+  fullName.vb: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(String, String, String, Object, Object, Object, Object)
+  nameWithType: GenericMethodInvoker.InvokeStaticWithTypes(string, string, string, object, object, object, object)
+  nameWithType.vb: GenericMethodInvoker.InvokeStaticWithTypes(String, String, String, Object, Object, Object, Object)
+- uid: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(System.String,System.String,System.String,System.Object,System.Object,System.Object,System.Object,System.Object)
+  name: InvokeStaticWithTypes(string, string, string, object, object, object, object, object)
+  href: api/MASES.JCOReflector.Proxy.GenericMethodInvoker.html#MASES_JCOReflector_Proxy_GenericMethodInvoker_InvokeStaticWithTypes_System_String_System_String_System_String_System_Object_System_Object_System_Object_System_Object_System_Object_
+  commentId: M:MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(System.String,System.String,System.String,System.Object,System.Object,System.Object,System.Object,System.Object)
+  name.vb: InvokeStaticWithTypes(String, String, String, Object, Object, Object, Object, Object)
+  fullName: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(string, string, string, object, object, object, object, object)
+  fullName.vb: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(String, String, String, Object, Object, Object, Object, Object)
+  nameWithType: GenericMethodInvoker.InvokeStaticWithTypes(string, string, string, object, object, object, object, object)
+  nameWithType.vb: GenericMethodInvoker.InvokeStaticWithTypes(String, String, String, Object, Object, Object, Object, Object)
+- uid: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(System.String,System.String,System.String,System.Object,System.Object,System.Object,System.Object,System.Object,System.Object)
+  name: InvokeStaticWithTypes(string, string, string, object, object, object, object, object, object)
+  href: api/MASES.JCOReflector.Proxy.GenericMethodInvoker.html#MASES_JCOReflector_Proxy_GenericMethodInvoker_InvokeStaticWithTypes_System_String_System_String_System_String_System_Object_System_Object_System_Object_System_Object_System_Object_System_Object_
+  commentId: M:MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(System.String,System.String,System.String,System.Object,System.Object,System.Object,System.Object,System.Object,System.Object)
+  name.vb: InvokeStaticWithTypes(String, String, String, Object, Object, Object, Object, Object, Object)
+  fullName: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(string, string, string, object, object, object, object, object, object)
+  fullName.vb: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes(String, String, String, Object, Object, Object, Object, Object, Object)
+  nameWithType: GenericMethodInvoker.InvokeStaticWithTypes(string, string, string, object, object, object, object, object, object)
+  nameWithType.vb: GenericMethodInvoker.InvokeStaticWithTypes(String, String, String, Object, Object, Object, Object, Object, Object)
+- uid: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes*
+  name: InvokeStaticWithTypes
+  href: api/MASES.JCOReflector.Proxy.GenericMethodInvoker.html#MASES_JCOReflector_Proxy_GenericMethodInvoker_InvokeStaticWithTypes_
+  commentId: Overload:MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes
+  isSpec: "True"
+  fullName: MASES.JCOReflector.Proxy.GenericMethodInvoker.InvokeStaticWithTypes
+  nameWithType: GenericMethodInvoker.InvokeStaticWithTypes
+- uid: MASES.JCOReflector.Proxy.GenericTypeInspector
+  name: GenericTypeInspector
+  href: api/MASES.JCOReflector.Proxy.GenericTypeInspector.html
+  commentId: T:MASES.JCOReflector.Proxy.GenericTypeInspector
+  fullName: MASES.JCOReflector.Proxy.GenericTypeInspector
+  nameWithType: GenericTypeInspector
+- uid: MASES.JCOReflector.Proxy.GenericTypeInspector.GetTypeArguments(System.Object,System.String)
+  name: GetTypeArguments(object, string)
+  href: api/MASES.JCOReflector.Proxy.GenericTypeInspector.html#MASES_JCOReflector_Proxy_GenericTypeInspector_GetTypeArguments_System_Object_System_String_
+  commentId: M:MASES.JCOReflector.Proxy.GenericTypeInspector.GetTypeArguments(System.Object,System.String)
+  name.vb: GetTypeArguments(Object, String)
+  fullName: MASES.JCOReflector.Proxy.GenericTypeInspector.GetTypeArguments(object, string)
+  fullName.vb: MASES.JCOReflector.Proxy.GenericTypeInspector.GetTypeArguments(Object, String)
+  nameWithType: GenericTypeInspector.GetTypeArguments(object, string)
+  nameWithType.vb: GenericTypeInspector.GetTypeArguments(Object, String)
+- uid: MASES.JCOReflector.Proxy.GenericTypeInspector.GetTypeArguments*
+  name: GetTypeArguments
+  href: api/MASES.JCOReflector.Proxy.GenericTypeInspector.html#MASES_JCOReflector_Proxy_GenericTypeInspector_GetTypeArguments_
+  commentId: Overload:MASES.JCOReflector.Proxy.GenericTypeInspector.GetTypeArguments
+  isSpec: "True"
+  fullName: MASES.JCOReflector.Proxy.GenericTypeInspector.GetTypeArguments
+  nameWithType: GenericTypeInspector.GetTypeArguments
 - uid: MASES.JCOReflector.Proxy.JCOReflectorProxy
   name: JCOReflectorProxy
   href: api/MASES.JCOReflector.Proxy.JCOReflectorProxy.html

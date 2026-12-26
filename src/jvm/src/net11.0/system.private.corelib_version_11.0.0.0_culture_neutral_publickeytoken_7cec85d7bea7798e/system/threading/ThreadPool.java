@@ -303,7 +303,7 @@ public class ThreadPool extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectQueueUserWorkItem = null;
         try {
-            retObjectQueueUserWorkItem = classType.Invoke("QueueUserWorkItem", callBack, state == null ? null : ((IJCOBridgeReflected)state).getJCOInstance(), preferLocal);
+            retObjectQueueUserWorkItem = NetGenericMethod.invoke(className, assemblyFullName, "QueueUserWorkItem", callBack, state == null ? null : ((IJCOBridgeReflected)state).getJCOInstance(), preferLocal);
             return (boolean)retObjectQueueUserWorkItem;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectQueueUserWorkItem != null ? retObjectQueueUserWorkItem.getClass() : "null"), cce);
@@ -476,7 +476,7 @@ public class ThreadPool extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectUnsafeQueueUserWorkItem = null;
         try {
-            retObjectUnsafeQueueUserWorkItem = classType.Invoke("UnsafeQueueUserWorkItem", callBack, state == null ? null : ((IJCOBridgeReflected)state).getJCOInstance(), preferLocal);
+            retObjectUnsafeQueueUserWorkItem = NetGenericMethod.invoke(className, assemblyFullName, "UnsafeQueueUserWorkItem", callBack, state == null ? null : ((IJCOBridgeReflected)state).getJCOInstance(), preferLocal);
             return (boolean)retObjectUnsafeQueueUserWorkItem;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectUnsafeQueueUserWorkItem != null ? retObjectUnsafeQueueUserWorkItem.getClass() : "null"), cce);

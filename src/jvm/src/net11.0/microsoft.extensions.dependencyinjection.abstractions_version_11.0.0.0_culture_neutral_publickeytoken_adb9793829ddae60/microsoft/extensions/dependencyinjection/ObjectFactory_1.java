@@ -135,7 +135,7 @@ public class ObjectFactory_1<T extends IJCOBridgeReflected> extends JCDelegate i
             } else {
                 retVal = Invoke(serviceProvider, arguments);
             }
-return (retVal == null) ? null : (T)retVal;
+            return (retVal == null) ? null : retVal.getJCOInstance();
         }
         catch (Throwable throwableFromJCEvent)
         {
@@ -167,7 +167,7 @@ return (retVal == null) ? null : (T)retVal;
             } else {
                 retVal = Invoke(serviceProvider, arguments);
             }
-return (retVal == null) ? null : (T)retVal;
+            return (retVal == null) ? null : retVal.getJCOInstance();
         }
         catch (Throwable throwableFromJCEvent)
         {

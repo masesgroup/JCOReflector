@@ -180,7 +180,7 @@ public class ServiceCollectionHostedServiceExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAddHostedService = null;
         try {
-            retObjectAddHostedService = classType.Invoke("AddHostedService", services == null ? null : services.getJCOInstance(), implementationFactory);
+            retObjectAddHostedService = NetGenericMethod.invoke(className, assemblyFullName, "AddHostedService", services == null ? null : services.getJCOInstance(), implementationFactory);
             return new IServiceCollectionImplementation(retObjectAddHostedService);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddHostedService != null ? retObjectAddHostedService.getClass() : "null"), cce);
@@ -212,6 +212,38 @@ public class ServiceCollectionHostedServiceExtensions extends NetObject  {
         java.lang.Object retObjectAddHostedService = null;
         try {
             retObjectAddHostedService = classType.Invoke("AddHostedService", services == null ? null : services.getJCOInstance());
+            return new IServiceCollectionImplementation(retObjectAddHostedService);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddHostedService != null ? retObjectAddHostedService.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member AddHostedService.
+     *
+     * @param <THostedService> the type of the generic argument THostedService
+     * @param typeArgumentTHostedService the argument of type {@code java.lang.Class<THostedService>}
+     * @param services the argument of type {@code IServiceCollection}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.FormatException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.ServiceCollectionHostedServiceExtensions.AddHostedService" target="_top">.NET documentation</a>
+     */
+    public static <THostedService extends IJCOBridgeReflected> IServiceCollection AddHostedService(java.lang.Class<THostedService> typeArgumentTHostedService, IServiceCollection services) throws Throwable, system.ArgumentNullException, system.PlatformNotSupportedException, system.NotSupportedException, system.ArgumentException, system.InvalidOperationException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.FormatException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectAddHostedService = null;
+        try {
+            retObjectAddHostedService = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "AddHostedService", new java.lang.Class<?>[] { typeArgumentTHostedService }, services == null ? null : services.getJCOInstance());
             return new IServiceCollectionImplementation(retObjectAddHostedService);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddHostedService != null ? retObjectAddHostedService.getClass() : "null"), cce);

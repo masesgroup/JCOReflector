@@ -1090,7 +1090,7 @@ public class Task extends NetObject implements AutoCloseable {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectWhenEach = null;
         try {
-            retObjectWhenEach = classType.Invoke("WhenEach", (java.lang.Object)toObjectFromArray(tasks));
+            retObjectWhenEach = NetGenericMethod.invoke(className, assemblyFullName, "WhenEach", (java.lang.Object)toObjectFromArray(tasks));
             return new IAsyncEnumerable_1Implementation(retObjectWhenEach);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWhenEach != null ? retObjectWhenEach.getClass() : "null"), cce);
@@ -2348,7 +2348,7 @@ public class Task extends NetObject implements AutoCloseable {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectWhenAny = null;
         try {
-            retObjectWhenAny = classType.Invoke("WhenAny", task1 == null ? null : task1.getJCOInstance(), task2 == null ? null : task2.getJCOInstance());
+            retObjectWhenAny = NetGenericMethod.invoke(className, assemblyFullName, "WhenAny", task1 == null ? null : task1.getJCOInstance(), task2 == null ? null : task2.getJCOInstance());
             return new Task_1(retObjectWhenAny);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWhenAny != null ? retObjectWhenAny.getClass() : "null"), cce);
@@ -2382,7 +2382,7 @@ public class Task extends NetObject implements AutoCloseable {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectWhenAny = null;
         try {
-            retObjectWhenAny = classType.Invoke("WhenAny", (java.lang.Object)toObjectFromArray(tasks));
+            retObjectWhenAny = NetGenericMethod.invoke(className, assemblyFullName, "WhenAny", (java.lang.Object)toObjectFromArray(tasks));
             return new Task_1(retObjectWhenAny);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWhenAny != null ? retObjectWhenAny.getClass() : "null"), cce);
@@ -2418,7 +2418,7 @@ public class Task extends NetObject implements AutoCloseable {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectWhenAll = null;
         try {
-            retObjectWhenAll = classType.Invoke("WhenAll", (java.lang.Object)toObjectFromArray(tasks));
+            retObjectWhenAll = NetGenericMethod.invoke(className, assemblyFullName, "WhenAll", (java.lang.Object)toObjectFromArray(tasks));
             return new Task_1(retObjectWhenAll);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWhenAll != null ? retObjectWhenAll.getClass() : "null"), cce);
@@ -2808,7 +2808,7 @@ public class Task extends NetObject implements AutoCloseable {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectFromResult = null;
         try {
-            retObjectFromResult = classType.Invoke("FromResult", result == null ? null : ((IJCOBridgeReflected)result).getJCOInstance());
+            retObjectFromResult = NetGenericMethod.invoke(className, assemblyFullName, "FromResult", result == null ? null : ((IJCOBridgeReflected)result).getJCOInstance());
             return new Task_1(retObjectFromResult);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromResult != null ? retObjectFromResult.getClass() : "null"), cce);

@@ -266,7 +266,7 @@ public class JsonContent extends system.net.http.HttpContent  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", inputValue == null ? null : ((IJCOBridgeReflected)inputValue).getJCOInstance(), mediaType == null ? null : mediaType.getJCOInstance(), options == null ? null : options.getJCOInstance());
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", inputValue == null ? null : ((IJCOBridgeReflected)inputValue).getJCOInstance(), mediaType == null ? null : mediaType.getJCOInstance(), options == null ? null : options.getJCOInstance());
             return new JsonContent(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
@@ -303,7 +303,7 @@ public class JsonContent extends system.net.http.HttpContent  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", inputValue == null ? null : ((IJCOBridgeReflected)inputValue).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), mediaType == null ? null : mediaType.getJCOInstance());
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", inputValue == null ? null : ((IJCOBridgeReflected)inputValue).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), mediaType == null ? null : mediaType.getJCOInstance());
             return new JsonContent(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);

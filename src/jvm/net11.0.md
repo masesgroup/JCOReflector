@@ -318,15 +318,15 @@ Parsed assemblies are:
 >   * Delegates = 419
 >   * Classes
 >     * Constructors = 7370
->     * Methods = 41075
->     * Properties = 20206
+>     * Methods = 41074
+>     * Properties = 20205
 >     * Events = 1839
-> * Implemented Types = 8118
+> * Implemented Types = 8116
 >   * Enumerators = 25
 >   * Delegates = 415
 >   * Enums = 1306
 >     * Flags = 279
->   * Interfaces = 484
+>   * Interfaces = 482
 >   * Classes = 5888
 >     * Exceptions = 242
 >     * Constructors = 6539
@@ -334,7 +334,7 @@ Parsed assemblies are:
 >       * Duplicated Methods = 1200
 >     * Properties = 19541
 >     * Events = 1832
-> * Discarded Types = 20729
+> * Discarded Types = 20731
 >   * Non Public = 20610
 >   * Generic = 40
 >   * Internals = 26

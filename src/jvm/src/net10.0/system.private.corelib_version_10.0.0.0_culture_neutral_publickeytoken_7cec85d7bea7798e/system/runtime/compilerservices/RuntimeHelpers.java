@@ -205,6 +205,29 @@ public class RuntimeHelpers extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member IsReferenceOrContainsReferences.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Runtime.CompilerServices.RuntimeHelpers.IsReferenceOrContainsReferences" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> boolean IsReferenceOrContainsReferences(java.lang.Class<T> typeArgumentT) throws Throwable {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectIsReferenceOrContainsReferences = null;
+        try {
+            retObjectIsReferenceOrContainsReferences = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "IsReferenceOrContainsReferences", new java.lang.Class<?>[] { typeArgumentT });
+            return (boolean)retObjectIsReferenceOrContainsReferences;
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectIsReferenceOrContainsReferences != null ? retObjectIsReferenceOrContainsReferences.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member TryEnsureSufficientExecutionStack.
      *
      * @return the value returned by the .NET member

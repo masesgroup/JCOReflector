@@ -122,7 +122,7 @@ public class Converter_2<TInput extends IJCOBridgeReflected, TOutput extends IJC
             } else {
                 retVal = Invoke(input);
             }
-return (retVal == null) ? null : (TOutput)retVal;
+            return (retVal == null) ? null : retVal.getJCOInstance();
         }
         catch (Throwable throwableFromJCEvent)
         {
@@ -143,7 +143,7 @@ return (retVal == null) ? null : (TOutput)retVal;
             } else {
                 retVal = Invoke(input);
             }
-return (retVal == null) ? null : (TOutput)retVal;
+            return (retVal == null) ? null : retVal.getJCOInstance();
         }
         catch (Throwable throwableFromJCEvent)
         {

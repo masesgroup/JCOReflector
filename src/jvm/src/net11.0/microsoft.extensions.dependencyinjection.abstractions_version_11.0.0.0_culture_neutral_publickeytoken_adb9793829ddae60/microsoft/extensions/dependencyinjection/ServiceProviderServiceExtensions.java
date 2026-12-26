@@ -311,6 +311,37 @@ public class ServiceProviderServiceExtensions extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member GetServices.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @param provider the argument of type {@code IServiceProvider}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetServices" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> IEnumerable_1 GetServices(java.lang.Class<T> typeArgumentT, IServiceProvider provider) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentNullException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectGetServices = null;
+        try {
+            retObjectGetServices = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "GetServices", new java.lang.Class<?>[] { typeArgumentT }, provider == null ? null : provider.getJCOInstance());
+            return new IEnumerable_1Implementation(retObjectGetServices);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetServices != null ? retObjectGetServices.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member GetRequiredService.
      *
      * @param provider the argument of type {@code IServiceProvider}

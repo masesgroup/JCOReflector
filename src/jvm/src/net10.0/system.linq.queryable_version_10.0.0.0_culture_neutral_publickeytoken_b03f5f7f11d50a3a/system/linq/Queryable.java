@@ -197,7 +197,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAll = null;
         try {
-            retObjectAll = classType.Invoke("All", source == null ? null : source.getJCOInstance(), predicate == null ? null : predicate.getJCOInstance());
+            retObjectAll = NetGenericMethod.invoke(className, assemblyFullName, "All", source == null ? null : source.getJCOInstance(), predicate == null ? null : predicate.getJCOInstance());
             return (boolean)retObjectAll;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectAll != null ? retObjectAll.getClass() : "null"), cce);
@@ -233,7 +233,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAny = null;
         try {
-            retObjectAny = classType.Invoke("Any", source == null ? null : source.getJCOInstance(), predicate == null ? null : predicate.getJCOInstance());
+            retObjectAny = NetGenericMethod.invoke(className, assemblyFullName, "Any", source == null ? null : source.getJCOInstance(), predicate == null ? null : predicate.getJCOInstance());
             return (boolean)retObjectAny;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectAny != null ? retObjectAny.getClass() : "null"), cce);
@@ -268,7 +268,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAny = null;
         try {
-            retObjectAny = classType.Invoke("Any", source == null ? null : source.getJCOInstance());
+            retObjectAny = NetGenericMethod.invoke(className, assemblyFullName, "Any", source == null ? null : source.getJCOInstance());
             return (boolean)retObjectAny;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectAny != null ? retObjectAny.getClass() : "null"), cce);
@@ -304,7 +304,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectContains = null;
         try {
-            retObjectContains = classType.Invoke("Contains", source == null ? null : source.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectContains = NetGenericMethod.invoke(className, assemblyFullName, "Contains", source == null ? null : source.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return (boolean)retObjectContains;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectContains != null ? retObjectContains.getClass() : "null"), cce);
@@ -339,7 +339,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectContains = null;
         try {
-            retObjectContains = classType.Invoke("Contains", source == null ? null : source.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
+            retObjectContains = NetGenericMethod.invoke(className, assemblyFullName, "Contains", source == null ? null : source.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
             return (boolean)retObjectContains;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectContains != null ? retObjectContains.getClass() : "null"), cce);
@@ -375,7 +375,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSequenceEqual = null;
         try {
-            retObjectSequenceEqual = classType.Invoke("SequenceEqual", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectSequenceEqual = NetGenericMethod.invoke(className, assemblyFullName, "SequenceEqual", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return (boolean)retObjectSequenceEqual;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectSequenceEqual != null ? retObjectSequenceEqual.getClass() : "null"), cce);
@@ -410,7 +410,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSequenceEqual = null;
         try {
-            retObjectSequenceEqual = classType.Invoke("SequenceEqual", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance());
+            retObjectSequenceEqual = NetGenericMethod.invoke(className, assemblyFullName, "SequenceEqual", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance());
             return (boolean)retObjectSequenceEqual;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectSequenceEqual != null ? retObjectSequenceEqual.getClass() : "null"), cce);
@@ -506,7 +506,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAverage = null;
         try {
-            retObjectAverage = classType.Invoke("Average", source == null ? null : source.getJCOInstance(), selector == null ? null : selector.getJCOInstance());
+            retObjectAverage = NetGenericMethod.invoke(className, assemblyFullName, "Average", source == null ? null : source.getJCOInstance(), selector == null ? null : selector.getJCOInstance());
             return (double)retObjectAverage;
         } catch (java.lang.ClassCastException cce) {
             boolean reportAverageError = true;
@@ -628,7 +628,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSum = null;
         try {
-            retObjectSum = classType.Invoke("Sum", source == null ? null : source.getJCOInstance(), selector == null ? null : selector.getJCOInstance());
+            retObjectSum = NetGenericMethod.invoke(className, assemblyFullName, "Sum", source == null ? null : source.getJCOInstance(), selector == null ? null : selector.getJCOInstance());
             return (double)retObjectSum;
         } catch (java.lang.ClassCastException cce) {
             boolean reportSumError = true;
@@ -690,7 +690,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCount = null;
         try {
-            retObjectCount = classType.Invoke("Count", source == null ? null : source.getJCOInstance(), predicate == null ? null : predicate.getJCOInstance());
+            retObjectCount = NetGenericMethod.invoke(className, assemblyFullName, "Count", source == null ? null : source.getJCOInstance(), predicate == null ? null : predicate.getJCOInstance());
             return (int)retObjectCount;
         } catch (java.lang.ClassCastException cce) {
             boolean reportCountError = true;
@@ -751,7 +751,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCount = null;
         try {
-            retObjectCount = classType.Invoke("Count", source == null ? null : source.getJCOInstance());
+            retObjectCount = NetGenericMethod.invoke(className, assemblyFullName, "Count", source == null ? null : source.getJCOInstance());
             return (int)retObjectCount;
         } catch (java.lang.ClassCastException cce) {
             boolean reportCountError = true;
@@ -813,7 +813,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLongCount = null;
         try {
-            retObjectLongCount = classType.Invoke("LongCount", source == null ? null : source.getJCOInstance(), predicate == null ? null : predicate.getJCOInstance());
+            retObjectLongCount = NetGenericMethod.invoke(className, assemblyFullName, "LongCount", source == null ? null : source.getJCOInstance(), predicate == null ? null : predicate.getJCOInstance());
             return (long)retObjectLongCount;
         } catch (java.lang.ClassCastException cce) {
             boolean reportLongCountError = true;
@@ -874,7 +874,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLongCount = null;
         try {
-            retObjectLongCount = classType.Invoke("LongCount", source == null ? null : source.getJCOInstance());
+            retObjectLongCount = NetGenericMethod.invoke(className, assemblyFullName, "LongCount", source == null ? null : source.getJCOInstance());
             return (long)retObjectLongCount;
         } catch (java.lang.ClassCastException cce) {
             boolean reportLongCountError = true;
@@ -935,7 +935,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOrder = null;
         try {
-            retObjectOrder = classType.Invoke("Order", source == null ? null : source.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectOrder = NetGenericMethod.invoke(className, assemblyFullName, "Order", source == null ? null : source.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new IOrderedQueryable_1Implementation(retObjectOrder);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrder != null ? retObjectOrder.getClass() : "null"), cce);
@@ -970,7 +970,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOrder = null;
         try {
-            retObjectOrder = classType.Invoke("Order", source == null ? null : source.getJCOInstance());
+            retObjectOrder = NetGenericMethod.invoke(className, assemblyFullName, "Order", source == null ? null : source.getJCOInstance());
             return new IOrderedQueryable_1Implementation(retObjectOrder);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrder != null ? retObjectOrder.getClass() : "null"), cce);
@@ -1005,7 +1005,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOrderDescending = null;
         try {
-            retObjectOrderDescending = classType.Invoke("OrderDescending", source == null ? null : source.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectOrderDescending = NetGenericMethod.invoke(className, assemblyFullName, "OrderDescending", source == null ? null : source.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new IOrderedQueryable_1Implementation(retObjectOrderDescending);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderDescending != null ? retObjectOrderDescending.getClass() : "null"), cce);
@@ -1040,7 +1040,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOrderDescending = null;
         try {
-            retObjectOrderDescending = classType.Invoke("OrderDescending", source == null ? null : source.getJCOInstance());
+            retObjectOrderDescending = NetGenericMethod.invoke(className, assemblyFullName, "OrderDescending", source == null ? null : source.getJCOInstance());
             return new IOrderedQueryable_1Implementation(retObjectOrderDescending);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderDescending != null ? retObjectOrderDescending.getClass() : "null"), cce);
@@ -1078,7 +1078,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOrderBy = null;
         try {
-            retObjectOrderBy = classType.Invoke("OrderBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectOrderBy = NetGenericMethod.invoke(className, assemblyFullName, "OrderBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new IOrderedQueryable_1Implementation(retObjectOrderBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderBy != null ? retObjectOrderBy.getClass() : "null"), cce);
@@ -1115,7 +1115,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOrderBy = null;
         try {
-            retObjectOrderBy = classType.Invoke("OrderBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
+            retObjectOrderBy = NetGenericMethod.invoke(className, assemblyFullName, "OrderBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
             return new IOrderedQueryable_1Implementation(retObjectOrderBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderBy != null ? retObjectOrderBy.getClass() : "null"), cce);
@@ -1153,7 +1153,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOrderByDescending = null;
         try {
-            retObjectOrderByDescending = classType.Invoke("OrderByDescending", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectOrderByDescending = NetGenericMethod.invoke(className, assemblyFullName, "OrderByDescending", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new IOrderedQueryable_1Implementation(retObjectOrderByDescending);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderByDescending != null ? retObjectOrderByDescending.getClass() : "null"), cce);
@@ -1190,7 +1190,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOrderByDescending = null;
         try {
-            retObjectOrderByDescending = classType.Invoke("OrderByDescending", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
+            retObjectOrderByDescending = NetGenericMethod.invoke(className, assemblyFullName, "OrderByDescending", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
             return new IOrderedQueryable_1Implementation(retObjectOrderByDescending);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderByDescending != null ? retObjectOrderByDescending.getClass() : "null"), cce);
@@ -1228,7 +1228,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectThenBy = null;
         try {
-            retObjectThenBy = classType.Invoke("ThenBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectThenBy = NetGenericMethod.invoke(className, assemblyFullName, "ThenBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new IOrderedQueryable_1Implementation(retObjectThenBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThenBy != null ? retObjectThenBy.getClass() : "null"), cce);
@@ -1265,7 +1265,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectThenBy = null;
         try {
-            retObjectThenBy = classType.Invoke("ThenBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
+            retObjectThenBy = NetGenericMethod.invoke(className, assemblyFullName, "ThenBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
             return new IOrderedQueryable_1Implementation(retObjectThenBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThenBy != null ? retObjectThenBy.getClass() : "null"), cce);
@@ -1303,7 +1303,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectThenByDescending = null;
         try {
-            retObjectThenByDescending = classType.Invoke("ThenByDescending", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectThenByDescending = NetGenericMethod.invoke(className, assemblyFullName, "ThenByDescending", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new IOrderedQueryable_1Implementation(retObjectThenByDescending);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThenByDescending != null ? retObjectThenByDescending.getClass() : "null"), cce);
@@ -1340,7 +1340,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectThenByDescending = null;
         try {
-            retObjectThenByDescending = classType.Invoke("ThenByDescending", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
+            retObjectThenByDescending = NetGenericMethod.invoke(className, assemblyFullName, "ThenByDescending", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
             return new IOrderedQueryable_1Implementation(retObjectThenByDescending);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThenByDescending != null ? retObjectThenByDescending.getClass() : "null"), cce);
@@ -1414,7 +1414,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCountBy = null;
         try {
-            retObjectCountBy = classType.Invoke("CountBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectCountBy = NetGenericMethod.invoke(className, assemblyFullName, "CountBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new IQueryable_1Implementation(retObjectCountBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCountBy != null ? retObjectCountBy.getClass() : "null"), cce);
@@ -1456,7 +1456,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAggregateBy = null;
         try {
-            retObjectAggregateBy = classType.Invoke("AggregateBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), seedSelector == null ? null : seedSelector.getJCOInstance(), func == null ? null : func.getJCOInstance(), keyComparer == null ? null : keyComparer.getJCOInstance());
+            retObjectAggregateBy = NetGenericMethod.invoke(className, assemblyFullName, "AggregateBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), seedSelector == null ? null : seedSelector.getJCOInstance(), func == null ? null : func.getJCOInstance(), keyComparer == null ? null : keyComparer.getJCOInstance());
             return new IQueryable_1Implementation(retObjectAggregateBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAggregateBy != null ? retObjectAggregateBy.getClass() : "null"), cce);
@@ -1498,7 +1498,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAggregateBy = null;
         try {
-            retObjectAggregateBy = classType.Invoke("AggregateBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), seed == null ? null : ((IJCOBridgeReflected)seed).getJCOInstance(), func == null ? null : func.getJCOInstance(), keyComparer == null ? null : keyComparer.getJCOInstance());
+            retObjectAggregateBy = NetGenericMethod.invoke(className, assemblyFullName, "AggregateBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), seed == null ? null : ((IJCOBridgeReflected)seed).getJCOInstance(), func == null ? null : func.getJCOInstance(), keyComparer == null ? null : keyComparer.getJCOInstance());
             return new IQueryable_1Implementation(retObjectAggregateBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAggregateBy != null ? retObjectAggregateBy.getClass() : "null"), cce);
@@ -1539,7 +1539,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGroupBy = null;
         try {
-            retObjectGroupBy = classType.Invoke("GroupBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), elementSelector == null ? null : elementSelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectGroupBy = NetGenericMethod.invoke(className, assemblyFullName, "GroupBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), elementSelector == null ? null : elementSelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new IQueryable_1Implementation(retObjectGroupBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
@@ -1578,7 +1578,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGroupBy = null;
         try {
-            retObjectGroupBy = classType.Invoke("GroupBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), elementSelector == null ? null : elementSelector.getJCOInstance());
+            retObjectGroupBy = NetGenericMethod.invoke(className, assemblyFullName, "GroupBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), elementSelector == null ? null : elementSelector.getJCOInstance());
             return new IQueryable_1Implementation(retObjectGroupBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
@@ -1616,7 +1616,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGroupBy = null;
         try {
-            retObjectGroupBy = classType.Invoke("GroupBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectGroupBy = NetGenericMethod.invoke(className, assemblyFullName, "GroupBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new IQueryable_1Implementation(retObjectGroupBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
@@ -1653,7 +1653,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGroupBy = null;
         try {
-            retObjectGroupBy = classType.Invoke("GroupBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
+            retObjectGroupBy = NetGenericMethod.invoke(className, assemblyFullName, "GroupBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
             return new IQueryable_1Implementation(retObjectGroupBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
@@ -1688,7 +1688,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIndex = null;
         try {
-            retObjectIndex = classType.Invoke("Index", source == null ? null : source.getJCOInstance());
+            retObjectIndex = NetGenericMethod.invoke(className, assemblyFullName, "Index", source == null ? null : source.getJCOInstance());
             return new IQueryable_1Implementation(retObjectIndex);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIndex != null ? retObjectIndex.getClass() : "null"), cce);
@@ -1724,7 +1724,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectZip = null;
         try {
-            retObjectZip = classType.Invoke("Zip", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance());
+            retObjectZip = NetGenericMethod.invoke(className, assemblyFullName, "Zip", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance());
             return new IQueryable_1Implementation(retObjectZip);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectZip != null ? retObjectZip.getClass() : "null"), cce);
@@ -1762,7 +1762,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectZip = null;
         try {
-            retObjectZip = classType.Invoke("Zip", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), source3 == null ? null : source3.getJCOInstance());
+            retObjectZip = NetGenericMethod.invoke(className, assemblyFullName, "Zip", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), source3 == null ? null : source3.getJCOInstance());
             return new IQueryable_1Implementation(retObjectZip);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectZip != null ? retObjectZip.getClass() : "null"), cce);
@@ -1794,7 +1794,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsQueryable = null;
         try {
-            retObjectAsQueryable = classType.Invoke("AsQueryable", source == null ? null : source.getJCOInstance());
+            retObjectAsQueryable = NetGenericMethod.invoke(className, assemblyFullName, "AsQueryable", source == null ? null : source.getJCOInstance());
             return new IQueryable_1Implementation(retObjectAsQueryable);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsQueryable != null ? retObjectAsQueryable.getClass() : "null"), cce);
@@ -1839,6 +1839,42 @@ public class Queryable extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member Cast.
+     *
+     * @param <TResult> the type of the generic argument TResult
+     * @param typeArgumentTResult the argument of type {@code java.lang.Class<TResult>}
+     * @param source the argument of type {@code IQueryable}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.RankException if the .NET member raises it
+     * @throws system.ArrayTypeMismatchException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.BadImageFormatException if the .NET member raises it
+     * @throws system.OutOfMemoryException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Linq.Queryable.Cast" target="_top">.NET documentation</a>
+     */
+    public static <TResult extends IJCOBridgeReflected> IQueryable_1 Cast(java.lang.Class<TResult> typeArgumentTResult, IQueryable source) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.RankException, system.ArrayTypeMismatchException, system.ArgumentNullException, system.IndexOutOfRangeException, system.BadImageFormatException, system.OutOfMemoryException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCast = null;
+        try {
+            retObjectCast = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "Cast", new java.lang.Class<?>[] { typeArgumentTResult }, source == null ? null : source.getJCOInstance());
+            return new IQueryable_1Implementation(retObjectCast);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCast != null ? retObjectCast.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member GroupBy.
      *
      * @param <TSource> the type of the generic argument TSource
@@ -1872,7 +1908,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGroupBy = null;
         try {
-            retObjectGroupBy = classType.Invoke("GroupBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), elementSelector == null ? null : elementSelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectGroupBy = NetGenericMethod.invoke(className, assemblyFullName, "GroupBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), elementSelector == null ? null : elementSelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new IQueryable_1Implementation(retObjectGroupBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
@@ -1914,7 +1950,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGroupBy = null;
         try {
-            retObjectGroupBy = classType.Invoke("GroupBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), elementSelector == null ? null : elementSelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance());
+            retObjectGroupBy = NetGenericMethod.invoke(className, assemblyFullName, "GroupBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), elementSelector == null ? null : elementSelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance());
             return new IQueryable_1Implementation(retObjectGroupBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
@@ -1957,7 +1993,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGroupJoin = null;
         try {
-            retObjectGroupJoin = classType.Invoke("GroupJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectGroupJoin = NetGenericMethod.invoke(className, assemblyFullName, "GroupJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new IQueryable_1Implementation(retObjectGroupJoin);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupJoin != null ? retObjectGroupJoin.getClass() : "null"), cce);
@@ -1999,7 +2035,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGroupJoin = null;
         try {
-            retObjectGroupJoin = classType.Invoke("GroupJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance());
+            retObjectGroupJoin = NetGenericMethod.invoke(className, assemblyFullName, "GroupJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance());
             return new IQueryable_1Implementation(retObjectGroupJoin);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupJoin != null ? retObjectGroupJoin.getClass() : "null"), cce);
@@ -2042,7 +2078,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectJoin = null;
         try {
-            retObjectJoin = classType.Invoke("Join", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectJoin = NetGenericMethod.invoke(className, assemblyFullName, "Join", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new IQueryable_1Implementation(retObjectJoin);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectJoin != null ? retObjectJoin.getClass() : "null"), cce);
@@ -2084,7 +2120,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectJoin = null;
         try {
-            retObjectJoin = classType.Invoke("Join", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance());
+            retObjectJoin = NetGenericMethod.invoke(className, assemblyFullName, "Join", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance());
             return new IQueryable_1Implementation(retObjectJoin);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectJoin != null ? retObjectJoin.getClass() : "null"), cce);
@@ -2127,7 +2163,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLeftJoin = null;
         try {
-            retObjectLeftJoin = classType.Invoke("LeftJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectLeftJoin = NetGenericMethod.invoke(className, assemblyFullName, "LeftJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new IQueryable_1Implementation(retObjectLeftJoin);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLeftJoin != null ? retObjectLeftJoin.getClass() : "null"), cce);
@@ -2169,7 +2205,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLeftJoin = null;
         try {
-            retObjectLeftJoin = classType.Invoke("LeftJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance());
+            retObjectLeftJoin = NetGenericMethod.invoke(className, assemblyFullName, "LeftJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance());
             return new IQueryable_1Implementation(retObjectLeftJoin);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLeftJoin != null ? retObjectLeftJoin.getClass() : "null"), cce);
@@ -2214,6 +2250,42 @@ public class Queryable extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member OfType.
+     *
+     * @param <TResult> the type of the generic argument TResult
+     * @param typeArgumentTResult the argument of type {@code java.lang.Class<TResult>}
+     * @param source the argument of type {@code IQueryable}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.RankException if the .NET member raises it
+     * @throws system.ArrayTypeMismatchException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.BadImageFormatException if the .NET member raises it
+     * @throws system.OutOfMemoryException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Linq.Queryable.OfType" target="_top">.NET documentation</a>
+     */
+    public static <TResult extends IJCOBridgeReflected> IQueryable_1 OfType(java.lang.Class<TResult> typeArgumentTResult, IQueryable source) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.RankException, system.ArrayTypeMismatchException, system.ArgumentNullException, system.IndexOutOfRangeException, system.BadImageFormatException, system.OutOfMemoryException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectOfType = null;
+        try {
+            retObjectOfType = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "OfType", new java.lang.Class<?>[] { typeArgumentTResult }, source == null ? null : source.getJCOInstance());
+            return new IQueryable_1Implementation(retObjectOfType);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOfType != null ? retObjectOfType.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member RightJoin.
      *
      * @param <TOuter> the type of the generic argument TOuter
@@ -2247,7 +2319,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectRightJoin = null;
         try {
-            retObjectRightJoin = classType.Invoke("RightJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectRightJoin = NetGenericMethod.invoke(className, assemblyFullName, "RightJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new IQueryable_1Implementation(retObjectRightJoin);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRightJoin != null ? retObjectRightJoin.getClass() : "null"), cce);
@@ -2289,7 +2361,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectRightJoin = null;
         try {
-            retObjectRightJoin = classType.Invoke("RightJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance());
+            retObjectRightJoin = NetGenericMethod.invoke(className, assemblyFullName, "RightJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector == null ? null : outerKeySelector.getJCOInstance(), innerKeySelector == null ? null : innerKeySelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance());
             return new IQueryable_1Implementation(retObjectRightJoin);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRightJoin != null ? retObjectRightJoin.getClass() : "null"), cce);
@@ -2326,7 +2398,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSelect = null;
         try {
-            retObjectSelect = classType.Invoke("Select", source == null ? null : source.getJCOInstance(), selector == null ? null : selector.getJCOInstance());
+            retObjectSelect = NetGenericMethod.invoke(className, assemblyFullName, "Select", source == null ? null : source.getJCOInstance(), selector == null ? null : selector.getJCOInstance());
             return new IQueryable_1Implementation(retObjectSelect);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
@@ -2365,7 +2437,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSelectMany = null;
         try {
-            retObjectSelectMany = classType.Invoke("SelectMany", source == null ? null : source.getJCOInstance(), collectionSelector == null ? null : collectionSelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance());
+            retObjectSelectMany = NetGenericMethod.invoke(className, assemblyFullName, "SelectMany", source == null ? null : source.getJCOInstance(), collectionSelector == null ? null : collectionSelector.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance());
             return new IQueryable_1Implementation(retObjectSelectMany);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectMany != null ? retObjectSelectMany.getClass() : "null"), cce);
@@ -2402,7 +2474,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSelectMany = null;
         try {
-            retObjectSelectMany = classType.Invoke("SelectMany", source == null ? null : source.getJCOInstance(), selector == null ? null : selector.getJCOInstance());
+            retObjectSelectMany = NetGenericMethod.invoke(className, assemblyFullName, "SelectMany", source == null ? null : source.getJCOInstance(), selector == null ? null : selector.getJCOInstance());
             return new IQueryable_1Implementation(retObjectSelectMany);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectMany != null ? retObjectSelectMany.getClass() : "null"), cce);
@@ -2440,7 +2512,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectZip = null;
         try {
-            retObjectZip = classType.Invoke("Zip", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance());
+            retObjectZip = NetGenericMethod.invoke(className, assemblyFullName, "Zip", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), resultSelector == null ? null : resultSelector.getJCOInstance());
             return new IQueryable_1Implementation(retObjectZip);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectZip != null ? retObjectZip.getClass() : "null"), cce);
@@ -2475,7 +2547,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectChunk = null;
         try {
-            retObjectChunk = classType.Invoke("Chunk", source == null ? null : source.getJCOInstance(), size);
+            retObjectChunk = NetGenericMethod.invoke(className, assemblyFullName, "Chunk", source == null ? null : source.getJCOInstance(), size);
             return new IQueryable_1Implementation(retObjectChunk);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChunk != null ? retObjectChunk.getClass() : "null"), cce);
@@ -2510,7 +2582,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAppend = null;
         try {
-            retObjectAppend = classType.Invoke("Append", source == null ? null : source.getJCOInstance(), element == null ? null : ((IJCOBridgeReflected)element).getJCOInstance());
+            retObjectAppend = NetGenericMethod.invoke(className, assemblyFullName, "Append", source == null ? null : source.getJCOInstance(), element == null ? null : ((IJCOBridgeReflected)element).getJCOInstance());
             return new IQueryable_1Implementation(retObjectAppend);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAppend != null ? retObjectAppend.getClass() : "null"), cce);
@@ -2545,7 +2617,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectConcat = null;
         try {
-            retObjectConcat = classType.Invoke("Concat", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance());
+            retObjectConcat = NetGenericMethod.invoke(className, assemblyFullName, "Concat", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance());
             return new IQueryable_1Implementation(retObjectConcat);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConcat != null ? retObjectConcat.getClass() : "null"), cce);
@@ -2580,7 +2652,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDefaultIfEmpty = null;
         try {
-            retObjectDefaultIfEmpty = classType.Invoke("DefaultIfEmpty", source == null ? null : source.getJCOInstance(), defaultValue == null ? null : ((IJCOBridgeReflected)defaultValue).getJCOInstance());
+            retObjectDefaultIfEmpty = NetGenericMethod.invoke(className, assemblyFullName, "DefaultIfEmpty", source == null ? null : source.getJCOInstance(), defaultValue == null ? null : ((IJCOBridgeReflected)defaultValue).getJCOInstance());
             return new IQueryable_1Implementation(retObjectDefaultIfEmpty);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultIfEmpty != null ? retObjectDefaultIfEmpty.getClass() : "null"), cce);
@@ -2615,7 +2687,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDefaultIfEmpty = null;
         try {
-            retObjectDefaultIfEmpty = classType.Invoke("DefaultIfEmpty", source == null ? null : source.getJCOInstance());
+            retObjectDefaultIfEmpty = NetGenericMethod.invoke(className, assemblyFullName, "DefaultIfEmpty", source == null ? null : source.getJCOInstance());
             return new IQueryable_1Implementation(retObjectDefaultIfEmpty);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultIfEmpty != null ? retObjectDefaultIfEmpty.getClass() : "null"), cce);
@@ -2650,7 +2722,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDistinct = null;
         try {
-            retObjectDistinct = classType.Invoke("Distinct", source == null ? null : source.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectDistinct = NetGenericMethod.invoke(className, assemblyFullName, "Distinct", source == null ? null : source.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new IQueryable_1Implementation(retObjectDistinct);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDistinct != null ? retObjectDistinct.getClass() : "null"), cce);
@@ -2685,7 +2757,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDistinct = null;
         try {
-            retObjectDistinct = classType.Invoke("Distinct", source == null ? null : source.getJCOInstance());
+            retObjectDistinct = NetGenericMethod.invoke(className, assemblyFullName, "Distinct", source == null ? null : source.getJCOInstance());
             return new IQueryable_1Implementation(retObjectDistinct);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDistinct != null ? retObjectDistinct.getClass() : "null"), cce);
@@ -2723,7 +2795,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDistinctBy = null;
         try {
-            retObjectDistinctBy = classType.Invoke("DistinctBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectDistinctBy = NetGenericMethod.invoke(className, assemblyFullName, "DistinctBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new IQueryable_1Implementation(retObjectDistinctBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDistinctBy != null ? retObjectDistinctBy.getClass() : "null"), cce);
@@ -2760,7 +2832,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDistinctBy = null;
         try {
-            retObjectDistinctBy = classType.Invoke("DistinctBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
+            retObjectDistinctBy = NetGenericMethod.invoke(className, assemblyFullName, "DistinctBy", source == null ? null : source.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
             return new IQueryable_1Implementation(retObjectDistinctBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDistinctBy != null ? retObjectDistinctBy.getClass() : "null"), cce);
@@ -2796,7 +2868,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectExcept = null;
         try {
-            retObjectExcept = classType.Invoke("Except", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectExcept = NetGenericMethod.invoke(className, assemblyFullName, "Except", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new IQueryable_1Implementation(retObjectExcept);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExcept != null ? retObjectExcept.getClass() : "null"), cce);
@@ -2831,7 +2903,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectExcept = null;
         try {
-            retObjectExcept = classType.Invoke("Except", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance());
+            retObjectExcept = NetGenericMethod.invoke(className, assemblyFullName, "Except", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance());
             return new IQueryable_1Implementation(retObjectExcept);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExcept != null ? retObjectExcept.getClass() : "null"), cce);
@@ -2870,7 +2942,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectExceptBy = null;
         try {
-            retObjectExceptBy = classType.Invoke("ExceptBy", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectExceptBy = NetGenericMethod.invoke(className, assemblyFullName, "ExceptBy", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new IQueryable_1Implementation(retObjectExceptBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExceptBy != null ? retObjectExceptBy.getClass() : "null"), cce);
@@ -2907,7 +2979,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectExceptBy = null;
         try {
-            retObjectExceptBy = classType.Invoke("ExceptBy", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
+            retObjectExceptBy = NetGenericMethod.invoke(className, assemblyFullName, "ExceptBy", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
             return new IQueryable_1Implementation(retObjectExceptBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExceptBy != null ? retObjectExceptBy.getClass() : "null"), cce);
@@ -2943,7 +3015,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIntersect = null;
         try {
-            retObjectIntersect = classType.Invoke("Intersect", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectIntersect = NetGenericMethod.invoke(className, assemblyFullName, "Intersect", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new IQueryable_1Implementation(retObjectIntersect);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntersect != null ? retObjectIntersect.getClass() : "null"), cce);
@@ -2978,7 +3050,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIntersect = null;
         try {
-            retObjectIntersect = classType.Invoke("Intersect", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance());
+            retObjectIntersect = NetGenericMethod.invoke(className, assemblyFullName, "Intersect", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance());
             return new IQueryable_1Implementation(retObjectIntersect);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntersect != null ? retObjectIntersect.getClass() : "null"), cce);
@@ -3017,7 +3089,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIntersectBy = null;
         try {
-            retObjectIntersectBy = classType.Invoke("IntersectBy", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectIntersectBy = NetGenericMethod.invoke(className, assemblyFullName, "IntersectBy", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new IQueryable_1Implementation(retObjectIntersectBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntersectBy != null ? retObjectIntersectBy.getClass() : "null"), cce);
@@ -3054,7 +3126,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIntersectBy = null;
         try {
-            retObjectIntersectBy = classType.Invoke("IntersectBy", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
+            retObjectIntersectBy = NetGenericMethod.invoke(className, assemblyFullName, "IntersectBy", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
             return new IQueryable_1Implementation(retObjectIntersectBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntersectBy != null ? retObjectIntersectBy.getClass() : "null"), cce);
@@ -3089,7 +3161,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPrepend = null;
         try {
-            retObjectPrepend = classType.Invoke("Prepend", source == null ? null : source.getJCOInstance(), element == null ? null : ((IJCOBridgeReflected)element).getJCOInstance());
+            retObjectPrepend = NetGenericMethod.invoke(className, assemblyFullName, "Prepend", source == null ? null : source.getJCOInstance(), element == null ? null : ((IJCOBridgeReflected)element).getJCOInstance());
             return new IQueryable_1Implementation(retObjectPrepend);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrepend != null ? retObjectPrepend.getClass() : "null"), cce);
@@ -3124,7 +3196,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectReverse = null;
         try {
-            retObjectReverse = classType.Invoke("Reverse", source == null ? null : source.getJCOInstance());
+            retObjectReverse = NetGenericMethod.invoke(className, assemblyFullName, "Reverse", source == null ? null : source.getJCOInstance());
             return new IQueryable_1Implementation(retObjectReverse);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReverse != null ? retObjectReverse.getClass() : "null"), cce);
@@ -3159,7 +3231,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectShuffle = null;
         try {
-            retObjectShuffle = classType.Invoke("Shuffle", source == null ? null : source.getJCOInstance());
+            retObjectShuffle = NetGenericMethod.invoke(className, assemblyFullName, "Shuffle", source == null ? null : source.getJCOInstance());
             return new IQueryable_1Implementation(retObjectShuffle);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShuffle != null ? retObjectShuffle.getClass() : "null"), cce);
@@ -3194,7 +3266,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSkip = null;
         try {
-            retObjectSkip = classType.Invoke("Skip", source == null ? null : source.getJCOInstance(), count);
+            retObjectSkip = NetGenericMethod.invoke(className, assemblyFullName, "Skip", source == null ? null : source.getJCOInstance(), count);
             return new IQueryable_1Implementation(retObjectSkip);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSkip != null ? retObjectSkip.getClass() : "null"), cce);
@@ -3229,7 +3301,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSkipLast = null;
         try {
-            retObjectSkipLast = classType.Invoke("SkipLast", source == null ? null : source.getJCOInstance(), count);
+            retObjectSkipLast = NetGenericMethod.invoke(className, assemblyFullName, "SkipLast", source == null ? null : source.getJCOInstance(), count);
             return new IQueryable_1Implementation(retObjectSkipLast);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSkipLast != null ? retObjectSkipLast.getClass() : "null"), cce);
@@ -3265,7 +3337,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSkipWhile = null;
         try {
-            retObjectSkipWhile = classType.Invoke("SkipWhile", source == null ? null : source.getJCOInstance(), predicate == null ? null : predicate.getJCOInstance());
+            retObjectSkipWhile = NetGenericMethod.invoke(className, assemblyFullName, "SkipWhile", source == null ? null : source.getJCOInstance(), predicate == null ? null : predicate.getJCOInstance());
             return new IQueryable_1Implementation(retObjectSkipWhile);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSkipWhile != null ? retObjectSkipWhile.getClass() : "null"), cce);
@@ -3300,7 +3372,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectTake = null;
         try {
-            retObjectTake = classType.Invoke("Take", source == null ? null : source.getJCOInstance(), count);
+            retObjectTake = NetGenericMethod.invoke(className, assemblyFullName, "Take", source == null ? null : source.getJCOInstance(), count);
             return new IQueryable_1Implementation(retObjectTake);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTake != null ? retObjectTake.getClass() : "null"), cce);
@@ -3335,7 +3407,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectTake = null;
         try {
-            retObjectTake = classType.Invoke("Take", source == null ? null : source.getJCOInstance(), range == null ? null : range.getJCOInstance());
+            retObjectTake = NetGenericMethod.invoke(className, assemblyFullName, "Take", source == null ? null : source.getJCOInstance(), range == null ? null : range.getJCOInstance());
             return new IQueryable_1Implementation(retObjectTake);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTake != null ? retObjectTake.getClass() : "null"), cce);
@@ -3370,7 +3442,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectTakeLast = null;
         try {
-            retObjectTakeLast = classType.Invoke("TakeLast", source == null ? null : source.getJCOInstance(), count);
+            retObjectTakeLast = NetGenericMethod.invoke(className, assemblyFullName, "TakeLast", source == null ? null : source.getJCOInstance(), count);
             return new IQueryable_1Implementation(retObjectTakeLast);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTakeLast != null ? retObjectTakeLast.getClass() : "null"), cce);
@@ -3406,7 +3478,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectTakeWhile = null;
         try {
-            retObjectTakeWhile = classType.Invoke("TakeWhile", source == null ? null : source.getJCOInstance(), predicate == null ? null : predicate.getJCOInstance());
+            retObjectTakeWhile = NetGenericMethod.invoke(className, assemblyFullName, "TakeWhile", source == null ? null : source.getJCOInstance(), predicate == null ? null : predicate.getJCOInstance());
             return new IQueryable_1Implementation(retObjectTakeWhile);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTakeWhile != null ? retObjectTakeWhile.getClass() : "null"), cce);
@@ -3442,7 +3514,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectUnion = null;
         try {
-            retObjectUnion = classType.Invoke("Union", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectUnion = NetGenericMethod.invoke(className, assemblyFullName, "Union", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new IQueryable_1Implementation(retObjectUnion);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnion != null ? retObjectUnion.getClass() : "null"), cce);
@@ -3477,7 +3549,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectUnion = null;
         try {
-            retObjectUnion = classType.Invoke("Union", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance());
+            retObjectUnion = NetGenericMethod.invoke(className, assemblyFullName, "Union", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance());
             return new IQueryable_1Implementation(retObjectUnion);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnion != null ? retObjectUnion.getClass() : "null"), cce);
@@ -3516,7 +3588,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectUnionBy = null;
         try {
-            retObjectUnionBy = classType.Invoke("UnionBy", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectUnionBy = NetGenericMethod.invoke(className, assemblyFullName, "UnionBy", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new IQueryable_1Implementation(retObjectUnionBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnionBy != null ? retObjectUnionBy.getClass() : "null"), cce);
@@ -3553,7 +3625,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectUnionBy = null;
         try {
-            retObjectUnionBy = classType.Invoke("UnionBy", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
+            retObjectUnionBy = NetGenericMethod.invoke(className, assemblyFullName, "UnionBy", source1 == null ? null : source1.getJCOInstance(), source2 == null ? null : source2.getJCOInstance(), keySelector == null ? null : keySelector.getJCOInstance());
             return new IQueryable_1Implementation(retObjectUnionBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnionBy != null ? retObjectUnionBy.getClass() : "null"), cce);
@@ -3589,7 +3661,7 @@ public class Queryable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectWhere = null;
         try {
-            retObjectWhere = classType.Invoke("Where", source == null ? null : source.getJCOInstance(), predicate == null ? null : predicate.getJCOInstance());
+            retObjectWhere = NetGenericMethod.invoke(className, assemblyFullName, "Where", source == null ? null : source.getJCOInstance(), predicate == null ? null : predicate.getJCOInstance());
             return new IQueryable_1Implementation(retObjectWhere);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWhere != null ? retObjectWhere.getClass() : "null"), cce);

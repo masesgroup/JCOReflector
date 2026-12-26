@@ -1244,6 +1244,42 @@ public class DataReaderExtensions extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member GetFieldValueAsync.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @param reader the argument of type {@code DbDataReader}
+     * @param name the argument of type {@code java.lang.String}
+     * @param cancellationToken the argument of type {@code CancellationToken}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.RankException if the .NET member raises it
+     * @throws system.ArrayTypeMismatchException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.NullReferenceException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Data.DataReaderExtensions.GetFieldValueAsync" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> Task_1 GetFieldValueAsync(java.lang.Class<T> typeArgumentT, DbDataReader reader, java.lang.String name, CancellationToken cancellationToken) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.RankException, system.ArrayTypeMismatchException, system.ArgumentNullException, system.NullReferenceException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectGetFieldValueAsync = null;
+        try {
+            retObjectGetFieldValueAsync = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "GetFieldValueAsync", new java.lang.Class<?>[] { typeArgumentT }, reader == null ? null : reader.getJCOInstance(), name, cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            return new Task_1(retObjectGetFieldValueAsync);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFieldValueAsync != null ? retObjectGetFieldValueAsync.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member GetFieldType.
      *
      * @param reader the argument of type {@code DbDataReader}

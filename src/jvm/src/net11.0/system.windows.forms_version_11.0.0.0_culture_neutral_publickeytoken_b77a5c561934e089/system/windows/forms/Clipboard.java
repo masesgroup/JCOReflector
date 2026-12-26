@@ -790,7 +790,7 @@ public class Clipboard extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("SetDataAsJson", format, data == null ? null : ((IJCOBridgeReflected)data).getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "SetDataAsJson", format, data == null ? null : ((IJCOBridgeReflected)data).getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

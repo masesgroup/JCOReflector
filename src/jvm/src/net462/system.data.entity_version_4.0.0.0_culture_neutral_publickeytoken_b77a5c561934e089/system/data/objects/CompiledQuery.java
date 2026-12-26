@@ -207,7 +207,7 @@ public class CompiledQuery extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCompile = null;
         try {
-            retObjectCompile = classType.Invoke("Compile", query == null ? null : query.getJCOInstance());
+            retObjectCompile = NetGenericMethod.invoke(className, assemblyFullName, "Compile", query == null ? null : query.getJCOInstance());
             return (Func_10)retObjectCompile;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into Func_10", retObjectCompile != null ? retObjectCompile.getClass() : "null"), cce);

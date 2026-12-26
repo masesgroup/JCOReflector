@@ -183,7 +183,7 @@ public class DataRowExtensions extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("SetField", row == null ? null : row.getJCOInstance(), columnIndex, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "SetField", row == null ? null : row.getJCOInstance(), columnIndex, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,7 +217,7 @@ public class DataRowExtensions extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("SetField", row == null ? null : row.getJCOInstance(), column == null ? null : column.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "SetField", row == null ? null : row.getJCOInstance(), column == null ? null : column.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -251,7 +251,7 @@ public class DataRowExtensions extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("SetField", row == null ? null : row.getJCOInstance(), columnName, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "SetField", row == null ? null : row.getJCOInstance(), columnName, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

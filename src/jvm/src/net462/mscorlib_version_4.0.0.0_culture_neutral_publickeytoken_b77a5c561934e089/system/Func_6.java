@@ -126,7 +126,7 @@ public class Func_6<T1 extends IJCOBridgeReflected, T2 extends IJCOBridgeReflect
             } else {
                 retVal = Invoke(arg1, arg2, arg3, arg4, arg5);
             }
-return (retVal == null) ? null : (TResult)retVal;
+            return (retVal == null) ? null : retVal.getJCOInstance();
         }
         catch (Throwable throwableFromJCEvent)
         {
@@ -151,7 +151,7 @@ return (retVal == null) ? null : (TResult)retVal;
             } else {
                 retVal = Invoke(arg1, arg2, arg3, arg4, arg5);
             }
-return (retVal == null) ? null : (TResult)retVal;
+            return (retVal == null) ? null : retVal.getJCOInstance();
         }
         catch (Throwable throwableFromJCEvent)
         {

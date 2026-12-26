@@ -183,7 +183,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAll = null;
         try {
-            retObjectAll = classType.Invoke("All", vector == null ? null : vector.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectAll = NetGenericMethod.invoke(className, assemblyFullName, "All", vector == null ? null : vector.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return (boolean)retObjectAll;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectAll != null ? retObjectAll.getClass() : "null"), cce);
@@ -209,7 +209,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAllWhereAllBitsSet = null;
         try {
-            retObjectAllWhereAllBitsSet = classType.Invoke("AllWhereAllBitsSet", vector == null ? null : vector.getJCOInstance());
+            retObjectAllWhereAllBitsSet = NetGenericMethod.invoke(className, assemblyFullName, "AllWhereAllBitsSet", vector == null ? null : vector.getJCOInstance());
             return (boolean)retObjectAllWhereAllBitsSet;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectAllWhereAllBitsSet != null ? retObjectAllWhereAllBitsSet.getClass() : "null"), cce);
@@ -239,7 +239,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAny = null;
         try {
-            retObjectAny = classType.Invoke("Any", vector == null ? null : vector.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectAny = NetGenericMethod.invoke(className, assemblyFullName, "Any", vector == null ? null : vector.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return (boolean)retObjectAny;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectAny != null ? retObjectAny.getClass() : "null"), cce);
@@ -265,7 +265,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAnyWhereAllBitsSet = null;
         try {
-            retObjectAnyWhereAllBitsSet = classType.Invoke("AnyWhereAllBitsSet", vector == null ? null : vector.getJCOInstance());
+            retObjectAnyWhereAllBitsSet = NetGenericMethod.invoke(className, assemblyFullName, "AnyWhereAllBitsSet", vector == null ? null : vector.getJCOInstance());
             return (boolean)retObjectAnyWhereAllBitsSet;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectAnyWhereAllBitsSet != null ? retObjectAnyWhereAllBitsSet.getClass() : "null"), cce);
@@ -294,7 +294,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectEqualsAll = null;
         try {
-            retObjectEqualsAll = classType.Invoke("EqualsAll", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectEqualsAll = NetGenericMethod.invoke(className, assemblyFullName, "EqualsAll", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return (boolean)retObjectEqualsAll;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectEqualsAll != null ? retObjectEqualsAll.getClass() : "null"), cce);
@@ -324,7 +324,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectEqualsAny = null;
         try {
-            retObjectEqualsAny = classType.Invoke("EqualsAny", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectEqualsAny = NetGenericMethod.invoke(className, assemblyFullName, "EqualsAny", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return (boolean)retObjectEqualsAny;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectEqualsAny != null ? retObjectEqualsAny.getClass() : "null"), cce);
@@ -354,7 +354,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGreaterThanAll = null;
         try {
-            retObjectGreaterThanAll = classType.Invoke("GreaterThanAll", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectGreaterThanAll = NetGenericMethod.invoke(className, assemblyFullName, "GreaterThanAll", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return (boolean)retObjectGreaterThanAll;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectGreaterThanAll != null ? retObjectGreaterThanAll.getClass() : "null"), cce);
@@ -384,7 +384,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGreaterThanAny = null;
         try {
-            retObjectGreaterThanAny = classType.Invoke("GreaterThanAny", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectGreaterThanAny = NetGenericMethod.invoke(className, assemblyFullName, "GreaterThanAny", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return (boolean)retObjectGreaterThanAny;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectGreaterThanAny != null ? retObjectGreaterThanAny.getClass() : "null"), cce);
@@ -414,7 +414,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGreaterThanOrEqualAll = null;
         try {
-            retObjectGreaterThanOrEqualAll = classType.Invoke("GreaterThanOrEqualAll", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectGreaterThanOrEqualAll = NetGenericMethod.invoke(className, assemblyFullName, "GreaterThanOrEqualAll", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return (boolean)retObjectGreaterThanOrEqualAll;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectGreaterThanOrEqualAll != null ? retObjectGreaterThanOrEqualAll.getClass() : "null"), cce);
@@ -444,7 +444,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGreaterThanOrEqualAny = null;
         try {
-            retObjectGreaterThanOrEqualAny = classType.Invoke("GreaterThanOrEqualAny", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectGreaterThanOrEqualAny = NetGenericMethod.invoke(className, assemblyFullName, "GreaterThanOrEqualAny", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return (boolean)retObjectGreaterThanOrEqualAny;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectGreaterThanOrEqualAny != null ? retObjectGreaterThanOrEqualAny.getClass() : "null"), cce);
@@ -474,7 +474,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLessThanAll = null;
         try {
-            retObjectLessThanAll = classType.Invoke("LessThanAll", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectLessThanAll = NetGenericMethod.invoke(className, assemblyFullName, "LessThanAll", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return (boolean)retObjectLessThanAll;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectLessThanAll != null ? retObjectLessThanAll.getClass() : "null"), cce);
@@ -504,7 +504,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLessThanAny = null;
         try {
-            retObjectLessThanAny = classType.Invoke("LessThanAny", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectLessThanAny = NetGenericMethod.invoke(className, assemblyFullName, "LessThanAny", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return (boolean)retObjectLessThanAny;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectLessThanAny != null ? retObjectLessThanAny.getClass() : "null"), cce);
@@ -534,7 +534,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLessThanOrEqualAll = null;
         try {
-            retObjectLessThanOrEqualAll = classType.Invoke("LessThanOrEqualAll", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectLessThanOrEqualAll = NetGenericMethod.invoke(className, assemblyFullName, "LessThanOrEqualAll", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return (boolean)retObjectLessThanOrEqualAll;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectLessThanOrEqualAll != null ? retObjectLessThanOrEqualAll.getClass() : "null"), cce);
@@ -564,7 +564,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLessThanOrEqualAny = null;
         try {
-            retObjectLessThanOrEqualAny = classType.Invoke("LessThanOrEqualAny", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectLessThanOrEqualAny = NetGenericMethod.invoke(className, assemblyFullName, "LessThanOrEqualAny", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return (boolean)retObjectLessThanOrEqualAny;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectLessThanOrEqualAny != null ? retObjectLessThanOrEqualAny.getClass() : "null"), cce);
@@ -594,7 +594,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectNone = null;
         try {
-            retObjectNone = classType.Invoke("None", vector == null ? null : vector.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectNone = NetGenericMethod.invoke(className, assemblyFullName, "None", vector == null ? null : vector.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return (boolean)retObjectNone;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectNone != null ? retObjectNone.getClass() : "null"), cce);
@@ -620,7 +620,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectNoneWhereAllBitsSet = null;
         try {
-            retObjectNoneWhereAllBitsSet = classType.Invoke("NoneWhereAllBitsSet", vector == null ? null : vector.getJCOInstance());
+            retObjectNoneWhereAllBitsSet = NetGenericMethod.invoke(className, assemblyFullName, "NoneWhereAllBitsSet", vector == null ? null : vector.getJCOInstance());
             return (boolean)retObjectNoneWhereAllBitsSet;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectNoneWhereAllBitsSet != null ? retObjectNoneWhereAllBitsSet.getClass() : "null"), cce);
@@ -650,7 +650,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCount = null;
         try {
-            retObjectCount = classType.Invoke("Count", vector == null ? null : vector.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectCount = NetGenericMethod.invoke(className, assemblyFullName, "Count", vector == null ? null : vector.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return (int)retObjectCount;
         } catch (java.lang.ClassCastException cce) {
             boolean reportCountError = true;
@@ -702,7 +702,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCountWhereAllBitsSet = null;
         try {
-            retObjectCountWhereAllBitsSet = classType.Invoke("CountWhereAllBitsSet", vector == null ? null : vector.getJCOInstance());
+            retObjectCountWhereAllBitsSet = NetGenericMethod.invoke(className, assemblyFullName, "CountWhereAllBitsSet", vector == null ? null : vector.getJCOInstance());
             return (int)retObjectCountWhereAllBitsSet;
         } catch (java.lang.ClassCastException cce) {
             boolean reportCountWhereAllBitsSetError = true;
@@ -758,7 +758,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIndexOf = null;
         try {
-            retObjectIndexOf = classType.Invoke("IndexOf", vector == null ? null : vector.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectIndexOf = NetGenericMethod.invoke(className, assemblyFullName, "IndexOf", vector == null ? null : vector.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return (int)retObjectIndexOf;
         } catch (java.lang.ClassCastException cce) {
             boolean reportIndexOfError = true;
@@ -811,7 +811,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIndexOfWhereAllBitsSet = null;
         try {
-            retObjectIndexOfWhereAllBitsSet = classType.Invoke("IndexOfWhereAllBitsSet", vector == null ? null : vector.getJCOInstance());
+            retObjectIndexOfWhereAllBitsSet = NetGenericMethod.invoke(className, assemblyFullName, "IndexOfWhereAllBitsSet", vector == null ? null : vector.getJCOInstance());
             return (int)retObjectIndexOfWhereAllBitsSet;
         } catch (java.lang.ClassCastException cce) {
             boolean reportIndexOfWhereAllBitsSetError = true;
@@ -868,7 +868,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLastIndexOf = null;
         try {
-            retObjectLastIndexOf = classType.Invoke("LastIndexOf", vector == null ? null : vector.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectLastIndexOf = NetGenericMethod.invoke(className, assemblyFullName, "LastIndexOf", vector == null ? null : vector.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return (int)retObjectLastIndexOf;
         } catch (java.lang.ClassCastException cce) {
             boolean reportLastIndexOfError = true;
@@ -922,7 +922,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLastIndexOfWhereAllBitsSet = null;
         try {
-            retObjectLastIndexOfWhereAllBitsSet = classType.Invoke("LastIndexOfWhereAllBitsSet", vector == null ? null : vector.getJCOInstance());
+            retObjectLastIndexOfWhereAllBitsSet = NetGenericMethod.invoke(className, assemblyFullName, "LastIndexOfWhereAllBitsSet", vector == null ? null : vector.getJCOInstance());
             return (int)retObjectLastIndexOfWhereAllBitsSet;
         } catch (java.lang.ClassCastException cce) {
             boolean reportLastIndexOfWhereAllBitsSetError = true;
@@ -977,7 +977,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToVector128 = null;
         try {
-            retObjectToVector128 = classType.Invoke("ToVector128", vector == null ? null : vector.getJCOInstance());
+            retObjectToVector128 = NetGenericMethod.invoke(className, assemblyFullName, "ToVector128", vector == null ? null : vector.getJCOInstance());
             return new Vector128_1(retObjectToVector128);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToVector128 != null ? retObjectToVector128.getClass() : "null"), cce);
@@ -1006,7 +1006,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToVector128Unsafe = null;
         try {
-            retObjectToVector128Unsafe = classType.Invoke("ToVector128Unsafe", vector == null ? null : vector.getJCOInstance());
+            retObjectToVector128Unsafe = NetGenericMethod.invoke(className, assemblyFullName, "ToVector128Unsafe", vector == null ? null : vector.getJCOInstance());
             return new Vector128_1(retObjectToVector128Unsafe);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToVector128Unsafe != null ? retObjectToVector128Unsafe.getClass() : "null"), cce);
@@ -1034,7 +1034,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsByte = null;
         try {
-            retObjectAsByte = classType.Invoke("AsByte", vector == null ? null : vector.getJCOInstance());
+            retObjectAsByte = NetGenericMethod.invoke(className, assemblyFullName, "AsByte", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectAsByte);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsByte != null ? retObjectAsByte.getClass() : "null"), cce);
@@ -1347,7 +1347,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsDouble = null;
         try {
-            retObjectAsDouble = classType.Invoke("AsDouble", vector == null ? null : vector.getJCOInstance());
+            retObjectAsDouble = NetGenericMethod.invoke(className, assemblyFullName, "AsDouble", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectAsDouble);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsDouble != null ? retObjectAsDouble.getClass() : "null"), cce);
@@ -2037,7 +2037,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsInt16 = null;
         try {
-            retObjectAsInt16 = classType.Invoke("AsInt16", vector == null ? null : vector.getJCOInstance());
+            retObjectAsInt16 = NetGenericMethod.invoke(className, assemblyFullName, "AsInt16", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectAsInt16);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsInt16 != null ? retObjectAsInt16.getClass() : "null"), cce);
@@ -2208,7 +2208,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsInt32 = null;
         try {
-            retObjectAsInt32 = classType.Invoke("AsInt32", vector == null ? null : vector.getJCOInstance());
+            retObjectAsInt32 = NetGenericMethod.invoke(className, assemblyFullName, "AsInt32", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectAsInt32);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsInt32 != null ? retObjectAsInt32.getClass() : "null"), cce);
@@ -2410,7 +2410,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsInt64 = null;
         try {
-            retObjectAsInt64 = classType.Invoke("AsInt64", vector == null ? null : vector.getJCOInstance());
+            retObjectAsInt64 = NetGenericMethod.invoke(className, assemblyFullName, "AsInt64", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectAsInt64);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsInt64 != null ? retObjectAsInt64.getClass() : "null"), cce);
@@ -2580,7 +2580,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsNInt = null;
         try {
-            retObjectAsNInt = classType.Invoke("AsNInt", vector == null ? null : vector.getJCOInstance());
+            retObjectAsNInt = NetGenericMethod.invoke(className, assemblyFullName, "AsNInt", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectAsNInt);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsNInt != null ? retObjectAsNInt.getClass() : "null"), cce);
@@ -2608,7 +2608,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsSByte = null;
         try {
-            retObjectAsSByte = classType.Invoke("AsSByte", vector == null ? null : vector.getJCOInstance());
+            retObjectAsSByte = NetGenericMethod.invoke(className, assemblyFullName, "AsSByte", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectAsSByte);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsSByte != null ? retObjectAsSByte.getClass() : "null"), cce);
@@ -2754,7 +2754,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsSingle = null;
         try {
-            retObjectAsSingle = classType.Invoke("AsSingle", vector == null ? null : vector.getJCOInstance());
+            retObjectAsSingle = NetGenericMethod.invoke(className, assemblyFullName, "AsSingle", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectAsSingle);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsSingle != null ? retObjectAsSingle.getClass() : "null"), cce);
@@ -2925,7 +2925,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsUInt16 = null;
         try {
-            retObjectAsUInt16 = classType.Invoke("AsUInt16", vector == null ? null : vector.getJCOInstance());
+            retObjectAsUInt16 = NetGenericMethod.invoke(className, assemblyFullName, "AsUInt16", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectAsUInt16);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsUInt16 != null ? retObjectAsUInt16.getClass() : "null"), cce);
@@ -3067,7 +3067,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsUInt32 = null;
         try {
-            retObjectAsUInt32 = classType.Invoke("AsUInt32", vector == null ? null : vector.getJCOInstance());
+            retObjectAsUInt32 = NetGenericMethod.invoke(className, assemblyFullName, "AsUInt32", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectAsUInt32);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsUInt32 != null ? retObjectAsUInt32.getClass() : "null"), cce);
@@ -3269,7 +3269,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsUInt64 = null;
         try {
-            retObjectAsUInt64 = classType.Invoke("AsUInt64", vector == null ? null : vector.getJCOInstance());
+            retObjectAsUInt64 = NetGenericMethod.invoke(className, assemblyFullName, "AsUInt64", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectAsUInt64);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsUInt64 != null ? retObjectAsUInt64.getClass() : "null"), cce);
@@ -3439,7 +3439,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsNUInt = null;
         try {
-            retObjectAsNUInt = classType.Invoke("AsNUInt", vector == null ? null : vector.getJCOInstance());
+            retObjectAsNUInt = NetGenericMethod.invoke(className, assemblyFullName, "AsNUInt", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectAsNUInt);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsNUInt != null ? retObjectAsNUInt.getClass() : "null"), cce);
@@ -3471,7 +3471,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAbs = null;
         try {
-            retObjectAbs = classType.Invoke("Abs", vector == null ? null : vector.getJCOInstance());
+            retObjectAbs = NetGenericMethod.invoke(className, assemblyFullName, "Abs", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectAbs);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAbs != null ? retObjectAbs.getClass() : "null"), cce);
@@ -3501,7 +3501,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAdd = null;
         try {
-            retObjectAdd = classType.Invoke("Add", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectAdd = NetGenericMethod.invoke(className, assemblyFullName, "Add", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
@@ -3531,7 +3531,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAddSaturate = null;
         try {
-            retObjectAddSaturate = classType.Invoke("AddSaturate", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectAddSaturate = NetGenericMethod.invoke(className, assemblyFullName, "AddSaturate", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectAddSaturate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddSaturate != null ? retObjectAddSaturate.getClass() : "null"), cce);
@@ -3560,7 +3560,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAndNot = null;
         try {
-            retObjectAndNot = classType.Invoke("AndNot", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectAndNot = NetGenericMethod.invoke(className, assemblyFullName, "AndNot", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectAndNot);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAndNot != null ? retObjectAndNot.getClass() : "null"), cce);
@@ -3589,7 +3589,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectBitwiseAnd = null;
         try {
-            retObjectBitwiseAnd = classType.Invoke("BitwiseAnd", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectBitwiseAnd = NetGenericMethod.invoke(className, assemblyFullName, "BitwiseAnd", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectBitwiseAnd);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBitwiseAnd != null ? retObjectBitwiseAnd.getClass() : "null"), cce);
@@ -3618,7 +3618,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectBitwiseOr = null;
         try {
-            retObjectBitwiseOr = classType.Invoke("BitwiseOr", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectBitwiseOr = NetGenericMethod.invoke(className, assemblyFullName, "BitwiseOr", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectBitwiseOr);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBitwiseOr != null ? retObjectBitwiseOr.getClass() : "null"), cce);
@@ -3649,7 +3649,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectClamp = null;
         try {
-            retObjectClamp = classType.Invoke("Clamp", value == null ? null : value.getJCOInstance(), min == null ? null : min.getJCOInstance(), max == null ? null : max.getJCOInstance());
+            retObjectClamp = NetGenericMethod.invoke(className, assemblyFullName, "Clamp", value == null ? null : value.getJCOInstance(), min == null ? null : min.getJCOInstance(), max == null ? null : max.getJCOInstance());
             return new Vector64_1(retObjectClamp);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClamp != null ? retObjectClamp.getClass() : "null"), cce);
@@ -3680,7 +3680,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectClampNative = null;
         try {
-            retObjectClampNative = classType.Invoke("ClampNative", value == null ? null : value.getJCOInstance(), min == null ? null : min.getJCOInstance(), max == null ? null : max.getJCOInstance());
+            retObjectClampNative = NetGenericMethod.invoke(className, assemblyFullName, "ClampNative", value == null ? null : value.getJCOInstance(), min == null ? null : min.getJCOInstance(), max == null ? null : max.getJCOInstance());
             return new Vector64_1(retObjectClampNative);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClampNative != null ? retObjectClampNative.getClass() : "null"), cce);
@@ -3709,7 +3709,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectConcatLowerLower = null;
         try {
-            retObjectConcatLowerLower = classType.Invoke("ConcatLowerLower", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectConcatLowerLower = NetGenericMethod.invoke(className, assemblyFullName, "ConcatLowerLower", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectConcatLowerLower);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConcatLowerLower != null ? retObjectConcatLowerLower.getClass() : "null"), cce);
@@ -3738,7 +3738,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectConcatLowerUpper = null;
         try {
-            retObjectConcatLowerUpper = classType.Invoke("ConcatLowerUpper", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectConcatLowerUpper = NetGenericMethod.invoke(className, assemblyFullName, "ConcatLowerUpper", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectConcatLowerUpper);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConcatLowerUpper != null ? retObjectConcatLowerUpper.getClass() : "null"), cce);
@@ -3767,7 +3767,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectConcatUpperLower = null;
         try {
-            retObjectConcatUpperLower = classType.Invoke("ConcatUpperLower", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectConcatUpperLower = NetGenericMethod.invoke(className, assemblyFullName, "ConcatUpperLower", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectConcatUpperLower);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConcatUpperLower != null ? retObjectConcatUpperLower.getClass() : "null"), cce);
@@ -3796,7 +3796,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectConcatUpperUpper = null;
         try {
-            retObjectConcatUpperUpper = classType.Invoke("ConcatUpperUpper", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectConcatUpperUpper = NetGenericMethod.invoke(className, assemblyFullName, "ConcatUpperUpper", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectConcatUpperUpper);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConcatUpperUpper != null ? retObjectConcatUpperUpper.getClass() : "null"), cce);
@@ -3826,7 +3826,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectConditionalSelect = null;
         try {
-            retObjectConditionalSelect = classType.Invoke("ConditionalSelect", condition == null ? null : condition.getJCOInstance(), left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectConditionalSelect = NetGenericMethod.invoke(className, assemblyFullName, "ConditionalSelect", condition == null ? null : condition.getJCOInstance(), left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectConditionalSelect);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConditionalSelect != null ? retObjectConditionalSelect.getClass() : "null"), cce);
@@ -3860,7 +3860,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCopySign = null;
         try {
-            retObjectCopySign = classType.Invoke("CopySign", value == null ? null : value.getJCOInstance(), sign == null ? null : sign.getJCOInstance());
+            retObjectCopySign = NetGenericMethod.invoke(className, assemblyFullName, "CopySign", value == null ? null : value.getJCOInstance(), sign == null ? null : sign.getJCOInstance());
             return new Vector64_1(retObjectCopySign);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopySign != null ? retObjectCopySign.getClass() : "null"), cce);
@@ -3892,7 +3892,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return new Vector64_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
@@ -3921,7 +3921,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", values == null ? null : toObjectFromArray(values), index);
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", values == null ? null : toObjectFromArray(values), index);
             return new Vector64_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
@@ -3949,7 +3949,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", values == null ? null : toObjectFromArray(values));
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", values == null ? null : toObjectFromArray(values));
             return new Vector64_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
@@ -3982,7 +3982,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateAlternatingSequence = null;
         try {
-            retObjectCreateAlternatingSequence = classType.Invoke("CreateAlternatingSequence", even == null ? null : ((IJCOBridgeReflected)even).getJCOInstance(), odd == null ? null : ((IJCOBridgeReflected)odd).getJCOInstance());
+            retObjectCreateAlternatingSequence = NetGenericMethod.invoke(className, assemblyFullName, "CreateAlternatingSequence", even == null ? null : ((IJCOBridgeReflected)even).getJCOInstance(), odd == null ? null : ((IJCOBridgeReflected)odd).getJCOInstance());
             return new Vector64_1(retObjectCreateAlternatingSequence);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAlternatingSequence != null ? retObjectCreateAlternatingSequence.getClass() : "null"), cce);
@@ -4015,7 +4015,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateGeometricSequence = null;
         try {
-            retObjectCreateGeometricSequence = classType.Invoke("CreateGeometricSequence", initial == null ? null : ((IJCOBridgeReflected)initial).getJCOInstance(), multiplier == null ? null : ((IJCOBridgeReflected)multiplier).getJCOInstance());
+            retObjectCreateGeometricSequence = NetGenericMethod.invoke(className, assemblyFullName, "CreateGeometricSequence", initial == null ? null : ((IJCOBridgeReflected)initial).getJCOInstance(), multiplier == null ? null : ((IJCOBridgeReflected)multiplier).getJCOInstance());
             return new Vector64_1(retObjectCreateGeometricSequence);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateGeometricSequence != null ? retObjectCreateGeometricSequence.getClass() : "null"), cce);
@@ -4044,7 +4044,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateHarmonicSequence = null;
         try {
-            retObjectCreateHarmonicSequence = classType.Invoke("CreateHarmonicSequence", start == null ? null : ((IJCOBridgeReflected)start).getJCOInstance(), step == null ? null : ((IJCOBridgeReflected)step).getJCOInstance());
+            retObjectCreateHarmonicSequence = NetGenericMethod.invoke(className, assemblyFullName, "CreateHarmonicSequence", start == null ? null : ((IJCOBridgeReflected)start).getJCOInstance(), step == null ? null : ((IJCOBridgeReflected)step).getJCOInstance());
             return new Vector64_1(retObjectCreateHarmonicSequence);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateHarmonicSequence != null ? retObjectCreateHarmonicSequence.getClass() : "null"), cce);
@@ -4072,7 +4072,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateScalar = null;
         try {
-            retObjectCreateScalar = classType.Invoke("CreateScalar", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectCreateScalar = NetGenericMethod.invoke(className, assemblyFullName, "CreateScalar", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return new Vector64_1(retObjectCreateScalar);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateScalar != null ? retObjectCreateScalar.getClass() : "null"), cce);
@@ -4101,7 +4101,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateScalarUnsafe = null;
         try {
-            retObjectCreateScalarUnsafe = classType.Invoke("CreateScalarUnsafe", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectCreateScalarUnsafe = NetGenericMethod.invoke(className, assemblyFullName, "CreateScalarUnsafe", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return new Vector64_1(retObjectCreateScalarUnsafe);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateScalarUnsafe != null ? retObjectCreateScalarUnsafe.getClass() : "null"), cce);
@@ -4130,7 +4130,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateSequence = null;
         try {
-            retObjectCreateSequence = classType.Invoke("CreateSequence", start == null ? null : ((IJCOBridgeReflected)start).getJCOInstance(), step == null ? null : ((IJCOBridgeReflected)step).getJCOInstance());
+            retObjectCreateSequence = NetGenericMethod.invoke(className, assemblyFullName, "CreateSequence", start == null ? null : ((IJCOBridgeReflected)start).getJCOInstance(), step == null ? null : ((IJCOBridgeReflected)step).getJCOInstance());
             return new Vector64_1(retObjectCreateSequence);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSequence != null ? retObjectCreateSequence.getClass() : "null"), cce);
@@ -4160,7 +4160,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDivide = null;
         try {
-            retObjectDivide = classType.Invoke("Divide", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectDivide = NetGenericMethod.invoke(className, assemblyFullName, "Divide", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectDivide);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDivide != null ? retObjectDivide.getClass() : "null"), cce);
@@ -4190,7 +4190,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDivide = null;
         try {
-            retObjectDivide = classType.Invoke("Divide", left == null ? null : left.getJCOInstance(), right == null ? null : ((IJCOBridgeReflected)right).getJCOInstance());
+            retObjectDivide = NetGenericMethod.invoke(className, assemblyFullName, "Divide", left == null ? null : left.getJCOInstance(), right == null ? null : ((IJCOBridgeReflected)right).getJCOInstance());
             return new Vector64_1(retObjectDivide);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDivide != null ? retObjectDivide.getClass() : "null"), cce);
@@ -4223,7 +4223,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectEquals = null;
         try {
-            retObjectEquals = classType.Invoke("Equals", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectEquals = NetGenericMethod.invoke(className, assemblyFullName, "Equals", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectEquals);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEquals != null ? retObjectEquals.getClass() : "null"), cce);
@@ -4261,6 +4261,35 @@ public class Vector64 extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member get_E.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Runtime.Intrinsics.Vector64.get_E" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> Vector64_1 get_E(java.lang.Class<T> typeArgumentT) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectget_E = null;
+        try {
+            retObjectget_E = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "get_E", new java.lang.Class<?>[] { typeArgumentT });
+            return new Vector64_1(retObjectget_E);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectget_E != null ? retObjectget_E.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member get_Epsilon.
      *
      * @param <T> the type of the generic argument T
@@ -4280,6 +4309,35 @@ public class Vector64 extends NetObject  {
         java.lang.Object retObjectget_Epsilon = null;
         try {
             retObjectget_Epsilon = classType.Invoke("get_Epsilon");
+            return new Vector64_1(retObjectget_Epsilon);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectget_Epsilon != null ? retObjectget_Epsilon.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member get_Epsilon.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Runtime.Intrinsics.Vector64.get_Epsilon" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> Vector64_1 get_Epsilon(java.lang.Class<T> typeArgumentT) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectget_Epsilon = null;
+        try {
+            retObjectget_Epsilon = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "get_Epsilon", new java.lang.Class<?>[] { typeArgumentT });
             return new Vector64_1(retObjectget_Epsilon);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectget_Epsilon != null ? retObjectget_Epsilon.getClass() : "null"), cce);
@@ -4317,6 +4375,35 @@ public class Vector64 extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member get_NaN.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Runtime.Intrinsics.Vector64.get_NaN" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> Vector64_1 get_NaN(java.lang.Class<T> typeArgumentT) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectget_NaN = null;
+        try {
+            retObjectget_NaN = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "get_NaN", new java.lang.Class<?>[] { typeArgumentT });
+            return new Vector64_1(retObjectget_NaN);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectget_NaN != null ? retObjectget_NaN.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member get_NegativeInfinity.
      *
      * @param <T> the type of the generic argument T
@@ -4336,6 +4423,35 @@ public class Vector64 extends NetObject  {
         java.lang.Object retObjectget_NegativeInfinity = null;
         try {
             retObjectget_NegativeInfinity = classType.Invoke("get_NegativeInfinity");
+            return new Vector64_1(retObjectget_NegativeInfinity);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectget_NegativeInfinity != null ? retObjectget_NegativeInfinity.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member get_NegativeInfinity.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Runtime.Intrinsics.Vector64.get_NegativeInfinity" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> Vector64_1 get_NegativeInfinity(java.lang.Class<T> typeArgumentT) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectget_NegativeInfinity = null;
+        try {
+            retObjectget_NegativeInfinity = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "get_NegativeInfinity", new java.lang.Class<?>[] { typeArgumentT });
             return new Vector64_1(retObjectget_NegativeInfinity);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectget_NegativeInfinity != null ? retObjectget_NegativeInfinity.getClass() : "null"), cce);
@@ -4373,6 +4489,35 @@ public class Vector64 extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member get_NegativeOne.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Runtime.Intrinsics.Vector64.get_NegativeOne" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> Vector64_1 get_NegativeOne(java.lang.Class<T> typeArgumentT) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectget_NegativeOne = null;
+        try {
+            retObjectget_NegativeOne = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "get_NegativeOne", new java.lang.Class<?>[] { typeArgumentT });
+            return new Vector64_1(retObjectget_NegativeOne);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectget_NegativeOne != null ? retObjectget_NegativeOne.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member get_NegativeZero.
      *
      * @param <T> the type of the generic argument T
@@ -4392,6 +4537,35 @@ public class Vector64 extends NetObject  {
         java.lang.Object retObjectget_NegativeZero = null;
         try {
             retObjectget_NegativeZero = classType.Invoke("get_NegativeZero");
+            return new Vector64_1(retObjectget_NegativeZero);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectget_NegativeZero != null ? retObjectget_NegativeZero.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member get_NegativeZero.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Runtime.Intrinsics.Vector64.get_NegativeZero" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> Vector64_1 get_NegativeZero(java.lang.Class<T> typeArgumentT) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectget_NegativeZero = null;
+        try {
+            retObjectget_NegativeZero = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "get_NegativeZero", new java.lang.Class<?>[] { typeArgumentT });
             return new Vector64_1(retObjectget_NegativeZero);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectget_NegativeZero != null ? retObjectget_NegativeZero.getClass() : "null"), cce);
@@ -4429,6 +4603,35 @@ public class Vector64 extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member get_Pi.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Runtime.Intrinsics.Vector64.get_Pi" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> Vector64_1 get_Pi(java.lang.Class<T> typeArgumentT) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectget_Pi = null;
+        try {
+            retObjectget_Pi = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "get_Pi", new java.lang.Class<?>[] { typeArgumentT });
+            return new Vector64_1(retObjectget_Pi);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectget_Pi != null ? retObjectget_Pi.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member get_PositiveInfinity.
      *
      * @param <T> the type of the generic argument T
@@ -4448,6 +4651,35 @@ public class Vector64 extends NetObject  {
         java.lang.Object retObjectget_PositiveInfinity = null;
         try {
             retObjectget_PositiveInfinity = classType.Invoke("get_PositiveInfinity");
+            return new Vector64_1(retObjectget_PositiveInfinity);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectget_PositiveInfinity != null ? retObjectget_PositiveInfinity.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member get_PositiveInfinity.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Runtime.Intrinsics.Vector64.get_PositiveInfinity" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> Vector64_1 get_PositiveInfinity(java.lang.Class<T> typeArgumentT) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectget_PositiveInfinity = null;
+        try {
+            retObjectget_PositiveInfinity = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "get_PositiveInfinity", new java.lang.Class<?>[] { typeArgumentT });
             return new Vector64_1(retObjectget_PositiveInfinity);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectget_PositiveInfinity != null ? retObjectget_PositiveInfinity.getClass() : "null"), cce);
@@ -4485,6 +4717,35 @@ public class Vector64 extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member get_SignSequence.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Runtime.Intrinsics.Vector64.get_SignSequence" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> Vector64_1 get_SignSequence(java.lang.Class<T> typeArgumentT) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectget_SignSequence = null;
+        try {
+            retObjectget_SignSequence = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "get_SignSequence", new java.lang.Class<?>[] { typeArgumentT });
+            return new Vector64_1(retObjectget_SignSequence);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectget_SignSequence != null ? retObjectget_SignSequence.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member get_Tau.
      *
      * @param <T> the type of the generic argument T
@@ -4504,6 +4765,35 @@ public class Vector64 extends NetObject  {
         java.lang.Object retObjectget_Tau = null;
         try {
             retObjectget_Tau = classType.Invoke("get_Tau");
+            return new Vector64_1(retObjectget_Tau);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectget_Tau != null ? retObjectget_Tau.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member get_Tau.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Runtime.Intrinsics.Vector64.get_Tau" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> Vector64_1 get_Tau(java.lang.Class<T> typeArgumentT) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectget_Tau = null;
+        try {
+            retObjectget_Tau = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "get_Tau", new java.lang.Class<?>[] { typeArgumentT });
             return new Vector64_1(retObjectget_Tau);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectget_Tau != null ? retObjectget_Tau.getClass() : "null"), cce);
@@ -4536,7 +4826,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGreaterThan = null;
         try {
-            retObjectGreaterThan = classType.Invoke("GreaterThan", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectGreaterThan = NetGenericMethod.invoke(className, assemblyFullName, "GreaterThan", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectGreaterThan);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGreaterThan != null ? retObjectGreaterThan.getClass() : "null"), cce);
@@ -4569,7 +4859,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGreaterThanOrEqual = null;
         try {
-            retObjectGreaterThanOrEqual = classType.Invoke("GreaterThanOrEqual", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectGreaterThanOrEqual = NetGenericMethod.invoke(className, assemblyFullName, "GreaterThanOrEqual", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectGreaterThanOrEqual);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGreaterThanOrEqual != null ? retObjectGreaterThanOrEqual.getClass() : "null"), cce);
@@ -4595,7 +4885,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIsEvenInteger = null;
         try {
-            retObjectIsEvenInteger = classType.Invoke("IsEvenInteger", vector == null ? null : vector.getJCOInstance());
+            retObjectIsEvenInteger = NetGenericMethod.invoke(className, assemblyFullName, "IsEvenInteger", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectIsEvenInteger);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsEvenInteger != null ? retObjectIsEvenInteger.getClass() : "null"), cce);
@@ -4623,7 +4913,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIsFinite = null;
         try {
-            retObjectIsFinite = classType.Invoke("IsFinite", vector == null ? null : vector.getJCOInstance());
+            retObjectIsFinite = NetGenericMethod.invoke(className, assemblyFullName, "IsFinite", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectIsFinite);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsFinite != null ? retObjectIsFinite.getClass() : "null"), cce);
@@ -4652,7 +4942,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIsInfinity = null;
         try {
-            retObjectIsInfinity = classType.Invoke("IsInfinity", vector == null ? null : vector.getJCOInstance());
+            retObjectIsInfinity = NetGenericMethod.invoke(className, assemblyFullName, "IsInfinity", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectIsInfinity);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsInfinity != null ? retObjectIsInfinity.getClass() : "null"), cce);
@@ -4678,7 +4968,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIsInteger = null;
         try {
-            retObjectIsInteger = classType.Invoke("IsInteger", vector == null ? null : vector.getJCOInstance());
+            retObjectIsInteger = NetGenericMethod.invoke(className, assemblyFullName, "IsInteger", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectIsInteger);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsInteger != null ? retObjectIsInteger.getClass() : "null"), cce);
@@ -4707,7 +4997,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIsNaN = null;
         try {
-            retObjectIsNaN = classType.Invoke("IsNaN", vector == null ? null : vector.getJCOInstance());
+            retObjectIsNaN = NetGenericMethod.invoke(className, assemblyFullName, "IsNaN", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectIsNaN);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsNaN != null ? retObjectIsNaN.getClass() : "null"), cce);
@@ -4735,7 +5025,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIsNegative = null;
         try {
-            retObjectIsNegative = classType.Invoke("IsNegative", vector == null ? null : vector.getJCOInstance());
+            retObjectIsNegative = NetGenericMethod.invoke(className, assemblyFullName, "IsNegative", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectIsNegative);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsNegative != null ? retObjectIsNegative.getClass() : "null"), cce);
@@ -4763,7 +5053,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIsNegativeInfinity = null;
         try {
-            retObjectIsNegativeInfinity = classType.Invoke("IsNegativeInfinity", vector == null ? null : vector.getJCOInstance());
+            retObjectIsNegativeInfinity = NetGenericMethod.invoke(className, assemblyFullName, "IsNegativeInfinity", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectIsNegativeInfinity);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsNegativeInfinity != null ? retObjectIsNegativeInfinity.getClass() : "null"), cce);
@@ -4792,7 +5082,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIsNormal = null;
         try {
-            retObjectIsNormal = classType.Invoke("IsNormal", vector == null ? null : vector.getJCOInstance());
+            retObjectIsNormal = NetGenericMethod.invoke(className, assemblyFullName, "IsNormal", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectIsNormal);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsNormal != null ? retObjectIsNormal.getClass() : "null"), cce);
@@ -4818,7 +5108,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIsOddInteger = null;
         try {
-            retObjectIsOddInteger = classType.Invoke("IsOddInteger", vector == null ? null : vector.getJCOInstance());
+            retObjectIsOddInteger = NetGenericMethod.invoke(className, assemblyFullName, "IsOddInteger", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectIsOddInteger);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsOddInteger != null ? retObjectIsOddInteger.getClass() : "null"), cce);
@@ -4843,7 +5133,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIsPositive = null;
         try {
-            retObjectIsPositive = classType.Invoke("IsPositive", vector == null ? null : vector.getJCOInstance());
+            retObjectIsPositive = NetGenericMethod.invoke(className, assemblyFullName, "IsPositive", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectIsPositive);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsPositive != null ? retObjectIsPositive.getClass() : "null"), cce);
@@ -4871,7 +5161,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIsPositiveInfinity = null;
         try {
-            retObjectIsPositiveInfinity = classType.Invoke("IsPositiveInfinity", vector == null ? null : vector.getJCOInstance());
+            retObjectIsPositiveInfinity = NetGenericMethod.invoke(className, assemblyFullName, "IsPositiveInfinity", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectIsPositiveInfinity);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsPositiveInfinity != null ? retObjectIsPositiveInfinity.getClass() : "null"), cce);
@@ -4900,7 +5190,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIsSubnormal = null;
         try {
-            retObjectIsSubnormal = classType.Invoke("IsSubnormal", vector == null ? null : vector.getJCOInstance());
+            retObjectIsSubnormal = NetGenericMethod.invoke(className, assemblyFullName, "IsSubnormal", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectIsSubnormal);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsSubnormal != null ? retObjectIsSubnormal.getClass() : "null"), cce);
@@ -4928,7 +5218,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIsZero = null;
         try {
-            retObjectIsZero = classType.Invoke("IsZero", vector == null ? null : vector.getJCOInstance());
+            retObjectIsZero = NetGenericMethod.invoke(className, assemblyFullName, "IsZero", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectIsZero);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsZero != null ? retObjectIsZero.getClass() : "null"), cce);
@@ -4961,7 +5251,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLessThan = null;
         try {
-            retObjectLessThan = classType.Invoke("LessThan", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectLessThan = NetGenericMethod.invoke(className, assemblyFullName, "LessThan", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectLessThan);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLessThan != null ? retObjectLessThan.getClass() : "null"), cce);
@@ -4994,7 +5284,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLessThanOrEqual = null;
         try {
-            retObjectLessThanOrEqual = classType.Invoke("LessThanOrEqual", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectLessThanOrEqual = NetGenericMethod.invoke(className, assemblyFullName, "LessThanOrEqual", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectLessThanOrEqual);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLessThanOrEqual != null ? retObjectLessThanOrEqual.getClass() : "null"), cce);
@@ -5056,7 +5346,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMax = null;
         try {
-            retObjectMax = classType.Invoke("Max", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectMax = NetGenericMethod.invoke(className, assemblyFullName, "Max", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectMax);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMax != null ? retObjectMax.getClass() : "null"), cce);
@@ -5089,7 +5379,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMaxMagnitude = null;
         try {
-            retObjectMaxMagnitude = classType.Invoke("MaxMagnitude", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectMaxMagnitude = NetGenericMethod.invoke(className, assemblyFullName, "MaxMagnitude", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectMaxMagnitude);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxMagnitude != null ? retObjectMaxMagnitude.getClass() : "null"), cce);
@@ -5122,7 +5412,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMaxMagnitudeNumber = null;
         try {
-            retObjectMaxMagnitudeNumber = classType.Invoke("MaxMagnitudeNumber", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectMaxMagnitudeNumber = NetGenericMethod.invoke(className, assemblyFullName, "MaxMagnitudeNumber", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectMaxMagnitudeNumber);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxMagnitudeNumber != null ? retObjectMaxMagnitudeNumber.getClass() : "null"), cce);
@@ -5155,7 +5445,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMaxNative = null;
         try {
-            retObjectMaxNative = classType.Invoke("MaxNative", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectMaxNative = NetGenericMethod.invoke(className, assemblyFullName, "MaxNative", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectMaxNative);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxNative != null ? retObjectMaxNative.getClass() : "null"), cce);
@@ -5188,7 +5478,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMaxNumber = null;
         try {
-            retObjectMaxNumber = classType.Invoke("MaxNumber", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectMaxNumber = NetGenericMethod.invoke(className, assemblyFullName, "MaxNumber", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectMaxNumber);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxNumber != null ? retObjectMaxNumber.getClass() : "null"), cce);
@@ -5221,7 +5511,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMin = null;
         try {
-            retObjectMin = classType.Invoke("Min", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectMin = NetGenericMethod.invoke(className, assemblyFullName, "Min", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectMin);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMin != null ? retObjectMin.getClass() : "null"), cce);
@@ -5254,7 +5544,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMinMagnitude = null;
         try {
-            retObjectMinMagnitude = classType.Invoke("MinMagnitude", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectMinMagnitude = NetGenericMethod.invoke(className, assemblyFullName, "MinMagnitude", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectMinMagnitude);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinMagnitude != null ? retObjectMinMagnitude.getClass() : "null"), cce);
@@ -5287,7 +5577,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMinMagnitudeNumber = null;
         try {
-            retObjectMinMagnitudeNumber = classType.Invoke("MinMagnitudeNumber", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectMinMagnitudeNumber = NetGenericMethod.invoke(className, assemblyFullName, "MinMagnitudeNumber", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectMinMagnitudeNumber);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinMagnitudeNumber != null ? retObjectMinMagnitudeNumber.getClass() : "null"), cce);
@@ -5320,7 +5610,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMinNative = null;
         try {
-            retObjectMinNative = classType.Invoke("MinNative", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectMinNative = NetGenericMethod.invoke(className, assemblyFullName, "MinNative", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectMinNative);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinNative != null ? retObjectMinNative.getClass() : "null"), cce);
@@ -5353,7 +5643,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMinNumber = null;
         try {
-            retObjectMinNumber = classType.Invoke("MinNumber", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectMinNumber = NetGenericMethod.invoke(className, assemblyFullName, "MinNumber", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectMinNumber);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinNumber != null ? retObjectMinNumber.getClass() : "null"), cce);
@@ -5383,7 +5673,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMultiply = null;
         try {
-            retObjectMultiply = classType.Invoke("Multiply", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectMultiply = NetGenericMethod.invoke(className, assemblyFullName, "Multiply", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectMultiply);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
@@ -5413,7 +5703,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMultiply = null;
         try {
-            retObjectMultiply = classType.Invoke("Multiply", left == null ? null : left.getJCOInstance(), right == null ? null : ((IJCOBridgeReflected)right).getJCOInstance());
+            retObjectMultiply = NetGenericMethod.invoke(className, assemblyFullName, "Multiply", left == null ? null : left.getJCOInstance(), right == null ? null : ((IJCOBridgeReflected)right).getJCOInstance());
             return new Vector64_1(retObjectMultiply);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
@@ -5443,7 +5733,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMultiply = null;
         try {
-            retObjectMultiply = classType.Invoke("Multiply", left == null ? null : ((IJCOBridgeReflected)left).getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectMultiply = NetGenericMethod.invoke(className, assemblyFullName, "Multiply", left == null ? null : ((IJCOBridgeReflected)left).getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectMultiply);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
@@ -5469,7 +5759,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectNegate = null;
         try {
-            retObjectNegate = classType.Invoke("Negate", vector == null ? null : vector.getJCOInstance());
+            retObjectNegate = NetGenericMethod.invoke(className, assemblyFullName, "Negate", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectNegate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNegate != null ? retObjectNegate.getClass() : "null"), cce);
@@ -5497,7 +5787,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOnesComplement = null;
         try {
-            retObjectOnesComplement = classType.Invoke("OnesComplement", vector == null ? null : vector.getJCOInstance());
+            retObjectOnesComplement = NetGenericMethod.invoke(className, assemblyFullName, "OnesComplement", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectOnesComplement);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOnesComplement != null ? retObjectOnesComplement.getClass() : "null"), cce);
@@ -5525,7 +5815,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectReverse = null;
         try {
-            retObjectReverse = classType.Invoke("Reverse", vector == null ? null : vector.getJCOInstance());
+            retObjectReverse = NetGenericMethod.invoke(className, assemblyFullName, "Reverse", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectReverse);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReverse != null ? retObjectReverse.getClass() : "null"), cce);
@@ -5557,7 +5847,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSqrt = null;
         try {
-            retObjectSqrt = classType.Invoke("Sqrt", vector == null ? null : vector.getJCOInstance());
+            retObjectSqrt = NetGenericMethod.invoke(className, assemblyFullName, "Sqrt", vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectSqrt);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSqrt != null ? retObjectSqrt.getClass() : "null"), cce);
@@ -5587,7 +5877,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSubtract = null;
         try {
-            retObjectSubtract = classType.Invoke("Subtract", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectSubtract = NetGenericMethod.invoke(className, assemblyFullName, "Subtract", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectSubtract);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
@@ -5617,7 +5907,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSubtractSaturate = null;
         try {
-            retObjectSubtractSaturate = classType.Invoke("SubtractSaturate", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectSubtractSaturate = NetGenericMethod.invoke(className, assemblyFullName, "SubtractSaturate", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectSubtractSaturate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubtractSaturate != null ? retObjectSubtractSaturate.getClass() : "null"), cce);
@@ -5646,7 +5936,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectUnzipEven = null;
         try {
-            retObjectUnzipEven = classType.Invoke("UnzipEven", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectUnzipEven = NetGenericMethod.invoke(className, assemblyFullName, "UnzipEven", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectUnzipEven);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnzipEven != null ? retObjectUnzipEven.getClass() : "null"), cce);
@@ -5675,7 +5965,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectUnzipOdd = null;
         try {
-            retObjectUnzipOdd = classType.Invoke("UnzipOdd", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectUnzipOdd = NetGenericMethod.invoke(className, assemblyFullName, "UnzipOdd", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectUnzipOdd);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnzipOdd != null ? retObjectUnzipOdd.getClass() : "null"), cce);
@@ -5705,7 +5995,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectWithElement = null;
         try {
-            retObjectWithElement = classType.Invoke("WithElement", vector == null ? null : vector.getJCOInstance(), index, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectWithElement = NetGenericMethod.invoke(className, assemblyFullName, "WithElement", vector == null ? null : vector.getJCOInstance(), index, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return new Vector64_1(retObjectWithElement);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWithElement != null ? retObjectWithElement.getClass() : "null"), cce);
@@ -5734,7 +6024,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectXor = null;
         try {
-            retObjectXor = classType.Invoke("Xor", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectXor = NetGenericMethod.invoke(className, assemblyFullName, "Xor", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectXor);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXor != null ? retObjectXor.getClass() : "null"), cce);
@@ -5763,7 +6053,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectZipLower = null;
         try {
-            retObjectZipLower = classType.Invoke("ZipLower", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectZipLower = NetGenericMethod.invoke(className, assemblyFullName, "ZipLower", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectZipLower);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectZipLower != null ? retObjectZipLower.getClass() : "null"), cce);
@@ -5792,7 +6082,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectZipUpper = null;
         try {
-            retObjectZipUpper = classType.Invoke("ZipUpper", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectZipUpper = NetGenericMethod.invoke(className, assemblyFullName, "ZipUpper", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new Vector64_1(retObjectZipUpper);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectZipUpper != null ? retObjectZipUpper.getClass() : "null"), cce);
@@ -5823,6 +6113,38 @@ public class Vector64 extends NetObject  {
         java.lang.Object retObjectAs = null;
         try {
             retObjectAs = classType.Invoke("As", vector == null ? null : vector.getJCOInstance());
+            return new Vector64_1(retObjectAs);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAs != null ? retObjectAs.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member As.
+     *
+     * @param <TFrom> the type of the generic argument TFrom
+     * @param <TTo> the type of the generic argument TTo
+     * @param typeArgumentTFrom the argument of type {@code java.lang.Class<TFrom>}
+     * @param typeArgumentTTo the argument of type {@code java.lang.Class<TTo>}
+     * @param vector the argument of type {@code Vector64_1}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Runtime.Intrinsics.Vector64.As" target="_top">.NET documentation</a>
+     */
+    public static <TFrom extends IJCOBridgeReflected, TTo extends IJCOBridgeReflected> Vector64_1 As(java.lang.Class<TFrom> typeArgumentTFrom, java.lang.Class<TTo> typeArgumentTTo, Vector64_1 vector) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectAs = null;
+        try {
+            retObjectAs = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "As", new java.lang.Class<?>[] { typeArgumentTFrom, typeArgumentTTo }, vector == null ? null : vector.getJCOInstance());
             return new Vector64_1(retObjectAs);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAs != null ? retObjectAs.getClass() : "null"), cce);
@@ -5905,7 +6227,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectUnzip = null;
         try {
-            retObjectUnzip = classType.Invoke("Unzip", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectUnzip = NetGenericMethod.invoke(className, assemblyFullName, "Unzip", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new ValueTuple_2(retObjectUnzip);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnzip != null ? retObjectUnzip.getClass() : "null"), cce);
@@ -5932,7 +6254,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectZip = null;
         try {
-            retObjectZip = classType.Invoke("Zip", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
+            retObjectZip = NetGenericMethod.invoke(className, assemblyFullName, "Zip", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
             return new ValueTuple_2(retObjectZip);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectZip != null ? retObjectZip.getClass() : "null"), cce);
@@ -5961,7 +6283,7 @@ public class Vector64 extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectExtractMostSignificantBits = null;
         try {
-            retObjectExtractMostSignificantBits = classType.Invoke("ExtractMostSignificantBits", vector == null ? null : vector.getJCOInstance());
+            retObjectExtractMostSignificantBits = NetGenericMethod.invoke(className, assemblyFullName, "ExtractMostSignificantBits", vector == null ? null : vector.getJCOInstance());
             return new UInt32(retObjectExtractMostSignificantBits);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtractMostSignificantBits != null ? retObjectExtractMostSignificantBits.getClass() : "null"), cce);
@@ -5990,7 +6312,7 @@ public class Vector64 extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("CopyTo", vector == null ? null : vector.getJCOInstance(), destination == null ? null : toObjectFromArray(destination), startIndex);
+            NetGenericMethod.invoke(className, assemblyFullName, "CopyTo", vector == null ? null : vector.getJCOInstance(), destination == null ? null : toObjectFromArray(destination), startIndex);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -6014,7 +6336,7 @@ public class Vector64 extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("CopyTo", vector == null ? null : vector.getJCOInstance(), destination == null ? null : toObjectFromArray(destination));
+            NetGenericMethod.invoke(className, assemblyFullName, "CopyTo", vector == null ? null : vector.getJCOInstance(), destination == null ? null : toObjectFromArray(destination));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

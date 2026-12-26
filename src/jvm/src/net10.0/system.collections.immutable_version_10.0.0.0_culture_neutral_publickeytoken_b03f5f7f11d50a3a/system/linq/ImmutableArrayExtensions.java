@@ -186,7 +186,7 @@ public class ImmutableArrayExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAll = null;
         try {
-            retObjectAll = classType.Invoke("All", immutableArray == null ? null : immutableArray.getJCOInstance(), predicate);
+            retObjectAll = NetGenericMethod.invoke(className, assemblyFullName, "All", immutableArray == null ? null : immutableArray.getJCOInstance(), predicate);
             return (boolean)retObjectAll;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectAll != null ? retObjectAll.getClass() : "null"), cce);
@@ -219,7 +219,7 @@ public class ImmutableArrayExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAny = null;
         try {
-            retObjectAny = classType.Invoke("Any", immutableArray == null ? null : immutableArray.getJCOInstance(), predicate);
+            retObjectAny = NetGenericMethod.invoke(className, assemblyFullName, "Any", immutableArray == null ? null : immutableArray.getJCOInstance(), predicate);
             return (boolean)retObjectAny;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectAny != null ? retObjectAny.getClass() : "null"), cce);
@@ -242,7 +242,7 @@ public class ImmutableArrayExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAny = null;
         try {
-            retObjectAny = classType.Invoke("Any", immutableArray == null ? null : immutableArray.getJCOInstance());
+            retObjectAny = NetGenericMethod.invoke(className, assemblyFullName, "Any", immutableArray == null ? null : immutableArray.getJCOInstance());
             return (boolean)retObjectAny;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectAny != null ? retObjectAny.getClass() : "null"), cce);
@@ -277,7 +277,7 @@ public class ImmutableArrayExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSequenceEqual = null;
         try {
-            retObjectSequenceEqual = classType.Invoke("SequenceEqual", immutableArray == null ? null : immutableArray.getJCOInstance(), items == null ? null : items.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectSequenceEqual = NetGenericMethod.invoke(className, assemblyFullName, "SequenceEqual", immutableArray == null ? null : immutableArray.getJCOInstance(), items == null ? null : items.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return (boolean)retObjectSequenceEqual;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectSequenceEqual != null ? retObjectSequenceEqual.getClass() : "null"), cce);
@@ -303,7 +303,7 @@ public class ImmutableArrayExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSequenceEqual = null;
         try {
-            retObjectSequenceEqual = classType.Invoke("SequenceEqual", immutableArray == null ? null : immutableArray.getJCOInstance(), items == null ? null : items.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectSequenceEqual = NetGenericMethod.invoke(className, assemblyFullName, "SequenceEqual", immutableArray == null ? null : immutableArray.getJCOInstance(), items == null ? null : items.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return (boolean)retObjectSequenceEqual;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectSequenceEqual != null ? retObjectSequenceEqual.getClass() : "null"), cce);
@@ -338,7 +338,7 @@ public class ImmutableArrayExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSequenceEqual = null;
         try {
-            retObjectSequenceEqual = classType.Invoke("SequenceEqual", immutableArray == null ? null : immutableArray.getJCOInstance(), items == null ? null : items.getJCOInstance(), predicate);
+            retObjectSequenceEqual = NetGenericMethod.invoke(className, assemblyFullName, "SequenceEqual", immutableArray == null ? null : immutableArray.getJCOInstance(), items == null ? null : items.getJCOInstance(), predicate);
             return (boolean)retObjectSequenceEqual;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectSequenceEqual != null ? retObjectSequenceEqual.getClass() : "null"), cce);
@@ -375,7 +375,7 @@ public class ImmutableArrayExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToDictionary = null;
         try {
-            retObjectToDictionary = classType.Invoke("ToDictionary", immutableArray == null ? null : immutableArray.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectToDictionary = NetGenericMethod.invoke(className, assemblyFullName, "ToDictionary", immutableArray == null ? null : immutableArray.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
             return new Dictionary_2(retObjectToDictionary);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDictionary != null ? retObjectToDictionary.getClass() : "null"), cce);
@@ -407,7 +407,7 @@ public class ImmutableArrayExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToDictionary = null;
         try {
-            retObjectToDictionary = classType.Invoke("ToDictionary", immutableArray == null ? null : immutableArray.getJCOInstance(), keySelector);
+            retObjectToDictionary = NetGenericMethod.invoke(className, assemblyFullName, "ToDictionary", immutableArray == null ? null : immutableArray.getJCOInstance(), keySelector);
             return new Dictionary_2(retObjectToDictionary);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDictionary != null ? retObjectToDictionary.getClass() : "null"), cce);
@@ -446,7 +446,7 @@ public class ImmutableArrayExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToDictionary = null;
         try {
-            retObjectToDictionary = classType.Invoke("ToDictionary", immutableArray == null ? null : immutableArray.getJCOInstance(), keySelector, elementSelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectToDictionary = NetGenericMethod.invoke(className, assemblyFullName, "ToDictionary", immutableArray == null ? null : immutableArray.getJCOInstance(), keySelector, elementSelector, comparer == null ? null : comparer.getJCOInstance());
             return new Dictionary_2(retObjectToDictionary);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDictionary != null ? retObjectToDictionary.getClass() : "null"), cce);
@@ -480,7 +480,7 @@ public class ImmutableArrayExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToDictionary = null;
         try {
-            retObjectToDictionary = classType.Invoke("ToDictionary", immutableArray == null ? null : immutableArray.getJCOInstance(), keySelector, elementSelector);
+            retObjectToDictionary = NetGenericMethod.invoke(className, assemblyFullName, "ToDictionary", immutableArray == null ? null : immutableArray.getJCOInstance(), keySelector, elementSelector);
             return new Dictionary_2(retObjectToDictionary);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDictionary != null ? retObjectToDictionary.getClass() : "null"), cce);
@@ -513,7 +513,7 @@ public class ImmutableArrayExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectWhere = null;
         try {
-            retObjectWhere = classType.Invoke("Where", immutableArray == null ? null : immutableArray.getJCOInstance(), predicate);
+            retObjectWhere = NetGenericMethod.invoke(className, assemblyFullName, "Where", immutableArray == null ? null : immutableArray.getJCOInstance(), predicate);
             return new IEnumerable_1Implementation(retObjectWhere);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWhere != null ? retObjectWhere.getClass() : "null"), cce);
@@ -547,7 +547,7 @@ public class ImmutableArrayExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSelect = null;
         try {
-            retObjectSelect = classType.Invoke("Select", immutableArray == null ? null : immutableArray.getJCOInstance(), selector);
+            retObjectSelect = NetGenericMethod.invoke(className, assemblyFullName, "Select", immutableArray == null ? null : immutableArray.getJCOInstance(), selector);
             return new IEnumerable_1Implementation(retObjectSelect);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
@@ -583,7 +583,7 @@ public class ImmutableArrayExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSelectMany = null;
         try {
-            retObjectSelectMany = classType.Invoke("SelectMany", immutableArray == null ? null : immutableArray.getJCOInstance(), collectionSelector, resultSelector);
+            retObjectSelectMany = NetGenericMethod.invoke(className, assemblyFullName, "SelectMany", immutableArray == null ? null : immutableArray.getJCOInstance(), collectionSelector, resultSelector);
             return new IEnumerable_1Implementation(retObjectSelectMany);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectMany != null ? retObjectSelectMany.getClass() : "null"), cce);

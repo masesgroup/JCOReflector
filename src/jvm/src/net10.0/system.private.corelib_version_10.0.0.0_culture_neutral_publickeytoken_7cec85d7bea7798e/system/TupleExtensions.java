@@ -184,7 +184,7 @@ public class TupleExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToTuple = null;
         try {
-            retObjectToTuple = classType.Invoke("ToTuple", value == null ? null : value.getJCOInstance());
+            retObjectToTuple = NetGenericMethod.invoke(className, assemblyFullName, "ToTuple", value == null ? null : value.getJCOInstance());
             return new Tuple_1(retObjectToTuple);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
@@ -208,7 +208,7 @@ public class TupleExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToTuple = null;
         try {
-            retObjectToTuple = classType.Invoke("ToTuple", value == null ? null : value.getJCOInstance());
+            retObjectToTuple = NetGenericMethod.invoke(className, assemblyFullName, "ToTuple", value == null ? null : value.getJCOInstance());
             return new Tuple_2(retObjectToTuple);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
@@ -233,7 +233,7 @@ public class TupleExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToTuple = null;
         try {
-            retObjectToTuple = classType.Invoke("ToTuple", value == null ? null : value.getJCOInstance());
+            retObjectToTuple = NetGenericMethod.invoke(className, assemblyFullName, "ToTuple", value == null ? null : value.getJCOInstance());
             return new Tuple_3(retObjectToTuple);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
@@ -259,7 +259,7 @@ public class TupleExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToTuple = null;
         try {
-            retObjectToTuple = classType.Invoke("ToTuple", value == null ? null : value.getJCOInstance());
+            retObjectToTuple = NetGenericMethod.invoke(className, assemblyFullName, "ToTuple", value == null ? null : value.getJCOInstance());
             return new Tuple_4(retObjectToTuple);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
@@ -286,7 +286,7 @@ public class TupleExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToTuple = null;
         try {
-            retObjectToTuple = classType.Invoke("ToTuple", value == null ? null : value.getJCOInstance());
+            retObjectToTuple = NetGenericMethod.invoke(className, assemblyFullName, "ToTuple", value == null ? null : value.getJCOInstance());
             return new Tuple_5(retObjectToTuple);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
@@ -314,7 +314,7 @@ public class TupleExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToTuple = null;
         try {
-            retObjectToTuple = classType.Invoke("ToTuple", value == null ? null : value.getJCOInstance());
+            retObjectToTuple = NetGenericMethod.invoke(className, assemblyFullName, "ToTuple", value == null ? null : value.getJCOInstance());
             return new Tuple_6(retObjectToTuple);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
@@ -343,7 +343,7 @@ public class TupleExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToTuple = null;
         try {
-            retObjectToTuple = classType.Invoke("ToTuple", value == null ? null : value.getJCOInstance());
+            retObjectToTuple = NetGenericMethod.invoke(className, assemblyFullName, "ToTuple", value == null ? null : value.getJCOInstance());
             return new Tuple_7(retObjectToTuple);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
@@ -383,7 +383,7 @@ public class TupleExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToTuple = null;
         try {
-            retObjectToTuple = classType.Invoke("ToTuple", value == null ? null : value.getJCOInstance());
+            retObjectToTuple = NetGenericMethod.invoke(className, assemblyFullName, "ToTuple", value == null ? null : value.getJCOInstance());
             return new Tuple_8(retObjectToTuple);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToTuple != null ? retObjectToTuple.getClass() : "null"), cce);
@@ -406,7 +406,7 @@ public class TupleExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToValueTuple = null;
         try {
-            retObjectToValueTuple = classType.Invoke("ToValueTuple", value == null ? null : value.getJCOInstance());
+            retObjectToValueTuple = NetGenericMethod.invoke(className, assemblyFullName, "ToValueTuple", value == null ? null : value.getJCOInstance());
             return new ValueTuple_1(retObjectToValueTuple);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
@@ -430,7 +430,7 @@ public class TupleExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToValueTuple = null;
         try {
-            retObjectToValueTuple = classType.Invoke("ToValueTuple", value == null ? null : value.getJCOInstance());
+            retObjectToValueTuple = NetGenericMethod.invoke(className, assemblyFullName, "ToValueTuple", value == null ? null : value.getJCOInstance());
             return new ValueTuple_2(retObjectToValueTuple);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
@@ -455,7 +455,7 @@ public class TupleExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToValueTuple = null;
         try {
-            retObjectToValueTuple = classType.Invoke("ToValueTuple", value == null ? null : value.getJCOInstance());
+            retObjectToValueTuple = NetGenericMethod.invoke(className, assemblyFullName, "ToValueTuple", value == null ? null : value.getJCOInstance());
             return new ValueTuple_3(retObjectToValueTuple);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
@@ -481,7 +481,7 @@ public class TupleExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToValueTuple = null;
         try {
-            retObjectToValueTuple = classType.Invoke("ToValueTuple", value == null ? null : value.getJCOInstance());
+            retObjectToValueTuple = NetGenericMethod.invoke(className, assemblyFullName, "ToValueTuple", value == null ? null : value.getJCOInstance());
             return new ValueTuple_4(retObjectToValueTuple);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
@@ -508,7 +508,7 @@ public class TupleExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToValueTuple = null;
         try {
-            retObjectToValueTuple = classType.Invoke("ToValueTuple", value == null ? null : value.getJCOInstance());
+            retObjectToValueTuple = NetGenericMethod.invoke(className, assemblyFullName, "ToValueTuple", value == null ? null : value.getJCOInstance());
             return new ValueTuple_5(retObjectToValueTuple);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
@@ -536,7 +536,7 @@ public class TupleExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToValueTuple = null;
         try {
-            retObjectToValueTuple = classType.Invoke("ToValueTuple", value == null ? null : value.getJCOInstance());
+            retObjectToValueTuple = NetGenericMethod.invoke(className, assemblyFullName, "ToValueTuple", value == null ? null : value.getJCOInstance());
             return new ValueTuple_6(retObjectToValueTuple);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
@@ -565,7 +565,7 @@ public class TupleExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToValueTuple = null;
         try {
-            retObjectToValueTuple = classType.Invoke("ToValueTuple", value == null ? null : value.getJCOInstance());
+            retObjectToValueTuple = NetGenericMethod.invoke(className, assemblyFullName, "ToValueTuple", value == null ? null : value.getJCOInstance());
             return new ValueTuple_7(retObjectToValueTuple);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);
@@ -605,7 +605,7 @@ public class TupleExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToValueTuple = null;
         try {
-            retObjectToValueTuple = classType.Invoke("ToValueTuple", value == null ? null : value.getJCOInstance());
+            retObjectToValueTuple = NetGenericMethod.invoke(className, assemblyFullName, "ToValueTuple", value == null ? null : value.getJCOInstance());
             return new ValueTuple_8(retObjectToValueTuple);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToValueTuple != null ? retObjectToValueTuple.getClass() : "null"), cce);

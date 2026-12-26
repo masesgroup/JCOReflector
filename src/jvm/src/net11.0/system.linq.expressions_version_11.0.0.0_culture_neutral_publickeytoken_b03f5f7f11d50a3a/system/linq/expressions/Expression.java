@@ -4771,6 +4771,44 @@ public class Expression extends NetObject  {
      * Invokes the .NET member Lambda.
      *
      * @param <TDelegate> the type of the generic argument TDelegate
+     * @param typeArgumentTDelegate the argument of type {@code java.lang.Class<TDelegate>}
+     * @param body the argument of type {@code Expression}
+     * @param tailCall the argument of type {@code boolean}
+     * @param parameters the argument of type {@code IEnumerable_1<ParameterExpression>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.RankException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArrayTypeMismatchException if the .NET member raises it
+     * @throws system.InvalidCastException if the .NET member raises it
+     * @throws system.OutOfMemoryException if the .NET member raises it
+     * @throws system.FormatException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Linq.Expressions.Expression.Lambda" target="_top">.NET documentation</a>
+     */
+    public static <TDelegate extends IJCOBridgeReflected> Expression_1 Lambda(java.lang.Class<TDelegate> typeArgumentTDelegate, Expression body, boolean tailCall, IEnumerable_1<ParameterExpression> parameters) throws Throwable, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.ArgumentNullException, system.RankException, system.ArgumentOutOfRangeException, system.ArgumentException, system.ArrayTypeMismatchException, system.InvalidCastException, system.OutOfMemoryException, system.FormatException, system.InvalidOperationException, system.NotSupportedException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectLambda = null;
+        try {
+            retObjectLambda = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "Lambda", new java.lang.Class<?>[] { typeArgumentTDelegate }, body == null ? null : body.getJCOInstance(), tailCall, parameters == null ? null : parameters.getJCOInstance());
+            return new Expression_1(retObjectLambda);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLambda != null ? retObjectLambda.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member Lambda.
+     *
+     * @param <TDelegate> the type of the generic argument TDelegate
      * @param body the argument of type {@code Expression}
      * @param tailCall the argument of type {@code boolean}
      * @param parameters the argument of type {@code ParameterExpression...}
@@ -4795,6 +4833,43 @@ public class Expression extends NetObject  {
         java.lang.Object retObjectLambda = null;
         try {
             retObjectLambda = classType.Invoke("Lambda", body == null ? null : body.getJCOInstance(), tailCall, toObjectFromArray(parameters));
+            return new Expression_1(retObjectLambda);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLambda != null ? retObjectLambda.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member Lambda.
+     *
+     * @param <TDelegate> the type of the generic argument TDelegate
+     * @param typeArgumentTDelegate the argument of type {@code java.lang.Class<TDelegate>}
+     * @param body the argument of type {@code Expression}
+     * @param tailCall the argument of type {@code boolean}
+     * @param parameters the argument of type {@code ParameterExpression...}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.RankException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArrayTypeMismatchException if the .NET member raises it
+     * @throws system.InvalidCastException if the .NET member raises it
+     * @throws system.OutOfMemoryException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Linq.Expressions.Expression.Lambda" target="_top">.NET documentation</a>
+     */
+    public static <TDelegate extends IJCOBridgeReflected> Expression_1 Lambda(java.lang.Class<TDelegate> typeArgumentTDelegate, Expression body, boolean tailCall, ParameterExpression... parameters) throws Throwable, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.ArgumentNullException, system.RankException, system.ArgumentOutOfRangeException, system.ArgumentException, system.ArrayTypeMismatchException, system.InvalidCastException, system.OutOfMemoryException, system.NotSupportedException, system.InvalidOperationException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectLambda = null;
+        try {
+            retObjectLambda = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "Lambda", new java.lang.Class<?>[] { typeArgumentTDelegate }, body == null ? null : body.getJCOInstance(), tailCall, toObjectFromArray(parameters));
             return new Expression_1(retObjectLambda);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLambda != null ? retObjectLambda.getClass() : "null"), cce);
@@ -4843,6 +4918,43 @@ public class Expression extends NetObject  {
      * Invokes the .NET member Lambda.
      *
      * @param <TDelegate> the type of the generic argument TDelegate
+     * @param typeArgumentTDelegate the argument of type {@code java.lang.Class<TDelegate>}
+     * @param body the argument of type {@code Expression}
+     * @param parameters the argument of type {@code IEnumerable_1<ParameterExpression>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.RankException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArrayTypeMismatchException if the .NET member raises it
+     * @throws system.InvalidCastException if the .NET member raises it
+     * @throws system.OutOfMemoryException if the .NET member raises it
+     * @throws system.FormatException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Linq.Expressions.Expression.Lambda" target="_top">.NET documentation</a>
+     */
+    public static <TDelegate extends IJCOBridgeReflected> Expression_1 Lambda(java.lang.Class<TDelegate> typeArgumentTDelegate, Expression body, IEnumerable_1<ParameterExpression> parameters) throws Throwable, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.ArgumentNullException, system.RankException, system.ArgumentOutOfRangeException, system.ArgumentException, system.ArrayTypeMismatchException, system.InvalidCastException, system.OutOfMemoryException, system.FormatException, system.InvalidOperationException, system.NotSupportedException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectLambda = null;
+        try {
+            retObjectLambda = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "Lambda", new java.lang.Class<?>[] { typeArgumentTDelegate }, body == null ? null : body.getJCOInstance(), parameters == null ? null : parameters.getJCOInstance());
+            return new Expression_1(retObjectLambda);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLambda != null ? retObjectLambda.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member Lambda.
+     *
+     * @param <TDelegate> the type of the generic argument TDelegate
      * @param body the argument of type {@code Expression}
      * @param parameters the argument of type {@code ParameterExpression...}
      * @return the value returned by the .NET member
@@ -4866,6 +4978,42 @@ public class Expression extends NetObject  {
         java.lang.Object retObjectLambda = null;
         try {
             retObjectLambda = classType.Invoke("Lambda", body == null ? null : body.getJCOInstance(), toObjectFromArray(parameters));
+            return new Expression_1(retObjectLambda);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLambda != null ? retObjectLambda.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member Lambda.
+     *
+     * @param <TDelegate> the type of the generic argument TDelegate
+     * @param typeArgumentTDelegate the argument of type {@code java.lang.Class<TDelegate>}
+     * @param body the argument of type {@code Expression}
+     * @param parameters the argument of type {@code ParameterExpression...}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.RankException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArrayTypeMismatchException if the .NET member raises it
+     * @throws system.InvalidCastException if the .NET member raises it
+     * @throws system.OutOfMemoryException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Linq.Expressions.Expression.Lambda" target="_top">.NET documentation</a>
+     */
+    public static <TDelegate extends IJCOBridgeReflected> Expression_1 Lambda(java.lang.Class<TDelegate> typeArgumentTDelegate, Expression body, ParameterExpression... parameters) throws Throwable, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.ArgumentNullException, system.RankException, system.ArgumentOutOfRangeException, system.ArgumentException, system.ArrayTypeMismatchException, system.InvalidCastException, system.OutOfMemoryException, system.NotSupportedException, system.InvalidOperationException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectLambda = null;
+        try {
+            retObjectLambda = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "Lambda", new java.lang.Class<?>[] { typeArgumentTDelegate }, body == null ? null : body.getJCOInstance(), toObjectFromArray(parameters));
             return new Expression_1(retObjectLambda);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLambda != null ? retObjectLambda.getClass() : "null"), cce);
@@ -4916,6 +5064,45 @@ public class Expression extends NetObject  {
      * Invokes the .NET member Lambda.
      *
      * @param <TDelegate> the type of the generic argument TDelegate
+     * @param typeArgumentTDelegate the argument of type {@code java.lang.Class<TDelegate>}
+     * @param body the argument of type {@code Expression}
+     * @param name the argument of type {@code java.lang.String}
+     * @param tailCall the argument of type {@code boolean}
+     * @param parameters the argument of type {@code IEnumerable_1<ParameterExpression>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.RankException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ArrayTypeMismatchException if the .NET member raises it
+     * @throws system.InvalidCastException if the .NET member raises it
+     * @throws system.OutOfMemoryException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.FormatException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Linq.Expressions.Expression.Lambda" target="_top">.NET documentation</a>
+     */
+    public static <TDelegate extends IJCOBridgeReflected> Expression_1 Lambda(java.lang.Class<TDelegate> typeArgumentTDelegate, Expression body, java.lang.String name, boolean tailCall, IEnumerable_1<ParameterExpression> parameters) throws Throwable, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.ArgumentNullException, system.RankException, system.ArgumentOutOfRangeException, system.ArgumentException, system.NotSupportedException, system.ArrayTypeMismatchException, system.InvalidCastException, system.OutOfMemoryException, system.InvalidOperationException, system.FormatException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectLambda = null;
+        try {
+            retObjectLambda = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "Lambda", new java.lang.Class<?>[] { typeArgumentTDelegate }, body == null ? null : body.getJCOInstance(), name, tailCall, parameters == null ? null : parameters.getJCOInstance());
+            return new Expression_1(retObjectLambda);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLambda != null ? retObjectLambda.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member Lambda.
+     *
+     * @param <TDelegate> the type of the generic argument TDelegate
      * @param body the argument of type {@code Expression}
      * @param name the argument of type {@code java.lang.String}
      * @param parameters the argument of type {@code IEnumerable_1<ParameterExpression>}
@@ -4941,6 +5128,44 @@ public class Expression extends NetObject  {
         java.lang.Object retObjectLambda = null;
         try {
             retObjectLambda = classType.Invoke("Lambda", body == null ? null : body.getJCOInstance(), name, parameters == null ? null : parameters.getJCOInstance());
+            return new Expression_1(retObjectLambda);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLambda != null ? retObjectLambda.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member Lambda.
+     *
+     * @param <TDelegate> the type of the generic argument TDelegate
+     * @param typeArgumentTDelegate the argument of type {@code java.lang.Class<TDelegate>}
+     * @param body the argument of type {@code Expression}
+     * @param name the argument of type {@code java.lang.String}
+     * @param parameters the argument of type {@code IEnumerable_1<ParameterExpression>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.RankException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArrayTypeMismatchException if the .NET member raises it
+     * @throws system.InvalidCastException if the .NET member raises it
+     * @throws system.OutOfMemoryException if the .NET member raises it
+     * @throws system.FormatException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Linq.Expressions.Expression.Lambda" target="_top">.NET documentation</a>
+     */
+    public static <TDelegate extends IJCOBridgeReflected> Expression_1 Lambda(java.lang.Class<TDelegate> typeArgumentTDelegate, Expression body, java.lang.String name, IEnumerable_1<ParameterExpression> parameters) throws Throwable, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.ArgumentNullException, system.RankException, system.ArgumentOutOfRangeException, system.ArgumentException, system.ArrayTypeMismatchException, system.InvalidCastException, system.OutOfMemoryException, system.FormatException, system.InvalidOperationException, system.NotSupportedException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectLambda = null;
+        try {
+            retObjectLambda = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "Lambda", new java.lang.Class<?>[] { typeArgumentTDelegate }, body == null ? null : body.getJCOInstance(), name, parameters == null ? null : parameters.getJCOInstance());
             return new Expression_1(retObjectLambda);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLambda != null ? retObjectLambda.getClass() : "null"), cce);

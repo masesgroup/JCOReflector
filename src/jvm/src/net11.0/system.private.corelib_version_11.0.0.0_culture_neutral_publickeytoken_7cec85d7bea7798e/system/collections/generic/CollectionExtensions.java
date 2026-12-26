@@ -225,7 +225,7 @@ public class CollectionExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectTryAdd = null;
         try {
-            retObjectTryAdd = classType.Invoke("TryAdd", dictionary == null ? null : dictionary.getJCOInstance(), key == null ? null : ((IJCOBridgeReflected)key).getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectTryAdd = NetGenericMethod.invoke(className, assemblyFullName, "TryAdd", dictionary == null ? null : dictionary.getJCOInstance(), key == null ? null : ((IJCOBridgeReflected)key).getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return (boolean)retObjectTryAdd;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectTryAdd != null ? retObjectTryAdd.getClass() : "null"), cce);
@@ -255,7 +255,7 @@ public class CollectionExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsReadOnly = null;
         try {
-            retObjectAsReadOnly = classType.Invoke("AsReadOnly", list == null ? null : list.getJCOInstance());
+            retObjectAsReadOnly = NetGenericMethod.invoke(className, assemblyFullName, "AsReadOnly", list == null ? null : list.getJCOInstance());
             return new ReadOnlyCollection_1(retObjectAsReadOnly);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsReadOnly != null ? retObjectAsReadOnly.getClass() : "null"), cce);
@@ -284,7 +284,7 @@ public class CollectionExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsReadOnly = null;
         try {
-            retObjectAsReadOnly = classType.Invoke("AsReadOnly", dictionary == null ? null : dictionary.getJCOInstance());
+            retObjectAsReadOnly = NetGenericMethod.invoke(className, assemblyFullName, "AsReadOnly", dictionary == null ? null : dictionary.getJCOInstance());
             return new ReadOnlyDictionary_2(retObjectAsReadOnly);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsReadOnly != null ? retObjectAsReadOnly.getClass() : "null"), cce);
@@ -312,7 +312,7 @@ public class CollectionExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsReadOnly = null;
         try {
-            retObjectAsReadOnly = classType.Invoke("AsReadOnly", set == null ? null : set.getJCOInstance());
+            retObjectAsReadOnly = NetGenericMethod.invoke(className, assemblyFullName, "AsReadOnly", set == null ? null : set.getJCOInstance());
             return new ReadOnlySet_1(retObjectAsReadOnly);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsReadOnly != null ? retObjectAsReadOnly.getClass() : "null"), cce);

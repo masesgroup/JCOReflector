@@ -225,6 +225,39 @@ public class MetricsBuilderExtensions extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member AddListener.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @param builder the argument of type {@code IMetricsBuilder}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.FormatException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.Diagnostics.Metrics.MetricsBuilderExtensions.AddListener" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> IMetricsBuilder AddListener(java.lang.Class<T> typeArgumentT, IMetricsBuilder builder) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentNullException, system.IndexOutOfRangeException, system.FormatException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectAddListener = null;
+        try {
+            retObjectAddListener = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "AddListener", new java.lang.Class<?>[] { typeArgumentT }, builder == null ? null : builder.getJCOInstance());
+            return new IMetricsBuilderImplementation(retObjectAddListener);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddListener != null ? retObjectAddListener.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member ClearListeners.
      *
      * @param builder the argument of type {@code IMetricsBuilder}

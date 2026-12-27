@@ -84,7 +84,9 @@ public class HelloTaskFuture {
     static void testFailure() throws Throwable {
         java.lang.Object exception = JCOBridgeInstance.getInstance("mscorlib")
                 .GetType("System.InvalidOperationException, mscorlib").NewObject("failed in .NET");
-        Task failed = new Task(Task.classType.Invoke("FromException", exception));
+        java.lang.Object handle = org.mases.jcobridge.netreflection.NetGenericMethod.invokeWithTypes(
+                Task.className, Task.assemblyFullName, "FromException", new Class<?>[] { Int32.class }, exception);
+        Task_1<Int32> failed = new Task_1<Int32>(handle);
         try {
             NetTasks.toFuture(failed).get(30, TimeUnit.SECONDS);
         } catch (ExecutionException expected) {

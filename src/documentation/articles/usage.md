@@ -481,6 +481,15 @@ for (system.Int32 item : numbers.asIterable()) {      // typed
 - A generic class such as `List_1<T>` does not declare `IEnumerable_1<T>`: wrap its .NET object, as above.
 - A LINQ method returns a raw `IEnumerable_1`: assign it to an `IEnumerable_1<T>` variable to have typed elements.
 
+> [!NOTE]
+> In **Clojure** `doseq` and `seq` may read up to 32 elements ahead of the one in use. When the loop has to follow the .NET enumerator step by step, for example because it changes the collection, use the iterator:
+>
+> ```clojure
+> (let [iterator (.iterator (.asIterable numbers))]
+>   (while (.hasNext iterator)
+>     (.next iterator)))
+> ```
+
 ### Passing a Java collection to .NET
 
 `IEnumerable_1Listener<T>` makes a `java.lang.Iterable<T>` an `IEnumerable<T>`. Create it with the anonymous subclass syntax, which tells the type of the elements:

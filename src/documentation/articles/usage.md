@@ -500,6 +500,31 @@ list.AddRange(new IEnumerable_1Listener<system.Int32>(javaList) {});
 
 The elements are read while .NET enumerates, and each enumeration asks the Java collection for a new iterator. An exception thrown in Java reaches the .NET caller.
 
+## Asynchronous methods
+
+The `...Async` methods return `Task` or `Task_1<T>`. `NetTasks` sees them as `java.util.concurrent.CompletableFuture`:
+
+```java
+Task_1<system.Int32> task = Task.FromResult(system.Int32.valueOf(5));
+CompletableFuture<system.Int32> future = NetTasks.toFuture(task);
+future.thenAccept(value -> System.out.println(value.getValue()));
+```
+
+- A task without a result gives a `CompletableFuture<Void>`.
+- A failed task completes the future with a `NetTaskException`, whose message is the description of the .NET exception. A cancelled task cancels the future.
+- Cancelling the future does not stop the task. Pass the `CancellationTokenSource` of the task, `NetTasks.toFuture(task, source)`, to cancel it too.
+- The future is completed by a thread of the .NET thread pool: actions attached without an executor, such as `thenAccept`, may run there. Use `thenAcceptAsync` to move them.
+- A `ValueTask` is converted with its `AsTask` method first.
+
+The other way round, `toTask` gives .NET a task which completes as a Java future does:
+
+```java
+Task_1<system.Int32> task = NetTasks.toTask(future, system.Int32.class);
+Task plain = NetTasks.toTask(anyFuture);
+```
+
+An exception of the future fails the task with a `JavaImplementationException`, and a cancelled future cancels the task.
+
 ## Reflecting assemblies with the JCOReflector tool
 
 The published artifacts are produced by the reflection tool, and the same tool can reflect other assemblies or other framework versions.

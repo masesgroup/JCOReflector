@@ -84,6 +84,60 @@ public final class NetTasks {
         return cancelling(toFuture(task), source);
     }
 
+    /**
+     * A .NET task which completes as the future does.
+     *
+     * @param future the Java future
+     * @param resultClass the reflected class of the result
+     */
+    public static <T extends IJCOBridgeReflected> Task_1<T> toTask(CompletableFuture<T> future, Class<T> resultClass)
+            throws java.lang.Throwable {
+        java.lang.String typeArgument = (java.lang.String) resultClass.getField("className").get(null) + ", "
+                + (java.lang.String) resultClass.getField("assemblyFullName").get(null);
+        final JCObject source = newSource(typeArgument);
+        future.whenComplete((value, failure) -> complete(source, failure, value == null ? null : value.getJCOInstance()));
+        return new Task_1<T>(source.Get("Task"));
+    }
+
+    /** A .NET task without a result which completes as the future does. */
+    public static Task toTask(CompletableFuture<?> future) throws java.lang.Throwable {
+        final JCObject source = newSource("System.Object, " + CORE);
+        future.whenComplete((value, failure) -> complete(source, failure, null));
+        return new Task(source.Get("Task"));
+    }
+
+    private static final java.lang.String CORE =
+            "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089";
+
+    // a TaskCompletionSource closed over the type of the result
+    private static JCObject newSource(java.lang.String typeArgument) throws java.lang.Throwable {
+        return (JCObject) JCOBridgeInstance.getInstance(CORE)
+                .GetType("System.Threading.Tasks.TaskCompletionSource`1[[" + typeArgument + "]], " + CORE)
+                .NewObject();
+    }
+
+    private static void complete(JCObject source, java.lang.Throwable failure, java.lang.Object value) {
+        try {
+            if (failure instanceof java.util.concurrent.CompletionException && failure.getCause() != null) {
+                failure = failure.getCause();
+            }
+            if (failure == null) {
+                source.Invoke("TrySetResult", new java.lang.Object[] { value });
+            } else if (failure instanceof java.util.concurrent.CancellationException) {
+                source.Invoke("TrySetCanceled");
+            } else {
+                java.io.StringWriter description = new java.io.StringWriter();
+                failure.printStackTrace(new java.io.PrintWriter(description));
+                java.lang.Object exception = JavaInterfaceHandler.bridge
+                        .GetType("MASES.JCOReflector.Proxy.JavaImplementationException, " + JavaInterfaceHandler.ASSEMBLY)
+                        .NewObject(description.toString());
+                source.Invoke("TrySetException", exception);
+            }
+        } catch (java.lang.Throwable e) {
+            JCOReflector.writeLog("Cannot complete the .NET task: %s", e.toString());
+        }
+    }
+
     private static <R> CompletableFuture<R> cancelling(final CompletableFuture<R> future, final CancellationTokenSource source) {
         future.whenComplete((result, failure) -> {
             if (future.isCancelled()) {

@@ -51,6 +51,7 @@ public class HelloTaskFuture {
             testConcurrent();
             testFailure();
             testCancellation();
+            testToTask();
             Console.WriteLine("Exiting with success");
             Environment.Exit(0);
         } catch (Throwable tre) {
@@ -94,6 +95,30 @@ public class HelloTaskFuture {
             return;
         }
         throw new AssertionError("The failure of the task was not reported");
+    }
+
+    // the other way round: .NET sees a Java future as a task
+    static void testToTask() throws Throwable {
+        final Int32 answer = Int32.valueOf(42);
+        Task_1<Int32> number = NetTasks.toTask(CompletableFuture.supplyAsync(() -> answer), Int32.class);
+        int value = NetTasks.toFuture(number).get(30, TimeUnit.SECONDS).getValue();
+        if (value != 42) throw new AssertionError("Result from Java: " + value);
+
+        CompletableFuture<java.lang.Object> pending = new CompletableFuture<>();
+        Task task = NetTasks.toTask(pending);
+        if (task.getIsCompleted()) throw new AssertionError("The task is completed before the future");
+        pending.completeExceptionally(new IllegalStateException("failed in Java"));
+        try {
+            NetTasks.toFuture(task).get(30, TimeUnit.SECONDS);
+            throw new AssertionError("The failure of the future was not reported");
+        } catch (ExecutionException expected) {
+            if (!expected.getCause().getMessage().contains("failed in Java")) throw expected;
+        }
+
+        CompletableFuture<java.lang.Object> abandoned = new CompletableFuture<>();
+        Task cancelled = NetTasks.toTask(abandoned);
+        abandoned.cancel(false);
+        if (!cancelled.getIsCanceled()) throw new AssertionError("The task was not cancelled");
     }
 
     static void testCancellation() throws Throwable {

@@ -51,6 +51,7 @@ generics.RemoveByKeyRenameOnKeyedCollection -preparedefaultrtandrun
 generics.GenericNativeTypeArguments -preparedefaultrtandrun
 
 # --- hierarchy / mscorlib ----------------------------------------------------
+[java] mscorlib.HelloTaskFuture -preparedefaultrtandrun
 [java] mscorlib.HelloTaskCallback -preparedefaultrtandrun
 hierarchy.HelloHierarchy -preparedefaultrtandrun
 hierarchy.HelloInterfaces -preparedefaultrtandrun

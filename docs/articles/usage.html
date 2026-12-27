@@ -664,6 +664,14 @@ for (system.Int32 item : numbers.asIterable()) {      // typed
 <li>A generic class such as <code>List_1&lt;T&gt;</code> does not declare <code>IEnumerable_1&lt;T&gt;</code>: wrap its .NET object, as above.</li>
 <li>A LINQ method returns a raw <code>IEnumerable_1</code>: assign it to an <code>IEnumerable_1&lt;T&gt;</code> variable to have typed elements.</li>
 </ul>
+<div class="NOTE">
+<h5>Note</h5>
+<p>In <strong>Clojure</strong> <code>doseq</code> and <code>seq</code> may read up to 32 elements ahead of the one in use. When the loop has to follow the .NET enumerator step by step, for example because it changes the collection, use the iterator:</p>
+<pre><code class="lang-clojure">(let [iterator (.iterator (.asIterable numbers))]
+  (while (.hasNext iterator)
+    (.next iterator)))
+</code></pre>
+</div>
 <h3 id="passing-a-java-collection-to-net">Passing a Java collection to .NET</h3>
 <p><code>IEnumerable_1Listener&lt;T&gt;</code> makes a <code>java.lang.Iterable&lt;T&gt;</code> an <code>IEnumerable&lt;T&gt;</code>. Create it with the anonymous subclass syntax, which tells the type of the elements:</p>
 <pre><code class="lang-java">list.AddRange(new IEnumerable_1Listener&lt;system.Int32&gt;(javaList) {});

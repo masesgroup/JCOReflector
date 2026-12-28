@@ -131,6 +131,7 @@ public class NetObject implements IJCOBridgeReflected {
     }
 
     protected <X> X instantiateGenericArgument(int index, Object nativeHandle) throws Throwable {
+        if (nativeHandle == null) return null;
         resolveGenericArgumentClasses();
         if (genericArgumentClasses == null || index >= genericArgumentClasses.length) {
             throw new IllegalStateException(

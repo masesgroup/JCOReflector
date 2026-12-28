@@ -65,7 +65,7 @@ public class HelloTaskCallback {
                 public void Invoke(Task antecedent) {
                     try {
                         // a call back into .NET from the callback
-                        if (antecedent.getIsCompletedSuccessfully()) succeeded.incrementAndGet();
+                        if (antecedent.getIsCompleted() && !antecedent.getIsFaulted() && !antecedent.getIsCanceled()) succeeded.incrementAndGet();
                         if (java.lang.Thread.currentThread() != caller) foreign.incrementAndGet();
                     } catch (Throwable e) {
                         e.printStackTrace();

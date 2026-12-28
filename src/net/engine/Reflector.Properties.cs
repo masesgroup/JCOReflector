@@ -305,7 +305,8 @@ namespace MASES.JCOReflector.Engine
                             }
                             else
                             {
-                                if (isByRefClassGenericProperty)
+                                // a property of type T has to build the T, as for "ref T": the bridge returns what it wraps
+                                if (isByRefClassGenericProperty || (isPropertyGeneric && item.PropertyType.DeclaringMethod == null))
                                 {
                                     int genericArgIndex = Array.IndexOf(type.GetGenericArguments(), unwrappedPropertyType);
                                     templateToUse = Const.Templates.GetTemplate(Const.Templates.ReflectorClassObjectGetGenericTemplate)

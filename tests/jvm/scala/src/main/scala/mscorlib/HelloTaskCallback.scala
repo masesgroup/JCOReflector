@@ -61,7 +61,7 @@ object HelloTaskCallback {
         override def Invoke(antecedent: Task): Unit = {
           try {
             // a call back into .NET from the callback
-            if (antecedent.getIsCompletedSuccessfully) succeeded.incrementAndGet()
+            if (antecedent.getIsCompleted && !antecedent.getIsFaulted && !antecedent.getIsCanceled) succeeded.incrementAndGet()
             if (Thread.currentThread() ne caller) foreign.incrementAndGet()
           } catch {
             case e: Throwable => e.printStackTrace()

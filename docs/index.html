@@ -363,6 +363,7 @@ The reflector executables, available for both Framework and CoreCLR, is limited 
 <li>Out/Ref parameters</li>
 <li>Native types managed from JCOBridge are directly mapped to native Java™ type, and can be used as type arguments of the generic types through their wrappers</li>
 <li>Some .NET interfaces can be implemented in Java, and .NET enumerables can be iterated with their element type</li>
+<li>.NET tasks can be used as <code>CompletableFuture</code>, and Java futures passed to .NET as tasks</li>
 <li>Base types (System.Object, System.Type, System.Enum, System.Exception, System.Collections.ArrayList) are mapped to specific type into a support library (<strong>JCOReflector.jar</strong>)</li>
 <li>Management of thrown declaration as expected in Java™: a generic Throwable is used with all exceptions found in code (used the algorithm in <a href="https://stackoverflow.com/questions/986180/how-can-i-determine-which-exceptions-can-be-thrown-by-a-given-method">https://stackoverflow.com/questions/986180/how-can-i-determine-which-exceptions-can-be-thrown-by-a-given-method</a> and code from <a href="https://docs.microsoft.com/en-us/archive/blogs/haibo_luo/">https://docs.microsoft.com/en-us/archive/blogs/haibo_luo/</a>)</li>
 <li>Documentation</li>
@@ -377,6 +378,7 @@ The reflector executables, available for both Framework and CoreCLR, is limited 
 <ul>
 <li><a href="articles/usage.html#implementing-net-interfaces-in-java">Implementing .NET interfaces in Java</a>: pass a Java comparer, equality comparer or disposable where .NET expects the interface.</li>
 <li><a href="articles/usage.html#enumerables">Enumerables</a>: iterate a .NET enumerable with typed elements, and pass a Java collection as <code>IEnumerable&lt;T&gt;</code>.</li>
+<li><a href="articles/usage.html#asynchronous-methods">Asynchronous methods</a>: use .NET tasks as <code>CompletableFuture</code>, and the other way round.</li>
 <li><a href="articles/generics.html#static-generic-methods">Static generic methods</a>: call methods such as <code>Enumerable.Where</code>, <code>Select</code> or <code>OfType</code>.</li>
 </ul>
 <h3 id="generics-support">Generics support</h3>

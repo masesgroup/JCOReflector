@@ -677,6 +677,24 @@ for (system.Int32 item : numbers.asIterable()) {      // typed
 <pre><code class="lang-java">list.AddRange(new IEnumerable_1Listener&lt;system.Int32&gt;(javaList) {});
 </code></pre>
 <p>The elements are read while .NET enumerates, and each enumeration asks the Java collection for a new iterator. An exception thrown in Java reaches the .NET caller.</p>
+<h2 id="asynchronous-methods">Asynchronous methods</h2>
+<p>The <code>...Async</code> methods return <code>Task</code> or <code>Task_1&lt;T&gt;</code>. <code>NetTasks</code> sees them as <code>java.util.concurrent.CompletableFuture</code>:</p>
+<pre><code class="lang-java">Task_1&lt;system.Int32&gt; task = Task.FromResult(system.Int32.valueOf(5));
+CompletableFuture&lt;system.Int32&gt; future = NetTasks.toFuture(task);
+future.thenAccept(value -&gt; System.out.println(value.getValue()));
+</code></pre>
+<ul>
+<li>A task without a result gives a <code>CompletableFuture&lt;Void&gt;</code>.</li>
+<li>A failed task completes the future with a <code>NetTaskException</code>, whose message is the description of the .NET exception. A cancelled task cancels the future.</li>
+<li>Cancelling the future does not stop the task. Pass the <code>CancellationTokenSource</code> of the task, <code>NetTasks.toFuture(task, source)</code>, to cancel it too.</li>
+<li>The future is completed by a thread of the .NET thread pool: actions attached without an executor, such as <code>thenAccept</code>, may run there. Use <code>thenAcceptAsync</code> to move them.</li>
+<li>A <code>ValueTask</code> is converted with its <code>AsTask</code> method first.</li>
+</ul>
+<p>The other way round, <code>toTask</code> gives .NET a task which completes as a Java future does:</p>
+<pre><code class="lang-java">Task_1&lt;system.Int32&gt; task = NetTasks.toTask(future, system.Int32.class);
+Task plain = NetTasks.toTask(anyFuture);
+</code></pre>
+<p>An exception of the future fails the task with a <code>JavaImplementationException</code>, and a cancelled future cancels the task.</p>
 <h2 id="reflecting-assemblies-with-the-jcoreflector-tool">Reflecting assemblies with the JCOReflector tool</h2>
 <p>The published artifacts are produced by the reflection tool, and the same tool can reflect other assemblies or other framework versions.</p>
 <h3 id="getting-the-tool">Getting the tool</h3>

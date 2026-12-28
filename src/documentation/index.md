@@ -237,6 +237,7 @@ The reflector executables, available for both Framework and CoreCLR, is limited 
 - Out/Ref parameters
 - Native types managed from JCOBridge are directly mapped to native Java™ type, and can be used as type arguments of the generic types through their wrappers
 - Some .NET interfaces can be implemented in Java, and .NET enumerables can be iterated with their element type
+- .NET tasks can be used as `CompletableFuture`, and Java futures passed to .NET as tasks
 - Base types (System.Object, System.Type, System.Enum, System.Exception, System.Collections.ArrayList) are mapped to specific type into a support library (**JCOReflector.jar**)
 - Management of thrown declaration as expected in Java™: a generic Throwable is used with all exceptions found in code (used the algorithm in https://stackoverflow.com/questions/986180/how-can-i-determine-which-exceptions-can-be-thrown-by-a-given-method and code from https://docs.microsoft.com/en-us/archive/blogs/haibo_luo/)
 - Documentation
@@ -251,6 +252,7 @@ The reflector executables, available for both Framework and CoreCLR, is limited 
 
 - [Implementing .NET interfaces in Java](articles/usage.md#implementing-net-interfaces-in-java): pass a Java comparer, equality comparer or disposable where .NET expects the interface.
 - [Enumerables](articles/usage.md#enumerables): iterate a .NET enumerable with typed elements, and pass a Java collection as `IEnumerable<T>`.
+- [Asynchronous methods](articles/usage.md#asynchronous-methods): use .NET tasks as `CompletableFuture`, and the other way round.
 - [Static generic methods](articles/generics.md#static-generic-methods): call methods such as `Enumerable.Where`, `Select` or `OfType`.
 
 ### Generics support

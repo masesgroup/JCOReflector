@@ -65,7 +65,7 @@ object HelloTaskCallback {
                 override fun Invoke(antecedent: Task) {
                     try {
                         // a call back into .NET from the callback
-                        if (antecedent.getIsCompletedSuccessfully()) succeeded.incrementAndGet()
+                        if (antecedent.getIsCompleted() && !antecedent.getIsFaulted() && !antecedent.getIsCanceled()) succeeded.incrementAndGet()
                         if (Thread.currentThread() !== caller) foreign.incrementAndGet()
                     } catch (e: Throwable) {
                         e.printStackTrace()

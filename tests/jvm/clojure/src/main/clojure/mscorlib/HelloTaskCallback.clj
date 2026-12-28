@@ -45,7 +45,9 @@
                                         {"Invoke" (fn [^Task antecedent]
                                                     (try
                                                       ;; a call back into .NET from the callback
-                                                      (when (.getIsCompletedSuccessfully antecedent)
+                                                      (when (and (.getIsCompleted antecedent)
+                                                                 (not (.getIsFaulted antecedent))
+                                                                 (not (.getIsCanceled antecedent)))
                                                         (.incrementAndGet succeeded))
                                                       (when-not (identical? (Thread/currentThread) caller)
                                                         (.incrementAndGet foreign))

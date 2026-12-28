@@ -63,13 +63,8 @@ public final class NetTasks {
     /** The future of a task with a result. */
     public static <T extends IJCOBridgeReflected> CompletableFuture<T> toFuture(final Task_1<T> task) {
         return observe(task, new Result<T>() {
-            @SuppressWarnings("unchecked")
             public T read(JCObject handle) throws java.lang.Throwable {
-                java.lang.Object value = handle.Get("Result");
-                if (value == null) return null;
-                Class<?>[] classes = NetGenericTypes.resolve(handle, "System.Threading.Tasks.Task`1",
-                        task.getClass().getClassLoader());
-                return (T) classes[0].getConstructor(java.lang.Object.class).newInstance(value);
+                return task.getResult();
             }
         });
     }

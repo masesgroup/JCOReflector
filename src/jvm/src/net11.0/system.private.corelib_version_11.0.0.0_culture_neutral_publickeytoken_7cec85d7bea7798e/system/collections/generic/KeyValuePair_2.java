@@ -212,9 +212,12 @@ public class KeyValuePair_2<TKey extends IJCOBridgeReflected, TValue extends IJC
         java.lang.Object retObjectKey = null;
         try {
             retObjectKey = classInstance.Get("Key");
-            return (TKey)retObjectKey;
+            // "new TKey(...)" is never legal Java when it's a
+            // class-level generic parameter (erasure); build it reflectively instead, via the
+            // Class<T> captured at construction time.
+            return this.<TKey>instantiateGenericArgument(0, retObjectKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into TKey", retObjectKey != null ? retObjectKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKey != null ? retObjectKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -233,9 +236,12 @@ public class KeyValuePair_2<TKey extends IJCOBridgeReflected, TValue extends IJC
         java.lang.Object retObjectValue = null;
         try {
             retObjectValue = classInstance.Get("Value");
-            return (TValue)retObjectValue;
+            // "new TValue(...)" is never legal Java when it's a
+            // class-level generic parameter (erasure); build it reflectively instead, via the
+            // Class<T> captured at construction time.
+            return this.<TValue>instantiateGenericArgument(1, retObjectValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into TValue", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

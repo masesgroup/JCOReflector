@@ -285,9 +285,12 @@ public class PostConfigureOptions_3<TOptions extends IJCOBridgeReflected, TDep1 
         java.lang.Object retObjectDependency1 = null;
         try {
             retObjectDependency1 = classInstance.Get("Dependency1");
-            return (TDep1)retObjectDependency1;
+            // "new TDep1(...)" is never legal Java when it's a
+            // class-level generic parameter (erasure); build it reflectively instead, via the
+            // Class<T> captured at construction time.
+            return this.<TDep1>instantiateGenericArgument(1, retObjectDependency1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into TDep1", retObjectDependency1 != null ? retObjectDependency1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDependency1 != null ? retObjectDependency1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -306,9 +309,12 @@ public class PostConfigureOptions_3<TOptions extends IJCOBridgeReflected, TDep1 
         java.lang.Object retObjectDependency2 = null;
         try {
             retObjectDependency2 = classInstance.Get("Dependency2");
-            return (TDep2)retObjectDependency2;
+            // "new TDep2(...)" is never legal Java when it's a
+            // class-level generic parameter (erasure); build it reflectively instead, via the
+            // Class<T> captured at construction time.
+            return this.<TDep2>instantiateGenericArgument(2, retObjectDependency2);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into TDep2", retObjectDependency2 != null ? retObjectDependency2.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDependency2 != null ? retObjectDependency2.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

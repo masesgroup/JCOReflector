@@ -198,7 +198,7 @@ public class CacheExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGet = null;
         try {
-            retObjectGet = classType.Invoke("Get", cache == null ? null : cache.getJCOInstance(), key == null ? null : key.getJCOInstance());
+            retObjectGet = NetGenericMethod.invokeNonGeneric(className, assemblyFullName, "Get", "Microsoft.Extensions.Caching.Memory.IMemoryCache|System.Object", null, cache == null ? null : cache.getJCOInstance(), key == null ? null : key.getJCOInstance());
             return new NetObject(retObjectGet);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);

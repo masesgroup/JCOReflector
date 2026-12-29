@@ -333,7 +333,7 @@ public class RuntimeArgument extends system.activities.LocationReference  {
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectGet = null;
         try {
-            retObjectGet = classInstance.Invoke("Get", context == null ? null : context.getJCOInstance());
+            retObjectGet = NetGenericMethod.invokeNonGeneric(className, assemblyFullName, "Get", "System.Activities.ActivityContext", classInstance, context == null ? null : context.getJCOInstance());
             return new NetObject(retObjectGet);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);

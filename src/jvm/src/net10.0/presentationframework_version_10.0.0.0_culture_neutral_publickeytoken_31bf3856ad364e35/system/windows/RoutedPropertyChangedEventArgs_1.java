@@ -224,9 +224,12 @@ public class RoutedPropertyChangedEventArgs_1<T extends IJCOBridgeReflected> ext
         java.lang.Object retObjectNewValue = null;
         try {
             retObjectNewValue = classInstance.Get("NewValue");
-            return (T)retObjectNewValue;
+            // "new T(...)" is never legal Java when it's a
+            // class-level generic parameter (erasure); build it reflectively instead, via the
+            // Class<T> captured at construction time.
+            return this.<T>instantiateGenericArgument(0, retObjectNewValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into T", retObjectNewValue != null ? retObjectNewValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewValue != null ? retObjectNewValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,9 +248,12 @@ public class RoutedPropertyChangedEventArgs_1<T extends IJCOBridgeReflected> ext
         java.lang.Object retObjectOldValue = null;
         try {
             retObjectOldValue = classInstance.Get("OldValue");
-            return (T)retObjectOldValue;
+            // "new T(...)" is never legal Java when it's a
+            // class-level generic parameter (erasure); build it reflectively instead, via the
+            // Class<T> captured at construction time.
+            return this.<T>instantiateGenericArgument(0, retObjectOldValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into T", retObjectOldValue != null ? retObjectOldValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOldValue != null ? retObjectOldValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

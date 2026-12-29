@@ -697,7 +697,7 @@ public class Contract extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Requires", condition, userMessage);
+            NetGenericMethod.invokeNonGeneric(className, assemblyFullName, "Requires", "System.Boolean|System.String", null, condition, userMessage);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -726,7 +726,7 @@ public class Contract extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Requires", condition);
+            NetGenericMethod.invokeNonGeneric(className, assemblyFullName, "Requires", "System.Boolean", null, condition);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

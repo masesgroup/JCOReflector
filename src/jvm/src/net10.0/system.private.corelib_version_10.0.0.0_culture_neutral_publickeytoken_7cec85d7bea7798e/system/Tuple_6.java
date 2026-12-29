@@ -259,9 +259,12 @@ public class Tuple_6<T1 extends IJCOBridgeReflected, T2 extends IJCOBridgeReflec
         java.lang.Object retObjectItem1 = null;
         try {
             retObjectItem1 = classInstance.Get("Item1");
-            return (T1)retObjectItem1;
+            // "new T1(...)" is never legal Java when it's a
+            // class-level generic parameter (erasure); build it reflectively instead, via the
+            // Class<T> captured at construction time.
+            return this.<T1>instantiateGenericArgument(0, retObjectItem1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into T1", retObjectItem1 != null ? retObjectItem1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItem1 != null ? retObjectItem1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,9 +283,12 @@ public class Tuple_6<T1 extends IJCOBridgeReflected, T2 extends IJCOBridgeReflec
         java.lang.Object retObjectItem2 = null;
         try {
             retObjectItem2 = classInstance.Get("Item2");
-            return (T2)retObjectItem2;
+            // "new T2(...)" is never legal Java when it's a
+            // class-level generic parameter (erasure); build it reflectively instead, via the
+            // Class<T> captured at construction time.
+            return this.<T2>instantiateGenericArgument(1, retObjectItem2);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into T2", retObjectItem2 != null ? retObjectItem2.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItem2 != null ? retObjectItem2.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -301,9 +307,12 @@ public class Tuple_6<T1 extends IJCOBridgeReflected, T2 extends IJCOBridgeReflec
         java.lang.Object retObjectItem3 = null;
         try {
             retObjectItem3 = classInstance.Get("Item3");
-            return (T3)retObjectItem3;
+            // "new T3(...)" is never legal Java when it's a
+            // class-level generic parameter (erasure); build it reflectively instead, via the
+            // Class<T> captured at construction time.
+            return this.<T3>instantiateGenericArgument(2, retObjectItem3);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into T3", retObjectItem3 != null ? retObjectItem3.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItem3 != null ? retObjectItem3.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -322,9 +331,12 @@ public class Tuple_6<T1 extends IJCOBridgeReflected, T2 extends IJCOBridgeReflec
         java.lang.Object retObjectItem4 = null;
         try {
             retObjectItem4 = classInstance.Get("Item4");
-            return (T4)retObjectItem4;
+            // "new T4(...)" is never legal Java when it's a
+            // class-level generic parameter (erasure); build it reflectively instead, via the
+            // Class<T> captured at construction time.
+            return this.<T4>instantiateGenericArgument(3, retObjectItem4);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into T4", retObjectItem4 != null ? retObjectItem4.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItem4 != null ? retObjectItem4.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -343,9 +355,12 @@ public class Tuple_6<T1 extends IJCOBridgeReflected, T2 extends IJCOBridgeReflec
         java.lang.Object retObjectItem5 = null;
         try {
             retObjectItem5 = classInstance.Get("Item5");
-            return (T5)retObjectItem5;
+            // "new T5(...)" is never legal Java when it's a
+            // class-level generic parameter (erasure); build it reflectively instead, via the
+            // Class<T> captured at construction time.
+            return this.<T5>instantiateGenericArgument(4, retObjectItem5);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into T5", retObjectItem5 != null ? retObjectItem5.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItem5 != null ? retObjectItem5.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -364,9 +379,12 @@ public class Tuple_6<T1 extends IJCOBridgeReflected, T2 extends IJCOBridgeReflec
         java.lang.Object retObjectItem6 = null;
         try {
             retObjectItem6 = classInstance.Get("Item6");
-            return (T6)retObjectItem6;
+            // "new T6(...)" is never legal Java when it's a
+            // class-level generic parameter (erasure); build it reflectively instead, via the
+            // Class<T> captured at construction time.
+            return this.<T6>instantiateGenericArgument(5, retObjectItem6);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into T6", retObjectItem6 != null ? retObjectItem6.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItem6 != null ? retObjectItem6.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

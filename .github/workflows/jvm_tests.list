@@ -23,6 +23,7 @@ proxy.InterfaceListenerOthers -preparedefaultrtandrun
 [java] proxy.InterfaceProxyPrototype -preparedefaultrtandrun
 
 # --- generics ----------------------------------------------------------------
+[java] generics.DelegateExceptions -preparedefaultrtandrun
 generics.GenericTwinMethods -preparedefaultrtandrun
 generics.GenericTypedProperties -preparedefaultrtandrun
 generics.GenericEnumerables -preparedefaultrtandrun

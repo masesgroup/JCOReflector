@@ -160,9 +160,12 @@ public class ISessionChannel_1Implementation<TSession extends IJCOBridgeReflecte
         java.lang.Object retObjectSession = null;
         try {
             retObjectSession = classInstance.Get("Session");
-            return (TSession)retObjectSession;
+            // "new TSession(...)" is never legal Java when it's a
+            // class-level generic parameter (erasure); build it reflectively instead, via the
+            // Class<T> captured at construction time.
+            return this.<TSession>instantiateGenericArgument(0, retObjectSession);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into TSession", retObjectSession != null ? retObjectSession.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSession != null ? retObjectSession.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

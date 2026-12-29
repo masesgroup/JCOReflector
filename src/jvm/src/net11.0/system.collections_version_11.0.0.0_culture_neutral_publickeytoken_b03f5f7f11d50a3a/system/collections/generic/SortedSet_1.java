@@ -949,9 +949,12 @@ public class SortedSet_1<T extends IJCOBridgeReflected> extends NetObjectEnumera
         java.lang.Object retObjectMax = null;
         try {
             retObjectMax = classInstance.Get("Max");
-            return (T)retObjectMax;
+            // "new T(...)" is never legal Java when it's a
+            // class-level generic parameter (erasure); build it reflectively instead, via the
+            // Class<T> captured at construction time.
+            return this.<T>instantiateGenericArgument(0, retObjectMax);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into T", retObjectMax != null ? retObjectMax.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMax != null ? retObjectMax.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -970,9 +973,12 @@ public class SortedSet_1<T extends IJCOBridgeReflected> extends NetObjectEnumera
         java.lang.Object retObjectMin = null;
         try {
             retObjectMin = classInstance.Get("Min");
-            return (T)retObjectMin;
+            // "new T(...)" is never legal Java when it's a
+            // class-level generic parameter (erasure); build it reflectively instead, via the
+            // Class<T> captured at construction time.
+            return this.<T>instantiateGenericArgument(0, retObjectMin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into T", retObjectMin != null ? retObjectMin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMin != null ? retObjectMin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -358,9 +358,12 @@ public class Complex_1<T extends IJCOBridgeReflected> extends system.ValueType  
         java.lang.Object retObjectImaginary = null;
         try {
             retObjectImaginary = classInstance.Get("Imaginary");
-            return (T)retObjectImaginary;
+            // "new T(...)" is never legal Java when it's a
+            // class-level generic parameter (erasure); build it reflectively instead, via the
+            // Class<T> captured at construction time.
+            return this.<T>instantiateGenericArgument(0, retObjectImaginary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into T", retObjectImaginary != null ? retObjectImaginary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImaginary != null ? retObjectImaginary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -379,9 +382,12 @@ public class Complex_1<T extends IJCOBridgeReflected> extends system.ValueType  
         java.lang.Object retObjectReal = null;
         try {
             retObjectReal = classInstance.Get("Real");
-            return (T)retObjectReal;
+            // "new T(...)" is never legal Java when it's a
+            // class-level generic parameter (erasure); build it reflectively instead, via the
+            // Class<T> captured at construction time.
+            return this.<T>instantiateGenericArgument(0, retObjectReal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into T", retObjectReal != null ? retObjectReal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReal != null ? retObjectReal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

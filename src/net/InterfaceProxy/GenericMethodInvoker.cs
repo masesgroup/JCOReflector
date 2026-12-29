@@ -90,17 +90,44 @@ namespace MASES.JCOReflector.Proxy
             return true;
         }
 
-        static object InvokeMethod(MethodInfo method, object[] args)
+        static object InvokeMethod(MethodInfo method, object[] args, object instance = null)
         {
             try
             {
-                return method.Invoke(null, args);
+                return method.Invoke(instance, args);
             }
             catch (TargetInvocationException e) when (e.InnerException != null)
             {
                 ExceptionDispatchInfo.Capture(e.InnerException).Throw();
                 throw;
             }
+        }
+
+        public static object InvokeNonGeneric(string typeName, string methodName, string parameterTypes, object instance) => RunNonGeneric(typeName, methodName, parameterTypes, instance);
+        public static object InvokeNonGeneric(string typeName, string methodName, string parameterTypes, object instance, object a0) => RunNonGeneric(typeName, methodName, parameterTypes, instance, a0);
+        public static object InvokeNonGeneric(string typeName, string methodName, string parameterTypes, object instance, object a0, object a1) => RunNonGeneric(typeName, methodName, parameterTypes, instance, a0, a1);
+        public static object InvokeNonGeneric(string typeName, string methodName, string parameterTypes, object instance, object a0, object a1, object a2) => RunNonGeneric(typeName, methodName, parameterTypes, instance, a0, a1, a2);
+        public static object InvokeNonGeneric(string typeName, string methodName, string parameterTypes, object instance, object a0, object a1, object a2, object a3) => RunNonGeneric(typeName, methodName, parameterTypes, instance, a0, a1, a2, a3);
+        public static object InvokeNonGeneric(string typeName, string methodName, string parameterTypes, object instance, object a0, object a1, object a2, object a3, object a4) => RunNonGeneric(typeName, methodName, parameterTypes, instance, a0, a1, a2, a3, a4);
+        public static object InvokeNonGeneric(string typeName, string methodName, string parameterTypes, object instance, object a0, object a1, object a2, object a3, object a4, object a5) => RunNonGeneric(typeName, methodName, parameterTypes, instance, a0, a1, a2, a3, a4, a5);
+
+        static readonly ConcurrentDictionary<Tuple<string, string, string>, MethodInfo> _nonGeneric = new();
+
+        // A method with a generic twin, as Task.FromException, is ambiguous for the binder of the bridge
+        static object RunNonGeneric(string typeName, string methodName, string parameterTypes, object instance, params object[] args)
+        {
+            var method = _nonGeneric.GetOrAdd(Tuple.Create(typeName, methodName, parameterTypes), key =>
+            {
+                var type = Type.GetType(key.Item1, true);
+                var matches = type.GetMethods(BindingFlags.Public | BindingFlags.Static | BindingFlags.Instance)
+                    .Where(m => m.Name == key.Item2 && !m.IsGenericMethod
+                                && string.Join("|", m.GetParameters().Select(p => p.ParameterType.ToString())) == key.Item3)
+                    .ToArray();
+                if (matches.Length == 0) throw new MissingMethodException($"{key.Item1}: no method {key.Item2}({key.Item3}).");
+                // a member redeclared with "new" hides the inherited one
+                return matches.FirstOrDefault(m => m.DeclaringType == type) ?? matches[0];
+            });
+            return InvokeMethod(method, args, instance);
         }
 
         // the generic definitions with a name and a number of parameters

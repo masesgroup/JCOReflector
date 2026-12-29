@@ -196,6 +196,18 @@ namespace MASES.JCOReflector.Engine
             return parameters.Length <= 6 && !parameters.Any(p => p.ParameterType.IsByRef) && !IsInferable(type, method);
         }
 
+        // A non generic method with a generic one of the same name and the very same parameters, which
+        // therefore differ only for the type parameters: FromException(Exception) and FromException<T>(Exception)
+        static bool HasGenericTwin(Type type, MethodInfo method)
+        {
+            if (method.IsGenericMethod || type.IsGenericTypeDefinition) return false;
+            var parameters = method.GetParameters().Select(p => p.ParameterType).ToArray();
+            if (parameters.Length > 6 || parameters.Any(p => p.IsByRef)) return false;
+            return type.GetMethods(BindingFlags.Public | BindingFlags.Static | BindingFlags.Instance)
+                       .Any(m => m.Name == method.Name && m.IsGenericMethodDefinition && m.IsStatic == method.IsStatic
+                                 && m.GetParameters().Select(p => p.ParameterType).SequenceEqual(parameters));
+        }
+
         static bool Mentions(Type type, Type argument)
         {
             if (type == argument) return true;
@@ -738,6 +750,15 @@ namespace MASES.JCOReflector.Engine
                         {
                             // the binder of the bridge does not infer the type arguments of a method
                             methodStr = methodStr.Replace(bridgeInvocation, $"NetGenericMethod.invoke(className, assemblyFullName, \"{methodName}\"");
+                        }
+                        if (HasGenericTwin(type, item))
+                        {
+                            // the binder of the bridge cannot choose between the two, as C# does
+                            var target = item.IsStatic ? Const.Class.STATIC_CLASS_NAME : Const.Class.INSTANCE_CLASS_NAME;
+                            var instance = item.IsStatic ? "null" : Const.Class.INSTANCE_CLASS_NAME;
+                            var signature = string.Join("|", item.GetParameters().Select(p => p.ParameterType.ToString()));
+                            methodStr = methodStr.Replace($"{target}.Invoke(\"{methodName}\"",
+                                                          $"NetGenericMethod.invokeNonGeneric(className, assemblyFullName, \"{methodName}\", \"{signature}\", {instance}");
                         }
                         if (NeedsTypeArguments(type, item))
                         {

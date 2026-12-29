@@ -95,6 +95,8 @@ An object created by .NET, such as the list returned by `List<T>.GetRange` or `E
 
 Properties of type `T`, such as `Task_1.getResult()` or `KeyValuePair_2.getKey()`, build the `T` in the same way, and a `null` value stays `null`. A type argument which is `system.Object` can wrap only a .NET object: a value which the bridge returns as a Java value, such as a string or a number, cannot be read as `system.Object`.
 
+Some methods have a generic twin with the very same parameters, as `Task.FromException` and `Task.FromException<TResult>`. As in C#, the call without type arguments invokes the non generic method, and the overload which receives the classes invokes the generic one.
+
 ## Implementing generic interfaces
 
 A generic interface which has a listener can be implemented in Java, as `IComparer<T>` through `IComparer_1Listener<T>`. The listener reads its type arguments from the subclass, like the generic classes and delegates, and it can be passed where the interface is expected:

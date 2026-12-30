@@ -64,7 +64,7 @@ public class DelegateExceptions {
         try {
             int count = Enumerable.Count(Enumerable.Where(source, failing));
             throw new AssertionError("The exception of the predicate was swallowed, Count returned " + count);
-        } catch (Exception expected) {
+        } catch (Throwable expected) { // the mapped .NET exceptions are not java.lang.Exception
             check(expected, "thrown by the predicate");
         }
     }
@@ -79,7 +79,7 @@ public class DelegateExceptions {
         try {
             numbers().Sort(failing);
             throw new AssertionError("The exception of the comparison was swallowed");
-        } catch (Exception expected) {
+        } catch (Throwable expected) { // the mapped .NET exceptions are not java.lang.Exception
             check(expected, "thrown by the comparison");
         }
     }
@@ -92,7 +92,7 @@ public class DelegateExceptions {
     }
 
     // another failure, as the conversion of a null result, is not enough
-    static void check(Exception received, java.lang.String text) throws Exception {
+    static void check(Throwable received, java.lang.String text) throws Throwable {
         java.io.StringWriter description = new java.io.StringWriter();
         received.printStackTrace(new java.io.PrintWriter(description));
         if (!description.toString().contains(text)) throw received;

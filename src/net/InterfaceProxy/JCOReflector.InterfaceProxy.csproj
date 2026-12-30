@@ -9,7 +9,7 @@
 		<OutputPath>..\..\..\bin\</OutputPath>
 	</PropertyGroup>
 	<ItemGroup>
-		<PackageReference Include="MASES.JCOBridge" Version="2.6.10" />
+		<PackageReference Include="MASES.JCOBridge" Version="2.6.10-patchedV11.1" />
 	</ItemGroup>
 	<ItemGroup Condition="'$(TargetFramework)' == 'net462'">
 		<PackageReference Include="System.Reflection.DispatchProxy" Version="4.8.2" />

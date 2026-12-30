@@ -185,7 +185,7 @@ public class TypedTableBaseExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSelect = null;
         try {
-            retObjectSelect = classType.Invoke("Select", source == null ? null : source.getJCOInstance(), selector);
+            retObjectSelect = NetGenericMethod.invoke(className, assemblyFullName, "Select", source == null ? null : source.getJCOInstance(), selector);
             return new EnumerableRowCollection_1(retObjectSelect);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
@@ -217,7 +217,7 @@ public class TypedTableBaseExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsEnumerable = null;
         try {
-            retObjectAsEnumerable = classType.Invoke("AsEnumerable", source == null ? null : source.getJCOInstance());
+            retObjectAsEnumerable = NetGenericMethod.invoke(className, assemblyFullName, "AsEnumerable", source == null ? null : source.getJCOInstance());
             return new EnumerableRowCollection_1(retObjectAsEnumerable);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsEnumerable != null ? retObjectAsEnumerable.getClass() : "null"), cce);
@@ -250,7 +250,7 @@ public class TypedTableBaseExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectWhere = null;
         try {
-            retObjectWhere = classType.Invoke("Where", source == null ? null : source.getJCOInstance(), predicate);
+            retObjectWhere = NetGenericMethod.invoke(className, assemblyFullName, "Where", source == null ? null : source.getJCOInstance(), predicate);
             return new EnumerableRowCollection_1(retObjectWhere);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWhere != null ? retObjectWhere.getClass() : "null"), cce);
@@ -285,7 +285,7 @@ public class TypedTableBaseExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOrderBy = null;
         try {
-            retObjectOrderBy = classType.Invoke("OrderBy", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectOrderBy = NetGenericMethod.invoke(className, assemblyFullName, "OrderBy", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
             return new OrderedEnumerableRowCollection_1(retObjectOrderBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderBy != null ? retObjectOrderBy.getClass() : "null"), cce);
@@ -319,7 +319,7 @@ public class TypedTableBaseExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOrderBy = null;
         try {
-            retObjectOrderBy = classType.Invoke("OrderBy", source == null ? null : source.getJCOInstance(), keySelector);
+            retObjectOrderBy = NetGenericMethod.invoke(className, assemblyFullName, "OrderBy", source == null ? null : source.getJCOInstance(), keySelector);
             return new OrderedEnumerableRowCollection_1(retObjectOrderBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderBy != null ? retObjectOrderBy.getClass() : "null"), cce);
@@ -354,7 +354,7 @@ public class TypedTableBaseExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOrderByDescending = null;
         try {
-            retObjectOrderByDescending = classType.Invoke("OrderByDescending", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectOrderByDescending = NetGenericMethod.invoke(className, assemblyFullName, "OrderByDescending", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
             return new OrderedEnumerableRowCollection_1(retObjectOrderByDescending);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderByDescending != null ? retObjectOrderByDescending.getClass() : "null"), cce);
@@ -388,7 +388,7 @@ public class TypedTableBaseExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOrderByDescending = null;
         try {
-            retObjectOrderByDescending = classType.Invoke("OrderByDescending", source == null ? null : source.getJCOInstance(), keySelector);
+            retObjectOrderByDescending = NetGenericMethod.invoke(className, assemblyFullName, "OrderByDescending", source == null ? null : source.getJCOInstance(), keySelector);
             return new OrderedEnumerableRowCollection_1(retObjectOrderByDescending);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderByDescending != null ? retObjectOrderByDescending.getClass() : "null"), cce);

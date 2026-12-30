@@ -184,7 +184,7 @@ public class FrozenSet extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToFrozenSet = null;
         try {
-            retObjectToFrozenSet = classType.Invoke("ToFrozenSet", source == null ? null : source.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectToFrozenSet = NetGenericMethod.invoke(className, assemblyFullName, "ToFrozenSet", source == null ? null : source.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new FrozenSet_1(retObjectToFrozenSet);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToFrozenSet != null ? retObjectToFrozenSet.getClass() : "null"), cce);

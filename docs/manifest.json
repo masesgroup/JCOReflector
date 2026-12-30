@@ -821,6 +821,48 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/MASES.JCOReflector.Proxy.EnumeratorCursor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MASES.JCOReflector.Proxy.EnumeratorCursor.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "MASES.JCOReflector.Proxy.EnumeratorCursor",
+      "Summary": "<p sourcefile=\"api/MASES.JCOReflector.Proxy.EnumeratorCursor.yml\" sourcestartlinenumber=\"1\">A .NET enumerator held by Java. The enumerator itself may be a struct or a private class,\nwhich the bridge cannot drive reliably, so Java drives this class.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/MASES.JCOReflector.Proxy.GenericMethodInvoker.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MASES.JCOReflector.Proxy.GenericMethodInvoker.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "MASES.JCOReflector.Proxy.GenericMethodInvoker",
+      "Summary": "<p sourcefile=\"api/MASES.JCOReflector.Proxy.GenericMethodInvoker.yml\" sourcestartlinenumber=\"1\">Invokes static generic methods inferring their type arguments from the arguments, which the\nbinder of the bridge does not do. Each argument is a separate parameter so that the bridge unwraps it.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/MASES.JCOReflector.Proxy.GenericTypeInspector.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MASES.JCOReflector.Proxy.GenericTypeInspector.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "MASES.JCOReflector.Proxy.GenericTypeInspector",
+      "Summary": "<p sourcefile=\"api/MASES.JCOReflector.Proxy.GenericTypeInspector.yml\" sourcestartlinenumber=\"1\">Tells Java the type arguments of an object which .NET created.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/MASES.JCOReflector.Proxy.JCOReflectorProxy.yml",
       "output": {
         ".html": {

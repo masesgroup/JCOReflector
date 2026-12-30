@@ -178,7 +178,7 @@ public class OptionsServiceCollectionExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAddOptions = null;
         try {
-            retObjectAddOptions = classType.Invoke("AddOptions", services == null ? null : services.getJCOInstance());
+            retObjectAddOptions = NetGenericMethod.invokeNonGeneric(className, assemblyFullName, "AddOptions", "Microsoft.Extensions.DependencyInjection.IServiceCollection", null, services == null ? null : services.getJCOInstance());
             return new IServiceCollectionImplementation(retObjectAddOptions);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddOptions != null ? retObjectAddOptions.getClass() : "null"), cce);
@@ -207,7 +207,7 @@ public class OptionsServiceCollectionExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectConfigure = null;
         try {
-            retObjectConfigure = classType.Invoke("Configure", services == null ? null : services.getJCOInstance(), configureOptions);
+            retObjectConfigure = NetGenericMethod.invoke(className, assemblyFullName, "Configure", services == null ? null : services.getJCOInstance(), configureOptions);
             return new IServiceCollectionImplementation(retObjectConfigure);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConfigure != null ? retObjectConfigure.getClass() : "null"), cce);
@@ -239,7 +239,7 @@ public class OptionsServiceCollectionExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectConfigure = null;
         try {
-            retObjectConfigure = classType.Invoke("Configure", services == null ? null : services.getJCOInstance(), name, configureOptions);
+            retObjectConfigure = NetGenericMethod.invoke(className, assemblyFullName, "Configure", services == null ? null : services.getJCOInstance(), name, configureOptions);
             return new IServiceCollectionImplementation(retObjectConfigure);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConfigure != null ? retObjectConfigure.getClass() : "null"), cce);
@@ -268,7 +268,7 @@ public class OptionsServiceCollectionExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectConfigureAll = null;
         try {
-            retObjectConfigureAll = classType.Invoke("ConfigureAll", services == null ? null : services.getJCOInstance(), configureOptions);
+            retObjectConfigureAll = NetGenericMethod.invoke(className, assemblyFullName, "ConfigureAll", services == null ? null : services.getJCOInstance(), configureOptions);
             return new IServiceCollectionImplementation(retObjectConfigureAll);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConfigureAll != null ? retObjectConfigureAll.getClass() : "null"), cce);
@@ -362,6 +362,34 @@ public class OptionsServiceCollectionExtensions extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member ConfigureOptions.
+     *
+     * @param <TConfigureOptions> the type of the generic argument TConfigureOptions
+     * @param typeArgumentTConfigureOptions the argument of type {@code java.lang.Class<TConfigureOptions>}
+     * @param services the argument of type {@code IServiceCollection}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.OptionsServiceCollectionExtensions.ConfigureOptions" target="_top">.NET documentation</a>
+     */
+    public static <TConfigureOptions extends IJCOBridgeReflected> IServiceCollection ConfigureOptions(java.lang.Class<TConfigureOptions> typeArgumentTConfigureOptions, IServiceCollection services) throws Throwable, system.NotSupportedException, system.ArgumentException, system.ArgumentNullException, system.InvalidOperationException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectConfigureOptions = null;
+        try {
+            retObjectConfigureOptions = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "ConfigureOptions", new java.lang.Class<?>[] { typeArgumentTConfigureOptions }, services == null ? null : services.getJCOInstance());
+            return new IServiceCollectionImplementation(retObjectConfigureOptions);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConfigureOptions != null ? retObjectConfigureOptions.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member PostConfigure.
      *
      * @param <TOptions> the type of the generic argument TOptions
@@ -381,7 +409,7 @@ public class OptionsServiceCollectionExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPostConfigure = null;
         try {
-            retObjectPostConfigure = classType.Invoke("PostConfigure", services == null ? null : services.getJCOInstance(), configureOptions);
+            retObjectPostConfigure = NetGenericMethod.invoke(className, assemblyFullName, "PostConfigure", services == null ? null : services.getJCOInstance(), configureOptions);
             return new IServiceCollectionImplementation(retObjectPostConfigure);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPostConfigure != null ? retObjectPostConfigure.getClass() : "null"), cce);
@@ -413,7 +441,7 @@ public class OptionsServiceCollectionExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPostConfigure = null;
         try {
-            retObjectPostConfigure = classType.Invoke("PostConfigure", services == null ? null : services.getJCOInstance(), name, configureOptions);
+            retObjectPostConfigure = NetGenericMethod.invoke(className, assemblyFullName, "PostConfigure", services == null ? null : services.getJCOInstance(), name, configureOptions);
             return new IServiceCollectionImplementation(retObjectPostConfigure);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPostConfigure != null ? retObjectPostConfigure.getClass() : "null"), cce);
@@ -442,7 +470,7 @@ public class OptionsServiceCollectionExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPostConfigureAll = null;
         try {
-            retObjectPostConfigureAll = classType.Invoke("PostConfigureAll", services == null ? null : services.getJCOInstance(), configureOptions);
+            retObjectPostConfigureAll = NetGenericMethod.invoke(className, assemblyFullName, "PostConfigureAll", services == null ? null : services.getJCOInstance(), configureOptions);
             return new IServiceCollectionImplementation(retObjectPostConfigureAll);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPostConfigureAll != null ? retObjectPostConfigureAll.getClass() : "null"), cce);
@@ -483,6 +511,38 @@ public class OptionsServiceCollectionExtensions extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member AddOptions.
+     *
+     * @param <TOptions> the type of the generic argument TOptions
+     * @param typeArgumentTOptions the argument of type {@code java.lang.Class<TOptions>}
+     * @param services the argument of type {@code IServiceCollection}
+     * @param name the argument of type {@code java.lang.String}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.OptionsServiceCollectionExtensions.AddOptions" target="_top">.NET documentation</a>
+     */
+    public static <TOptions extends IJCOBridgeReflected> OptionsBuilder_1 AddOptions(java.lang.Class<TOptions> typeArgumentTOptions, IServiceCollection services, java.lang.String name) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentNullException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectAddOptions = null;
+        try {
+            retObjectAddOptions = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "AddOptions", new java.lang.Class<?>[] { typeArgumentTOptions }, services == null ? null : services.getJCOInstance(), name);
+            return new OptionsBuilder_1(retObjectAddOptions);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddOptions != null ? retObjectAddOptions.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member AddOptionsWithValidateOnStart.
      *
      * @param <TOptions> the type of the generic argument TOptions
@@ -509,6 +569,43 @@ public class OptionsServiceCollectionExtensions extends NetObject  {
         java.lang.Object retObjectAddOptionsWithValidateOnStart = null;
         try {
             retObjectAddOptionsWithValidateOnStart = classType.Invoke("AddOptionsWithValidateOnStart", services == null ? null : services.getJCOInstance(), name);
+            return new OptionsBuilder_1(retObjectAddOptionsWithValidateOnStart);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddOptionsWithValidateOnStart != null ? retObjectAddOptionsWithValidateOnStart.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member AddOptionsWithValidateOnStart.
+     *
+     * @param <TOptions> the type of the generic argument TOptions
+     * @param <TValidateOptions> the type of the generic argument TValidateOptions
+     * @param typeArgumentTOptions the argument of type {@code java.lang.Class<TOptions>}
+     * @param typeArgumentTValidateOptions the argument of type {@code java.lang.Class<TValidateOptions>}
+     * @param services the argument of type {@code IServiceCollection}
+     * @param name the argument of type {@code java.lang.String}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.FormatException if the .NET member raises it
+     * @throws system.RankException if the .NET member raises it
+     * @throws system.ArrayTypeMismatchException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.OptionsServiceCollectionExtensions.AddOptionsWithValidateOnStart" target="_top">.NET documentation</a>
+     */
+    public static <TOptions extends IJCOBridgeReflected, TValidateOptions extends IJCOBridgeReflected> OptionsBuilder_1 AddOptionsWithValidateOnStart(java.lang.Class<TOptions> typeArgumentTOptions, java.lang.Class<TValidateOptions> typeArgumentTValidateOptions, IServiceCollection services, java.lang.String name) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.FormatException, system.RankException, system.ArrayTypeMismatchException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectAddOptionsWithValidateOnStart = null;
+        try {
+            retObjectAddOptionsWithValidateOnStart = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "AddOptionsWithValidateOnStart", new java.lang.Class<?>[] { typeArgumentTOptions, typeArgumentTValidateOptions }, services == null ? null : services.getJCOInstance(), name);
             return new OptionsBuilder_1(retObjectAddOptionsWithValidateOnStart);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddOptionsWithValidateOnStart != null ? retObjectAddOptionsWithValidateOnStart.getClass() : "null"), cce);

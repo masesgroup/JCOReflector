@@ -161,7 +161,7 @@ public class IQueryProviderImplementation extends NetObject implements IQueryPro
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectCreateQuery = null;
         try {
-            retObjectCreateQuery = classInstance.Invoke("CreateQuery", expression == null ? null : expression.getJCOInstance());
+            retObjectCreateQuery = NetGenericMethod.invokeNonGeneric(className, assemblyFullName, "CreateQuery", "System.Linq.Expressions.Expression", classInstance, expression == null ? null : expression.getJCOInstance());
             return new IQueryableImplementation(retObjectCreateQuery);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateQuery != null ? retObjectCreateQuery.getClass() : "null"), cce);
@@ -183,7 +183,7 @@ public class IQueryProviderImplementation extends NetObject implements IQueryPro
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectExecute = null;
         try {
-            retObjectExecute = classInstance.Invoke("Execute", expression == null ? null : expression.getJCOInstance());
+            retObjectExecute = NetGenericMethod.invokeNonGeneric(className, assemblyFullName, "Execute", "System.Linq.Expressions.Expression", classInstance, expression == null ? null : expression.getJCOInstance());
             return new NetObject(retObjectExecute);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExecute != null ? retObjectExecute.getClass() : "null"), cce);

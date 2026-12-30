@@ -256,7 +256,7 @@ public class Enum extends system.ValueType  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIsDefined = null;
         try {
-            retObjectIsDefined = classType.Invoke("IsDefined", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectIsDefined = NetGenericMethod.invoke(className, assemblyFullName, "IsDefined", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return (boolean)retObjectIsDefined;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectIsDefined != null ? retObjectIsDefined.getClass() : "null"), cce);
@@ -545,6 +545,38 @@ public class Enum extends system.ValueType  {
         java.lang.Object retObjectGetValuesAsUnderlyingType = null;
         try {
             retObjectGetValuesAsUnderlyingType = classType.Invoke("GetValuesAsUnderlyingType");
+            return new Array(retObjectGetValuesAsUnderlyingType);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValuesAsUnderlyingType != null ? retObjectGetValuesAsUnderlyingType.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member GetValuesAsUnderlyingType.
+     *
+     * @param <TEnum> the type of the generic argument TEnum
+     * @param typeArgumentTEnum the argument of type {@code java.lang.Class<TEnum>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ArrayTypeMismatchException if the .NET member raises it
+     * @throws system.globalization.CultureNotFoundException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Enum.GetValuesAsUnderlyingType" target="_top">.NET documentation</a>
+     */
+    public static <TEnum extends IJCOBridgeReflected> Array GetValuesAsUnderlyingType(java.lang.Class<TEnum> typeArgumentTEnum) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.NotSupportedException, system.ArrayTypeMismatchException, system.globalization.CultureNotFoundException, system.ObjectDisposedException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectGetValuesAsUnderlyingType = null;
+        try {
+            retObjectGetValuesAsUnderlyingType = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "GetValuesAsUnderlyingType", new java.lang.Class<?>[] { typeArgumentTEnum });
             return new Array(retObjectGetValuesAsUnderlyingType);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValuesAsUnderlyingType != null ? retObjectGetValuesAsUnderlyingType.getClass() : "null"), cce);
@@ -990,7 +1022,7 @@ public class Enum extends system.ValueType  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGetName = null;
         try {
-            retObjectGetName = classType.Invoke("GetName", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectGetName = NetGenericMethod.invoke(className, assemblyFullName, "GetName", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return (java.lang.String)retObjectGetName;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into java.lang.String", retObjectGetName != null ? retObjectGetName.getClass() : "null"), cce);
@@ -1150,6 +1182,48 @@ public class Enum extends system.ValueType  {
         try {
             ArrayList<java.lang.Object> resultingArrayList = new ArrayList<java.lang.Object>();
             retObjectGetNames = classType.Invoke("GetNames");
+            JCObject resultingObjects = (JCObject)retObjectGetNames;
+            for (java.lang.Object resultingObject : resultingObjects) {
+			    resultingArrayList.add(resultingObject);
+            }
+            java.lang.String[] resultingArray = new java.lang.String[resultingArrayList.size()];
+            for(int indexGetNames = 0; indexGetNames < resultingArrayList.size(); indexGetNames++ ) {
+				resultingArray[indexGetNames] = (java.lang.String)resultingArrayList.get(indexGetNames);
+            }
+            return resultingArray;
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into java.lang.String", retObjectGetNames != null ? retObjectGetNames.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member GetNames.
+     *
+     * @param <TEnum> the type of the generic argument TEnum
+     * @param typeArgumentTEnum the argument of type {@code java.lang.Class<TEnum>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ArrayTypeMismatchException if the .NET member raises it
+     * @throws system.globalization.CultureNotFoundException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.OverflowException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Enum.GetNames" target="_top">.NET documentation</a>
+     */
+    public static <TEnum extends IJCOBridgeReflected> java.lang.String[] GetNames(java.lang.Class<TEnum> typeArgumentTEnum) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.NotSupportedException, system.ArrayTypeMismatchException, system.globalization.CultureNotFoundException, system.ObjectDisposedException, system.OverflowException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectGetNames = null;
+        try {
+            ArrayList<java.lang.Object> resultingArrayList = new ArrayList<java.lang.Object>();
+            retObjectGetNames = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "GetNames", new java.lang.Class<?>[] { typeArgumentTEnum });
             JCObject resultingObjects = (JCObject)retObjectGetNames;
             for (java.lang.Object resultingObject : resultingObjects) {
 			    resultingArrayList.add(resultingObject);

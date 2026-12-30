@@ -185,6 +185,29 @@ public class ImmutableHashSet extends NetObject  {
      * Invokes the .NET member Create.
      *
      * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Collections.Immutable.ImmutableHashSet.Create" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> ImmutableHashSet_1 Create(java.lang.Class<T> typeArgumentT) throws Throwable {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreate = null;
+        try {
+            retObjectCreate = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "Create", new java.lang.Class<?>[] { typeArgumentT });
+            return new ImmutableHashSet_1(retObjectCreate);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member Create.
+     *
+     * @param <T> the type of the generic argument T
      * @param equalityComparer the argument of type {@code IEqualityComparer_1}
      * @param item the argument of type {@code T}
      * @return the value returned by the .NET member
@@ -201,7 +224,7 @@ public class ImmutableHashSet extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", equalityComparer == null ? null : equalityComparer.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", equalityComparer == null ? null : equalityComparer.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
             return new ImmutableHashSet_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
@@ -235,7 +258,7 @@ public class ImmutableHashSet extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", equalityComparer == null ? null : equalityComparer.getJCOInstance(), items == null ? null : toObjectFromArray(items));
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", equalityComparer == null ? null : equalityComparer.getJCOInstance(), items == null ? null : toObjectFromArray(items));
             return new ImmutableHashSet_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
@@ -263,7 +286,7 @@ public class ImmutableHashSet extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", equalityComparer == null ? null : equalityComparer.getJCOInstance());
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", equalityComparer == null ? null : equalityComparer.getJCOInstance());
             return new ImmutableHashSet_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
@@ -292,7 +315,7 @@ public class ImmutableHashSet extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
             return new ImmutableHashSet_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
@@ -325,7 +348,7 @@ public class ImmutableHashSet extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", items == null ? null : toObjectFromArray(items));
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", items == null ? null : toObjectFromArray(items));
             return new ImmutableHashSet_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
@@ -354,7 +377,7 @@ public class ImmutableHashSet extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateRange = null;
         try {
-            retObjectCreateRange = classType.Invoke("CreateRange", items == null ? null : items.getJCOInstance());
+            retObjectCreateRange = NetGenericMethod.invoke(className, assemblyFullName, "CreateRange", items == null ? null : items.getJCOInstance());
             return new ImmutableHashSet_1(retObjectCreateRange);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
@@ -383,7 +406,7 @@ public class ImmutableHashSet extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateRange = null;
         try {
-            retObjectCreateRange = classType.Invoke("CreateRange", equalityComparer == null ? null : equalityComparer.getJCOInstance(), items == null ? null : items.getJCOInstance());
+            retObjectCreateRange = NetGenericMethod.invoke(className, assemblyFullName, "CreateRange", equalityComparer == null ? null : equalityComparer.getJCOInstance(), items == null ? null : items.getJCOInstance());
             return new ImmutableHashSet_1(retObjectCreateRange);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
@@ -412,7 +435,7 @@ public class ImmutableHashSet extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToImmutableHashSet = null;
         try {
-            retObjectToImmutableHashSet = classType.Invoke("ToImmutableHashSet", source == null ? null : source.getJCOInstance(), equalityComparer == null ? null : equalityComparer.getJCOInstance());
+            retObjectToImmutableHashSet = NetGenericMethod.invoke(className, assemblyFullName, "ToImmutableHashSet", source == null ? null : source.getJCOInstance(), equalityComparer == null ? null : equalityComparer.getJCOInstance());
             return new ImmutableHashSet_1(retObjectToImmutableHashSet);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToImmutableHashSet != null ? retObjectToImmutableHashSet.getClass() : "null"), cce);
@@ -439,7 +462,7 @@ public class ImmutableHashSet extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToImmutableHashSet = null;
         try {
-            retObjectToImmutableHashSet = classType.Invoke("ToImmutableHashSet", source == null ? null : source.getJCOInstance());
+            retObjectToImmutableHashSet = NetGenericMethod.invoke(className, assemblyFullName, "ToImmutableHashSet", source == null ? null : source.getJCOInstance());
             return new ImmutableHashSet_1(retObjectToImmutableHashSet);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToImmutableHashSet != null ? retObjectToImmutableHashSet.getClass() : "null"), cce);

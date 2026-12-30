@@ -121,7 +121,7 @@ public class PublishServiceCallback_1<TServiceType extends IJCOBridgeReflected> 
             } else {
                 retVal = Invoke();
             }
-return (retVal == null) ? null : (TServiceType)retVal;
+            return (retVal == null) ? null : retVal.getJCOInstance();
         }
         catch (Throwable throwableFromJCEvent)
         {
@@ -141,7 +141,7 @@ return (retVal == null) ? null : (TServiceType)retVal;
             } else {
                 retVal = Invoke();
             }
-return (retVal == null) ? null : (TServiceType)retVal;
+            return (retVal == null) ? null : retVal.getJCOInstance();
         }
         catch (Throwable throwableFromJCEvent)
         {

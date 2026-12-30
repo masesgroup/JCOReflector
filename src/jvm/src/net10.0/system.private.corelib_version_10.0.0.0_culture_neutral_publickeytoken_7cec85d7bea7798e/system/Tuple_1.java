@@ -254,9 +254,12 @@ public class Tuple_1<T1 extends IJCOBridgeReflected> extends NetObject  {
         java.lang.Object retObjectItem1 = null;
         try {
             retObjectItem1 = classInstance.Get("Item1");
-            return (T1)retObjectItem1;
+            // "new T1(...)" is never legal Java when it's a
+            // class-level generic parameter (erasure); build it reflectively instead, via the
+            // Class<T> captured at construction time.
+            return this.<T1>instantiateGenericArgument(0, retObjectItem1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into T1", retObjectItem1 != null ? retObjectItem1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItem1 != null ? retObjectItem1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

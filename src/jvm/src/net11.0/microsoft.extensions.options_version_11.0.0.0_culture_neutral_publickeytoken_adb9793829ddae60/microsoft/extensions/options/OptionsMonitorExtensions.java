@@ -174,7 +174,7 @@ public class OptionsMonitorExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOnChange = null;
         try {
-            retObjectOnChange = classType.Invoke("OnChange", monitor == null ? null : monitor.getJCOInstance(), listener);
+            retObjectOnChange = NetGenericMethod.invoke(className, assemblyFullName, "OnChange", monitor == null ? null : monitor.getJCOInstance(), listener);
             return new IDisposableImplementation(retObjectOnChange);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOnChange != null ? retObjectOnChange.getClass() : "null"), cce);

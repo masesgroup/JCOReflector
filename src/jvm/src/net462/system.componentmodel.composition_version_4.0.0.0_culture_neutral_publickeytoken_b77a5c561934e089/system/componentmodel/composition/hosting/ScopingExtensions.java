@@ -176,7 +176,7 @@ public class ScopingExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectContainsPartMetadata = null;
         try {
-            retObjectContainsPartMetadata = classType.Invoke("ContainsPartMetadata", part == null ? null : part.getJCOInstance(), key, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectContainsPartMetadata = NetGenericMethod.invoke(className, assemblyFullName, "ContainsPartMetadata", part == null ? null : part.getJCOInstance(), key, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return (boolean)retObjectContainsPartMetadata;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectContainsPartMetadata != null ? retObjectContainsPartMetadata.getClass() : "null"), cce);

@@ -199,7 +199,7 @@ public class DataflowBlock extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPost = null;
         try {
-            retObjectPost = classType.Invoke("Post", target == null ? null : target.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
+            retObjectPost = NetGenericMethod.invoke(className, assemblyFullName, "Post", target == null ? null : target.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
             return (boolean)retObjectPost;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectPost != null ? retObjectPost.getClass() : "null"), cce);
@@ -261,7 +261,7 @@ public class DataflowBlock extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectReceiveAllAsync = null;
         try {
-            retObjectReceiveAllAsync = classType.Invoke("ReceiveAllAsync", source == null ? null : source.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectReceiveAllAsync = NetGenericMethod.invoke(className, assemblyFullName, "ReceiveAllAsync", source == null ? null : source.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new IAsyncEnumerable_1Implementation(retObjectReceiveAllAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReceiveAllAsync != null ? retObjectReceiveAllAsync.getClass() : "null"), cce);
@@ -291,7 +291,7 @@ public class DataflowBlock extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLinkTo = null;
         try {
-            retObjectLinkTo = classType.Invoke("LinkTo", source == null ? null : source.getJCOInstance(), target == null ? null : target.getJCOInstance(), predicate);
+            retObjectLinkTo = NetGenericMethod.invoke(className, assemblyFullName, "LinkTo", source == null ? null : source.getJCOInstance(), target == null ? null : target.getJCOInstance(), predicate);
             return new IDisposableImplementation(retObjectLinkTo);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinkTo != null ? retObjectLinkTo.getClass() : "null"), cce);
@@ -324,7 +324,7 @@ public class DataflowBlock extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLinkTo = null;
         try {
-            retObjectLinkTo = classType.Invoke("LinkTo", source == null ? null : source.getJCOInstance(), target == null ? null : target.getJCOInstance(), linkOptions == null ? null : linkOptions.getJCOInstance(), predicate);
+            retObjectLinkTo = NetGenericMethod.invoke(className, assemblyFullName, "LinkTo", source == null ? null : source.getJCOInstance(), target == null ? null : target.getJCOInstance(), linkOptions == null ? null : linkOptions.getJCOInstance(), predicate);
             return new IDisposableImplementation(retObjectLinkTo);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinkTo != null ? retObjectLinkTo.getClass() : "null"), cce);
@@ -355,7 +355,7 @@ public class DataflowBlock extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLinkTo = null;
         try {
-            retObjectLinkTo = classType.Invoke("LinkTo", source == null ? null : source.getJCOInstance(), target == null ? null : target.getJCOInstance());
+            retObjectLinkTo = NetGenericMethod.invoke(className, assemblyFullName, "LinkTo", source == null ? null : source.getJCOInstance(), target == null ? null : target.getJCOInstance());
             return new IDisposableImplementation(retObjectLinkTo);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinkTo != null ? retObjectLinkTo.getClass() : "null"), cce);
@@ -386,7 +386,7 @@ public class DataflowBlock extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsObservable = null;
         try {
-            retObjectAsObservable = classType.Invoke("AsObservable", source == null ? null : source.getJCOInstance());
+            retObjectAsObservable = NetGenericMethod.invoke(className, assemblyFullName, "AsObservable", source == null ? null : source.getJCOInstance());
             return new IObservable_1Implementation(retObjectAsObservable);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsObservable != null ? retObjectAsObservable.getClass() : "null"), cce);
@@ -416,7 +416,7 @@ public class DataflowBlock extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsObserver = null;
         try {
-            retObjectAsObserver = classType.Invoke("AsObserver", target == null ? null : target.getJCOInstance());
+            retObjectAsObserver = NetGenericMethod.invoke(className, assemblyFullName, "AsObserver", target == null ? null : target.getJCOInstance());
             return new IObserver_1Implementation(retObjectAsObserver);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsObserver != null ? retObjectAsObserver.getClass() : "null"), cce);
@@ -448,7 +448,7 @@ public class DataflowBlock extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectEncapsulate = null;
         try {
-            retObjectEncapsulate = classType.Invoke("Encapsulate", target == null ? null : target.getJCOInstance(), source == null ? null : source.getJCOInstance());
+            retObjectEncapsulate = NetGenericMethod.invoke(className, assemblyFullName, "Encapsulate", target == null ? null : target.getJCOInstance(), source == null ? null : source.getJCOInstance());
             return new IPropagatorBlock_2Implementation(retObjectEncapsulate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncapsulate != null ? retObjectEncapsulate.getClass() : "null"), cce);
@@ -480,6 +480,29 @@ public class DataflowBlock extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member NullTarget.
+     *
+     * @param <TInput> the type of the generic argument TInput
+     * @param typeArgumentTInput the argument of type {@code java.lang.Class<TInput>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Threading.Tasks.Dataflow.DataflowBlock.NullTarget" target="_top">.NET documentation</a>
+     */
+    public static <TInput extends IJCOBridgeReflected> ITargetBlock_1 NullTarget(java.lang.Class<TInput> typeArgumentTInput) throws Throwable {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectNullTarget = null;
+        try {
+            retObjectNullTarget = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "NullTarget", new java.lang.Class<?>[] { typeArgumentTInput });
+            return new ITargetBlock_1Implementation(retObjectNullTarget);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNullTarget != null ? retObjectNullTarget.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member OutputAvailableAsync.
      *
      * @param <TOutput> the type of the generic argument TOutput
@@ -499,7 +522,7 @@ public class DataflowBlock extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOutputAvailableAsync = null;
         try {
-            retObjectOutputAvailableAsync = classType.Invoke("OutputAvailableAsync", source == null ? null : source.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectOutputAvailableAsync = NetGenericMethod.invoke(className, assemblyFullName, "OutputAvailableAsync", source == null ? null : source.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectOutputAvailableAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutputAvailableAsync != null ? retObjectOutputAvailableAsync.getClass() : "null"), cce);
@@ -525,7 +548,7 @@ public class DataflowBlock extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOutputAvailableAsync = null;
         try {
-            retObjectOutputAvailableAsync = classType.Invoke("OutputAvailableAsync", source == null ? null : source.getJCOInstance());
+            retObjectOutputAvailableAsync = NetGenericMethod.invoke(className, assemblyFullName, "OutputAvailableAsync", source == null ? null : source.getJCOInstance());
             return new Task_1(retObjectOutputAvailableAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutputAvailableAsync != null ? retObjectOutputAvailableAsync.getClass() : "null"), cce);
@@ -561,7 +584,7 @@ public class DataflowBlock extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSendAsync = null;
         try {
-            retObjectSendAsync = classType.Invoke("SendAsync", target == null ? null : target.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectSendAsync = NetGenericMethod.invoke(className, assemblyFullName, "SendAsync", target == null ? null : target.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectSendAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
@@ -594,7 +617,7 @@ public class DataflowBlock extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSendAsync = null;
         try {
-            retObjectSendAsync = classType.Invoke("SendAsync", target == null ? null : target.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
+            retObjectSendAsync = NetGenericMethod.invoke(className, assemblyFullName, "SendAsync", target == null ? null : target.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
             return new Task_1(retObjectSendAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
@@ -676,7 +699,7 @@ public class DataflowBlock extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectChoose = null;
         try {
-            retObjectChoose = classType.Invoke("Choose", source1 == null ? null : source1.getJCOInstance(), action1, source2 == null ? null : source2.getJCOInstance(), action2, source3 == null ? null : source3.getJCOInstance(), action3);
+            retObjectChoose = NetGenericMethod.invoke(className, assemblyFullName, "Choose", source1 == null ? null : source1.getJCOInstance(), action1, source2 == null ? null : source2.getJCOInstance(), action2, source3 == null ? null : source3.getJCOInstance(), action3);
             return new Task_1(retObjectChoose);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChoose != null ? retObjectChoose.getClass() : "null"), cce);
@@ -715,7 +738,7 @@ public class DataflowBlock extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectChoose = null;
         try {
-            retObjectChoose = classType.Invoke("Choose", source1 == null ? null : source1.getJCOInstance(), action1, source2 == null ? null : source2.getJCOInstance(), action2, dataflowBlockOptions == null ? null : dataflowBlockOptions.getJCOInstance());
+            retObjectChoose = NetGenericMethod.invoke(className, assemblyFullName, "Choose", source1 == null ? null : source1.getJCOInstance(), action1, source2 == null ? null : source2.getJCOInstance(), action2, dataflowBlockOptions == null ? null : dataflowBlockOptions.getJCOInstance());
             return new Task_1(retObjectChoose);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChoose != null ? retObjectChoose.getClass() : "null"), cce);
@@ -752,7 +775,7 @@ public class DataflowBlock extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectChoose = null;
         try {
-            retObjectChoose = classType.Invoke("Choose", source1 == null ? null : source1.getJCOInstance(), action1, source2 == null ? null : source2.getJCOInstance(), action2);
+            retObjectChoose = NetGenericMethod.invoke(className, assemblyFullName, "Choose", source1 == null ? null : source1.getJCOInstance(), action1, source2 == null ? null : source2.getJCOInstance(), action2);
             return new Task_1(retObjectChoose);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChoose != null ? retObjectChoose.getClass() : "null"), cce);
@@ -785,7 +808,7 @@ public class DataflowBlock extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectReceiveAsync = null;
         try {
-            retObjectReceiveAsync = classType.Invoke("ReceiveAsync", source == null ? null : source.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectReceiveAsync = NetGenericMethod.invoke(className, assemblyFullName, "ReceiveAsync", source == null ? null : source.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectReceiveAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReceiveAsync != null ? retObjectReceiveAsync.getClass() : "null"), cce);
@@ -820,7 +843,7 @@ public class DataflowBlock extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectReceiveAsync = null;
         try {
-            retObjectReceiveAsync = classType.Invoke("ReceiveAsync", source == null ? null : source.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectReceiveAsync = NetGenericMethod.invoke(className, assemblyFullName, "ReceiveAsync", source == null ? null : source.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectReceiveAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReceiveAsync != null ? retObjectReceiveAsync.getClass() : "null"), cce);
@@ -853,7 +876,7 @@ public class DataflowBlock extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectReceiveAsync = null;
         try {
-            retObjectReceiveAsync = classType.Invoke("ReceiveAsync", source == null ? null : source.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance());
+            retObjectReceiveAsync = NetGenericMethod.invoke(className, assemblyFullName, "ReceiveAsync", source == null ? null : source.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance());
             return new Task_1(retObjectReceiveAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReceiveAsync != null ? retObjectReceiveAsync.getClass() : "null"), cce);
@@ -885,7 +908,7 @@ public class DataflowBlock extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectReceiveAsync = null;
         try {
-            retObjectReceiveAsync = classType.Invoke("ReceiveAsync", source == null ? null : source.getJCOInstance());
+            retObjectReceiveAsync = NetGenericMethod.invoke(className, assemblyFullName, "ReceiveAsync", source == null ? null : source.getJCOInstance());
             return new Task_1(retObjectReceiveAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReceiveAsync != null ? retObjectReceiveAsync.getClass() : "null"), cce);

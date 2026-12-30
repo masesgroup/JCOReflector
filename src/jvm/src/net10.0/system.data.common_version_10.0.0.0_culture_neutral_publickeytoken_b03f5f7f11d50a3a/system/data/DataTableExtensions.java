@@ -193,7 +193,7 @@ public class DataTableExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCopyToDataTable = null;
         try {
-            retObjectCopyToDataTable = classType.Invoke("CopyToDataTable", source == null ? null : source.getJCOInstance());
+            retObjectCopyToDataTable = NetGenericMethod.invoke(className, assemblyFullName, "CopyToDataTable", source == null ? null : source.getJCOInstance());
             return new DataTable(retObjectCopyToDataTable);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopyToDataTable != null ? retObjectCopyToDataTable.getClass() : "null"), cce);
@@ -266,7 +266,7 @@ public class DataTableExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsDataView = null;
         try {
-            retObjectAsDataView = classType.Invoke("AsDataView", source == null ? null : source.getJCOInstance());
+            retObjectAsDataView = NetGenericMethod.invoke(className, assemblyFullName, "AsDataView", source == null ? null : source.getJCOInstance());
             return new DataView(retObjectAsDataView);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsDataView != null ? retObjectAsDataView.getClass() : "null"), cce);
@@ -338,7 +338,7 @@ public class DataTableExtensions extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("CopyToDataTable", source == null ? null : source.getJCOInstance(), table == null ? null : table.getJCOInstance(), options == null ? null : options.getJCOInstance(), errorHandler);
+            NetGenericMethod.invoke(className, assemblyFullName, "CopyToDataTable", source == null ? null : source.getJCOInstance(), table == null ? null : table.getJCOInstance(), options == null ? null : options.getJCOInstance(), errorHandler);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -375,7 +375,7 @@ public class DataTableExtensions extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("CopyToDataTable", source == null ? null : source.getJCOInstance(), table == null ? null : table.getJCOInstance(), options == null ? null : options.getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "CopyToDataTable", source == null ? null : source.getJCOInstance(), table == null ? null : table.getJCOInstance(), options == null ? null : options.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

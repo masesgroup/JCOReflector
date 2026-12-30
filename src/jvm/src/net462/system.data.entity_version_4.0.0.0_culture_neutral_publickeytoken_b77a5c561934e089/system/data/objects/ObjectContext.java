@@ -352,7 +352,7 @@ public class ObjectContext extends NetObject implements AutoCloseable {
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectExecuteFunction = null;
         try {
-            retObjectExecuteFunction = classInstance.Invoke("ExecuteFunction", functionName, toObjectFromArray(parameters));
+            retObjectExecuteFunction = NetGenericMethod.invokeNonGeneric(className, assemblyFullName, "ExecuteFunction", "System.String|System.Data.Objects.ObjectParameter[]", classInstance, functionName, toObjectFromArray(parameters));
             return (int)retObjectExecuteFunction;
         } catch (java.lang.ClassCastException cce) {
             boolean reportExecuteFunctionError = true;

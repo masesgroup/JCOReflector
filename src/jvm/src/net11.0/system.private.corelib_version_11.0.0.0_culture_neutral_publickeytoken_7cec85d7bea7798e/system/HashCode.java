@@ -310,7 +310,7 @@ public class HashCode extends system.ValueType  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCombine = null;
         try {
-            retObjectCombine = classType.Invoke("Combine", value1 == null ? null : ((IJCOBridgeReflected)value1).getJCOInstance(), value2 == null ? null : ((IJCOBridgeReflected)value2).getJCOInstance(), value3 == null ? null : ((IJCOBridgeReflected)value3).getJCOInstance(), value4 == null ? null : ((IJCOBridgeReflected)value4).getJCOInstance(), value5 == null ? null : ((IJCOBridgeReflected)value5).getJCOInstance(), value6 == null ? null : ((IJCOBridgeReflected)value6).getJCOInstance());
+            retObjectCombine = NetGenericMethod.invoke(className, assemblyFullName, "Combine", value1 == null ? null : ((IJCOBridgeReflected)value1).getJCOInstance(), value2 == null ? null : ((IJCOBridgeReflected)value2).getJCOInstance(), value3 == null ? null : ((IJCOBridgeReflected)value3).getJCOInstance(), value4 == null ? null : ((IJCOBridgeReflected)value4).getJCOInstance(), value5 == null ? null : ((IJCOBridgeReflected)value5).getJCOInstance(), value6 == null ? null : ((IJCOBridgeReflected)value6).getJCOInstance());
             return (int)retObjectCombine;
         } catch (java.lang.ClassCastException cce) {
             boolean reportCombineError = true;
@@ -368,7 +368,7 @@ public class HashCode extends system.ValueType  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCombine = null;
         try {
-            retObjectCombine = classType.Invoke("Combine", value1 == null ? null : ((IJCOBridgeReflected)value1).getJCOInstance(), value2 == null ? null : ((IJCOBridgeReflected)value2).getJCOInstance(), value3 == null ? null : ((IJCOBridgeReflected)value3).getJCOInstance(), value4 == null ? null : ((IJCOBridgeReflected)value4).getJCOInstance(), value5 == null ? null : ((IJCOBridgeReflected)value5).getJCOInstance());
+            retObjectCombine = NetGenericMethod.invoke(className, assemblyFullName, "Combine", value1 == null ? null : ((IJCOBridgeReflected)value1).getJCOInstance(), value2 == null ? null : ((IJCOBridgeReflected)value2).getJCOInstance(), value3 == null ? null : ((IJCOBridgeReflected)value3).getJCOInstance(), value4 == null ? null : ((IJCOBridgeReflected)value4).getJCOInstance(), value5 == null ? null : ((IJCOBridgeReflected)value5).getJCOInstance());
             return (int)retObjectCombine;
         } catch (java.lang.ClassCastException cce) {
             boolean reportCombineError = true;
@@ -424,7 +424,7 @@ public class HashCode extends system.ValueType  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCombine = null;
         try {
-            retObjectCombine = classType.Invoke("Combine", value1 == null ? null : ((IJCOBridgeReflected)value1).getJCOInstance(), value2 == null ? null : ((IJCOBridgeReflected)value2).getJCOInstance(), value3 == null ? null : ((IJCOBridgeReflected)value3).getJCOInstance(), value4 == null ? null : ((IJCOBridgeReflected)value4).getJCOInstance());
+            retObjectCombine = NetGenericMethod.invoke(className, assemblyFullName, "Combine", value1 == null ? null : ((IJCOBridgeReflected)value1).getJCOInstance(), value2 == null ? null : ((IJCOBridgeReflected)value2).getJCOInstance(), value3 == null ? null : ((IJCOBridgeReflected)value3).getJCOInstance(), value4 == null ? null : ((IJCOBridgeReflected)value4).getJCOInstance());
             return (int)retObjectCombine;
         } catch (java.lang.ClassCastException cce) {
             boolean reportCombineError = true;
@@ -478,7 +478,7 @@ public class HashCode extends system.ValueType  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCombine = null;
         try {
-            retObjectCombine = classType.Invoke("Combine", value1 == null ? null : ((IJCOBridgeReflected)value1).getJCOInstance(), value2 == null ? null : ((IJCOBridgeReflected)value2).getJCOInstance(), value3 == null ? null : ((IJCOBridgeReflected)value3).getJCOInstance());
+            retObjectCombine = NetGenericMethod.invoke(className, assemblyFullName, "Combine", value1 == null ? null : ((IJCOBridgeReflected)value1).getJCOInstance(), value2 == null ? null : ((IJCOBridgeReflected)value2).getJCOInstance(), value3 == null ? null : ((IJCOBridgeReflected)value3).getJCOInstance());
             return (int)retObjectCombine;
         } catch (java.lang.ClassCastException cce) {
             boolean reportCombineError = true;
@@ -530,7 +530,7 @@ public class HashCode extends system.ValueType  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCombine = null;
         try {
-            retObjectCombine = classType.Invoke("Combine", value1 == null ? null : ((IJCOBridgeReflected)value1).getJCOInstance(), value2 == null ? null : ((IJCOBridgeReflected)value2).getJCOInstance());
+            retObjectCombine = NetGenericMethod.invoke(className, assemblyFullName, "Combine", value1 == null ? null : ((IJCOBridgeReflected)value1).getJCOInstance(), value2 == null ? null : ((IJCOBridgeReflected)value2).getJCOInstance());
             return (int)retObjectCombine;
         } catch (java.lang.ClassCastException cce) {
             boolean reportCombineError = true;
@@ -580,7 +580,7 @@ public class HashCode extends system.ValueType  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCombine = null;
         try {
-            retObjectCombine = classType.Invoke("Combine", value1 == null ? null : ((IJCOBridgeReflected)value1).getJCOInstance());
+            retObjectCombine = NetGenericMethod.invoke(className, assemblyFullName, "Combine", value1 == null ? null : ((IJCOBridgeReflected)value1).getJCOInstance());
             return (int)retObjectCombine;
         } catch (java.lang.ClassCastException cce) {
             boolean reportCombineError = true;

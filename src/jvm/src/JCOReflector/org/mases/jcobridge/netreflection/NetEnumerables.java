@@ -33,6 +33,20 @@ public final class NetEnumerables {
 
     private static final java.lang.String DEFINITION = "System.Collections.Generic.IEnumerable`1";
 
+    // JCObject.iterator() returns null for some objects, as the results of LINQ: a .NET cursor is used
+    private static final class Cursor {
+        static final JCType TYPE = load();
+
+        private static JCType load() {
+            try {
+                return JavaInterfaceHandler.bridge.GetType(
+                        "MASES.JCOReflector.Proxy.EnumeratorCursor, " + JavaInterfaceHandler.ASSEMBLY);
+            } catch (Throwable e) {
+                throw new IllegalStateException("Cannot load the enumerator cursor", e);
+            }
+        }
+    }
+
     public static <T> java.lang.Iterable<T> typed(final IJCOBridgeReflected source) {
         return new java.lang.Iterable<T>() {
             private Class<?> elementClass;

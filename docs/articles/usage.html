@@ -645,7 +645,56 @@ java.lang.String text = NetString.cast(queue.Dequeue()).getValue();
 </code></pre>
 <p>A generic listener has to be written with the anonymous subclass syntax, or as a named subclass, which fixes the type arguments. An exception thrown in Java reaches the .NET caller. <code>close</code> releases the .NET proxy held by the library: do not call it while you still need the listener, for example the comparer of a dictionary.</p>
 <p>The listeners generated in the published libraries are <code>IComparer&lt;T&gt;</code>, <code>IEqualityComparer&lt;T&gt;</code> and <code>IDisposable</code>.</p>
-<p>When you reflect your own libraries, list the CLR names of the interfaces in the <code>InterfaceListeners</code> property of the job. A name which cannot be honoured stops the generation. In this version an interface cannot have inherited members, properties, events or generic methods, and its members can use only its type arguments, primitive types and strings: <code>IEnumerable&lt;T&gt;</code> is therefore not supported yet.</p>
+<p>When you reflect your own libraries, list the CLR names of the interfaces in the <code>InterfaceListeners</code> property of the job. A name which cannot be honoured stops the generation. In this version an interface cannot have inherited members, properties, events or generic methods, and its members can use only its type arguments, primitive types and strings. <code>IEnumerable&lt;T&gt;</code> has a listener written by hand, described below.</p>
+<h2 id="enumerables">Enumerables</h2>
+<h3 id="iterating-a-generic-enumerable">Iterating a generic enumerable</h3>
+<p><code>IEnumerable_1&lt;T&gt;</code> is an <code>IEnumerable</code>, so iterating it directly gives <code>NetObject</code> elements. Use <code>asIterable()</code> to get elements of type <code>T</code>:</p>
+<pre><code class="lang-java">IEnumerable_1&lt;system.Int32&gt; numbers = new IEnumerable_1Implementation&lt;system.Int32&gt;(list.getJCOInstance());
+
+for (NetObject item : numbers) { }                    // untyped
+for (system.Int32 item : numbers.asIterable()) {      // typed
+    int value = item.getValue();
+}
+</code></pre>
+<ul>
+<li>The elements are not copied: they are read from .NET while the loop runs.</li>
+<li>Each loop asks .NET for a new enumerator, so the source is enumerated again. A LINQ query, for example, is executed again.</li>
+<li>Changing a collection while you iterate it with <code>asIterable()</code> fails, as it does in .NET. The untyped loop uses the iterator of JCOBridge, which may end without an exception.</li>
+<li>The .NET enumerator is disposed when a loop reaches the end, not when you leave it earlier.</li>
+<li>A generic class such as <code>List_1&lt;T&gt;</code> does not declare <code>IEnumerable_1&lt;T&gt;</code>: wrap its .NET object, as above.</li>
+<li>A LINQ method returns a raw <code>IEnumerable_1</code>: assign it to an <code>IEnumerable_1&lt;T&gt;</code> variable to have typed elements.</li>
+</ul>
+<div class="NOTE">
+<h5>Note</h5>
+<p>In <strong>Clojure</strong> <code>doseq</code> and <code>seq</code> may read up to 32 elements ahead of the one in use. When the loop has to follow the .NET enumerator step by step, for example because it changes the collection, use the iterator:</p>
+<pre><code class="lang-clojure">(let [iterator (.iterator (.asIterable numbers))]
+  (while (.hasNext iterator)
+    (.next iterator)))
+</code></pre>
+</div>
+<h3 id="passing-a-java-collection-to-net">Passing a Java collection to .NET</h3>
+<p><code>IEnumerable_1Listener&lt;T&gt;</code> makes a <code>java.lang.Iterable&lt;T&gt;</code> an <code>IEnumerable&lt;T&gt;</code>. Create it with the anonymous subclass syntax, which tells the type of the elements:</p>
+<pre><code class="lang-java">list.AddRange(new IEnumerable_1Listener&lt;system.Int32&gt;(javaList) {});
+</code></pre>
+<p>The elements are read while .NET enumerates, and each enumeration asks the Java collection for a new iterator. An exception thrown in Java reaches the .NET caller.</p>
+<h2 id="asynchronous-methods">Asynchronous methods</h2>
+<p>The <code>...Async</code> methods return <code>Task</code> or <code>Task_1&lt;T&gt;</code>. <code>NetTasks</code> sees them as <code>java.util.concurrent.CompletableFuture</code>:</p>
+<pre><code class="lang-java">Task_1&lt;system.Int32&gt; task = Task.FromResult(system.Int32.valueOf(5));
+CompletableFuture&lt;system.Int32&gt; future = NetTasks.toFuture(task);
+future.thenAccept(value -&gt; System.out.println(value.getValue()));
+</code></pre>
+<ul>
+<li>A task without a result gives a <code>CompletableFuture&lt;Void&gt;</code>.</li>
+<li>A failed task completes the future with a <code>NetTaskException</code>, whose message is the description of the .NET exception. A cancelled task cancels the future.</li>
+<li>Cancelling the future does not stop the task. Pass the <code>CancellationTokenSource</code> of the task, <code>NetTasks.toFuture(task, source)</code>, to cancel it too.</li>
+<li>The future is completed by a thread of the .NET thread pool: actions attached without an executor, such as <code>thenAccept</code>, may run there. Use <code>thenAcceptAsync</code> to move them.</li>
+<li>A <code>ValueTask</code> is converted with its <code>AsTask</code> method first.</li>
+</ul>
+<p>The other way round, <code>toTask</code> gives .NET a task which completes as a Java future does:</p>
+<pre><code class="lang-java">Task_1&lt;system.Int32&gt; task = NetTasks.toTask(future, system.Int32.class);
+Task plain = NetTasks.toTask(anyFuture);
+</code></pre>
+<p>An exception of the future fails the task with a <code>JavaImplementationException</code>, and a cancelled future cancels the task.</p>
 <h2 id="reflecting-assemblies-with-the-jcoreflector-tool">Reflecting assemblies with the JCOReflector tool</h2>
 <p>The published artifacts are produced by the reflection tool, and the same tool can reflect other assemblies or other framework versions.</p>
 <h3 id="getting-the-tool">Getting the tool</h3>

@@ -218,9 +218,12 @@ public class ReservedBlob_1<THandle extends IJCOBridgeReflected> extends system.
         java.lang.Object retObjectHandle = null;
         try {
             retObjectHandle = classInstance.Get("Handle");
-            return (THandle)retObjectHandle;
+            // "new THandle(...)" is never legal Java when it's a
+            // class-level generic parameter (erasure); build it reflectively instead, via the
+            // Class<T> captured at construction time.
+            return this.<THandle>instantiateGenericArgument(0, retObjectHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into THandle", retObjectHandle != null ? retObjectHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHandle != null ? retObjectHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -335,7 +335,7 @@ public class ValueTask extends system.ValueType  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectFromCanceled = null;
         try {
-            retObjectFromCanceled = classType.Invoke("FromCanceled", cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectFromCanceled = NetGenericMethod.invokeNonGeneric(className, assemblyFullName, "FromCanceled", "System.Threading.CancellationToken", null, cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new ValueTask(retObjectFromCanceled);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromCanceled != null ? retObjectFromCanceled.getClass() : "null"), cce);
@@ -366,7 +366,7 @@ public class ValueTask extends system.ValueType  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectFromException = null;
         try {
-            retObjectFromException = classType.Invoke("FromException", exception == null ? null : exception.getJCOInstance());
+            retObjectFromException = NetGenericMethod.invokeNonGeneric(className, assemblyFullName, "FromException", "System.Exception", null, exception == null ? null : exception.getJCOInstance());
             return new ValueTask(retObjectFromException);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromException != null ? retObjectFromException.getClass() : "null"), cce);
@@ -417,7 +417,7 @@ public class ValueTask extends system.ValueType  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectFromResult = null;
         try {
-            retObjectFromResult = classType.Invoke("FromResult", result == null ? null : ((IJCOBridgeReflected)result).getJCOInstance());
+            retObjectFromResult = NetGenericMethod.invoke(className, assemblyFullName, "FromResult", result == null ? null : ((IJCOBridgeReflected)result).getJCOInstance());
             return new ValueTask_1(retObjectFromResult);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromResult != null ? retObjectFromResult.getClass() : "null"), cce);

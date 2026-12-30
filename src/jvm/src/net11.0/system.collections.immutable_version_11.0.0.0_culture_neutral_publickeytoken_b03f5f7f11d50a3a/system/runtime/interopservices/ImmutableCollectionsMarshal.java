@@ -170,7 +170,7 @@ public class ImmutableCollectionsMarshal extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsImmutableArray = null;
         try {
-            retObjectAsImmutableArray = classType.Invoke("AsImmutableArray", array == null ? null : toObjectFromArray(array));
+            retObjectAsImmutableArray = NetGenericMethod.invoke(className, assemblyFullName, "AsImmutableArray", array == null ? null : toObjectFromArray(array));
             return new ImmutableArray_1(retObjectAsImmutableArray);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsImmutableArray != null ? retObjectAsImmutableArray.getClass() : "null"), cce);

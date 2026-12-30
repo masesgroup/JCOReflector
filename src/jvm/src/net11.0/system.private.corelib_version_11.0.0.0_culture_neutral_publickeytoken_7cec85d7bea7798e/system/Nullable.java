@@ -170,7 +170,7 @@ public class Nullable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectEquals = null;
         try {
-            retObjectEquals = classType.Invoke("Equals", n1 == null ? null : n1.getJCOInstance(), n2 == null ? null : n2.getJCOInstance());
+            retObjectEquals = NetGenericMethod.invoke(className, assemblyFullName, "Equals", n1 == null ? null : n1.getJCOInstance(), n2 == null ? null : n2.getJCOInstance());
             return (boolean)retObjectEquals;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectEquals != null ? retObjectEquals.getClass() : "null"), cce);
@@ -194,7 +194,7 @@ public class Nullable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCompare = null;
         try {
-            retObjectCompare = classType.Invoke("Compare", n1 == null ? null : n1.getJCOInstance(), n2 == null ? null : n2.getJCOInstance());
+            retObjectCompare = NetGenericMethod.invoke(className, assemblyFullName, "Compare", n1 == null ? null : n1.getJCOInstance(), n2 == null ? null : n2.getJCOInstance());
             return (int)retObjectCompare;
         } catch (java.lang.ClassCastException cce) {
             boolean reportCompareError = true;

@@ -282,9 +282,12 @@ public class AccessRule_1<T extends IJCOBridgeReflected> extends system.security
         java.lang.Object retObjectRights = null;
         try {
             retObjectRights = classInstance.Get("Rights");
-            return (T)retObjectRights;
+            // "new T(...)" is never legal Java when it's a
+            // class-level generic parameter (erasure); build it reflectively instead, via the
+            // Class<T> captured at construction time.
+            return this.<T>instantiateGenericArgument(0, retObjectRights);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into T", retObjectRights != null ? retObjectRights.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRights != null ? retObjectRights.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

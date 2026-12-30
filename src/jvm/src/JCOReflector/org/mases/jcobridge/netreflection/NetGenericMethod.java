@@ -62,6 +62,22 @@ public final class NetGenericMethod {
         return Invoker.TYPE.Invoke("InvokeStaticWithTypes", all);
     }
 
+    /**
+     * Invokes the non generic overload of a method which has a generic twin with the same parameters,
+     * as {@code Task.FromException}: the binder of the bridge finds both.
+     */
+    public static java.lang.Object invokeNonGeneric(java.lang.String typeName, java.lang.String assemblyName,
+            java.lang.String method, java.lang.String parameterTypes, java.lang.Object instance, java.lang.Object... args)
+            throws Throwable {
+        java.lang.Object[] all = new java.lang.Object[args.length + 4];
+        all[0] = typeName + ", " + assemblyName;
+        all[1] = method;
+        all[2] = parameterTypes;
+        all[3] = instance;
+        java.lang.System.arraycopy(args, 0, all, 4, args.length);
+        return Invoker.TYPE.Invoke("InvokeNonGeneric", all);
+    }
+
     public static java.lang.Object invoke(java.lang.String typeName, java.lang.String assemblyName, java.lang.String method,
             java.lang.Object... args) throws Throwable {
         java.lang.Object[] all = new java.lang.Object[args.length + 2];

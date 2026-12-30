@@ -730,7 +730,7 @@ public class UInt128 extends system.ValueType  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateChecked = null;
         try {
-            retObjectCreateChecked = classType.Invoke("CreateChecked", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectCreateChecked = NetGenericMethod.invoke(className, assemblyFullName, "CreateChecked", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return new UInt128(retObjectCreateChecked);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateChecked != null ? retObjectCreateChecked.getClass() : "null"), cce);
@@ -759,7 +759,7 @@ public class UInt128 extends system.ValueType  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateSaturating = null;
         try {
-            retObjectCreateSaturating = classType.Invoke("CreateSaturating", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectCreateSaturating = NetGenericMethod.invoke(className, assemblyFullName, "CreateSaturating", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return new UInt128(retObjectCreateSaturating);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSaturating != null ? retObjectCreateSaturating.getClass() : "null"), cce);
@@ -788,7 +788,7 @@ public class UInt128 extends system.ValueType  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateTruncating = null;
         try {
-            retObjectCreateTruncating = classType.Invoke("CreateTruncating", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectCreateTruncating = NetGenericMethod.invoke(className, assemblyFullName, "CreateTruncating", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return new UInt128(retObjectCreateTruncating);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTruncating != null ? retObjectCreateTruncating.getClass() : "null"), cce);

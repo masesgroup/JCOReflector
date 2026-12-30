@@ -28,7 +28,7 @@ Several categories of .NET generic APIs are excluded on purpose, because there i
 
 - **`ref struct` types** (`Span<T>`, `ReadOnlySpan<T>`, and similar). These wrap a native pointer or stack reference that cannot be boxed, cannot cross the bridge as an object, and have no JVM equivalent. The type itself, and any member that uses it as a parameter or return type, is skipped entirely.
 - **"Generic math" interfaces** (`System.Numerics.INumber<TSelf>` and the whole family: `IBinaryInteger`, `IFloatingPointIeee754`, the `I*Operators` interfaces, plus `IParsable`/`ISpanParsable`/`IUtf8SpanParsable`). These rely on C# **static abstract interface members**, a language feature with no Java counterpart at all — a Java interface can never declare a static abstract member. Their operator interfaces are also bound to `TResult = bool`, which can never satisfy the `IJCOBridgeReflected` bound. The whole family is excluded: in practice every generic interface of `System.Numerics`, plus `IParsable`, `ISpanParsable` and `IUtf8SpanParsable`, is matched by pattern.
-- **Method-level type parameters with no construction point.** A class-level type parameter (e.g. the `T` in `List<T>`) can be resolved at runtime because the anonymous-subclass trick captures its `Class<?>` when the instance is built. A type parameter that belongs to a single **method** instead (e.g. `Array.Empty<T>()`, `MemoryMarshal.GetArrayDataReference<T>(T[])`) has no such capture point — there is no moment where the caller supplies a `Class<T>` — so these members are skipped rather than emitting code that cannot compile.
+- **Some method-level type parameters.** A class-level type parameter (e.g. the `T` in `List<T>`) is captured when the instance is built, a type parameter of a single **method** is not. Members whose signature cannot be written in Java for this reason, such as `MemoryMarshal.GetArrayDataReference<T>(T[])`, are skipped. The static generic methods which are reflected infer the type arguments, or receive their classes: see [Static generic methods](#static-generic-methods).
 - **A generic class-level parameter used from a `static` member.** In .NET, each closed generic instantiation (`Foo<int>`, `Foo<string>`) has its own independent static state, so a static member can reference the class's own type parameter. In Java there is exactly one shared class per raw type regardless of how many parameterizations exist, so a static context can never see a class-level type parameter. Such members are skipped, except the factories described in [Static factories of generic types](#static-factories-of-generic-types).
 - **Genuine erasure collisions.** Some pairs of distinct .NET members become identical once Java erasure removes their type arguments — two overloads (`Task.WhenAny(IEnumerable<Task>)` vs `WhenAny<TResult>(IEnumerable<Task<TResult>>)`), an array parameter next to a `params T[]` (`ImmutableArray<T>.AddRange`), or an inherited member whose erased signature collides with one from a base type or interface. Where a rename keeps both members usable (see [Renaming](#renaming-to-avoid-erasure-collisions) below) that is preferred; where no rename is possible without misrepresenting the API (e.g. two overloads whose only difference disappears entirely under erasure), the losing member is skipped.
 
@@ -61,6 +61,41 @@ The second overload needs a delegate whose class fixes the type arguments, as th
 ```java
 list.Sort(new IComparer_1Implementation<system.Int32>(explicit.getJCOInstance()));
 ```
+
+## Static generic methods
+
+The type arguments of a static generic method, such as `Enumerable.Where<TSource>`, are not written in Java: .NET infers them from the arguments of the call.
+
+```java
+IEnumerable_1 source = new IEnumerable_1Implementation(list.getJCOInstance());
+IEnumerable_1 filtered = Enumerable.Where(source, greaterThanOne); // a Func_2<UInt32, system.Boolean>
+int count = Enumerable.Count(filtered);
+```
+
+The inference applies when:
+
+- every type parameter of the method appears in the type of a parameter;
+- the method has no `ref` or `out` parameter, and at most six parameters;
+- the class which declares the method is not generic.
+
+> [!NOTE]
+> The parameters of these methods are raw (`IEnumerable_1`, `Func_2`), so the **Kotlin** compiler cannot deduce the Java type arguments: write them, as in `Enumerable.Where<UInt32>(source, greaterThanOne)`. They satisfy the compiler only, .NET still infers its own from the arguments.
+
+It is based on the runtime types of the arguments, so a delegate has to declare its own type arguments, as `Func_2<UInt32, system.Boolean>` does. A call which matches no method throws `MissingMethodException`, and a call which matches more than one throws `AmbiguousMatchException`.
+
+A method whose type parameters cannot be deduced, such as `Enumerable.OfType<TResult>` or `Enumerable.Empty<TResult>`, has an overload which receives their classes first:
+
+```java
+IEnumerable_1 numbers = Enumerable.OfType(system.UInt32.class, source);
+```
+
+## Generic objects returned by .NET
+
+An object created by .NET, such as the list returned by `List<T>.GetRange` or `Enumerable.ToList`, finds the classes of its type arguments from its .NET type, the first time it has to build a `T`. This works for type arguments which have a Java class: the primitive wrappers, `NetString` and the reflected classes, but not nested .NET types.
+
+Properties of type `T`, such as `Task_1.getResult()` or `KeyValuePair_2.getKey()`, build the `T` in the same way, and a `null` value stays `null`. A type argument which is `system.Object` can wrap only a .NET object: a value which the bridge returns as a Java value, such as a string or a number, cannot be read as `system.Object`.
+
+Some methods have a generic twin with the very same parameters, as `Task.FromException` and `Task.FromException<TResult>`. As in C#, the call without type arguments invokes the non generic method, and the overload which receives the classes invokes the generic one.
 
 ## Implementing generic interfaces
 
@@ -249,13 +284,9 @@ Members:
 
 A whole-type entry (one without a member list) also stops the type itself from being exported as its own file. Skipping only its members would leave the type's `Implementation` class generated anyway, still missing members inherited from non-excluded interfaces such as `IComparable` or `IFormattable`.
 
-### Returned generic objects
-
-An object returned by a member, for example the list returned by `List<T>.GetRange`, does not receive the classes of the type arguments. Its members which have to build a `T`, such as `ToArray`, fail. The static factories above set them.
-
 ### Interfaces without a listener
 
-A Java class which only implements a generated interface has no .NET object, so it cannot be passed to .NET. Interfaces are implemented through their [listeners](#implementing-generic-interfaces), and not every interface can have one: `IEnumerable<T>`, for example, is not supported yet.
+A Java class which only implements a generated interface has no .NET object, so it cannot be passed to .NET. Interfaces are implemented through their [listeners](#implementing-generic-interfaces), and not every interface can have one. `IEnumerable<T>` has one written by hand, see [Enumerables](usage.md#enumerables).
 
 ### Root causes still open
 

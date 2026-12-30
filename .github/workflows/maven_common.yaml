@@ -31,7 +31,29 @@ on:
         required: false
         default: false
         type: boolean
+      UseSpecialSettings:
+        description: 'Use special settings to build JCOReflectorCLI (ignored with use_run_cache): not available in forks'
+        required: false
+        default: false
+        type: boolean
+      SpecialSettingsSource:
+        description: 'Name of special settings file: not available in forks'
+        required: false
+        default: 'source.zip'
+        type: string
     secrets:
+      SFTP_SERVER:
+        required: false
+      SFTP_USERNAME:
+        required: false
+      SFTP_PASSWORD:
+        required: false
+      SFTP_HOST_KEY:
+        required: false
+      FIRST_SPECIAL_SETTINGS_PASSWORD:
+        required: false
+      SPECIAL_SETTINGS_PASSWORD:
+        required: false
       MAVEN_USERNAME_CHANGE_2025:
         required: false
       MAVEN_CENTRAL_TOKEN_CHANGE_2025:
@@ -90,9 +112,38 @@ jobs:
               ./src/jvm/src/${{ inputs.framework }}/
           key: JCOReflector_${{ github.run_number }}_${{ github.run_attempt }}_source_${{ inputs.framework }}_${{ github.sha }}
 
+      - name: Set up special settings
+        if: ${{ inputs.UseSpecialSettings && !inputs.use_run_cache }}
+        uses: ./.github/actions/setup-special-settings
+        with:
+          source-file: ${{ inputs.SpecialSettingsSource }}
+          sftp-server: ${{ secrets.SFTP_SERVER }}
+          sftp-username: ${{ secrets.SFTP_USERNAME }}
+          sftp-password: ${{ secrets.SFTP_PASSWORD }}
+          sftp-host-key: ${{ secrets.SFTP_HOST_KEY }}
+          first-password: ${{ secrets.FIRST_SPECIAL_SETTINGS_PASSWORD }}
+          password: ${{ secrets.SPECIAL_SETTINGS_PASSWORD }}
+
       - name: Build JCOReflectorCLI
         if: ${{ !inputs.use_run_cache }}
         run: dotnet build --no-incremental --framework ${{ inputs.framework }} --configuration Release /p:Platform="Any CPU" src\net\JCOReflectorCLI.sln
+
+      - name: Check that the special packages have been used
+        if: ${{ inputs.UseSpecialSettings && !inputs.use_run_cache }}
+        shell: pwsh
+        run: |
+          $deploy = Join-Path $env:GITHUB_WORKSPACE 'Deploy'
+          $root = if ($env:NUGET_PACKAGES) { $env:NUGET_PACKAGES } else { Join-Path $HOME '.nuget/packages' }
+          $checked = 0
+          foreach ($pkg in Get-ChildItem -LiteralPath $deploy -Filter *.nupkg) {
+            if ($pkg.BaseName -notmatch '^(?<id>.+?)\.(?<ver>\d+\.\d+\.\d+.*)$') { continue }
+            $meta = Join-Path $root "$($Matches.id.ToLower())/$($Matches.ver.ToLower())/.nupkg.metadata"
+            if (-not (Test-Path -LiteralPath $meta)) { continue }
+            $source = (Get-Content -LiteralPath $meta -Raw | ConvertFrom-Json).source
+            if ($source.TrimEnd('\','/') -ne $deploy) { throw "$($pkg.Name) restored from $source instead of $deploy" }
+            $checked++
+          }
+          if ($checked -eq 0) { throw "No package of $deploy has been used by the build" }
 
       - name: Copy configuration file
         if: ${{ inputs.framework != 'net462' && !inputs.use_run_cache }}

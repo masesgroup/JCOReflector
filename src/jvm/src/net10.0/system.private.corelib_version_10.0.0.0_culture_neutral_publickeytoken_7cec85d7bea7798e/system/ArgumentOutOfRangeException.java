@@ -283,7 +283,7 @@ public class ArgumentOutOfRangeException extends system.ArgumentException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("ThrowIfEqual", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), other == null ? null : ((IJCOBridgeReflected)other).getJCOInstance(), paramName);
+            NetGenericMethod.invoke(className, assemblyFullName, "ThrowIfEqual", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), other == null ? null : ((IJCOBridgeReflected)other).getJCOInstance(), paramName);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -314,7 +314,7 @@ public class ArgumentOutOfRangeException extends system.ArgumentException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("ThrowIfGreaterThan", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), other == null ? null : ((IJCOBridgeReflected)other).getJCOInstance(), paramName);
+            NetGenericMethod.invoke(className, assemblyFullName, "ThrowIfGreaterThan", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), other == null ? null : ((IJCOBridgeReflected)other).getJCOInstance(), paramName);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -345,7 +345,7 @@ public class ArgumentOutOfRangeException extends system.ArgumentException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("ThrowIfGreaterThanOrEqual", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), other == null ? null : ((IJCOBridgeReflected)other).getJCOInstance(), paramName);
+            NetGenericMethod.invoke(className, assemblyFullName, "ThrowIfGreaterThanOrEqual", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), other == null ? null : ((IJCOBridgeReflected)other).getJCOInstance(), paramName);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -376,7 +376,7 @@ public class ArgumentOutOfRangeException extends system.ArgumentException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("ThrowIfLessThan", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), other == null ? null : ((IJCOBridgeReflected)other).getJCOInstance(), paramName);
+            NetGenericMethod.invoke(className, assemblyFullName, "ThrowIfLessThan", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), other == null ? null : ((IJCOBridgeReflected)other).getJCOInstance(), paramName);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -407,7 +407,7 @@ public class ArgumentOutOfRangeException extends system.ArgumentException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("ThrowIfLessThanOrEqual", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), other == null ? null : ((IJCOBridgeReflected)other).getJCOInstance(), paramName);
+            NetGenericMethod.invoke(className, assemblyFullName, "ThrowIfLessThanOrEqual", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), other == null ? null : ((IJCOBridgeReflected)other).getJCOInstance(), paramName);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -435,7 +435,7 @@ public class ArgumentOutOfRangeException extends system.ArgumentException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("ThrowIfNegative", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), paramName);
+            NetGenericMethod.invoke(className, assemblyFullName, "ThrowIfNegative", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), paramName);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -463,7 +463,7 @@ public class ArgumentOutOfRangeException extends system.ArgumentException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("ThrowIfNegativeOrZero", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), paramName);
+            NetGenericMethod.invoke(className, assemblyFullName, "ThrowIfNegativeOrZero", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), paramName);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -494,7 +494,7 @@ public class ArgumentOutOfRangeException extends system.ArgumentException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("ThrowIfNotEqual", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), other == null ? null : ((IJCOBridgeReflected)other).getJCOInstance(), paramName);
+            NetGenericMethod.invoke(className, assemblyFullName, "ThrowIfNotEqual", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), other == null ? null : ((IJCOBridgeReflected)other).getJCOInstance(), paramName);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -522,7 +522,7 @@ public class ArgumentOutOfRangeException extends system.ArgumentException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("ThrowIfZero", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), paramName);
+            NetGenericMethod.invoke(className, assemblyFullName, "ThrowIfZero", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), paramName);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

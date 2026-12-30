@@ -222,6 +222,38 @@ public class LoggerFactoryExtensions extends NetObject  {
         }
     }
 
+    /**
+     * Invokes the .NET member CreateLogger.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @param factory the argument of type {@code ILoggerFactory}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.OutOfMemoryException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.Logging.LoggerFactoryExtensions.CreateLogger" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> ILogger_1 CreateLogger(java.lang.Class<T> typeArgumentT, ILoggerFactory factory) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentNullException, system.OutOfMemoryException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreateLogger = null;
+        try {
+            retObjectCreateLogger = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "CreateLogger", new java.lang.Class<?>[] { typeArgumentT }, factory == null ? null : factory.getJCOInstance());
+            return new ILogger_1Implementation(retObjectCreateLogger);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateLogger != null ? retObjectCreateLogger.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
 
     
     // Properties section

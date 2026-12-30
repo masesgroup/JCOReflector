@@ -24,6 +24,11 @@ proxy.InterfaceListenerOthers -preparedefaultrtandrun
 
 # --- generics ----------------------------------------------------------------
 generics.GenericIteratorContract -preparedefaultrtandrun
+generics.GenericTwinMethods -preparedefaultrtandrun
+generics.GenericTypedProperties -preparedefaultrtandrun
+generics.GenericEnumerables -preparedefaultrtandrun
+generics.GenericReturnedObjects -preparedefaultrtandrun
+generics.GenericMethodInference -preparedefaultrtandrun
 generics.GenericStaticFactoryGenerated -preparedefaultrtandrun
 generics.GenericAlternateEqualityComparerIsReflected -preparedefaultrtandrun
 generics.GenericCastToGenericTypes -preparedefaultrtandrun
@@ -51,6 +56,8 @@ generics.GenericNativeTypeArguments -preparedefaultrtandrun
 # --- hierarchy / mscorlib ----------------------------------------------------
 hierarchy.HelloHierarchy -preparedefaultrtandrun
 hierarchy.HelloInterfaces -preparedefaultrtandrun
+mscorlib.HelloTaskFuture -preparedefaultrtandrun
+mscorlib.HelloTaskCallback -preparedefaultrtandrun
 mscorlib.HelloLock -preparedefaultrtandrun
 mscorlib.HelloNET -preparedefaultrtandrun
 mscorlib.HelloNETEvent -preparedefaultrtandrun

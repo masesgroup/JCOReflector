@@ -199,7 +199,7 @@ public class Contract extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectExists = null;
         try {
-            retObjectExists = classType.Invoke("Exists", collection == null ? null : collection.getJCOInstance(), predicate);
+            retObjectExists = NetGenericMethod.invoke(className, assemblyFullName, "Exists", collection == null ? null : collection.getJCOInstance(), predicate);
             return (boolean)retObjectExists;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectExists != null ? retObjectExists.getClass() : "null"), cce);
@@ -250,7 +250,7 @@ public class Contract extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectForAll = null;
         try {
-            retObjectForAll = classType.Invoke("ForAll", collection == null ? null : collection.getJCOInstance(), predicate);
+            retObjectForAll = NetGenericMethod.invoke(className, assemblyFullName, "ForAll", collection == null ? null : collection.getJCOInstance(), predicate);
             return (boolean)retObjectForAll;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectForAll != null ? retObjectForAll.getClass() : "null"), cce);
@@ -471,6 +471,32 @@ public class Contract extends NetObject  {
      * Invokes the .NET member EnsuresOnThrow.
      *
      * @param <TException> the type of the generic argument TException
+     * @param typeArgumentTException the argument of type {@code java.lang.Class<TException>}
+     * @param condition the argument of type {@code boolean}
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.security.SecurityException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.NotImplementedException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Diagnostics.Contracts.Contract.EnsuresOnThrow" target="_top">.NET documentation</a>
+     */
+    public static <TException extends IJCOBridgeReflected> void EnsuresOnThrow(java.lang.Class<TException> typeArgumentTException, boolean condition) throws Throwable, system.ArgumentOutOfRangeException, system.ArgumentException, system.security.SecurityException, system.ArgumentNullException, system.NotSupportedException, system.InvalidOperationException, system.NotImplementedException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        try {
+            NetGenericMethod.invokeWithTypes(className, assemblyFullName, "EnsuresOnThrow", new java.lang.Class<?>[] { typeArgumentTException }, condition);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member EnsuresOnThrow.
+     *
+     * @param <TException> the type of the generic argument TException
      * @param condition the argument of type {@code boolean}
      * @param userMessage the argument of type {@code java.lang.String}
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -488,6 +514,33 @@ public class Contract extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
             classType.Invoke("EnsuresOnThrow", condition, userMessage);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member EnsuresOnThrow.
+     *
+     * @param <TException> the type of the generic argument TException
+     * @param typeArgumentTException the argument of type {@code java.lang.Class<TException>}
+     * @param condition the argument of type {@code boolean}
+     * @param userMessage the argument of type {@code java.lang.String}
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.security.SecurityException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.NotImplementedException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Diagnostics.Contracts.Contract.EnsuresOnThrow" target="_top">.NET documentation</a>
+     */
+    public static <TException extends IJCOBridgeReflected> void EnsuresOnThrow(java.lang.Class<TException> typeArgumentTException, boolean condition, java.lang.String userMessage) throws Throwable, system.ArgumentOutOfRangeException, system.ArgumentException, system.security.SecurityException, system.ArgumentNullException, system.NotSupportedException, system.InvalidOperationException, system.NotImplementedException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        try {
+            NetGenericMethod.invokeWithTypes(className, assemblyFullName, "EnsuresOnThrow", new java.lang.Class<?>[] { typeArgumentTException }, condition, userMessage);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -560,7 +613,7 @@ public class Contract extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Requires", condition);
+            NetGenericMethod.invokeNonGeneric(className, assemblyFullName, "Requires", "System.Boolean", null, condition);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -585,7 +638,7 @@ public class Contract extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Requires", condition, userMessage);
+            NetGenericMethod.invokeNonGeneric(className, assemblyFullName, "Requires", "System.Boolean|System.String", null, condition, userMessage);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

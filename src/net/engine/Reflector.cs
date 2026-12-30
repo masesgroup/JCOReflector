@@ -577,7 +577,11 @@ namespace MASES.JCOReflector.Engine
                 ConvertType(null, typeToExport, out isPrimitive, out defaultPrimitiveValue, out isManaged, out isSpecial, out isArray);
             }
 
-            if (isPrimitive || isSpecial || !isManaged)
+            // written by hand in the runtime, as their non generic counterparts
+            bool isHandWritten = typeToExport.FullName == "System.Collections.Generic.IEnumerable`1"
+                                 || typeToExport.FullName == "System.Collections.Generic.IEnumerator`1";
+
+            if (isPrimitive || isSpecial || !isManaged || isHandWritten)
             {
                 JobManager.AppendToConsole(LogLevel.Verbose, "Discarding {0}", javaClassName);
                 Interlocked.Increment(ref discardedTypes);

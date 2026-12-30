@@ -112,38 +112,38 @@ jobs:
         with:
           dotnet-version: '11.x'
 
-      - name: Download pscp directly
+      - name: Set up special settings
         if: ${{ inputs.UseSpecialSettings == true }}
-        shell: cmd
-        run: |
-          curl -L -o "%RUNNER_TEMP%\pscp.exe" https://the.earth.li/~sgtatham/putty/latest/w64/pscp.exe
-
-      - name: Download ${{ inputs.SpecialSettingsSource }} via SFTP
-        if: ${{ inputs.UseSpecialSettings == true }}
-        shell: cmd
-        run: |
-          %RUNNER_TEMP%\pscp.exe -hostkey "${{ secrets.SFTP_HOST_KEY }}" -pw ${{ secrets.SFTP_PASSWORD }} -batch ${{ secrets.SFTP_USERNAME }}@${{ secrets.SFTP_SERVER }}:/source-files/${{ inputs.SpecialSettingsSource }} "${{ github.workspace }}\${{ inputs.SpecialSettingsSource }}"
-
-      - name: Prepare other files
-        if: ${{ inputs.UseSpecialSettings == true }}
-        shell: cmd
-        run: |
-          7z e ${{ github.workspace }}\${{ inputs.SpecialSettingsSource }} -o"${{ github.workspace }}\" -p${{ secrets.FIRST_SPECIAL_SETTINGS_PASSWORD }}
-          7z x ${{ github.workspace }}\source.info -o"${{ github.workspace }}\Deploy\" -p${{ secrets.SPECIAL_SETTINGS_PASSWORD }} -y
-
-      - name: List NuGet packages downloaded
-        if: ${{ inputs.UseSpecialSettings == true }}
-        shell: cmd
-        run: dir .\Deploy\*nupkg
-
-      - name: Add special repo
-        if: ${{ success() && inputs.UseSpecialSettings == true }}
-        shell: cmd
-        run: dotnet nuget add source "${{ github.workspace }}\Deploy" --name localDeployNuGet
+        uses: ./.github/actions/setup-special-settings
+        with:
+          source-file: ${{ inputs.SpecialSettingsSource }}
+          sftp-server: ${{ secrets.SFTP_SERVER }}
+          sftp-username: ${{ secrets.SFTP_USERNAME }}
+          sftp-password: ${{ secrets.SFTP_PASSWORD }}
+          sftp-host-key: ${{ secrets.SFTP_HOST_KEY }}
+          first-password: ${{ secrets.FIRST_SPECIAL_SETTINGS_PASSWORD }}
+          password: ${{ secrets.SPECIAL_SETTINGS_PASSWORD }}
 
       # Runs a set of commands using the runners shell
       - name: Build JCOReflectorCLI
         run: dotnet build --no-incremental --configuration Release --framework ${{ matrix.framework }} /p:Platform="Any CPU" src\net\JCOReflectorCLI.sln
+
+      - name: Check that the special packages have been used
+        if: ${{ inputs.UseSpecialSettings == true }}
+        shell: pwsh
+        run: |
+          $deploy = Join-Path $env:GITHUB_WORKSPACE 'Deploy'
+          $root = if ($env:NUGET_PACKAGES) { $env:NUGET_PACKAGES } else { Join-Path $HOME '.nuget/packages' }
+          $checked = 0
+          foreach ($pkg in Get-ChildItem -LiteralPath $deploy -Filter *.nupkg) {
+            if ($pkg.BaseName -notmatch '^(?<id>.+?)\.(?<ver>\d+\.\d+\.\d+.*)$') { continue }
+            $meta = Join-Path $root "$($Matches.id.ToLower())/$($Matches.ver.ToLower())/.nupkg.metadata"
+            if (-not (Test-Path -LiteralPath $meta)) { continue }
+            $source = (Get-Content -LiteralPath $meta -Raw | ConvertFrom-Json).source
+            if ($source.TrimEnd('\','/') -ne $deploy) { throw "$($pkg.Name) restored from $source instead of $deploy" }
+            $checked++
+          }
+          if ($checked -eq 0) { throw "No package of $deploy has been used by the build" }
 
       - uses: nuget/setup-nuget@v4
         with:

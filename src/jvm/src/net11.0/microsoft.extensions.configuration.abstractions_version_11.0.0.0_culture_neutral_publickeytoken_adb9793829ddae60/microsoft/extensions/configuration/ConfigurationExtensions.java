@@ -218,7 +218,7 @@ public class ConfigurationExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAdd = null;
         try {
-            retObjectAdd = classType.Invoke("Add", builder == null ? null : builder.getJCOInstance(), configureSource);
+            retObjectAdd = NetGenericMethod.invoke(className, assemblyFullName, "Add", builder == null ? null : builder.getJCOInstance(), configureSource);
             return new IConfigurationBuilderImplementation(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);

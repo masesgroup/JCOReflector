@@ -185,7 +185,7 @@ public class QueryExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSortBy = null;
         try {
-            retObjectSortBy = classType.Invoke("SortBy", source == null ? null : source.getJCOInstance(), sortExpression);
+            retObjectSortBy = NetGenericMethod.invoke(className, assemblyFullName, "SortBy", source == null ? null : source.getJCOInstance(), sortExpression);
             return new IQueryable_1Implementation(retObjectSortBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSortBy != null ? retObjectSortBy.getClass() : "null"), cce);

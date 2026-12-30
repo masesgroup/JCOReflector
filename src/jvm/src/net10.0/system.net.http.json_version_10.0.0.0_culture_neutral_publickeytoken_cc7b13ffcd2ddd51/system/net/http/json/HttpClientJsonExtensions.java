@@ -204,6 +204,42 @@ public class HttpClientJsonExtensions extends NetObject  {
      * Invokes the .NET member GetFromJsonAsAsyncEnumerable.
      *
      * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @param client the argument of type {@code HttpClient}
+     * @param requestUri the argument of type {@code java.lang.String}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param cancellationToken the argument of type {@code CancellationToken}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.globalization.CultureNotFoundException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.diagnostics.UnreachableException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Net.Http.Json.HttpClientJsonExtensions.GetFromJsonAsAsyncEnumerable" target="_top">.NET documentation</a>
+     */
+    public static <TValue extends IJCOBridgeReflected> IAsyncEnumerable_1 GetFromJsonAsAsyncEnumerable(java.lang.Class<TValue> typeArgumentTValue, HttpClient client, java.lang.String requestUri, JsonSerializerOptions options, CancellationToken cancellationToken) throws Throwable, system.NotSupportedException, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.InvalidOperationException, system.diagnostics.UnreachableException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectGetFromJsonAsAsyncEnumerable = null;
+        try {
+            retObjectGetFromJsonAsAsyncEnumerable = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "GetFromJsonAsAsyncEnumerable", new java.lang.Class<?>[] { typeArgumentTValue }, client == null ? null : client.getJCOInstance(), requestUri, options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            return new IAsyncEnumerable_1Implementation(retObjectGetFromJsonAsAsyncEnumerable);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFromJsonAsAsyncEnumerable != null ? retObjectGetFromJsonAsAsyncEnumerable.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member GetFromJsonAsAsyncEnumerable.
+     *
+     * @param <TValue> the type of the generic argument TValue
      * @param client the argument of type {@code HttpClient}
      * @param requestUri the argument of type {@code java.lang.String}
      * @param jsonTypeInfo the argument of type {@code JsonTypeInfo_1}
@@ -226,7 +262,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGetFromJsonAsAsyncEnumerable = null;
         try {
-            retObjectGetFromJsonAsAsyncEnumerable = classType.Invoke("GetFromJsonAsAsyncEnumerable", client == null ? null : client.getJCOInstance(), requestUri, jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectGetFromJsonAsAsyncEnumerable = NetGenericMethod.invoke(className, assemblyFullName, "GetFromJsonAsAsyncEnumerable", client == null ? null : client.getJCOInstance(), requestUri, jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new IAsyncEnumerable_1Implementation(retObjectGetFromJsonAsAsyncEnumerable);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFromJsonAsAsyncEnumerable != null ? retObjectGetFromJsonAsAsyncEnumerable.getClass() : "null"), cce);
@@ -275,6 +311,43 @@ public class HttpClientJsonExtensions extends NetObject  {
      * Invokes the .NET member GetFromJsonAsAsyncEnumerable.
      *
      * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @param client the argument of type {@code HttpClient}
+     * @param requestUri the argument of type {@code java.lang.String}
+     * @param cancellationToken the argument of type {@code CancellationToken}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.FormatException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.globalization.CultureNotFoundException if the .NET member raises it
+     * @throws system.diagnostics.UnreachableException if the .NET member raises it
+     * @throws system.OutOfMemoryException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Net.Http.Json.HttpClientJsonExtensions.GetFromJsonAsAsyncEnumerable" target="_top">.NET documentation</a>
+     */
+    public static <TValue extends IJCOBridgeReflected> IAsyncEnumerable_1 GetFromJsonAsAsyncEnumerable(java.lang.Class<TValue> typeArgumentTValue, HttpClient client, java.lang.String requestUri, CancellationToken cancellationToken) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.FormatException, system.NotSupportedException, system.globalization.CultureNotFoundException, system.diagnostics.UnreachableException, system.OutOfMemoryException, system.InvalidOperationException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectGetFromJsonAsAsyncEnumerable = null;
+        try {
+            retObjectGetFromJsonAsAsyncEnumerable = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "GetFromJsonAsAsyncEnumerable", new java.lang.Class<?>[] { typeArgumentTValue }, client == null ? null : client.getJCOInstance(), requestUri, cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            return new IAsyncEnumerable_1Implementation(retObjectGetFromJsonAsAsyncEnumerable);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFromJsonAsAsyncEnumerable != null ? retObjectGetFromJsonAsAsyncEnumerable.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member GetFromJsonAsAsyncEnumerable.
+     *
+     * @param <TValue> the type of the generic argument TValue
      * @param client the argument of type {@code HttpClient}
      * @param requestUri the argument of type {@code Uri}
      * @param options the argument of type {@code JsonSerializerOptions}
@@ -310,6 +383,42 @@ public class HttpClientJsonExtensions extends NetObject  {
      * Invokes the .NET member GetFromJsonAsAsyncEnumerable.
      *
      * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @param client the argument of type {@code HttpClient}
+     * @param requestUri the argument of type {@code Uri}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param cancellationToken the argument of type {@code CancellationToken}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NullReferenceException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.FormatException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Net.Http.Json.HttpClientJsonExtensions.GetFromJsonAsAsyncEnumerable" target="_top">.NET documentation</a>
+     */
+    public static <TValue extends IJCOBridgeReflected> IAsyncEnumerable_1 GetFromJsonAsAsyncEnumerable(java.lang.Class<TValue> typeArgumentTValue, HttpClient client, Uri requestUri, JsonSerializerOptions options, CancellationToken cancellationToken) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NullReferenceException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectGetFromJsonAsAsyncEnumerable = null;
+        try {
+            retObjectGetFromJsonAsAsyncEnumerable = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "GetFromJsonAsAsyncEnumerable", new java.lang.Class<?>[] { typeArgumentTValue }, client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            return new IAsyncEnumerable_1Implementation(retObjectGetFromJsonAsAsyncEnumerable);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFromJsonAsAsyncEnumerable != null ? retObjectGetFromJsonAsAsyncEnumerable.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member GetFromJsonAsAsyncEnumerable.
+     *
+     * @param <TValue> the type of the generic argument TValue
      * @param client the argument of type {@code HttpClient}
      * @param requestUri the argument of type {@code Uri}
      * @param jsonTypeInfo the argument of type {@code JsonTypeInfo_1}
@@ -328,7 +437,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGetFromJsonAsAsyncEnumerable = null;
         try {
-            retObjectGetFromJsonAsAsyncEnumerable = classType.Invoke("GetFromJsonAsAsyncEnumerable", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectGetFromJsonAsAsyncEnumerable = NetGenericMethod.invoke(className, assemblyFullName, "GetFromJsonAsAsyncEnumerable", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new IAsyncEnumerable_1Implementation(retObjectGetFromJsonAsAsyncEnumerable);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFromJsonAsAsyncEnumerable != null ? retObjectGetFromJsonAsAsyncEnumerable.getClass() : "null"), cce);
@@ -371,6 +480,40 @@ public class HttpClientJsonExtensions extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member GetFromJsonAsAsyncEnumerable.
+     *
+     * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @param client the argument of type {@code HttpClient}
+     * @param requestUri the argument of type {@code Uri}
+     * @param cancellationToken the argument of type {@code CancellationToken}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NullReferenceException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Net.Http.Json.HttpClientJsonExtensions.GetFromJsonAsAsyncEnumerable" target="_top">.NET documentation</a>
+     */
+    public static <TValue extends IJCOBridgeReflected> IAsyncEnumerable_1 GetFromJsonAsAsyncEnumerable(java.lang.Class<TValue> typeArgumentTValue, HttpClient client, Uri requestUri, CancellationToken cancellationToken) throws Throwable, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NullReferenceException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.ArgumentException, system.ArgumentNullException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectGetFromJsonAsAsyncEnumerable = null;
+        try {
+            retObjectGetFromJsonAsAsyncEnumerable = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "GetFromJsonAsAsyncEnumerable", new java.lang.Class<?>[] { typeArgumentTValue }, client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            return new IAsyncEnumerable_1Implementation(retObjectGetFromJsonAsAsyncEnumerable);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFromJsonAsAsyncEnumerable != null ? retObjectGetFromJsonAsAsyncEnumerable.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member PatchAsJsonAsync.
      *
      * @param <TValue> the type of the generic argument TValue
@@ -402,7 +545,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPatchAsJsonAsync = null;
         try {
-            retObjectPatchAsJsonAsync = classType.Invoke("PatchAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectPatchAsJsonAsync = NetGenericMethod.invoke(className, assemblyFullName, "PatchAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectPatchAsJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPatchAsJsonAsync != null ? retObjectPatchAsJsonAsync.getClass() : "null"), cce);
@@ -443,7 +586,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPatchAsJsonAsync = null;
         try {
-            retObjectPatchAsJsonAsync = classType.Invoke("PatchAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectPatchAsJsonAsync = NetGenericMethod.invoke(className, assemblyFullName, "PatchAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectPatchAsJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPatchAsJsonAsync != null ? retObjectPatchAsJsonAsync.getClass() : "null"), cce);
@@ -479,7 +622,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPatchAsJsonAsync = null;
         try {
-            retObjectPatchAsJsonAsync = classType.Invoke("PatchAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectPatchAsJsonAsync = NetGenericMethod.invoke(className, assemblyFullName, "PatchAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectPatchAsJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPatchAsJsonAsync != null ? retObjectPatchAsJsonAsync.getClass() : "null"), cce);
@@ -519,7 +662,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPatchAsJsonAsync = null;
         try {
-            retObjectPatchAsJsonAsync = classType.Invoke("PatchAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectPatchAsJsonAsync = NetGenericMethod.invoke(className, assemblyFullName, "PatchAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectPatchAsJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPatchAsJsonAsync != null ? retObjectPatchAsJsonAsync.getClass() : "null"), cce);
@@ -560,7 +703,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPatchAsJsonAsync = null;
         try {
-            retObjectPatchAsJsonAsync = classType.Invoke("PatchAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectPatchAsJsonAsync = NetGenericMethod.invoke(className, assemblyFullName, "PatchAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectPatchAsJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPatchAsJsonAsync != null ? retObjectPatchAsJsonAsync.getClass() : "null"), cce);
@@ -595,7 +738,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPatchAsJsonAsync = null;
         try {
-            retObjectPatchAsJsonAsync = classType.Invoke("PatchAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectPatchAsJsonAsync = NetGenericMethod.invoke(className, assemblyFullName, "PatchAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectPatchAsJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPatchAsJsonAsync != null ? retObjectPatchAsJsonAsync.getClass() : "null"), cce);
@@ -636,7 +779,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPostAsJsonAsync = null;
         try {
-            retObjectPostAsJsonAsync = classType.Invoke("PostAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectPostAsJsonAsync = NetGenericMethod.invoke(className, assemblyFullName, "PostAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectPostAsJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPostAsJsonAsync != null ? retObjectPostAsJsonAsync.getClass() : "null"), cce);
@@ -677,7 +820,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPostAsJsonAsync = null;
         try {
-            retObjectPostAsJsonAsync = classType.Invoke("PostAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectPostAsJsonAsync = NetGenericMethod.invoke(className, assemblyFullName, "PostAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectPostAsJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPostAsJsonAsync != null ? retObjectPostAsJsonAsync.getClass() : "null"), cce);
@@ -713,7 +856,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPostAsJsonAsync = null;
         try {
-            retObjectPostAsJsonAsync = classType.Invoke("PostAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectPostAsJsonAsync = NetGenericMethod.invoke(className, assemblyFullName, "PostAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectPostAsJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPostAsJsonAsync != null ? retObjectPostAsJsonAsync.getClass() : "null"), cce);
@@ -753,7 +896,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPostAsJsonAsync = null;
         try {
-            retObjectPostAsJsonAsync = classType.Invoke("PostAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectPostAsJsonAsync = NetGenericMethod.invoke(className, assemblyFullName, "PostAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectPostAsJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPostAsJsonAsync != null ? retObjectPostAsJsonAsync.getClass() : "null"), cce);
@@ -794,7 +937,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPostAsJsonAsync = null;
         try {
-            retObjectPostAsJsonAsync = classType.Invoke("PostAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectPostAsJsonAsync = NetGenericMethod.invoke(className, assemblyFullName, "PostAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectPostAsJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPostAsJsonAsync != null ? retObjectPostAsJsonAsync.getClass() : "null"), cce);
@@ -829,7 +972,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPostAsJsonAsync = null;
         try {
-            retObjectPostAsJsonAsync = classType.Invoke("PostAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectPostAsJsonAsync = NetGenericMethod.invoke(className, assemblyFullName, "PostAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectPostAsJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPostAsJsonAsync != null ? retObjectPostAsJsonAsync.getClass() : "null"), cce);
@@ -870,7 +1013,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPutAsJsonAsync = null;
         try {
-            retObjectPutAsJsonAsync = classType.Invoke("PutAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectPutAsJsonAsync = NetGenericMethod.invoke(className, assemblyFullName, "PutAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectPutAsJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPutAsJsonAsync != null ? retObjectPutAsJsonAsync.getClass() : "null"), cce);
@@ -911,7 +1054,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPutAsJsonAsync = null;
         try {
-            retObjectPutAsJsonAsync = classType.Invoke("PutAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectPutAsJsonAsync = NetGenericMethod.invoke(className, assemblyFullName, "PutAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectPutAsJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPutAsJsonAsync != null ? retObjectPutAsJsonAsync.getClass() : "null"), cce);
@@ -947,7 +1090,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPutAsJsonAsync = null;
         try {
-            retObjectPutAsJsonAsync = classType.Invoke("PutAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectPutAsJsonAsync = NetGenericMethod.invoke(className, assemblyFullName, "PutAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectPutAsJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPutAsJsonAsync != null ? retObjectPutAsJsonAsync.getClass() : "null"), cce);
@@ -987,7 +1130,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPutAsJsonAsync = null;
         try {
-            retObjectPutAsJsonAsync = classType.Invoke("PutAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectPutAsJsonAsync = NetGenericMethod.invoke(className, assemblyFullName, "PutAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectPutAsJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPutAsJsonAsync != null ? retObjectPutAsJsonAsync.getClass() : "null"), cce);
@@ -1028,7 +1171,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPutAsJsonAsync = null;
         try {
-            retObjectPutAsJsonAsync = classType.Invoke("PutAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectPutAsJsonAsync = NetGenericMethod.invoke(className, assemblyFullName, "PutAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectPutAsJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPutAsJsonAsync != null ? retObjectPutAsJsonAsync.getClass() : "null"), cce);
@@ -1063,7 +1206,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectPutAsJsonAsync = null;
         try {
-            retObjectPutAsJsonAsync = classType.Invoke("PutAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectPutAsJsonAsync = NetGenericMethod.invoke(className, assemblyFullName, "PutAsJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectPutAsJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPutAsJsonAsync != null ? retObjectPutAsJsonAsync.getClass() : "null"), cce);
@@ -1536,6 +1679,43 @@ public class HttpClientJsonExtensions extends NetObject  {
      * Invokes the .NET member DeleteFromJsonAsync.
      *
      * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @param client the argument of type {@code HttpClient}
+     * @param requestUri the argument of type {@code java.lang.String}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param cancellationToken the argument of type {@code CancellationToken}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.globalization.CultureNotFoundException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.diagnostics.UnreachableException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Net.Http.Json.HttpClientJsonExtensions.DeleteFromJsonAsync" target="_top">.NET documentation</a>
+     */
+    public static <TValue extends IJCOBridgeReflected> Task_1 DeleteFromJsonAsync(java.lang.Class<TValue> typeArgumentTValue, HttpClient client, java.lang.String requestUri, JsonSerializerOptions options, CancellationToken cancellationToken) throws Throwable, system.NotSupportedException, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.InvalidOperationException, system.diagnostics.UnreachableException, system.ObjectDisposedException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectDeleteFromJsonAsync = null;
+        try {
+            retObjectDeleteFromJsonAsync = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "DeleteFromJsonAsync", new java.lang.Class<?>[] { typeArgumentTValue }, client == null ? null : client.getJCOInstance(), requestUri, options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            return new Task_1(retObjectDeleteFromJsonAsync);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeleteFromJsonAsync != null ? retObjectDeleteFromJsonAsync.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member DeleteFromJsonAsync.
+     *
+     * @param <TValue> the type of the generic argument TValue
      * @param client the argument of type {@code HttpClient}
      * @param requestUri the argument of type {@code java.lang.String}
      * @param jsonTypeInfo the argument of type {@code JsonTypeInfo_1}
@@ -1559,7 +1739,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDeleteFromJsonAsync = null;
         try {
-            retObjectDeleteFromJsonAsync = classType.Invoke("DeleteFromJsonAsync", client == null ? null : client.getJCOInstance(), requestUri, jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectDeleteFromJsonAsync = NetGenericMethod.invoke(className, assemblyFullName, "DeleteFromJsonAsync", client == null ? null : client.getJCOInstance(), requestUri, jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectDeleteFromJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeleteFromJsonAsync != null ? retObjectDeleteFromJsonAsync.getClass() : "null"), cce);
@@ -1610,6 +1790,45 @@ public class HttpClientJsonExtensions extends NetObject  {
      * Invokes the .NET member DeleteFromJsonAsync.
      *
      * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @param client the argument of type {@code HttpClient}
+     * @param requestUri the argument of type {@code java.lang.String}
+     * @param cancellationToken the argument of type {@code CancellationToken}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.FormatException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.globalization.CultureNotFoundException if the .NET member raises it
+     * @throws system.diagnostics.UnreachableException if the .NET member raises it
+     * @throws system.OutOfMemoryException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.NullReferenceException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Net.Http.Json.HttpClientJsonExtensions.DeleteFromJsonAsync" target="_top">.NET documentation</a>
+     */
+    public static <TValue extends IJCOBridgeReflected> Task_1 DeleteFromJsonAsync(java.lang.Class<TValue> typeArgumentTValue, HttpClient client, java.lang.String requestUri, CancellationToken cancellationToken) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.FormatException, system.NotSupportedException, system.globalization.CultureNotFoundException, system.diagnostics.UnreachableException, system.OutOfMemoryException, system.InvalidOperationException, system.ObjectDisposedException, system.NullReferenceException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectDeleteFromJsonAsync = null;
+        try {
+            retObjectDeleteFromJsonAsync = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "DeleteFromJsonAsync", new java.lang.Class<?>[] { typeArgumentTValue }, client == null ? null : client.getJCOInstance(), requestUri, cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            return new Task_1(retObjectDeleteFromJsonAsync);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeleteFromJsonAsync != null ? retObjectDeleteFromJsonAsync.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member DeleteFromJsonAsync.
+     *
+     * @param <TValue> the type of the generic argument TValue
      * @param client the argument of type {@code HttpClient}
      * @param requestUri the argument of type {@code Uri}
      * @param options the argument of type {@code JsonSerializerOptions}
@@ -1645,6 +1864,42 @@ public class HttpClientJsonExtensions extends NetObject  {
      * Invokes the .NET member DeleteFromJsonAsync.
      *
      * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @param client the argument of type {@code HttpClient}
+     * @param requestUri the argument of type {@code Uri}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param cancellationToken the argument of type {@code CancellationToken}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NullReferenceException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.threading.SynchronizationLockException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Net.Http.Json.HttpClientJsonExtensions.DeleteFromJsonAsync" target="_top">.NET documentation</a>
+     */
+    public static <TValue extends IJCOBridgeReflected> Task_1 DeleteFromJsonAsync(java.lang.Class<TValue> typeArgumentTValue, HttpClient client, Uri requestUri, JsonSerializerOptions options, CancellationToken cancellationToken) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NullReferenceException, system.NotSupportedException, system.InvalidOperationException, system.ObjectDisposedException, system.threading.SynchronizationLockException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectDeleteFromJsonAsync = null;
+        try {
+            retObjectDeleteFromJsonAsync = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "DeleteFromJsonAsync", new java.lang.Class<?>[] { typeArgumentTValue }, client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            return new Task_1(retObjectDeleteFromJsonAsync);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeleteFromJsonAsync != null ? retObjectDeleteFromJsonAsync.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member DeleteFromJsonAsync.
+     *
+     * @param <TValue> the type of the generic argument TValue
      * @param client the argument of type {@code HttpClient}
      * @param requestUri the argument of type {@code Uri}
      * @param jsonTypeInfo the argument of type {@code JsonTypeInfo_1}
@@ -1667,7 +1922,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDeleteFromJsonAsync = null;
         try {
-            retObjectDeleteFromJsonAsync = classType.Invoke("DeleteFromJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectDeleteFromJsonAsync = NetGenericMethod.invoke(className, assemblyFullName, "DeleteFromJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectDeleteFromJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeleteFromJsonAsync != null ? retObjectDeleteFromJsonAsync.getClass() : "null"), cce);
@@ -1701,6 +1956,40 @@ public class HttpClientJsonExtensions extends NetObject  {
         java.lang.Object retObjectDeleteFromJsonAsync = null;
         try {
             retObjectDeleteFromJsonAsync = classType.Invoke("DeleteFromJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            return new Task_1(retObjectDeleteFromJsonAsync);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeleteFromJsonAsync != null ? retObjectDeleteFromJsonAsync.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member DeleteFromJsonAsync.
+     *
+     * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @param client the argument of type {@code HttpClient}
+     * @param requestUri the argument of type {@code Uri}
+     * @param cancellationToken the argument of type {@code CancellationToken}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NullReferenceException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Net.Http.Json.HttpClientJsonExtensions.DeleteFromJsonAsync" target="_top">.NET documentation</a>
+     */
+    public static <TValue extends IJCOBridgeReflected> Task_1 DeleteFromJsonAsync(java.lang.Class<TValue> typeArgumentTValue, HttpClient client, Uri requestUri, CancellationToken cancellationToken) throws Throwable, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NullReferenceException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentNullException, system.ArgumentException, system.ObjectDisposedException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectDeleteFromJsonAsync = null;
+        try {
+            retObjectDeleteFromJsonAsync = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "DeleteFromJsonAsync", new java.lang.Class<?>[] { typeArgumentTValue }, client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectDeleteFromJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeleteFromJsonAsync != null ? retObjectDeleteFromJsonAsync.getClass() : "null"), cce);
@@ -1749,6 +2038,43 @@ public class HttpClientJsonExtensions extends NetObject  {
      * Invokes the .NET member GetFromJsonAsync.
      *
      * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @param client the argument of type {@code HttpClient}
+     * @param requestUri the argument of type {@code java.lang.String}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param cancellationToken the argument of type {@code CancellationToken}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.globalization.CultureNotFoundException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.diagnostics.UnreachableException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Net.Http.Json.HttpClientJsonExtensions.GetFromJsonAsync" target="_top">.NET documentation</a>
+     */
+    public static <TValue extends IJCOBridgeReflected> Task_1 GetFromJsonAsync(java.lang.Class<TValue> typeArgumentTValue, HttpClient client, java.lang.String requestUri, JsonSerializerOptions options, CancellationToken cancellationToken) throws Throwable, system.NotSupportedException, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.InvalidOperationException, system.diagnostics.UnreachableException, system.ObjectDisposedException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectGetFromJsonAsync = null;
+        try {
+            retObjectGetFromJsonAsync = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "GetFromJsonAsync", new java.lang.Class<?>[] { typeArgumentTValue }, client == null ? null : client.getJCOInstance(), requestUri, options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            return new Task_1(retObjectGetFromJsonAsync);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFromJsonAsync != null ? retObjectGetFromJsonAsync.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member GetFromJsonAsync.
+     *
+     * @param <TValue> the type of the generic argument TValue
      * @param client the argument of type {@code HttpClient}
      * @param requestUri the argument of type {@code java.lang.String}
      * @param jsonTypeInfo the argument of type {@code JsonTypeInfo_1}
@@ -1772,7 +2098,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGetFromJsonAsync = null;
         try {
-            retObjectGetFromJsonAsync = classType.Invoke("GetFromJsonAsync", client == null ? null : client.getJCOInstance(), requestUri, jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectGetFromJsonAsync = NetGenericMethod.invoke(className, assemblyFullName, "GetFromJsonAsync", client == null ? null : client.getJCOInstance(), requestUri, jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectGetFromJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFromJsonAsync != null ? retObjectGetFromJsonAsync.getClass() : "null"), cce);
@@ -1823,6 +2149,45 @@ public class HttpClientJsonExtensions extends NetObject  {
      * Invokes the .NET member GetFromJsonAsync.
      *
      * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @param client the argument of type {@code HttpClient}
+     * @param requestUri the argument of type {@code java.lang.String}
+     * @param cancellationToken the argument of type {@code CancellationToken}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.FormatException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.globalization.CultureNotFoundException if the .NET member raises it
+     * @throws system.diagnostics.UnreachableException if the .NET member raises it
+     * @throws system.OutOfMemoryException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.NullReferenceException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Net.Http.Json.HttpClientJsonExtensions.GetFromJsonAsync" target="_top">.NET documentation</a>
+     */
+    public static <TValue extends IJCOBridgeReflected> Task_1 GetFromJsonAsync(java.lang.Class<TValue> typeArgumentTValue, HttpClient client, java.lang.String requestUri, CancellationToken cancellationToken) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.FormatException, system.NotSupportedException, system.globalization.CultureNotFoundException, system.diagnostics.UnreachableException, system.OutOfMemoryException, system.InvalidOperationException, system.ObjectDisposedException, system.NullReferenceException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectGetFromJsonAsync = null;
+        try {
+            retObjectGetFromJsonAsync = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "GetFromJsonAsync", new java.lang.Class<?>[] { typeArgumentTValue }, client == null ? null : client.getJCOInstance(), requestUri, cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            return new Task_1(retObjectGetFromJsonAsync);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFromJsonAsync != null ? retObjectGetFromJsonAsync.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member GetFromJsonAsync.
+     *
+     * @param <TValue> the type of the generic argument TValue
      * @param client the argument of type {@code HttpClient}
      * @param requestUri the argument of type {@code Uri}
      * @param options the argument of type {@code JsonSerializerOptions}
@@ -1858,6 +2223,42 @@ public class HttpClientJsonExtensions extends NetObject  {
      * Invokes the .NET member GetFromJsonAsync.
      *
      * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @param client the argument of type {@code HttpClient}
+     * @param requestUri the argument of type {@code Uri}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param cancellationToken the argument of type {@code CancellationToken}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NullReferenceException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.threading.SynchronizationLockException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Net.Http.Json.HttpClientJsonExtensions.GetFromJsonAsync" target="_top">.NET documentation</a>
+     */
+    public static <TValue extends IJCOBridgeReflected> Task_1 GetFromJsonAsync(java.lang.Class<TValue> typeArgumentTValue, HttpClient client, Uri requestUri, JsonSerializerOptions options, CancellationToken cancellationToken) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NullReferenceException, system.NotSupportedException, system.InvalidOperationException, system.ObjectDisposedException, system.threading.SynchronizationLockException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectGetFromJsonAsync = null;
+        try {
+            retObjectGetFromJsonAsync = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "GetFromJsonAsync", new java.lang.Class<?>[] { typeArgumentTValue }, client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            return new Task_1(retObjectGetFromJsonAsync);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFromJsonAsync != null ? retObjectGetFromJsonAsync.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member GetFromJsonAsync.
+     *
+     * @param <TValue> the type of the generic argument TValue
      * @param client the argument of type {@code HttpClient}
      * @param requestUri the argument of type {@code Uri}
      * @param jsonTypeInfo the argument of type {@code JsonTypeInfo_1}
@@ -1880,7 +2281,7 @@ public class HttpClientJsonExtensions extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGetFromJsonAsync = null;
         try {
-            retObjectGetFromJsonAsync = classType.Invoke("GetFromJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectGetFromJsonAsync = NetGenericMethod.invoke(className, assemblyFullName, "GetFromJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectGetFromJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFromJsonAsync != null ? retObjectGetFromJsonAsync.getClass() : "null"), cce);
@@ -1914,6 +2315,40 @@ public class HttpClientJsonExtensions extends NetObject  {
         java.lang.Object retObjectGetFromJsonAsync = null;
         try {
             retObjectGetFromJsonAsync = classType.Invoke("GetFromJsonAsync", client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            return new Task_1(retObjectGetFromJsonAsync);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFromJsonAsync != null ? retObjectGetFromJsonAsync.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member GetFromJsonAsync.
+     *
+     * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @param client the argument of type {@code HttpClient}
+     * @param requestUri the argument of type {@code Uri}
+     * @param cancellationToken the argument of type {@code CancellationToken}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NullReferenceException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Net.Http.Json.HttpClientJsonExtensions.GetFromJsonAsync" target="_top">.NET documentation</a>
+     */
+    public static <TValue extends IJCOBridgeReflected> Task_1 GetFromJsonAsync(java.lang.Class<TValue> typeArgumentTValue, HttpClient client, Uri requestUri, CancellationToken cancellationToken) throws Throwable, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NullReferenceException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentNullException, system.ArgumentException, system.ObjectDisposedException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectGetFromJsonAsync = null;
+        try {
+            retObjectGetFromJsonAsync = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "GetFromJsonAsync", new java.lang.Class<?>[] { typeArgumentTValue }, client == null ? null : client.getJCOInstance(), requestUri == null ? null : requestUri.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task_1(retObjectGetFromJsonAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFromJsonAsync != null ? retObjectGetFromJsonAsync.getClass() : "null"), cce);

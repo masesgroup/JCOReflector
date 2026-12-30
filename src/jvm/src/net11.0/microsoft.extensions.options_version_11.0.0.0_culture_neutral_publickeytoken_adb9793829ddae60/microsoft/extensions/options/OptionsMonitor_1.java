@@ -328,9 +328,12 @@ public class OptionsMonitor_1<TOptions extends IJCOBridgeReflected> extends NetO
         java.lang.Object retObjectCurrentValue = null;
         try {
             retObjectCurrentValue = classInstance.Get("CurrentValue");
-            return (TOptions)retObjectCurrentValue;
+            // "new TOptions(...)" is never legal Java when it's a
+            // class-level generic parameter (erasure); build it reflectively instead, via the
+            // Class<T> captured at construction time.
+            return this.<TOptions>instantiateGenericArgument(0, retObjectCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into TOptions", retObjectCurrentValue != null ? retObjectCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentValue != null ? retObjectCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

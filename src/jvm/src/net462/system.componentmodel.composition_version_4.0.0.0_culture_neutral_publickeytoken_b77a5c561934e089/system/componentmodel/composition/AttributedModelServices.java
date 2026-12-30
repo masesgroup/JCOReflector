@@ -225,6 +225,37 @@ public class AttributedModelServices extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member Exports.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @param part the argument of type {@code ComposablePartDefinition}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.NotImplementedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.resources.MissingManifestResourceException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.ComponentModel.Composition.AttributedModelServices.Exports" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> boolean Exports(java.lang.Class<T> typeArgumentT, ComposablePartDefinition part) throws Throwable, system.ArgumentNullException, system.ArgumentOutOfRangeException, system.NotImplementedException, system.InvalidOperationException, system.ArgumentException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectExports = null;
+        try {
+            retObjectExports = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "Exports", new java.lang.Class<?>[] { typeArgumentT }, part == null ? null : part.getJCOInstance());
+            return (boolean)retObjectExports;
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectExports != null ? retObjectExports.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member Imports.
      *
      * @param part the argument of type {@code ComposablePartDefinition}
@@ -315,6 +346,35 @@ public class AttributedModelServices extends NetObject  {
      * Invokes the .NET member Imports.
      *
      * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @param part the argument of type {@code ComposablePartDefinition}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.NotImplementedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.ComponentModel.Composition.AttributedModelServices.Imports" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> boolean Imports(java.lang.Class<T> typeArgumentT, ComposablePartDefinition part) throws Throwable, system.ArgumentNullException, system.ArgumentOutOfRangeException, system.NotImplementedException, system.InvalidOperationException, system.ArgumentException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectImports = null;
+        try {
+            retObjectImports = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "Imports", new java.lang.Class<?>[] { typeArgumentT }, part == null ? null : part.getJCOInstance());
+            return (boolean)retObjectImports;
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectImports != null ? retObjectImports.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member Imports.
+     *
+     * @param <T> the type of the generic argument T
      * @param part the argument of type {@code ComposablePartDefinition}
      * @param importCardinality the argument of type {@code ImportCardinality}
      * @return the value returned by the .NET member
@@ -332,6 +392,36 @@ public class AttributedModelServices extends NetObject  {
         java.lang.Object retObjectImports = null;
         try {
             retObjectImports = classType.Invoke("Imports", part == null ? null : part.getJCOInstance(), importCardinality == null ? null : importCardinality.getJCOInstance());
+            return (boolean)retObjectImports;
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectImports != null ? retObjectImports.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member Imports.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @param part the argument of type {@code ComposablePartDefinition}
+     * @param importCardinality the argument of type {@code ImportCardinality}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.NotImplementedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.ComponentModel.Composition.AttributedModelServices.Imports" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> boolean Imports(java.lang.Class<T> typeArgumentT, ComposablePartDefinition part, ImportCardinality importCardinality) throws Throwable, system.ArgumentNullException, system.ArgumentOutOfRangeException, system.NotImplementedException, system.InvalidOperationException, system.ArgumentException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectImports = null;
+        try {
+            retObjectImports = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "Imports", new java.lang.Class<?>[] { typeArgumentT }, part == null ? null : part.getJCOInstance(), importCardinality == null ? null : importCardinality.getJCOInstance());
             return (boolean)retObjectImports;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectImports != null ? retObjectImports.getClass() : "null"), cce);
@@ -363,7 +453,7 @@ public class AttributedModelServices extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAddExportedValue = null;
         try {
-            retObjectAddExportedValue = classType.Invoke("AddExportedValue", batch == null ? null : batch.getJCOInstance(), contractName, exportedValue == null ? null : ((IJCOBridgeReflected)exportedValue).getJCOInstance());
+            retObjectAddExportedValue = NetGenericMethod.invoke(className, assemblyFullName, "AddExportedValue", batch == null ? null : batch.getJCOInstance(), contractName, exportedValue == null ? null : ((IJCOBridgeReflected)exportedValue).getJCOInstance());
             return new ComposablePart(retObjectAddExportedValue);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddExportedValue != null ? retObjectAddExportedValue.getClass() : "null"), cce);
@@ -393,7 +483,7 @@ public class AttributedModelServices extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAddExportedValue = null;
         try {
-            retObjectAddExportedValue = classType.Invoke("AddExportedValue", batch == null ? null : batch.getJCOInstance(), exportedValue == null ? null : ((IJCOBridgeReflected)exportedValue).getJCOInstance());
+            retObjectAddExportedValue = NetGenericMethod.invoke(className, assemblyFullName, "AddExportedValue", batch == null ? null : batch.getJCOInstance(), exportedValue == null ? null : ((IJCOBridgeReflected)exportedValue).getJCOInstance());
             return new ComposablePart(retObjectAddExportedValue);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddExportedValue != null ? retObjectAddExportedValue.getClass() : "null"), cce);
@@ -740,7 +830,7 @@ public class AttributedModelServices extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("ComposeExportedValue", container == null ? null : container.getJCOInstance(), contractName, exportedValue == null ? null : ((IJCOBridgeReflected)exportedValue).getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "ComposeExportedValue", container == null ? null : container.getJCOInstance(), contractName, exportedValue == null ? null : ((IJCOBridgeReflected)exportedValue).getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -769,7 +859,7 @@ public class AttributedModelServices extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("ComposeExportedValue", container == null ? null : container.getJCOInstance(), exportedValue == null ? null : ((IJCOBridgeReflected)exportedValue).getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "ComposeExportedValue", container == null ? null : container.getJCOInstance(), exportedValue == null ? null : ((IJCOBridgeReflected)exportedValue).getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

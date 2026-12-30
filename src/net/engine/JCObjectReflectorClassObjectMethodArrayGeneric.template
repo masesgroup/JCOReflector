@@ -21,7 +21,7 @@ public METHOD_MODIFIER_KEYWORDMETHOD_RETURN_TYPE[] METHOD_JAVA_NAME(METHOD_PARAM
             // "new METHOD_RETURN_TYPE[...]" is never legal Java when METHOD_RETURN_TYPE is a
             // class-level generic parameter (erasure); build it reflectively instead.
             @SuppressWarnings("unchecked")
-            METHOD_RETURN_TYPE[] resultingArray = (METHOD_RETURN_TYPE[]) java.lang.reflect.Array.newInstance(genericArgumentClasses[GENERIC_ARGUMENT_INDEX], resultingArrayList.size());
+            METHOD_RETURN_TYPE[] resultingArray = (METHOD_RETURN_TYPE[]) java.lang.reflect.Array.newInstance(getGenericArgumentClass(GENERIC_ARGUMENT_INDEX), resultingArrayList.size());
             resultingArray = resultingArrayList.toArray(resultingArray);
             return resultingArray;
         } catch (java.lang.ClassCastException cce) {

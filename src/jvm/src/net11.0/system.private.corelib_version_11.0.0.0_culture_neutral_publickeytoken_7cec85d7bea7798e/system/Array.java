@@ -187,7 +187,7 @@ public class Array extends NetObjectEnumerable  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectExists = null;
         try {
-            retObjectExists = classType.Invoke("Exists", array == null ? null : toObjectFromArray(array), match);
+            retObjectExists = NetGenericMethod.invoke(className, assemblyFullName, "Exists", array == null ? null : toObjectFromArray(array), match);
             return (boolean)retObjectExists;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectExists != null ? retObjectExists.getClass() : "null"), cce);
@@ -220,7 +220,7 @@ public class Array extends NetObjectEnumerable  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectTrueForAll = null;
         try {
-            retObjectTrueForAll = classType.Invoke("TrueForAll", array == null ? null : toObjectFromArray(array), match);
+            retObjectTrueForAll = NetGenericMethod.invoke(className, assemblyFullName, "TrueForAll", array == null ? null : toObjectFromArray(array), match);
             return (boolean)retObjectTrueForAll;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectTrueForAll != null ? retObjectTrueForAll.getClass() : "null"), cce);
@@ -497,7 +497,7 @@ public class Array extends NetObjectEnumerable  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectBinarySearch = null;
         try {
-            retObjectBinarySearch = classType.Invoke("BinarySearch", array == null ? null : toObjectFromArray(array), index, length, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectBinarySearch = NetGenericMethod.invoke(className, assemblyFullName, "BinarySearch", array == null ? null : toObjectFromArray(array), index, length, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return (int)retObjectBinarySearch;
         } catch (java.lang.ClassCastException cce) {
             boolean reportBinarySearchError = true;
@@ -556,7 +556,7 @@ public class Array extends NetObjectEnumerable  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectBinarySearch = null;
         try {
-            retObjectBinarySearch = classType.Invoke("BinarySearch", array == null ? null : toObjectFromArray(array), index, length, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectBinarySearch = NetGenericMethod.invoke(className, assemblyFullName, "BinarySearch", array == null ? null : toObjectFromArray(array), index, length, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return (int)retObjectBinarySearch;
         } catch (java.lang.ClassCastException cce) {
             boolean reportBinarySearchError = true;
@@ -616,7 +616,7 @@ public class Array extends NetObjectEnumerable  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectBinarySearch = null;
         try {
-            retObjectBinarySearch = classType.Invoke("BinarySearch", array == null ? null : toObjectFromArray(array), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectBinarySearch = NetGenericMethod.invoke(className, assemblyFullName, "BinarySearch", array == null ? null : toObjectFromArray(array), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return (int)retObjectBinarySearch;
         } catch (java.lang.ClassCastException cce) {
             boolean reportBinarySearchError = true;
@@ -675,7 +675,7 @@ public class Array extends NetObjectEnumerable  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectBinarySearch = null;
         try {
-            retObjectBinarySearch = classType.Invoke("BinarySearch", array == null ? null : toObjectFromArray(array), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectBinarySearch = NetGenericMethod.invoke(className, assemblyFullName, "BinarySearch", array == null ? null : toObjectFromArray(array), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return (int)retObjectBinarySearch;
         } catch (java.lang.ClassCastException cce) {
             boolean reportBinarySearchError = true;
@@ -736,7 +736,7 @@ public class Array extends NetObjectEnumerable  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectFindIndex = null;
         try {
-            retObjectFindIndex = classType.Invoke("FindIndex", array == null ? null : toObjectFromArray(array), startIndex, count, match);
+            retObjectFindIndex = NetGenericMethod.invoke(className, assemblyFullName, "FindIndex", array == null ? null : toObjectFromArray(array), startIndex, count, match);
             return (int)retObjectFindIndex;
         } catch (java.lang.ClassCastException cce) {
             boolean reportFindIndexError = true;
@@ -796,7 +796,7 @@ public class Array extends NetObjectEnumerable  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectFindIndex = null;
         try {
-            retObjectFindIndex = classType.Invoke("FindIndex", array == null ? null : toObjectFromArray(array), startIndex, match);
+            retObjectFindIndex = NetGenericMethod.invoke(className, assemblyFullName, "FindIndex", array == null ? null : toObjectFromArray(array), startIndex, match);
             return (int)retObjectFindIndex;
         } catch (java.lang.ClassCastException cce) {
             boolean reportFindIndexError = true;
@@ -855,7 +855,7 @@ public class Array extends NetObjectEnumerable  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectFindIndex = null;
         try {
-            retObjectFindIndex = classType.Invoke("FindIndex", array == null ? null : toObjectFromArray(array), match);
+            retObjectFindIndex = NetGenericMethod.invoke(className, assemblyFullName, "FindIndex", array == null ? null : toObjectFromArray(array), match);
             return (int)retObjectFindIndex;
         } catch (java.lang.ClassCastException cce) {
             boolean reportFindIndexError = true;
@@ -916,7 +916,7 @@ public class Array extends NetObjectEnumerable  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectFindLastIndex = null;
         try {
-            retObjectFindLastIndex = classType.Invoke("FindLastIndex", array == null ? null : toObjectFromArray(array), startIndex, count, match);
+            retObjectFindLastIndex = NetGenericMethod.invoke(className, assemblyFullName, "FindLastIndex", array == null ? null : toObjectFromArray(array), startIndex, count, match);
             return (int)retObjectFindLastIndex;
         } catch (java.lang.ClassCastException cce) {
             boolean reportFindLastIndexError = true;
@@ -976,7 +976,7 @@ public class Array extends NetObjectEnumerable  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectFindLastIndex = null;
         try {
-            retObjectFindLastIndex = classType.Invoke("FindLastIndex", array == null ? null : toObjectFromArray(array), startIndex, match);
+            retObjectFindLastIndex = NetGenericMethod.invoke(className, assemblyFullName, "FindLastIndex", array == null ? null : toObjectFromArray(array), startIndex, match);
             return (int)retObjectFindLastIndex;
         } catch (java.lang.ClassCastException cce) {
             boolean reportFindLastIndexError = true;
@@ -1035,7 +1035,7 @@ public class Array extends NetObjectEnumerable  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectFindLastIndex = null;
         try {
-            retObjectFindLastIndex = classType.Invoke("FindLastIndex", array == null ? null : toObjectFromArray(array), match);
+            retObjectFindLastIndex = NetGenericMethod.invoke(className, assemblyFullName, "FindLastIndex", array == null ? null : toObjectFromArray(array), match);
             return (int)retObjectFindLastIndex;
         } catch (java.lang.ClassCastException cce) {
             boolean reportFindLastIndexError = true;
@@ -1446,7 +1446,7 @@ public class Array extends NetObjectEnumerable  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIndexOf = null;
         try {
-            retObjectIndexOf = classType.Invoke("IndexOf", array == null ? null : toObjectFromArray(array), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), startIndex, count);
+            retObjectIndexOf = NetGenericMethod.invoke(className, assemblyFullName, "IndexOf", array == null ? null : toObjectFromArray(array), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), startIndex, count);
             return (int)retObjectIndexOf;
         } catch (java.lang.ClassCastException cce) {
             boolean reportIndexOfError = true;
@@ -1506,7 +1506,7 @@ public class Array extends NetObjectEnumerable  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIndexOf = null;
         try {
-            retObjectIndexOf = classType.Invoke("IndexOf", array == null ? null : toObjectFromArray(array), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), startIndex);
+            retObjectIndexOf = NetGenericMethod.invoke(className, assemblyFullName, "IndexOf", array == null ? null : toObjectFromArray(array), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), startIndex);
             return (int)retObjectIndexOf;
         } catch (java.lang.ClassCastException cce) {
             boolean reportIndexOfError = true;
@@ -1565,7 +1565,7 @@ public class Array extends NetObjectEnumerable  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIndexOf = null;
         try {
-            retObjectIndexOf = classType.Invoke("IndexOf", array == null ? null : toObjectFromArray(array), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectIndexOf = NetGenericMethod.invoke(className, assemblyFullName, "IndexOf", array == null ? null : toObjectFromArray(array), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return (int)retObjectIndexOf;
         } catch (java.lang.ClassCastException cce) {
             boolean reportIndexOfError = true;
@@ -1806,7 +1806,7 @@ public class Array extends NetObjectEnumerable  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLastIndexOf = null;
         try {
-            retObjectLastIndexOf = classType.Invoke("LastIndexOf", array == null ? null : toObjectFromArray(array), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), startIndex, count);
+            retObjectLastIndexOf = NetGenericMethod.invoke(className, assemblyFullName, "LastIndexOf", array == null ? null : toObjectFromArray(array), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), startIndex, count);
             return (int)retObjectLastIndexOf;
         } catch (java.lang.ClassCastException cce) {
             boolean reportLastIndexOfError = true;
@@ -1866,7 +1866,7 @@ public class Array extends NetObjectEnumerable  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLastIndexOf = null;
         try {
-            retObjectLastIndexOf = classType.Invoke("LastIndexOf", array == null ? null : toObjectFromArray(array), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), startIndex);
+            retObjectLastIndexOf = NetGenericMethod.invoke(className, assemblyFullName, "LastIndexOf", array == null ? null : toObjectFromArray(array), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), startIndex);
             return (int)retObjectLastIndexOf;
         } catch (java.lang.ClassCastException cce) {
             boolean reportLastIndexOfError = true;
@@ -1925,7 +1925,7 @@ public class Array extends NetObjectEnumerable  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLastIndexOf = null;
         try {
-            retObjectLastIndexOf = classType.Invoke("LastIndexOf", array == null ? null : toObjectFromArray(array), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectLastIndexOf = NetGenericMethod.invoke(className, assemblyFullName, "LastIndexOf", array == null ? null : toObjectFromArray(array), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return (int)retObjectLastIndexOf;
         } catch (java.lang.ClassCastException cce) {
             boolean reportLastIndexOfError = true;
@@ -2460,7 +2460,7 @@ public class Array extends NetObjectEnumerable  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsReadOnly = null;
         try {
-            retObjectAsReadOnly = classType.Invoke("AsReadOnly", array == null ? null : toObjectFromArray(array));
+            retObjectAsReadOnly = NetGenericMethod.invoke(className, assemblyFullName, "AsReadOnly", array == null ? null : toObjectFromArray(array));
             return new ReadOnlyCollection_1(retObjectAsReadOnly);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsReadOnly != null ? retObjectAsReadOnly.getClass() : "null"), cce);
@@ -3041,7 +3041,7 @@ public class Array extends NetObjectEnumerable  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Fill", array == null ? null : toObjectFromArray(array), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), startIndex, count);
+            NetGenericMethod.invoke(className, assemblyFullName, "Fill", array == null ? null : toObjectFromArray(array), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), startIndex, count);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3069,7 +3069,7 @@ public class Array extends NetObjectEnumerable  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Fill", array == null ? null : toObjectFromArray(array), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "Fill", array == null ? null : toObjectFromArray(array), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3097,7 +3097,7 @@ public class Array extends NetObjectEnumerable  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("ForEach", array == null ? null : toObjectFromArray(array), action);
+            NetGenericMethod.invoke(className, assemblyFullName, "ForEach", array == null ? null : toObjectFromArray(array), action);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3230,7 +3230,7 @@ public class Array extends NetObjectEnumerable  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Reverse", array == null ? null : toObjectFromArray(array), index, length);
+            NetGenericMethod.invoke(className, assemblyFullName, "Reverse", array == null ? null : toObjectFromArray(array), index, length);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3257,7 +3257,7 @@ public class Array extends NetObjectEnumerable  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Reverse", array == null ? null : toObjectFromArray(array));
+            NetGenericMethod.invoke(className, assemblyFullName, "Reverse", array == null ? null : toObjectFromArray(array));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3773,7 +3773,7 @@ public class Array extends NetObjectEnumerable  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Sort", array == null ? null : toObjectFromArray(array), index, length, comparer == null ? null : comparer.getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "Sort", array == null ? null : toObjectFromArray(array), index, length, comparer == null ? null : comparer.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3800,7 +3800,7 @@ public class Array extends NetObjectEnumerable  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Sort", array == null ? null : toObjectFromArray(array), index, length);
+            NetGenericMethod.invoke(className, assemblyFullName, "Sort", array == null ? null : toObjectFromArray(array), index, length);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3828,7 +3828,7 @@ public class Array extends NetObjectEnumerable  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Sort", array == null ? null : toObjectFromArray(array), comparer == null ? null : comparer.getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "Sort", array == null ? null : toObjectFromArray(array), comparer == null ? null : comparer.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3857,7 +3857,7 @@ public class Array extends NetObjectEnumerable  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Sort", array == null ? null : toObjectFromArray(array), comparison);
+            NetGenericMethod.invoke(className, assemblyFullName, "Sort", array == null ? null : toObjectFromArray(array), comparison);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3884,7 +3884,7 @@ public class Array extends NetObjectEnumerable  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Sort", array == null ? null : toObjectFromArray(array));
+            NetGenericMethod.invoke(className, assemblyFullName, "Sort", array == null ? null : toObjectFromArray(array));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3916,7 +3916,7 @@ public class Array extends NetObjectEnumerable  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Sort", keys == null ? null : toObjectFromArray(keys), items == null ? null : toObjectFromArray(items), index, length, comparer == null ? null : comparer.getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "Sort", keys == null ? null : toObjectFromArray(keys), items == null ? null : toObjectFromArray(items), index, length, comparer == null ? null : comparer.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3945,7 +3945,7 @@ public class Array extends NetObjectEnumerable  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Sort", keys == null ? null : toObjectFromArray(keys), items == null ? null : toObjectFromArray(items), index, length);
+            NetGenericMethod.invoke(className, assemblyFullName, "Sort", keys == null ? null : toObjectFromArray(keys), items == null ? null : toObjectFromArray(items), index, length);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3975,7 +3975,7 @@ public class Array extends NetObjectEnumerable  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Sort", keys == null ? null : toObjectFromArray(keys), items == null ? null : toObjectFromArray(items), comparer == null ? null : comparer.getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "Sort", keys == null ? null : toObjectFromArray(keys), items == null ? null : toObjectFromArray(items), comparer == null ? null : comparer.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4004,7 +4004,7 @@ public class Array extends NetObjectEnumerable  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Sort", keys == null ? null : toObjectFromArray(keys), items == null ? null : toObjectFromArray(items));
+            NetGenericMethod.invoke(className, assemblyFullName, "Sort", keys == null ? null : toObjectFromArray(keys), items == null ? null : toObjectFromArray(items));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -190,6 +190,31 @@ public class ImmutableSortedDictionary extends NetObject  {
      *
      * @param <TKey> the type of the generic argument TKey
      * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTKey the argument of type {@code java.lang.Class<TKey>}
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Collections.Immutable.ImmutableSortedDictionary.Create" target="_top">.NET documentation</a>
+     */
+    public static <TKey extends IJCOBridgeReflected, TValue extends IJCOBridgeReflected> ImmutableSortedDictionary_2 Create(java.lang.Class<TKey> typeArgumentTKey, java.lang.Class<TValue> typeArgumentTValue) throws Throwable {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreate = null;
+        try {
+            retObjectCreate = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "Create", new java.lang.Class<?>[] { typeArgumentTKey, typeArgumentTValue });
+            return new ImmutableSortedDictionary_2(retObjectCreate);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member Create.
+     *
+     * @param <TKey> the type of the generic argument TKey
+     * @param <TValue> the type of the generic argument TValue
      * @param keyComparer the argument of type {@code IComparer_1}
      * @param valueComparer the argument of type {@code IEqualityComparer_1}
      * @return the value returned by the .NET member
@@ -207,7 +232,7 @@ public class ImmutableSortedDictionary extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", keyComparer == null ? null : keyComparer.getJCOInstance(), valueComparer == null ? null : valueComparer.getJCOInstance());
+            retObjectCreate = NetGenericMethod.invoke(className, assemblyFullName, "Create", keyComparer == null ? null : keyComparer.getJCOInstance(), valueComparer == null ? null : valueComparer.getJCOInstance());
             return new ImmutableSortedDictionary_2(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
@@ -247,6 +272,38 @@ public class ImmutableSortedDictionary extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member Create.
+     *
+     * @param <TKey> the type of the generic argument TKey
+     * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTKey the argument of type {@code java.lang.Class<TKey>}
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @param keyComparer the argument of type {@code IComparer_1}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @throws system.FormatException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Collections.Immutable.ImmutableSortedDictionary.Create" target="_top">.NET documentation</a>
+     */
+    public static <TKey extends IJCOBridgeReflected, TValue extends IJCOBridgeReflected> ImmutableSortedDictionary_2 Create(java.lang.Class<TKey> typeArgumentTKey, java.lang.Class<TValue> typeArgumentTValue, IComparer_1 keyComparer) throws Throwable, system.ArgumentNullException, system.ArgumentOutOfRangeException, system.ArgumentException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.FormatException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCreate = null;
+        try {
+            retObjectCreate = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "Create", new java.lang.Class<?>[] { typeArgumentTKey, typeArgumentTValue }, keyComparer == null ? null : keyComparer.getJCOInstance());
+            return new ImmutableSortedDictionary_2(retObjectCreate);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member CreateRange.
      *
      * @param <TKey> the type of the generic argument TKey
@@ -268,7 +325,7 @@ public class ImmutableSortedDictionary extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateRange = null;
         try {
-            retObjectCreateRange = classType.Invoke("CreateRange", keyComparer == null ? null : keyComparer.getJCOInstance(), items == null ? null : items.getJCOInstance());
+            retObjectCreateRange = NetGenericMethod.invoke(className, assemblyFullName, "CreateRange", keyComparer == null ? null : keyComparer.getJCOInstance(), items == null ? null : items.getJCOInstance());
             return new ImmutableSortedDictionary_2(retObjectCreateRange);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
@@ -300,7 +357,7 @@ public class ImmutableSortedDictionary extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateRange = null;
         try {
-            retObjectCreateRange = classType.Invoke("CreateRange", keyComparer == null ? null : keyComparer.getJCOInstance(), valueComparer == null ? null : valueComparer.getJCOInstance(), items == null ? null : items.getJCOInstance());
+            retObjectCreateRange = NetGenericMethod.invoke(className, assemblyFullName, "CreateRange", keyComparer == null ? null : keyComparer.getJCOInstance(), valueComparer == null ? null : valueComparer.getJCOInstance(), items == null ? null : items.getJCOInstance());
             return new ImmutableSortedDictionary_2(retObjectCreateRange);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
@@ -332,7 +389,7 @@ public class ImmutableSortedDictionary extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateRange = null;
         try {
-            retObjectCreateRange = classType.Invoke("CreateRange", items == null ? null : items.getJCOInstance());
+            retObjectCreateRange = NetGenericMethod.invoke(className, assemblyFullName, "CreateRange", items == null ? null : items.getJCOInstance());
             return new ImmutableSortedDictionary_2(retObjectCreateRange);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
@@ -365,7 +422,7 @@ public class ImmutableSortedDictionary extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToImmutableSortedDictionary = null;
         try {
-            retObjectToImmutableSortedDictionary = classType.Invoke("ToImmutableSortedDictionary", source == null ? null : source.getJCOInstance(), keyComparer == null ? null : keyComparer.getJCOInstance(), valueComparer == null ? null : valueComparer.getJCOInstance());
+            retObjectToImmutableSortedDictionary = NetGenericMethod.invoke(className, assemblyFullName, "ToImmutableSortedDictionary", source == null ? null : source.getJCOInstance(), keyComparer == null ? null : keyComparer.getJCOInstance(), valueComparer == null ? null : valueComparer.getJCOInstance());
             return new ImmutableSortedDictionary_2(retObjectToImmutableSortedDictionary);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToImmutableSortedDictionary != null ? retObjectToImmutableSortedDictionary.getClass() : "null"), cce);
@@ -398,7 +455,7 @@ public class ImmutableSortedDictionary extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToImmutableSortedDictionary = null;
         try {
-            retObjectToImmutableSortedDictionary = classType.Invoke("ToImmutableSortedDictionary", source == null ? null : source.getJCOInstance(), keyComparer == null ? null : keyComparer.getJCOInstance());
+            retObjectToImmutableSortedDictionary = NetGenericMethod.invoke(className, assemblyFullName, "ToImmutableSortedDictionary", source == null ? null : source.getJCOInstance(), keyComparer == null ? null : keyComparer.getJCOInstance());
             return new ImmutableSortedDictionary_2(retObjectToImmutableSortedDictionary);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToImmutableSortedDictionary != null ? retObjectToImmutableSortedDictionary.getClass() : "null"), cce);
@@ -430,7 +487,7 @@ public class ImmutableSortedDictionary extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToImmutableSortedDictionary = null;
         try {
-            retObjectToImmutableSortedDictionary = classType.Invoke("ToImmutableSortedDictionary", source == null ? null : source.getJCOInstance());
+            retObjectToImmutableSortedDictionary = NetGenericMethod.invoke(className, assemblyFullName, "ToImmutableSortedDictionary", source == null ? null : source.getJCOInstance());
             return new ImmutableSortedDictionary_2(retObjectToImmutableSortedDictionary);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToImmutableSortedDictionary != null ? retObjectToImmutableSortedDictionary.getClass() : "null"), cce);
@@ -466,7 +523,7 @@ public class ImmutableSortedDictionary extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToImmutableSortedDictionary = null;
         try {
-            retObjectToImmutableSortedDictionary = classType.Invoke("ToImmutableSortedDictionary", source == null ? null : source.getJCOInstance(), keySelector, elementSelector, keyComparer == null ? null : keyComparer.getJCOInstance(), valueComparer == null ? null : valueComparer.getJCOInstance());
+            retObjectToImmutableSortedDictionary = NetGenericMethod.invoke(className, assemblyFullName, "ToImmutableSortedDictionary", source == null ? null : source.getJCOInstance(), keySelector, elementSelector, keyComparer == null ? null : keyComparer.getJCOInstance(), valueComparer == null ? null : valueComparer.getJCOInstance());
             return new ImmutableSortedDictionary_2(retObjectToImmutableSortedDictionary);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToImmutableSortedDictionary != null ? retObjectToImmutableSortedDictionary.getClass() : "null"), cce);
@@ -502,7 +559,7 @@ public class ImmutableSortedDictionary extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToImmutableSortedDictionary = null;
         try {
-            retObjectToImmutableSortedDictionary = classType.Invoke("ToImmutableSortedDictionary", source == null ? null : source.getJCOInstance(), keySelector, elementSelector, keyComparer == null ? null : keyComparer.getJCOInstance());
+            retObjectToImmutableSortedDictionary = NetGenericMethod.invoke(className, assemblyFullName, "ToImmutableSortedDictionary", source == null ? null : source.getJCOInstance(), keySelector, elementSelector, keyComparer == null ? null : keyComparer.getJCOInstance());
             return new ImmutableSortedDictionary_2(retObjectToImmutableSortedDictionary);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToImmutableSortedDictionary != null ? retObjectToImmutableSortedDictionary.getClass() : "null"), cce);
@@ -537,7 +594,7 @@ public class ImmutableSortedDictionary extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToImmutableSortedDictionary = null;
         try {
-            retObjectToImmutableSortedDictionary = classType.Invoke("ToImmutableSortedDictionary", source == null ? null : source.getJCOInstance(), keySelector, elementSelector);
+            retObjectToImmutableSortedDictionary = NetGenericMethod.invoke(className, assemblyFullName, "ToImmutableSortedDictionary", source == null ? null : source.getJCOInstance(), keySelector, elementSelector);
             return new ImmutableSortedDictionary_2(retObjectToImmutableSortedDictionary);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToImmutableSortedDictionary != null ? retObjectToImmutableSortedDictionary.getClass() : "null"), cce);

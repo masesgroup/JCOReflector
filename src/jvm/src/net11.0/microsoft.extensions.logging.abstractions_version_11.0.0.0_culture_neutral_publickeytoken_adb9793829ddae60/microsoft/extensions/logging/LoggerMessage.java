@@ -196,7 +196,7 @@ public class LoggerMessage extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDefine = null;
         try {
-            retObjectDefine = classType.Invoke("Define", logLevel == null ? null : logLevel.getJCOInstance(), eventId == null ? null : eventId.getJCOInstance(), formatString, options == null ? null : options.getJCOInstance());
+            retObjectDefine = NetGenericMethod.invokeNonGeneric(className, assemblyFullName, "Define", "Microsoft.Extensions.Logging.LogLevel|Microsoft.Extensions.Logging.EventId|System.String|Microsoft.Extensions.Logging.LogDefineOptions", null, logLevel == null ? null : logLevel.getJCOInstance(), eventId == null ? null : eventId.getJCOInstance(), formatString, options == null ? null : options.getJCOInstance());
             return (Action_2)retObjectDefine;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into Action_2", retObjectDefine != null ? retObjectDefine.getClass() : "null"), cce);
@@ -228,7 +228,7 @@ public class LoggerMessage extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDefine = null;
         try {
-            retObjectDefine = classType.Invoke("Define", logLevel == null ? null : logLevel.getJCOInstance(), eventId == null ? null : eventId.getJCOInstance(), formatString);
+            retObjectDefine = NetGenericMethod.invokeNonGeneric(className, assemblyFullName, "Define", "Microsoft.Extensions.Logging.LogLevel|Microsoft.Extensions.Logging.EventId|System.String", null, logLevel == null ? null : logLevel.getJCOInstance(), eventId == null ? null : eventId.getJCOInstance(), formatString);
             return (Action_2)retObjectDefine;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into Action_2", retObjectDefine != null ? retObjectDefine.getClass() : "null"), cce);
@@ -259,7 +259,7 @@ public class LoggerMessage extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDefineScope = null;
         try {
-            retObjectDefineScope = classType.Invoke("DefineScope", formatString);
+            retObjectDefineScope = NetGenericMethod.invokeNonGeneric(className, assemblyFullName, "DefineScope", "System.String", null, formatString);
             return (Func_2)retObjectDefineScope;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into Func_2", retObjectDefineScope != null ? retObjectDefineScope.getClass() : "null"), cce);

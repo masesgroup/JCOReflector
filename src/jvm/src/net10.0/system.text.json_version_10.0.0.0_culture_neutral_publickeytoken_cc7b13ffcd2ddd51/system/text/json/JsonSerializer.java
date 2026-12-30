@@ -336,7 +336,7 @@ public class JsonSerializer extends NetObject  {
         java.lang.Object retObjectSerializeToUtf8Bytes = null;
         try {
             ArrayList<java.lang.Object> resultingArrayList = new ArrayList<java.lang.Object>();
-            retObjectSerializeToUtf8Bytes = classType.Invoke("SerializeToUtf8Bytes", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance());
+            retObjectSerializeToUtf8Bytes = NetGenericMethod.invoke(className, assemblyFullName, "SerializeToUtf8Bytes", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance());
             JCObject resultingObjects = (JCObject)retObjectSerializeToUtf8Bytes;
             for (java.lang.Object resultingObject : resultingObjects) {
 			    resultingArrayList.add(resultingObject);
@@ -383,7 +383,7 @@ public class JsonSerializer extends NetObject  {
         java.lang.Object retObjectSerializeToUtf8Bytes = null;
         try {
             ArrayList<java.lang.Object> resultingArrayList = new ArrayList<java.lang.Object>();
-            retObjectSerializeToUtf8Bytes = classType.Invoke("SerializeToUtf8Bytes", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance());
+            retObjectSerializeToUtf8Bytes = NetGenericMethod.invoke(className, assemblyFullName, "SerializeToUtf8Bytes", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance());
             JCObject resultingObjects = (JCObject)retObjectSerializeToUtf8Bytes;
             for (java.lang.Object resultingObject : resultingObjects) {
 			    resultingArrayList.add(resultingObject);
@@ -441,6 +441,44 @@ public class JsonSerializer extends NetObject  {
      * Invokes the .NET member DeserializeAsyncEnumerable.
      *
      * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @param utf8Json the argument of type {@code PipeReader}
+     * @param topLevelValues the argument of type {@code boolean}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param cancellationToken the argument of type {@code CancellationToken}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.RankException if the .NET member raises it
+     * @throws system.ArrayTypeMismatchException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.NullReferenceException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.JsonSerializer.DeserializeAsyncEnumerable" target="_top">.NET documentation</a>
+     */
+    public static <TValue extends IJCOBridgeReflected> IAsyncEnumerable_1 DeserializeAsyncEnumerable(java.lang.Class<TValue> typeArgumentTValue, PipeReader utf8Json, boolean topLevelValues, JsonSerializerOptions options, CancellationToken cancellationToken) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.RankException, system.ArrayTypeMismatchException, system.ArgumentNullException, system.NullReferenceException, system.IndexOutOfRangeException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectDeserializeAsyncEnumerable = null;
+        try {
+            retObjectDeserializeAsyncEnumerable = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "DeserializeAsyncEnumerable", new java.lang.Class<?>[] { typeArgumentTValue }, utf8Json == null ? null : utf8Json.getJCOInstance(), topLevelValues, options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            return new IAsyncEnumerable_1Implementation(retObjectDeserializeAsyncEnumerable);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeserializeAsyncEnumerable != null ? retObjectDeserializeAsyncEnumerable.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member DeserializeAsyncEnumerable.
+     *
+     * @param <TValue> the type of the generic argument TValue
      * @param utf8Json the argument of type {@code PipeReader}
      * @param options the argument of type {@code JsonSerializerOptions}
      * @param cancellationToken the argument of type {@code CancellationToken}
@@ -462,6 +500,40 @@ public class JsonSerializer extends NetObject  {
         java.lang.Object retObjectDeserializeAsyncEnumerable = null;
         try {
             retObjectDeserializeAsyncEnumerable = classType.Invoke("DeserializeAsyncEnumerable", utf8Json == null ? null : utf8Json.getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            return new IAsyncEnumerable_1Implementation(retObjectDeserializeAsyncEnumerable);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeserializeAsyncEnumerable != null ? retObjectDeserializeAsyncEnumerable.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member DeserializeAsyncEnumerable.
+     *
+     * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @param utf8Json the argument of type {@code PipeReader}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param cancellationToken the argument of type {@code CancellationToken}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NullReferenceException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.JsonSerializer.DeserializeAsyncEnumerable" target="_top">.NET documentation</a>
+     */
+    public static <TValue extends IJCOBridgeReflected> IAsyncEnumerable_1 DeserializeAsyncEnumerable(java.lang.Class<TValue> typeArgumentTValue, PipeReader utf8Json, JsonSerializerOptions options, CancellationToken cancellationToken) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.NullReferenceException, system.IndexOutOfRangeException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectDeserializeAsyncEnumerable = null;
+        try {
+            retObjectDeserializeAsyncEnumerable = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "DeserializeAsyncEnumerable", new java.lang.Class<?>[] { typeArgumentTValue }, utf8Json == null ? null : utf8Json.getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new IAsyncEnumerable_1Implementation(retObjectDeserializeAsyncEnumerable);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeserializeAsyncEnumerable != null ? retObjectDeserializeAsyncEnumerable.getClass() : "null"), cce);
@@ -501,7 +573,7 @@ public class JsonSerializer extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDeserializeAsyncEnumerable = null;
         try {
-            retObjectDeserializeAsyncEnumerable = classType.Invoke("DeserializeAsyncEnumerable", utf8Json == null ? null : utf8Json.getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), topLevelValues, cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectDeserializeAsyncEnumerable = NetGenericMethod.invoke(className, assemblyFullName, "DeserializeAsyncEnumerable", utf8Json == null ? null : utf8Json.getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), topLevelValues, cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new IAsyncEnumerable_1Implementation(retObjectDeserializeAsyncEnumerable);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeserializeAsyncEnumerable != null ? retObjectDeserializeAsyncEnumerable.getClass() : "null"), cce);
@@ -537,7 +609,7 @@ public class JsonSerializer extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDeserializeAsyncEnumerable = null;
         try {
-            retObjectDeserializeAsyncEnumerable = classType.Invoke("DeserializeAsyncEnumerable", utf8Json == null ? null : utf8Json.getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectDeserializeAsyncEnumerable = NetGenericMethod.invoke(className, assemblyFullName, "DeserializeAsyncEnumerable", utf8Json == null ? null : utf8Json.getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new IAsyncEnumerable_1Implementation(retObjectDeserializeAsyncEnumerable);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeserializeAsyncEnumerable != null ? retObjectDeserializeAsyncEnumerable.getClass() : "null"), cce);
@@ -587,6 +659,44 @@ public class JsonSerializer extends NetObject  {
      * Invokes the .NET member DeserializeAsyncEnumerable.
      *
      * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @param utf8Json the argument of type {@code Stream}
+     * @param topLevelValues the argument of type {@code boolean}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param cancellationToken the argument of type {@code CancellationToken}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.RankException if the .NET member raises it
+     * @throws system.ArrayTypeMismatchException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.NullReferenceException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.JsonSerializer.DeserializeAsyncEnumerable" target="_top">.NET documentation</a>
+     */
+    public static <TValue extends IJCOBridgeReflected> IAsyncEnumerable_1 DeserializeAsyncEnumerable(java.lang.Class<TValue> typeArgumentTValue, Stream utf8Json, boolean topLevelValues, JsonSerializerOptions options, CancellationToken cancellationToken) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.RankException, system.ArrayTypeMismatchException, system.ArgumentNullException, system.NullReferenceException, system.IndexOutOfRangeException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectDeserializeAsyncEnumerable = null;
+        try {
+            retObjectDeserializeAsyncEnumerable = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "DeserializeAsyncEnumerable", new java.lang.Class<?>[] { typeArgumentTValue }, utf8Json == null ? null : utf8Json.getJCOInstance(), topLevelValues, options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            return new IAsyncEnumerable_1Implementation(retObjectDeserializeAsyncEnumerable);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeserializeAsyncEnumerable != null ? retObjectDeserializeAsyncEnumerable.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member DeserializeAsyncEnumerable.
+     *
+     * @param <TValue> the type of the generic argument TValue
      * @param utf8Json the argument of type {@code Stream}
      * @param options the argument of type {@code JsonSerializerOptions}
      * @param cancellationToken the argument of type {@code CancellationToken}
@@ -608,6 +718,40 @@ public class JsonSerializer extends NetObject  {
         java.lang.Object retObjectDeserializeAsyncEnumerable = null;
         try {
             retObjectDeserializeAsyncEnumerable = classType.Invoke("DeserializeAsyncEnumerable", utf8Json == null ? null : utf8Json.getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            return new IAsyncEnumerable_1Implementation(retObjectDeserializeAsyncEnumerable);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeserializeAsyncEnumerable != null ? retObjectDeserializeAsyncEnumerable.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member DeserializeAsyncEnumerable.
+     *
+     * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @param utf8Json the argument of type {@code Stream}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param cancellationToken the argument of type {@code CancellationToken}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NullReferenceException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.JsonSerializer.DeserializeAsyncEnumerable" target="_top">.NET documentation</a>
+     */
+    public static <TValue extends IJCOBridgeReflected> IAsyncEnumerable_1 DeserializeAsyncEnumerable(java.lang.Class<TValue> typeArgumentTValue, Stream utf8Json, JsonSerializerOptions options, CancellationToken cancellationToken) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.NullReferenceException, system.IndexOutOfRangeException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectDeserializeAsyncEnumerable = null;
+        try {
+            retObjectDeserializeAsyncEnumerable = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "DeserializeAsyncEnumerable", new java.lang.Class<?>[] { typeArgumentTValue }, utf8Json == null ? null : utf8Json.getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new IAsyncEnumerable_1Implementation(retObjectDeserializeAsyncEnumerable);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeserializeAsyncEnumerable != null ? retObjectDeserializeAsyncEnumerable.getClass() : "null"), cce);
@@ -647,7 +791,7 @@ public class JsonSerializer extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDeserializeAsyncEnumerable = null;
         try {
-            retObjectDeserializeAsyncEnumerable = classType.Invoke("DeserializeAsyncEnumerable", utf8Json == null ? null : utf8Json.getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), topLevelValues, cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectDeserializeAsyncEnumerable = NetGenericMethod.invoke(className, assemblyFullName, "DeserializeAsyncEnumerable", utf8Json == null ? null : utf8Json.getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), topLevelValues, cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new IAsyncEnumerable_1Implementation(retObjectDeserializeAsyncEnumerable);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeserializeAsyncEnumerable != null ? retObjectDeserializeAsyncEnumerable.getClass() : "null"), cce);
@@ -683,7 +827,7 @@ public class JsonSerializer extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDeserializeAsyncEnumerable = null;
         try {
-            retObjectDeserializeAsyncEnumerable = classType.Invoke("DeserializeAsyncEnumerable", utf8Json == null ? null : utf8Json.getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectDeserializeAsyncEnumerable = NetGenericMethod.invoke(className, assemblyFullName, "DeserializeAsyncEnumerable", utf8Json == null ? null : utf8Json.getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new IAsyncEnumerable_1Implementation(retObjectDeserializeAsyncEnumerable);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeserializeAsyncEnumerable != null ? retObjectDeserializeAsyncEnumerable.getClass() : "null"), cce);
@@ -1386,7 +1530,7 @@ public class JsonSerializer extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSerialize = null;
         try {
-            retObjectSerialize = classType.Invoke("Serialize", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance());
+            retObjectSerialize = NetGenericMethod.invoke(className, assemblyFullName, "Serialize", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance());
             return (java.lang.String)retObjectSerialize;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into java.lang.String", retObjectSerialize != null ? retObjectSerialize.getClass() : "null"), cce);
@@ -1424,7 +1568,7 @@ public class JsonSerializer extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSerialize = null;
         try {
-            retObjectSerialize = classType.Invoke("Serialize", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance());
+            retObjectSerialize = NetGenericMethod.invoke(className, assemblyFullName, "Serialize", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance());
             return (java.lang.String)retObjectSerialize;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into java.lang.String", retObjectSerialize != null ? retObjectSerialize.getClass() : "null"), cce);
@@ -1573,7 +1717,7 @@ public class JsonSerializer extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSerializeToDocument = null;
         try {
-            retObjectSerializeToDocument = classType.Invoke("SerializeToDocument", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance());
+            retObjectSerializeToDocument = NetGenericMethod.invoke(className, assemblyFullName, "SerializeToDocument", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance());
             return new JsonDocument(retObjectSerializeToDocument);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerializeToDocument != null ? retObjectSerializeToDocument.getClass() : "null"), cce);
@@ -1612,7 +1756,7 @@ public class JsonSerializer extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSerializeToDocument = null;
         try {
-            retObjectSerializeToDocument = classType.Invoke("SerializeToDocument", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance());
+            retObjectSerializeToDocument = NetGenericMethod.invoke(className, assemblyFullName, "SerializeToDocument", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance());
             return new JsonDocument(retObjectSerializeToDocument);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerializeToDocument != null ? retObjectSerializeToDocument.getClass() : "null"), cce);
@@ -1762,7 +1906,7 @@ public class JsonSerializer extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSerializeToElement = null;
         try {
-            retObjectSerializeToElement = classType.Invoke("SerializeToElement", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance());
+            retObjectSerializeToElement = NetGenericMethod.invoke(className, assemblyFullName, "SerializeToElement", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance());
             return new JsonElement(retObjectSerializeToElement);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerializeToElement != null ? retObjectSerializeToElement.getClass() : "null"), cce);
@@ -1801,7 +1945,7 @@ public class JsonSerializer extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSerializeToElement = null;
         try {
-            retObjectSerializeToElement = classType.Invoke("SerializeToElement", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance());
+            retObjectSerializeToElement = NetGenericMethod.invoke(className, assemblyFullName, "SerializeToElement", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance());
             return new JsonElement(retObjectSerializeToElement);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerializeToElement != null ? retObjectSerializeToElement.getClass() : "null"), cce);
@@ -1951,7 +2095,7 @@ public class JsonSerializer extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSerializeToNode = null;
         try {
-            retObjectSerializeToNode = classType.Invoke("SerializeToNode", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance());
+            retObjectSerializeToNode = NetGenericMethod.invoke(className, assemblyFullName, "SerializeToNode", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance());
             return new JsonNode(retObjectSerializeToNode);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerializeToNode != null ? retObjectSerializeToNode.getClass() : "null"), cce);
@@ -1990,7 +2134,7 @@ public class JsonSerializer extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSerializeToNode = null;
         try {
-            retObjectSerializeToNode = classType.Invoke("SerializeToNode", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance());
+            retObjectSerializeToNode = NetGenericMethod.invoke(className, assemblyFullName, "SerializeToNode", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance());
             return new JsonNode(retObjectSerializeToNode);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerializeToNode != null ? retObjectSerializeToNode.getClass() : "null"), cce);
@@ -2263,7 +2407,7 @@ public class JsonSerializer extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSerializeAsync = null;
         try {
-            retObjectSerializeAsync = classType.Invoke("SerializeAsync", utf8Json == null ? null : utf8Json.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectSerializeAsync = NetGenericMethod.invoke(className, assemblyFullName, "SerializeAsync", utf8Json == null ? null : utf8Json.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task(retObjectSerializeAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerializeAsync != null ? retObjectSerializeAsync.getClass() : "null"), cce);
@@ -2303,7 +2447,7 @@ public class JsonSerializer extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSerializeAsync = null;
         try {
-            retObjectSerializeAsync = classType.Invoke("SerializeAsync", utf8Json == null ? null : utf8Json.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectSerializeAsync = NetGenericMethod.invoke(className, assemblyFullName, "SerializeAsync", utf8Json == null ? null : utf8Json.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task(retObjectSerializeAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerializeAsync != null ? retObjectSerializeAsync.getClass() : "null"), cce);
@@ -2340,7 +2484,7 @@ public class JsonSerializer extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSerializeAsync = null;
         try {
-            retObjectSerializeAsync = classType.Invoke("SerializeAsync", utf8Json == null ? null : utf8Json.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectSerializeAsync = NetGenericMethod.invoke(className, assemblyFullName, "SerializeAsync", utf8Json == null ? null : utf8Json.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task(retObjectSerializeAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerializeAsync != null ? retObjectSerializeAsync.getClass() : "null"), cce);
@@ -2380,7 +2524,7 @@ public class JsonSerializer extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSerializeAsync = null;
         try {
-            retObjectSerializeAsync = classType.Invoke("SerializeAsync", utf8Json == null ? null : utf8Json.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectSerializeAsync = NetGenericMethod.invoke(className, assemblyFullName, "SerializeAsync", utf8Json == null ? null : utf8Json.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new Task(retObjectSerializeAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerializeAsync != null ? retObjectSerializeAsync.getClass() : "null"), cce);
@@ -2657,6 +2801,43 @@ public class JsonSerializer extends NetObject  {
      * Invokes the .NET member DeserializeAsync.
      *
      * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @param utf8Json the argument of type {@code PipeReader}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param cancellationToken the argument of type {@code CancellationToken}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.RankException if the .NET member raises it
+     * @throws system.ArrayTypeMismatchException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.NullReferenceException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.JsonSerializer.DeserializeAsync" target="_top">.NET documentation</a>
+     */
+    public static <TValue extends IJCOBridgeReflected> ValueTask_1 DeserializeAsync(java.lang.Class<TValue> typeArgumentTValue, PipeReader utf8Json, JsonSerializerOptions options, CancellationToken cancellationToken) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.RankException, system.ArrayTypeMismatchException, system.ArgumentNullException, system.NullReferenceException, system.IndexOutOfRangeException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectDeserializeAsync = null;
+        try {
+            retObjectDeserializeAsync = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "DeserializeAsync", new java.lang.Class<?>[] { typeArgumentTValue }, utf8Json == null ? null : utf8Json.getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            return new ValueTask_1(retObjectDeserializeAsync);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeserializeAsync != null ? retObjectDeserializeAsync.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member DeserializeAsync.
+     *
+     * @param <TValue> the type of the generic argument TValue
      * @param utf8Json the argument of type {@code PipeReader}
      * @param jsonTypeInfo the argument of type {@code JsonTypeInfo_1}
      * @param cancellationToken the argument of type {@code CancellationToken}
@@ -2683,7 +2864,7 @@ public class JsonSerializer extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDeserializeAsync = null;
         try {
-            retObjectDeserializeAsync = classType.Invoke("DeserializeAsync", utf8Json == null ? null : utf8Json.getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectDeserializeAsync = NetGenericMethod.invoke(className, assemblyFullName, "DeserializeAsync", utf8Json == null ? null : utf8Json.getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new ValueTask_1(retObjectDeserializeAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeserializeAsync != null ? retObjectDeserializeAsync.getClass() : "null"), cce);
@@ -2732,6 +2913,43 @@ public class JsonSerializer extends NetObject  {
      * Invokes the .NET member DeserializeAsync.
      *
      * @param <TValue> the type of the generic argument TValue
+     * @param typeArgumentTValue the argument of type {@code java.lang.Class<TValue>}
+     * @param utf8Json the argument of type {@code Stream}
+     * @param options the argument of type {@code JsonSerializerOptions}
+     * @param cancellationToken the argument of type {@code CancellationToken}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.RankException if the .NET member raises it
+     * @throws system.ArrayTypeMismatchException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.NullReferenceException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.JsonSerializer.DeserializeAsync" target="_top">.NET documentation</a>
+     */
+    public static <TValue extends IJCOBridgeReflected> ValueTask_1 DeserializeAsync(java.lang.Class<TValue> typeArgumentTValue, Stream utf8Json, JsonSerializerOptions options, CancellationToken cancellationToken) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.RankException, system.ArrayTypeMismatchException, system.ArgumentNullException, system.NullReferenceException, system.IndexOutOfRangeException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectDeserializeAsync = null;
+        try {
+            retObjectDeserializeAsync = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "DeserializeAsync", new java.lang.Class<?>[] { typeArgumentTValue }, utf8Json == null ? null : utf8Json.getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            return new ValueTask_1(retObjectDeserializeAsync);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeserializeAsync != null ? retObjectDeserializeAsync.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member DeserializeAsync.
+     *
+     * @param <TValue> the type of the generic argument TValue
      * @param utf8Json the argument of type {@code Stream}
      * @param jsonTypeInfo the argument of type {@code JsonTypeInfo_1}
      * @param cancellationToken the argument of type {@code CancellationToken}
@@ -2758,7 +2976,7 @@ public class JsonSerializer extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDeserializeAsync = null;
         try {
-            retObjectDeserializeAsync = classType.Invoke("DeserializeAsync", utf8Json == null ? null : utf8Json.getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectDeserializeAsync = NetGenericMethod.invoke(className, assemblyFullName, "DeserializeAsync", utf8Json == null ? null : utf8Json.getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new ValueTask_1(retObjectDeserializeAsync);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeserializeAsync != null ? retObjectDeserializeAsync.getClass() : "null"), cce);
@@ -2993,7 +3211,7 @@ public class JsonSerializer extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Serialize", utf8Json == null ? null : utf8Json.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "Serialize", utf8Json == null ? null : utf8Json.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3027,7 +3245,7 @@ public class JsonSerializer extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Serialize", utf8Json == null ? null : utf8Json.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "Serialize", utf8Json == null ? null : utf8Json.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3059,7 +3277,7 @@ public class JsonSerializer extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Serialize", writer == null ? null : writer.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "Serialize", writer == null ? null : writer.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3093,7 +3311,7 @@ public class JsonSerializer extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Serialize", writer == null ? null : writer.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance());
+            NetGenericMethod.invoke(className, assemblyFullName, "Serialize", writer == null ? null : writer.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

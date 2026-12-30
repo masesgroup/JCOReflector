@@ -306,9 +306,12 @@ public class LogEntry_1<TState extends IJCOBridgeReflected> extends system.Value
         java.lang.Object retObjectState = null;
         try {
             retObjectState = classInstance.Get("State");
-            return (TState)retObjectState;
+            // "new TState(...)" is never legal Java when it's a
+            // class-level generic parameter (erasure); build it reflectively instead, via the
+            // Class<T> captured at construction time.
+            return this.<TState>instantiateGenericArgument(0, retObjectState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into TState", retObjectState != null ? retObjectState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectState != null ? retObjectState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -222,6 +222,38 @@ public class ServiceProviderKeyedServiceExtensions extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member GetKeyedServices.
+     *
+     * @param <T> the type of the generic argument T
+     * @param typeArgumentT the argument of type {@code java.lang.Class<T>}
+     * @param provider the argument of type {@code IServiceProvider}
+     * @param serviceKey the argument of type {@code NetObject}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.PlatformNotSupportedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.ServiceProviderKeyedServiceExtensions.GetKeyedServices" target="_top">.NET documentation</a>
+     */
+    public static <T extends IJCOBridgeReflected> IEnumerable_1 GetKeyedServices(java.lang.Class<T> typeArgumentT, IServiceProvider provider, NetObject serviceKey) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentNullException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectGetKeyedServices = null;
+        try {
+            retObjectGetKeyedServices = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "GetKeyedServices", new java.lang.Class<?>[] { typeArgumentT }, provider == null ? null : provider.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance());
+            return new IEnumerable_1Implementation(retObjectGetKeyedServices);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetKeyedServices != null ? retObjectGetKeyedServices.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member GetKeyedService.
      *
      * @param provider the argument of type {@code IServiceProvider}

@@ -192,7 +192,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAll = null;
         try {
-            retObjectAll = classType.Invoke("All", source == null ? null : source.getJCOInstance(), predicate);
+            retObjectAll = NetGenericMethod.invoke(className, assemblyFullName, "All", source == null ? null : source.getJCOInstance(), predicate);
             return (boolean)retObjectAll;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectAll != null ? retObjectAll.getClass() : "null"), cce);
@@ -216,7 +216,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAny = null;
         try {
-            retObjectAny = classType.Invoke("Any", source == null ? null : source.getJCOInstance());
+            retObjectAny = NetGenericMethod.invoke(className, assemblyFullName, "Any", source == null ? null : source.getJCOInstance());
             return (boolean)retObjectAny;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectAny != null ? retObjectAny.getClass() : "null"), cce);
@@ -241,7 +241,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAny = null;
         try {
-            retObjectAny = classType.Invoke("Any", source == null ? null : source.getJCOInstance(), predicate);
+            retObjectAny = NetGenericMethod.invoke(className, assemblyFullName, "Any", source == null ? null : source.getJCOInstance(), predicate);
             return (boolean)retObjectAny;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectAny != null ? retObjectAny.getClass() : "null"), cce);
@@ -266,7 +266,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectContains = null;
         try {
-            retObjectContains = classType.Invoke("Contains", source == null ? null : source.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
+            retObjectContains = NetGenericMethod.invoke(className, assemblyFullName, "Contains", source == null ? null : source.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
             return (boolean)retObjectContains;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectContains != null ? retObjectContains.getClass() : "null"), cce);
@@ -292,7 +292,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectContains = null;
         try {
-            retObjectContains = classType.Invoke("Contains", source == null ? null : source.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectContains = NetGenericMethod.invoke(className, assemblyFullName, "Contains", source == null ? null : source.getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return (boolean)retObjectContains;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectContains != null ? retObjectContains.getClass() : "null"), cce);
@@ -327,7 +327,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSequenceEqual = null;
         try {
-            retObjectSequenceEqual = classType.Invoke("SequenceEqual", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance());
+            retObjectSequenceEqual = NetGenericMethod.invoke(className, assemblyFullName, "SequenceEqual", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance());
             return (boolean)retObjectSequenceEqual;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectSequenceEqual != null ? retObjectSequenceEqual.getClass() : "null"), cce);
@@ -363,7 +363,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSequenceEqual = null;
         try {
-            retObjectSequenceEqual = classType.Invoke("SequenceEqual", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectSequenceEqual = NetGenericMethod.invoke(className, assemblyFullName, "SequenceEqual", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return (boolean)retObjectSequenceEqual;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectSequenceEqual != null ? retObjectSequenceEqual.getClass() : "null"), cce);
@@ -400,7 +400,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSequenceEqual = null;
         try {
-            retObjectSequenceEqual = classType.Invoke("SequenceEqual", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance());
+            retObjectSequenceEqual = NetGenericMethod.invoke(className, assemblyFullName, "SequenceEqual", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance());
             return (boolean)retObjectSequenceEqual;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectSequenceEqual != null ? retObjectSequenceEqual.getClass() : "null"), cce);
@@ -439,7 +439,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSequenceEqual = null;
         try {
-            retObjectSequenceEqual = classType.Invoke("SequenceEqual", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectSequenceEqual = NetGenericMethod.invoke(className, assemblyFullName, "SequenceEqual", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return (boolean)retObjectSequenceEqual;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectSequenceEqual != null ? retObjectSequenceEqual.getClass() : "null"), cce);
@@ -517,7 +517,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAverage = null;
         try {
-            retObjectAverage = classType.Invoke("Average", source == null ? null : source.getJCOInstance(), selector);
+            retObjectAverage = NetGenericMethod.invoke(className, assemblyFullName, "Average", source == null ? null : source.getJCOInstance(), selector);
             return (double)retObjectAverage;
         } catch (java.lang.ClassCastException cce) {
             boolean reportAverageError = true;
@@ -625,7 +625,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMax = null;
         try {
-            retObjectMax = classType.Invoke("Max", source == null ? null : source.getJCOInstance(), selector);
+            retObjectMax = NetGenericMethod.invoke(className, assemblyFullName, "Max", source == null ? null : source.getJCOInstance(), selector);
             return (double)retObjectMax;
         } catch (java.lang.ClassCastException cce) {
             boolean reportMaxError = true;
@@ -733,7 +733,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMin = null;
         try {
-            retObjectMin = classType.Invoke("Min", source == null ? null : source.getJCOInstance(), selector);
+            retObjectMin = NetGenericMethod.invoke(className, assemblyFullName, "Min", source == null ? null : source.getJCOInstance(), selector);
             return (double)retObjectMin;
         } catch (java.lang.ClassCastException cce) {
             boolean reportMinError = true;
@@ -837,7 +837,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSum = null;
         try {
-            retObjectSum = classType.Invoke("Sum", source == null ? null : source.getJCOInstance(), selector);
+            retObjectSum = NetGenericMethod.invoke(className, assemblyFullName, "Sum", source == null ? null : source.getJCOInstance(), selector);
             return (double)retObjectSum;
         } catch (java.lang.ClassCastException cce) {
             boolean reportSumError = true;
@@ -889,7 +889,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCount = null;
         try {
-            retObjectCount = classType.Invoke("Count", source == null ? null : source.getJCOInstance());
+            retObjectCount = NetGenericMethod.invoke(className, assemblyFullName, "Count", source == null ? null : source.getJCOInstance());
             return (int)retObjectCount;
         } catch (java.lang.ClassCastException cce) {
             boolean reportCountError = true;
@@ -942,7 +942,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCount = null;
         try {
-            retObjectCount = classType.Invoke("Count", source == null ? null : source.getJCOInstance(), predicate);
+            retObjectCount = NetGenericMethod.invoke(className, assemblyFullName, "Count", source == null ? null : source.getJCOInstance(), predicate);
             return (int)retObjectCount;
         } catch (java.lang.ClassCastException cce) {
             boolean reportCountError = true;
@@ -994,7 +994,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLongCount = null;
         try {
-            retObjectLongCount = classType.Invoke("LongCount", source == null ? null : source.getJCOInstance());
+            retObjectLongCount = NetGenericMethod.invoke(className, assemblyFullName, "LongCount", source == null ? null : source.getJCOInstance());
             return (long)retObjectLongCount;
         } catch (java.lang.ClassCastException cce) {
             boolean reportLongCountError = true;
@@ -1047,7 +1047,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLongCount = null;
         try {
-            retObjectLongCount = classType.Invoke("LongCount", source == null ? null : source.getJCOInstance(), predicate);
+            retObjectLongCount = NetGenericMethod.invoke(className, assemblyFullName, "LongCount", source == null ? null : source.getJCOInstance(), predicate);
             return (long)retObjectLongCount;
         } catch (java.lang.ClassCastException cce) {
             boolean reportLongCountError = true;
@@ -1105,7 +1105,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToDictionary = null;
         try {
-            retObjectToDictionary = classType.Invoke("ToDictionary", source == null ? null : source.getJCOInstance(), keySelector, elementSelector);
+            retObjectToDictionary = NetGenericMethod.invoke(className, assemblyFullName, "ToDictionary", source == null ? null : source.getJCOInstance(), keySelector, elementSelector);
             return new Dictionary_2(retObjectToDictionary);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDictionary != null ? retObjectToDictionary.getClass() : "null"), cce);
@@ -1138,7 +1138,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToDictionary = null;
         try {
-            retObjectToDictionary = classType.Invoke("ToDictionary", source == null ? null : source.getJCOInstance(), keySelector, elementSelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectToDictionary = NetGenericMethod.invoke(className, assemblyFullName, "ToDictionary", source == null ? null : source.getJCOInstance(), keySelector, elementSelector, comparer == null ? null : comparer.getJCOInstance());
             return new Dictionary_2(retObjectToDictionary);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDictionary != null ? retObjectToDictionary.getClass() : "null"), cce);
@@ -1168,7 +1168,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToDictionary = null;
         try {
-            retObjectToDictionary = classType.Invoke("ToDictionary", source == null ? null : source.getJCOInstance(), keySelector);
+            retObjectToDictionary = NetGenericMethod.invoke(className, assemblyFullName, "ToDictionary", source == null ? null : source.getJCOInstance(), keySelector);
             return new Dictionary_2(retObjectToDictionary);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDictionary != null ? retObjectToDictionary.getClass() : "null"), cce);
@@ -1199,7 +1199,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToDictionary = null;
         try {
-            retObjectToDictionary = classType.Invoke("ToDictionary", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectToDictionary = NetGenericMethod.invoke(className, assemblyFullName, "ToDictionary", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
             return new Dictionary_2(retObjectToDictionary);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDictionary != null ? retObjectToDictionary.getClass() : "null"), cce);
@@ -1223,7 +1223,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsEnumerable = null;
         try {
-            retObjectAsEnumerable = classType.Invoke("AsEnumerable", source == null ? null : source.getJCOInstance());
+            retObjectAsEnumerable = NetGenericMethod.invoke(className, assemblyFullName, "AsEnumerable", source == null ? null : source.getJCOInstance());
             return new IEnumerable_1Implementation(retObjectAsEnumerable);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsEnumerable != null ? retObjectAsEnumerable.getClass() : "null"), cce);
@@ -1247,7 +1247,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsSequential = null;
         try {
-            retObjectAsSequential = classType.Invoke("AsSequential", source == null ? null : source.getJCOInstance());
+            retObjectAsSequential = NetGenericMethod.invoke(className, assemblyFullName, "AsSequential", source == null ? null : source.getJCOInstance());
             return new IEnumerable_1Implementation(retObjectAsSequential);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsSequential != null ? retObjectAsSequential.getClass() : "null"), cce);
@@ -1279,7 +1279,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToList = null;
         try {
-            retObjectToList = classType.Invoke("ToList", source == null ? null : source.getJCOInstance());
+            retObjectToList = NetGenericMethod.invoke(className, assemblyFullName, "ToList", source == null ? null : source.getJCOInstance());
             return new List_1(retObjectToList);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToList != null ? retObjectToList.getClass() : "null"), cce);
@@ -1310,7 +1310,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToLookup = null;
         try {
-            retObjectToLookup = classType.Invoke("ToLookup", source == null ? null : source.getJCOInstance(), keySelector, elementSelector);
+            retObjectToLookup = NetGenericMethod.invoke(className, assemblyFullName, "ToLookup", source == null ? null : source.getJCOInstance(), keySelector, elementSelector);
             return new ILookup_2Implementation(retObjectToLookup);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToLookup != null ? retObjectToLookup.getClass() : "null"), cce);
@@ -1342,7 +1342,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToLookup = null;
         try {
-            retObjectToLookup = classType.Invoke("ToLookup", source == null ? null : source.getJCOInstance(), keySelector, elementSelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectToLookup = NetGenericMethod.invoke(className, assemblyFullName, "ToLookup", source == null ? null : source.getJCOInstance(), keySelector, elementSelector, comparer == null ? null : comparer.getJCOInstance());
             return new ILookup_2Implementation(retObjectToLookup);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToLookup != null ? retObjectToLookup.getClass() : "null"), cce);
@@ -1371,7 +1371,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToLookup = null;
         try {
-            retObjectToLookup = classType.Invoke("ToLookup", source == null ? null : source.getJCOInstance(), keySelector);
+            retObjectToLookup = NetGenericMethod.invoke(className, assemblyFullName, "ToLookup", source == null ? null : source.getJCOInstance(), keySelector);
             return new ILookup_2Implementation(retObjectToLookup);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToLookup != null ? retObjectToLookup.getClass() : "null"), cce);
@@ -1401,7 +1401,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectToLookup = null;
         try {
-            retObjectToLookup = classType.Invoke("ToLookup", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectToLookup = NetGenericMethod.invoke(className, assemblyFullName, "ToLookup", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
             return new ILookup_2Implementation(retObjectToLookup);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToLookup != null ? retObjectToLookup.getClass() : "null"), cce);
@@ -1427,7 +1427,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOrderBy = null;
         try {
-            retObjectOrderBy = classType.Invoke("OrderBy", source == null ? null : source.getJCOInstance(), keySelector);
+            retObjectOrderBy = NetGenericMethod.invoke(className, assemblyFullName, "OrderBy", source == null ? null : source.getJCOInstance(), keySelector);
             return new OrderedParallelQuery_1(retObjectOrderBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderBy != null ? retObjectOrderBy.getClass() : "null"), cce);
@@ -1454,7 +1454,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOrderBy = null;
         try {
-            retObjectOrderBy = classType.Invoke("OrderBy", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectOrderBy = NetGenericMethod.invoke(className, assemblyFullName, "OrderBy", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
             return new OrderedParallelQuery_1(retObjectOrderBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderBy != null ? retObjectOrderBy.getClass() : "null"), cce);
@@ -1480,7 +1480,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOrderByDescending = null;
         try {
-            retObjectOrderByDescending = classType.Invoke("OrderByDescending", source == null ? null : source.getJCOInstance(), keySelector);
+            retObjectOrderByDescending = NetGenericMethod.invoke(className, assemblyFullName, "OrderByDescending", source == null ? null : source.getJCOInstance(), keySelector);
             return new OrderedParallelQuery_1(retObjectOrderByDescending);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderByDescending != null ? retObjectOrderByDescending.getClass() : "null"), cce);
@@ -1507,7 +1507,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectOrderByDescending = null;
         try {
-            retObjectOrderByDescending = classType.Invoke("OrderByDescending", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectOrderByDescending = NetGenericMethod.invoke(className, assemblyFullName, "OrderByDescending", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
             return new OrderedParallelQuery_1(retObjectOrderByDescending);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrderByDescending != null ? retObjectOrderByDescending.getClass() : "null"), cce);
@@ -1533,7 +1533,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectThenBy = null;
         try {
-            retObjectThenBy = classType.Invoke("ThenBy", source == null ? null : source.getJCOInstance(), keySelector);
+            retObjectThenBy = NetGenericMethod.invoke(className, assemblyFullName, "ThenBy", source == null ? null : source.getJCOInstance(), keySelector);
             return new OrderedParallelQuery_1(retObjectThenBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThenBy != null ? retObjectThenBy.getClass() : "null"), cce);
@@ -1560,7 +1560,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectThenBy = null;
         try {
-            retObjectThenBy = classType.Invoke("ThenBy", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectThenBy = NetGenericMethod.invoke(className, assemblyFullName, "ThenBy", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
             return new OrderedParallelQuery_1(retObjectThenBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThenBy != null ? retObjectThenBy.getClass() : "null"), cce);
@@ -1586,7 +1586,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectThenByDescending = null;
         try {
-            retObjectThenByDescending = classType.Invoke("ThenByDescending", source == null ? null : source.getJCOInstance(), keySelector);
+            retObjectThenByDescending = NetGenericMethod.invoke(className, assemblyFullName, "ThenByDescending", source == null ? null : source.getJCOInstance(), keySelector);
             return new OrderedParallelQuery_1(retObjectThenByDescending);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThenByDescending != null ? retObjectThenByDescending.getClass() : "null"), cce);
@@ -1613,7 +1613,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectThenByDescending = null;
         try {
-            retObjectThenByDescending = classType.Invoke("ThenByDescending", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectThenByDescending = NetGenericMethod.invoke(className, assemblyFullName, "ThenByDescending", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
             return new OrderedParallelQuery_1(retObjectThenByDescending);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThenByDescending != null ? retObjectThenByDescending.getClass() : "null"), cce);
@@ -1721,7 +1721,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGroupBy = null;
         try {
-            retObjectGroupBy = classType.Invoke("GroupBy", source == null ? null : source.getJCOInstance(), keySelector, elementSelector);
+            retObjectGroupBy = NetGenericMethod.invoke(className, assemblyFullName, "GroupBy", source == null ? null : source.getJCOInstance(), keySelector, elementSelector);
             return new ParallelQuery_1(retObjectGroupBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
@@ -1750,7 +1750,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGroupBy = null;
         try {
-            retObjectGroupBy = classType.Invoke("GroupBy", source == null ? null : source.getJCOInstance(), keySelector, elementSelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectGroupBy = NetGenericMethod.invoke(className, assemblyFullName, "GroupBy", source == null ? null : source.getJCOInstance(), keySelector, elementSelector, comparer == null ? null : comparer.getJCOInstance());
             return new ParallelQuery_1(retObjectGroupBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
@@ -1776,7 +1776,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGroupBy = null;
         try {
-            retObjectGroupBy = classType.Invoke("GroupBy", source == null ? null : source.getJCOInstance(), keySelector);
+            retObjectGroupBy = NetGenericMethod.invoke(className, assemblyFullName, "GroupBy", source == null ? null : source.getJCOInstance(), keySelector);
             return new ParallelQuery_1(retObjectGroupBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
@@ -1803,7 +1803,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGroupBy = null;
         try {
-            retObjectGroupBy = classType.Invoke("GroupBy", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectGroupBy = NetGenericMethod.invoke(className, assemblyFullName, "GroupBy", source == null ? null : source.getJCOInstance(), keySelector, comparer == null ? null : comparer.getJCOInstance());
             return new ParallelQuery_1(retObjectGroupBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
@@ -1837,6 +1837,31 @@ public class ParallelEnumerable extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member Cast.
+     *
+     * @param <TResult> the type of the generic argument TResult
+     * @param typeArgumentTResult the argument of type {@code java.lang.Class<TResult>}
+     * @param source the argument of type {@code ParallelQuery}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Linq.ParallelEnumerable.Cast" target="_top">.NET documentation</a>
+     */
+    public static <TResult extends IJCOBridgeReflected> ParallelQuery_1 Cast(java.lang.Class<TResult> typeArgumentTResult, ParallelQuery source) throws Throwable, system.NotSupportedException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectCast = null;
+        try {
+            retObjectCast = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "Cast", new java.lang.Class<?>[] { typeArgumentTResult }, source == null ? null : source.getJCOInstance());
+            return new ParallelQuery_1(retObjectCast);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCast != null ? retObjectCast.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member Empty.
      *
      * @param <TResult> the type of the generic argument TResult
@@ -1850,6 +1875,29 @@ public class ParallelEnumerable extends NetObject  {
         java.lang.Object retObjectEmpty = null;
         try {
             retObjectEmpty = classType.Invoke("Empty");
+            return new ParallelQuery_1(retObjectEmpty);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEmpty != null ? retObjectEmpty.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member Empty.
+     *
+     * @param <TResult> the type of the generic argument TResult
+     * @param typeArgumentTResult the argument of type {@code java.lang.Class<TResult>}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Linq.ParallelEnumerable.Empty" target="_top">.NET documentation</a>
+     */
+    public static <TResult extends IJCOBridgeReflected> ParallelQuery_1 Empty(java.lang.Class<TResult> typeArgumentTResult) throws Throwable {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectEmpty = null;
+        try {
+            retObjectEmpty = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "Empty", new java.lang.Class<?>[] { typeArgumentTResult });
             return new ParallelQuery_1(retObjectEmpty);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEmpty != null ? retObjectEmpty.getClass() : "null"), cce);
@@ -1879,7 +1927,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGroupBy = null;
         try {
-            retObjectGroupBy = classType.Invoke("GroupBy", source == null ? null : source.getJCOInstance(), keySelector, elementSelector, resultSelector);
+            retObjectGroupBy = NetGenericMethod.invoke(className, assemblyFullName, "GroupBy", source == null ? null : source.getJCOInstance(), keySelector, elementSelector, resultSelector);
             return new ParallelQuery_1(retObjectGroupBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
@@ -1910,7 +1958,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGroupBy = null;
         try {
-            retObjectGroupBy = classType.Invoke("GroupBy", source == null ? null : source.getJCOInstance(), keySelector, elementSelector, resultSelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectGroupBy = NetGenericMethod.invoke(className, assemblyFullName, "GroupBy", source == null ? null : source.getJCOInstance(), keySelector, elementSelector, resultSelector, comparer == null ? null : comparer.getJCOInstance());
             return new ParallelQuery_1(retObjectGroupBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
@@ -1938,7 +1986,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGroupBy = null;
         try {
-            retObjectGroupBy = classType.Invoke("GroupBy", source == null ? null : source.getJCOInstance(), keySelector, resultSelector);
+            retObjectGroupBy = NetGenericMethod.invoke(className, assemblyFullName, "GroupBy", source == null ? null : source.getJCOInstance(), keySelector, resultSelector);
             return new ParallelQuery_1(retObjectGroupBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
@@ -1967,7 +2015,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGroupBy = null;
         try {
-            retObjectGroupBy = classType.Invoke("GroupBy", source == null ? null : source.getJCOInstance(), keySelector, resultSelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectGroupBy = NetGenericMethod.invoke(className, assemblyFullName, "GroupBy", source == null ? null : source.getJCOInstance(), keySelector, resultSelector, comparer == null ? null : comparer.getJCOInstance());
             return new ParallelQuery_1(retObjectGroupBy);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupBy != null ? retObjectGroupBy.getClass() : "null"), cce);
@@ -2008,7 +2056,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGroupJoin = null;
         try {
-            retObjectGroupJoin = classType.Invoke("GroupJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector, innerKeySelector, resultSelector);
+            retObjectGroupJoin = NetGenericMethod.invoke(className, assemblyFullName, "GroupJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector, innerKeySelector, resultSelector);
             return new ParallelQuery_1(retObjectGroupJoin);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupJoin != null ? retObjectGroupJoin.getClass() : "null"), cce);
@@ -2050,7 +2098,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGroupJoin = null;
         try {
-            retObjectGroupJoin = classType.Invoke("GroupJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector, innerKeySelector, resultSelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectGroupJoin = NetGenericMethod.invoke(className, assemblyFullName, "GroupJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector, innerKeySelector, resultSelector, comparer == null ? null : comparer.getJCOInstance());
             return new ParallelQuery_1(retObjectGroupJoin);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupJoin != null ? retObjectGroupJoin.getClass() : "null"), cce);
@@ -2085,7 +2133,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGroupJoin = null;
         try {
-            retObjectGroupJoin = classType.Invoke("GroupJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector, innerKeySelector, resultSelector);
+            retObjectGroupJoin = NetGenericMethod.invoke(className, assemblyFullName, "GroupJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector, innerKeySelector, resultSelector);
             return new ParallelQuery_1(retObjectGroupJoin);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupJoin != null ? retObjectGroupJoin.getClass() : "null"), cce);
@@ -2122,7 +2170,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectGroupJoin = null;
         try {
-            retObjectGroupJoin = classType.Invoke("GroupJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector, innerKeySelector, resultSelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectGroupJoin = NetGenericMethod.invoke(className, assemblyFullName, "GroupJoin", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector, innerKeySelector, resultSelector, comparer == null ? null : comparer.getJCOInstance());
             return new ParallelQuery_1(retObjectGroupJoin);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupJoin != null ? retObjectGroupJoin.getClass() : "null"), cce);
@@ -2163,7 +2211,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectJoin = null;
         try {
-            retObjectJoin = classType.Invoke("Join", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector, innerKeySelector, resultSelector);
+            retObjectJoin = NetGenericMethod.invoke(className, assemblyFullName, "Join", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector, innerKeySelector, resultSelector);
             return new ParallelQuery_1(retObjectJoin);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectJoin != null ? retObjectJoin.getClass() : "null"), cce);
@@ -2205,7 +2253,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectJoin = null;
         try {
-            retObjectJoin = classType.Invoke("Join", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector, innerKeySelector, resultSelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectJoin = NetGenericMethod.invoke(className, assemblyFullName, "Join", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector, innerKeySelector, resultSelector, comparer == null ? null : comparer.getJCOInstance());
             return new ParallelQuery_1(retObjectJoin);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectJoin != null ? retObjectJoin.getClass() : "null"), cce);
@@ -2240,7 +2288,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectJoin = null;
         try {
-            retObjectJoin = classType.Invoke("Join", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector, innerKeySelector, resultSelector);
+            retObjectJoin = NetGenericMethod.invoke(className, assemblyFullName, "Join", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector, innerKeySelector, resultSelector);
             return new ParallelQuery_1(retObjectJoin);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectJoin != null ? retObjectJoin.getClass() : "null"), cce);
@@ -2277,7 +2325,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectJoin = null;
         try {
-            retObjectJoin = classType.Invoke("Join", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector, innerKeySelector, resultSelector, comparer == null ? null : comparer.getJCOInstance());
+            retObjectJoin = NetGenericMethod.invoke(className, assemblyFullName, "Join", outer == null ? null : outer.getJCOInstance(), inner == null ? null : inner.getJCOInstance(), outerKeySelector, innerKeySelector, resultSelector, comparer == null ? null : comparer.getJCOInstance());
             return new ParallelQuery_1(retObjectJoin);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectJoin != null ? retObjectJoin.getClass() : "null"), cce);
@@ -2312,6 +2360,32 @@ public class ParallelEnumerable extends NetObject  {
     }
 
     /**
+     * Invokes the .NET member OfType.
+     *
+     * @param <TResult> the type of the generic argument TResult
+     * @param typeArgumentTResult the argument of type {@code java.lang.Class<TResult>}
+     * @param source the argument of type {@code ParallelQuery}
+     * @return the value returned by the .NET member
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Linq.ParallelEnumerable.OfType" target="_top">.NET documentation</a>
+     */
+    public static <TResult extends IJCOBridgeReflected> ParallelQuery_1 OfType(java.lang.Class<TResult> typeArgumentTResult, ParallelQuery source) throws Throwable, system.ArgumentNullException, system.NotSupportedException {
+        if (classType == null)
+            throw new java.lang.UnsupportedOperationException("classType is null.");
+        java.lang.Object retObjectOfType = null;
+        try {
+            retObjectOfType = NetGenericMethod.invokeWithTypes(className, assemblyFullName, "OfType", new java.lang.Class<?>[] { typeArgumentTResult }, source == null ? null : source.getJCOInstance());
+            return new ParallelQuery_1(retObjectOfType);
+        } catch (java.lang.ClassCastException cce) {
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOfType != null ? retObjectOfType.getClass() : "null"), cce);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
      * Invokes the .NET member Repeat.
      *
      * @param <TResult> the type of the generic argument TResult
@@ -2327,7 +2401,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectRepeat = null;
         try {
-            retObjectRepeat = classType.Invoke("Repeat", element == null ? null : ((IJCOBridgeReflected)element).getJCOInstance(), count);
+            retObjectRepeat = NetGenericMethod.invoke(className, assemblyFullName, "Repeat", element == null ? null : ((IJCOBridgeReflected)element).getJCOInstance(), count);
             return new ParallelQuery_1(retObjectRepeat);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRepeat != null ? retObjectRepeat.getClass() : "null"), cce);
@@ -2353,7 +2427,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSelect = null;
         try {
-            retObjectSelect = classType.Invoke("Select", source == null ? null : source.getJCOInstance(), selector);
+            retObjectSelect = NetGenericMethod.invoke(className, assemblyFullName, "Select", source == null ? null : source.getJCOInstance(), selector);
             return new ParallelQuery_1(retObjectSelect);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
@@ -2379,7 +2453,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSelect = null;
         try {
-            retObjectSelect = classType.Invoke("Select", source == null ? null : source.getJCOInstance(), selector);
+            retObjectSelect = NetGenericMethod.invoke(className, assemblyFullName, "Select", source == null ? null : source.getJCOInstance(), selector);
             return new ParallelQuery_1(retObjectSelect);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
@@ -2407,7 +2481,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSelectMany = null;
         try {
-            retObjectSelectMany = classType.Invoke("SelectMany", source == null ? null : source.getJCOInstance(), collectionSelector, resultSelector);
+            retObjectSelectMany = NetGenericMethod.invoke(className, assemblyFullName, "SelectMany", source == null ? null : source.getJCOInstance(), collectionSelector, resultSelector);
             return new ParallelQuery_1(retObjectSelectMany);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectMany != null ? retObjectSelectMany.getClass() : "null"), cce);
@@ -2435,7 +2509,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSelectMany = null;
         try {
-            retObjectSelectMany = classType.Invoke("SelectMany", source == null ? null : source.getJCOInstance(), collectionSelector, resultSelector);
+            retObjectSelectMany = NetGenericMethod.invoke(className, assemblyFullName, "SelectMany", source == null ? null : source.getJCOInstance(), collectionSelector, resultSelector);
             return new ParallelQuery_1(retObjectSelectMany);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectMany != null ? retObjectSelectMany.getClass() : "null"), cce);
@@ -2461,7 +2535,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSelectMany = null;
         try {
-            retObjectSelectMany = classType.Invoke("SelectMany", source == null ? null : source.getJCOInstance(), selector);
+            retObjectSelectMany = NetGenericMethod.invoke(className, assemblyFullName, "SelectMany", source == null ? null : source.getJCOInstance(), selector);
             return new ParallelQuery_1(retObjectSelectMany);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectMany != null ? retObjectSelectMany.getClass() : "null"), cce);
@@ -2487,7 +2561,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSelectMany = null;
         try {
-            retObjectSelectMany = classType.Invoke("SelectMany", source == null ? null : source.getJCOInstance(), selector);
+            retObjectSelectMany = NetGenericMethod.invoke(className, assemblyFullName, "SelectMany", source == null ? null : source.getJCOInstance(), selector);
             return new ParallelQuery_1(retObjectSelectMany);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectMany != null ? retObjectSelectMany.getClass() : "null"), cce);
@@ -2525,7 +2599,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectZip = null;
         try {
-            retObjectZip = classType.Invoke("Zip", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance(), resultSelector);
+            retObjectZip = NetGenericMethod.invoke(className, assemblyFullName, "Zip", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance(), resultSelector);
             return new ParallelQuery_1(retObjectZip);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectZip != null ? retObjectZip.getClass() : "null"), cce);
@@ -2558,7 +2632,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectZip = null;
         try {
-            retObjectZip = classType.Invoke("Zip", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance(), resultSelector);
+            retObjectZip = NetGenericMethod.invoke(className, assemblyFullName, "Zip", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance(), resultSelector);
             return new ParallelQuery_1(retObjectZip);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectZip != null ? retObjectZip.getClass() : "null"), cce);
@@ -2592,7 +2666,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsOrdered = null;
         try {
-            retObjectAsOrdered = classType.Invoke("AsOrdered", source == null ? null : source.getJCOInstance());
+            retObjectAsOrdered = NetGenericMethod.invoke(className, assemblyFullName, "AsOrdered", source == null ? null : source.getJCOInstance());
             return new ParallelQuery_1(retObjectAsOrdered);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsOrdered != null ? retObjectAsOrdered.getClass() : "null"), cce);
@@ -2616,7 +2690,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsParallel = null;
         try {
-            retObjectAsParallel = classType.Invoke("AsParallel", source == null ? null : source.getJCOInstance());
+            retObjectAsParallel = NetGenericMethod.invoke(className, assemblyFullName, "AsParallel", source == null ? null : source.getJCOInstance());
             return new ParallelQuery_1(retObjectAsParallel);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsParallel != null ? retObjectAsParallel.getClass() : "null"), cce);
@@ -2640,7 +2714,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsParallel = null;
         try {
-            retObjectAsParallel = classType.Invoke("AsParallel", source == null ? null : source.getJCOInstance());
+            retObjectAsParallel = NetGenericMethod.invoke(className, assemblyFullName, "AsParallel", source == null ? null : source.getJCOInstance());
             return new ParallelQuery_1(retObjectAsParallel);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsParallel != null ? retObjectAsParallel.getClass() : "null"), cce);
@@ -2664,7 +2738,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectAsUnordered = null;
         try {
-            retObjectAsUnordered = classType.Invoke("AsUnordered", source == null ? null : source.getJCOInstance());
+            retObjectAsUnordered = NetGenericMethod.invoke(className, assemblyFullName, "AsUnordered", source == null ? null : source.getJCOInstance());
             return new ParallelQuery_1(retObjectAsUnordered);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsUnordered != null ? retObjectAsUnordered.getClass() : "null"), cce);
@@ -2699,7 +2773,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectConcat = null;
         try {
-            retObjectConcat = classType.Invoke("Concat", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance());
+            retObjectConcat = NetGenericMethod.invoke(className, assemblyFullName, "Concat", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance());
             return new ParallelQuery_1(retObjectConcat);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConcat != null ? retObjectConcat.getClass() : "null"), cce);
@@ -2729,7 +2803,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectConcat = null;
         try {
-            retObjectConcat = classType.Invoke("Concat", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance());
+            retObjectConcat = NetGenericMethod.invoke(className, assemblyFullName, "Concat", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance());
             return new ParallelQuery_1(retObjectConcat);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConcat != null ? retObjectConcat.getClass() : "null"), cce);
@@ -2753,7 +2827,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDefaultIfEmpty = null;
         try {
-            retObjectDefaultIfEmpty = classType.Invoke("DefaultIfEmpty", source == null ? null : source.getJCOInstance());
+            retObjectDefaultIfEmpty = NetGenericMethod.invoke(className, assemblyFullName, "DefaultIfEmpty", source == null ? null : source.getJCOInstance());
             return new ParallelQuery_1(retObjectDefaultIfEmpty);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultIfEmpty != null ? retObjectDefaultIfEmpty.getClass() : "null"), cce);
@@ -2778,7 +2852,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDefaultIfEmpty = null;
         try {
-            retObjectDefaultIfEmpty = classType.Invoke("DefaultIfEmpty", source == null ? null : source.getJCOInstance(), defaultValue == null ? null : ((IJCOBridgeReflected)defaultValue).getJCOInstance());
+            retObjectDefaultIfEmpty = NetGenericMethod.invoke(className, assemblyFullName, "DefaultIfEmpty", source == null ? null : source.getJCOInstance(), defaultValue == null ? null : ((IJCOBridgeReflected)defaultValue).getJCOInstance());
             return new ParallelQuery_1(retObjectDefaultIfEmpty);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultIfEmpty != null ? retObjectDefaultIfEmpty.getClass() : "null"), cce);
@@ -2802,7 +2876,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDistinct = null;
         try {
-            retObjectDistinct = classType.Invoke("Distinct", source == null ? null : source.getJCOInstance());
+            retObjectDistinct = NetGenericMethod.invoke(className, assemblyFullName, "Distinct", source == null ? null : source.getJCOInstance());
             return new ParallelQuery_1(retObjectDistinct);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDistinct != null ? retObjectDistinct.getClass() : "null"), cce);
@@ -2827,7 +2901,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDistinct = null;
         try {
-            retObjectDistinct = classType.Invoke("Distinct", source == null ? null : source.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectDistinct = NetGenericMethod.invoke(className, assemblyFullName, "Distinct", source == null ? null : source.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new ParallelQuery_1(retObjectDistinct);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDistinct != null ? retObjectDistinct.getClass() : "null"), cce);
@@ -2862,7 +2936,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectExcept = null;
         try {
-            retObjectExcept = classType.Invoke("Except", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance());
+            retObjectExcept = NetGenericMethod.invoke(className, assemblyFullName, "Except", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance());
             return new ParallelQuery_1(retObjectExcept);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExcept != null ? retObjectExcept.getClass() : "null"), cce);
@@ -2898,7 +2972,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectExcept = null;
         try {
-            retObjectExcept = classType.Invoke("Except", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectExcept = NetGenericMethod.invoke(className, assemblyFullName, "Except", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new ParallelQuery_1(retObjectExcept);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExcept != null ? retObjectExcept.getClass() : "null"), cce);
@@ -2927,7 +3001,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectExcept = null;
         try {
-            retObjectExcept = classType.Invoke("Except", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance());
+            retObjectExcept = NetGenericMethod.invoke(className, assemblyFullName, "Except", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance());
             return new ParallelQuery_1(retObjectExcept);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExcept != null ? retObjectExcept.getClass() : "null"), cce);
@@ -2958,7 +3032,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectExcept = null;
         try {
-            retObjectExcept = classType.Invoke("Except", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectExcept = NetGenericMethod.invoke(className, assemblyFullName, "Except", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new ParallelQuery_1(retObjectExcept);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExcept != null ? retObjectExcept.getClass() : "null"), cce);
@@ -2993,7 +3067,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIntersect = null;
         try {
-            retObjectIntersect = classType.Invoke("Intersect", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance());
+            retObjectIntersect = NetGenericMethod.invoke(className, assemblyFullName, "Intersect", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance());
             return new ParallelQuery_1(retObjectIntersect);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntersect != null ? retObjectIntersect.getClass() : "null"), cce);
@@ -3029,7 +3103,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIntersect = null;
         try {
-            retObjectIntersect = classType.Invoke("Intersect", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectIntersect = NetGenericMethod.invoke(className, assemblyFullName, "Intersect", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new ParallelQuery_1(retObjectIntersect);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntersect != null ? retObjectIntersect.getClass() : "null"), cce);
@@ -3058,7 +3132,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIntersect = null;
         try {
-            retObjectIntersect = classType.Invoke("Intersect", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance());
+            retObjectIntersect = NetGenericMethod.invoke(className, assemblyFullName, "Intersect", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance());
             return new ParallelQuery_1(retObjectIntersect);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntersect != null ? retObjectIntersect.getClass() : "null"), cce);
@@ -3089,7 +3163,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectIntersect = null;
         try {
-            retObjectIntersect = classType.Invoke("Intersect", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectIntersect = NetGenericMethod.invoke(className, assemblyFullName, "Intersect", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new ParallelQuery_1(retObjectIntersect);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntersect != null ? retObjectIntersect.getClass() : "null"), cce);
@@ -3113,7 +3187,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectReverse = null;
         try {
-            retObjectReverse = classType.Invoke("Reverse", source == null ? null : source.getJCOInstance());
+            retObjectReverse = NetGenericMethod.invoke(className, assemblyFullName, "Reverse", source == null ? null : source.getJCOInstance());
             return new ParallelQuery_1(retObjectReverse);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReverse != null ? retObjectReverse.getClass() : "null"), cce);
@@ -3138,7 +3212,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSkip = null;
         try {
-            retObjectSkip = classType.Invoke("Skip", source == null ? null : source.getJCOInstance(), count);
+            retObjectSkip = NetGenericMethod.invoke(className, assemblyFullName, "Skip", source == null ? null : source.getJCOInstance(), count);
             return new ParallelQuery_1(retObjectSkip);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSkip != null ? retObjectSkip.getClass() : "null"), cce);
@@ -3163,7 +3237,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSkipWhile = null;
         try {
-            retObjectSkipWhile = classType.Invoke("SkipWhile", source == null ? null : source.getJCOInstance(), predicate);
+            retObjectSkipWhile = NetGenericMethod.invoke(className, assemblyFullName, "SkipWhile", source == null ? null : source.getJCOInstance(), predicate);
             return new ParallelQuery_1(retObjectSkipWhile);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSkipWhile != null ? retObjectSkipWhile.getClass() : "null"), cce);
@@ -3188,7 +3262,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSkipWhile = null;
         try {
-            retObjectSkipWhile = classType.Invoke("SkipWhile", source == null ? null : source.getJCOInstance(), predicate);
+            retObjectSkipWhile = NetGenericMethod.invoke(className, assemblyFullName, "SkipWhile", source == null ? null : source.getJCOInstance(), predicate);
             return new ParallelQuery_1(retObjectSkipWhile);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSkipWhile != null ? retObjectSkipWhile.getClass() : "null"), cce);
@@ -3213,7 +3287,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectTake = null;
         try {
-            retObjectTake = classType.Invoke("Take", source == null ? null : source.getJCOInstance(), count);
+            retObjectTake = NetGenericMethod.invoke(className, assemblyFullName, "Take", source == null ? null : source.getJCOInstance(), count);
             return new ParallelQuery_1(retObjectTake);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTake != null ? retObjectTake.getClass() : "null"), cce);
@@ -3238,7 +3312,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectTakeWhile = null;
         try {
-            retObjectTakeWhile = classType.Invoke("TakeWhile", source == null ? null : source.getJCOInstance(), predicate);
+            retObjectTakeWhile = NetGenericMethod.invoke(className, assemblyFullName, "TakeWhile", source == null ? null : source.getJCOInstance(), predicate);
             return new ParallelQuery_1(retObjectTakeWhile);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTakeWhile != null ? retObjectTakeWhile.getClass() : "null"), cce);
@@ -3263,7 +3337,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectTakeWhile = null;
         try {
-            retObjectTakeWhile = classType.Invoke("TakeWhile", source == null ? null : source.getJCOInstance(), predicate);
+            retObjectTakeWhile = NetGenericMethod.invoke(className, assemblyFullName, "TakeWhile", source == null ? null : source.getJCOInstance(), predicate);
             return new ParallelQuery_1(retObjectTakeWhile);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTakeWhile != null ? retObjectTakeWhile.getClass() : "null"), cce);
@@ -3298,7 +3372,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectUnion = null;
         try {
-            retObjectUnion = classType.Invoke("Union", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance());
+            retObjectUnion = NetGenericMethod.invoke(className, assemblyFullName, "Union", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance());
             return new ParallelQuery_1(retObjectUnion);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnion != null ? retObjectUnion.getClass() : "null"), cce);
@@ -3334,7 +3408,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectUnion = null;
         try {
-            retObjectUnion = classType.Invoke("Union", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectUnion = NetGenericMethod.invoke(className, assemblyFullName, "Union", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new ParallelQuery_1(retObjectUnion);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnion != null ? retObjectUnion.getClass() : "null"), cce);
@@ -3363,7 +3437,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectUnion = null;
         try {
-            retObjectUnion = classType.Invoke("Union", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance());
+            retObjectUnion = NetGenericMethod.invoke(className, assemblyFullName, "Union", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance());
             return new ParallelQuery_1(retObjectUnion);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnion != null ? retObjectUnion.getClass() : "null"), cce);
@@ -3394,7 +3468,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectUnion = null;
         try {
-            retObjectUnion = classType.Invoke("Union", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
+            retObjectUnion = NetGenericMethod.invoke(className, assemblyFullName, "Union", first == null ? null : first.getJCOInstance(), second == null ? null : second.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
             return new ParallelQuery_1(retObjectUnion);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnion != null ? retObjectUnion.getClass() : "null"), cce);
@@ -3419,7 +3493,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectWhere = null;
         try {
-            retObjectWhere = classType.Invoke("Where", source == null ? null : source.getJCOInstance(), predicate);
+            retObjectWhere = NetGenericMethod.invoke(className, assemblyFullName, "Where", source == null ? null : source.getJCOInstance(), predicate);
             return new ParallelQuery_1(retObjectWhere);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWhere != null ? retObjectWhere.getClass() : "null"), cce);
@@ -3444,7 +3518,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectWhere = null;
         try {
-            retObjectWhere = classType.Invoke("Where", source == null ? null : source.getJCOInstance(), predicate);
+            retObjectWhere = NetGenericMethod.invoke(className, assemblyFullName, "Where", source == null ? null : source.getJCOInstance(), predicate);
             return new ParallelQuery_1(retObjectWhere);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWhere != null ? retObjectWhere.getClass() : "null"), cce);
@@ -3481,7 +3555,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectWithCancellation = null;
         try {
-            retObjectWithCancellation = classType.Invoke("WithCancellation", source == null ? null : source.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
+            retObjectWithCancellation = NetGenericMethod.invoke(className, assemblyFullName, "WithCancellation", source == null ? null : source.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
             return new ParallelQuery_1(retObjectWithCancellation);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWithCancellation != null ? retObjectWithCancellation.getClass() : "null"), cce);
@@ -3514,7 +3588,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectWithDegreeOfParallelism = null;
         try {
-            retObjectWithDegreeOfParallelism = classType.Invoke("WithDegreeOfParallelism", source == null ? null : source.getJCOInstance(), degreeOfParallelism);
+            retObjectWithDegreeOfParallelism = NetGenericMethod.invoke(className, assemblyFullName, "WithDegreeOfParallelism", source == null ? null : source.getJCOInstance(), degreeOfParallelism);
             return new ParallelQuery_1(retObjectWithDegreeOfParallelism);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWithDegreeOfParallelism != null ? retObjectWithDegreeOfParallelism.getClass() : "null"), cce);
@@ -3549,7 +3623,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectWithExecutionMode = null;
         try {
-            retObjectWithExecutionMode = classType.Invoke("WithExecutionMode", source == null ? null : source.getJCOInstance(), executionMode == null ? null : executionMode.getJCOInstance());
+            retObjectWithExecutionMode = NetGenericMethod.invoke(className, assemblyFullName, "WithExecutionMode", source == null ? null : source.getJCOInstance(), executionMode == null ? null : executionMode.getJCOInstance());
             return new ParallelQuery_1(retObjectWithExecutionMode);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWithExecutionMode != null ? retObjectWithExecutionMode.getClass() : "null"), cce);
@@ -3584,7 +3658,7 @@ public class ParallelEnumerable extends NetObject  {
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectWithMergeOptions = null;
         try {
-            retObjectWithMergeOptions = classType.Invoke("WithMergeOptions", source == null ? null : source.getJCOInstance(), mergeOptions == null ? null : mergeOptions.getJCOInstance());
+            retObjectWithMergeOptions = NetGenericMethod.invoke(className, assemblyFullName, "WithMergeOptions", source == null ? null : source.getJCOInstance(), mergeOptions == null ? null : mergeOptions.getJCOInstance());
             return new ParallelQuery_1(retObjectWithMergeOptions);
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWithMergeOptions != null ? retObjectWithMergeOptions.getClass() : "null"), cce);
@@ -3613,7 +3687,7 @@ public class ParallelEnumerable extends NetObject  {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("ForAll", source == null ? null : source.getJCOInstance(), action);
+            NetGenericMethod.invoke(className, assemblyFullName, "ForAll", source == null ? null : source.getJCOInstance(), action);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

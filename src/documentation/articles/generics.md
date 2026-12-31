@@ -97,6 +97,24 @@ Properties of type `T`, such as `Task_1.getResult()` or `KeyValuePair_2.getKey()
 
 Some methods have a generic twin with the very same parameters, as `Task.FromException` and `Task.FromException<TResult>`. As in C#, the call without type arguments invokes the non generic method, and the overload which receives the classes invokes the generic one.
 
+## Delegates from lambdas
+
+A generic delegate can be created with its `of` method, which receives the class of each type argument and a lambda, instead of writing an anonymous subclass:
+
+```java
+Func_2<system.Int32, system.Boolean> greaterThanOne =
+        Func_2.of(system.Int32.class, system.Boolean.class, value -> system.Boolean.valueOf(value.getValue() > 1));
+
+list.Sort(Comparison_1.of(system.Int32.class, (x, y) -> java.lang.Integer.compare(y.getValue(), x.getValue())));
+```
+
+The lambda implements the nested `Lambda` interface of the delegate, which can throw checked exceptions. Kotlin and Scala pass their lambdas in the same way. In Clojure implement the interface with `reify`:
+
+```clojure
+(Comparison_1/of system.Int32 (reify Comparison_1$Lambda
+                                (Invoke [_ x y] (compare (.getValue x) (.getValue y)))))
+```
+
 ## Implementing generic interfaces
 
 A generic interface which has a listener can be implemented in Java, as `IComparer<T>` through `IComparer_1Listener<T>`. The listener reads its type arguments from the subclass, like the generic classes and delegates, and it can be passed where the interface is expected:

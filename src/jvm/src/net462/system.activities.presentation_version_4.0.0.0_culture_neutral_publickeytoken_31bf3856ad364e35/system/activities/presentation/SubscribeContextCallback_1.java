@@ -113,7 +113,7 @@ public class SubscribeContextCallback_1<TContextItemType extends IJCOBridgeRefle
     public final void EventRaised(java.lang.Object... argsFromJCOBridge) {
         try
         {
-            TContextItemType item = (argsFromJCOBridge[0] == null) ? null : NetGenericHelper.<TContextItemType>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 0, argsFromJCOBridge[0]);
+            TContextItemType item = (argsFromJCOBridge[0] == null) ? null : NetGenericHelper.<TContextItemType>instantiate(typeArguments(), 0, argsFromJCOBridge[0]);
 
 
             if (callerInstance != null)	{
@@ -125,13 +125,17 @@ public class SubscribeContextCallback_1<TContextItemType extends IJCOBridgeRefle
         catch (Throwable throwableFromJCEvent)
         {
             JCOReflector.writeLog(throwableFromJCEvent);
+            // returning null would hide the failure: .NET would go on with a wrong value
+            if (throwableFromJCEvent instanceof RuntimeException) throw (RuntimeException) throwableFromJCEvent;
+            if (throwableFromJCEvent instanceof java.lang.Error) throw (java.lang.Error) throwableFromJCEvent;
+            throw new IllegalStateException(throwableFromJCEvent);
         }
     }
 
     public final void DelegateInvoked(java.lang.Object... argsFromJCOBridge) {
         try
         {
-            TContextItemType item = (argsFromJCOBridge[0] == null) ? null : NetGenericHelper.<TContextItemType>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 0, argsFromJCOBridge[0]);
+            TContextItemType item = (argsFromJCOBridge[0] == null) ? null : NetGenericHelper.<TContextItemType>instantiate(typeArguments(), 0, argsFromJCOBridge[0]);
 
 
             if (callerInstance != null)	{
@@ -143,6 +147,10 @@ public class SubscribeContextCallback_1<TContextItemType extends IJCOBridgeRefle
         catch (Throwable throwableFromJCEvent)
         {
             JCOReflector.writeLog(throwableFromJCEvent);
+            // returning null would hide the failure: .NET would go on with a wrong value
+            if (throwableFromJCEvent instanceof RuntimeException) throw (RuntimeException) throwableFromJCEvent;
+            if (throwableFromJCEvent instanceof java.lang.Error) throw (java.lang.Error) throwableFromJCEvent;
+            throw new IllegalStateException(throwableFromJCEvent);
         }
     }
 
@@ -150,9 +158,51 @@ public class SubscribeContextCallback_1<TContextItemType extends IJCOBridgeRefle
         super((String) null); // resolved lazily below, once the anonymous-subclass type arguments are known
     }
     
+    // set when the instance is created from a lambda, which has no anonymous subclass telling the types
+    private Class<?>[] explicitTypeArguments;
+
+    private void setTypeArguments(Class<?>[] classes) {
+        explicitTypeArguments = classes;
+    }
+
+    private Class<?>[] typeArguments() {
+        return explicitTypeArguments != null ? explicitTypeArguments : NetGenericHelper.resolveTypeArguments(getClass());
+    }
+
+    /** The body of the delegate, as a lambda which can throw checked exceptions. */
+    public interface Lambda<TContextItemType extends IJCOBridgeReflected> {
+        void Invoke(TContextItemType item) throws Throwable;
+    }
+
+    /**
+     * Creates the delegate from a lambda.
+     *
+     * @return the delegate which runs the lambda
+     */
+    public static <TContextItemType extends IJCOBridgeReflected> SubscribeContextCallback_1<TContextItemType> of(java.lang.Class<TContextItemType> typeArgumentTContextItemType,
+            final Lambda<TContextItemType> lambda) {
+        if (lambda == null) throw new IllegalArgumentException("lambda");
+        SubscribeContextCallback_1<TContextItemType> result = new SubscribeContextCallback_1<TContextItemType>() {
+            @Override
+            public void Invoke(TContextItemType item) {
+                try {
+                    lambda.Invoke(item);
+                } catch (RuntimeException failureOfLambda) {
+                    throw failureOfLambda;
+                } catch (java.lang.Error failureOfLambda) {
+                    throw failureOfLambda;
+                } catch (Throwable failureOfLambda) {
+                    throw new IllegalStateException(failureOfLambda);
+                }
+            }
+        };
+        result.setTypeArguments(new Class<?>[] { typeArgumentTContextItemType });
+        return result;
+    }
+
     @Override
     public String getDelegateTypeName() {
-        Class<?>[] typeArguments = NetGenericHelper.resolveTypeArguments(getClass());
+        Class<?>[] typeArguments = typeArguments();
         return NetGenericHelper.buildClosedClrName(className, typeArguments) + ", "
             + (JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
     }

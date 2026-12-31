@@ -113,20 +113,20 @@ public class Action_14<T1 extends IJCOBridgeReflected, T2 extends IJCOBridgeRefl
     public final void EventRaised(java.lang.Object... argsFromJCOBridge) {
         try
         {
-            T1 arg1 = (argsFromJCOBridge[0] == null) ? null : NetGenericHelper.<T1>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 0, argsFromJCOBridge[0]);
-            T2 arg2 = (argsFromJCOBridge[1] == null) ? null : NetGenericHelper.<T2>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 1, argsFromJCOBridge[1]);
-            T3 arg3 = (argsFromJCOBridge[2] == null) ? null : NetGenericHelper.<T3>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 2, argsFromJCOBridge[2]);
-            T4 arg4 = (argsFromJCOBridge[3] == null) ? null : NetGenericHelper.<T4>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 3, argsFromJCOBridge[3]);
-            T5 arg5 = (argsFromJCOBridge[4] == null) ? null : NetGenericHelper.<T5>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 4, argsFromJCOBridge[4]);
-            T6 arg6 = (argsFromJCOBridge[5] == null) ? null : NetGenericHelper.<T6>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 5, argsFromJCOBridge[5]);
-            T7 arg7 = (argsFromJCOBridge[6] == null) ? null : NetGenericHelper.<T7>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 6, argsFromJCOBridge[6]);
-            T8 arg8 = (argsFromJCOBridge[7] == null) ? null : NetGenericHelper.<T8>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 7, argsFromJCOBridge[7]);
-            T9 arg9 = (argsFromJCOBridge[8] == null) ? null : NetGenericHelper.<T9>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 8, argsFromJCOBridge[8]);
-            T10 arg10 = (argsFromJCOBridge[9] == null) ? null : NetGenericHelper.<T10>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 9, argsFromJCOBridge[9]);
-            T11 arg11 = (argsFromJCOBridge[10] == null) ? null : NetGenericHelper.<T11>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 10, argsFromJCOBridge[10]);
-            T12 arg12 = (argsFromJCOBridge[11] == null) ? null : NetGenericHelper.<T12>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 11, argsFromJCOBridge[11]);
-            T13 arg13 = (argsFromJCOBridge[12] == null) ? null : NetGenericHelper.<T13>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 12, argsFromJCOBridge[12]);
-            T14 arg14 = (argsFromJCOBridge[13] == null) ? null : NetGenericHelper.<T14>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 13, argsFromJCOBridge[13]);
+            T1 arg1 = (argsFromJCOBridge[0] == null) ? null : NetGenericHelper.<T1>instantiate(typeArguments(), 0, argsFromJCOBridge[0]);
+            T2 arg2 = (argsFromJCOBridge[1] == null) ? null : NetGenericHelper.<T2>instantiate(typeArguments(), 1, argsFromJCOBridge[1]);
+            T3 arg3 = (argsFromJCOBridge[2] == null) ? null : NetGenericHelper.<T3>instantiate(typeArguments(), 2, argsFromJCOBridge[2]);
+            T4 arg4 = (argsFromJCOBridge[3] == null) ? null : NetGenericHelper.<T4>instantiate(typeArguments(), 3, argsFromJCOBridge[3]);
+            T5 arg5 = (argsFromJCOBridge[4] == null) ? null : NetGenericHelper.<T5>instantiate(typeArguments(), 4, argsFromJCOBridge[4]);
+            T6 arg6 = (argsFromJCOBridge[5] == null) ? null : NetGenericHelper.<T6>instantiate(typeArguments(), 5, argsFromJCOBridge[5]);
+            T7 arg7 = (argsFromJCOBridge[6] == null) ? null : NetGenericHelper.<T7>instantiate(typeArguments(), 6, argsFromJCOBridge[6]);
+            T8 arg8 = (argsFromJCOBridge[7] == null) ? null : NetGenericHelper.<T8>instantiate(typeArguments(), 7, argsFromJCOBridge[7]);
+            T9 arg9 = (argsFromJCOBridge[8] == null) ? null : NetGenericHelper.<T9>instantiate(typeArguments(), 8, argsFromJCOBridge[8]);
+            T10 arg10 = (argsFromJCOBridge[9] == null) ? null : NetGenericHelper.<T10>instantiate(typeArguments(), 9, argsFromJCOBridge[9]);
+            T11 arg11 = (argsFromJCOBridge[10] == null) ? null : NetGenericHelper.<T11>instantiate(typeArguments(), 10, argsFromJCOBridge[10]);
+            T12 arg12 = (argsFromJCOBridge[11] == null) ? null : NetGenericHelper.<T12>instantiate(typeArguments(), 11, argsFromJCOBridge[11]);
+            T13 arg13 = (argsFromJCOBridge[12] == null) ? null : NetGenericHelper.<T13>instantiate(typeArguments(), 12, argsFromJCOBridge[12]);
+            T14 arg14 = (argsFromJCOBridge[13] == null) ? null : NetGenericHelper.<T14>instantiate(typeArguments(), 13, argsFromJCOBridge[13]);
 
 
             if (callerInstance != null)	{
@@ -138,26 +138,30 @@ public class Action_14<T1 extends IJCOBridgeReflected, T2 extends IJCOBridgeRefl
         catch (Throwable throwableFromJCEvent)
         {
             JCOReflector.writeLog(throwableFromJCEvent);
+            // returning null would hide the failure: .NET would go on with a wrong value
+            if (throwableFromJCEvent instanceof RuntimeException) throw (RuntimeException) throwableFromJCEvent;
+            if (throwableFromJCEvent instanceof java.lang.Error) throw (java.lang.Error) throwableFromJCEvent;
+            throw new IllegalStateException(throwableFromJCEvent);
         }
     }
 
     public final void DelegateInvoked(java.lang.Object... argsFromJCOBridge) {
         try
         {
-            T1 arg1 = (argsFromJCOBridge[0] == null) ? null : NetGenericHelper.<T1>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 0, argsFromJCOBridge[0]);
-            T2 arg2 = (argsFromJCOBridge[1] == null) ? null : NetGenericHelper.<T2>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 1, argsFromJCOBridge[1]);
-            T3 arg3 = (argsFromJCOBridge[2] == null) ? null : NetGenericHelper.<T3>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 2, argsFromJCOBridge[2]);
-            T4 arg4 = (argsFromJCOBridge[3] == null) ? null : NetGenericHelper.<T4>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 3, argsFromJCOBridge[3]);
-            T5 arg5 = (argsFromJCOBridge[4] == null) ? null : NetGenericHelper.<T5>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 4, argsFromJCOBridge[4]);
-            T6 arg6 = (argsFromJCOBridge[5] == null) ? null : NetGenericHelper.<T6>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 5, argsFromJCOBridge[5]);
-            T7 arg7 = (argsFromJCOBridge[6] == null) ? null : NetGenericHelper.<T7>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 6, argsFromJCOBridge[6]);
-            T8 arg8 = (argsFromJCOBridge[7] == null) ? null : NetGenericHelper.<T8>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 7, argsFromJCOBridge[7]);
-            T9 arg9 = (argsFromJCOBridge[8] == null) ? null : NetGenericHelper.<T9>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 8, argsFromJCOBridge[8]);
-            T10 arg10 = (argsFromJCOBridge[9] == null) ? null : NetGenericHelper.<T10>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 9, argsFromJCOBridge[9]);
-            T11 arg11 = (argsFromJCOBridge[10] == null) ? null : NetGenericHelper.<T11>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 10, argsFromJCOBridge[10]);
-            T12 arg12 = (argsFromJCOBridge[11] == null) ? null : NetGenericHelper.<T12>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 11, argsFromJCOBridge[11]);
-            T13 arg13 = (argsFromJCOBridge[12] == null) ? null : NetGenericHelper.<T13>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 12, argsFromJCOBridge[12]);
-            T14 arg14 = (argsFromJCOBridge[13] == null) ? null : NetGenericHelper.<T14>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 13, argsFromJCOBridge[13]);
+            T1 arg1 = (argsFromJCOBridge[0] == null) ? null : NetGenericHelper.<T1>instantiate(typeArguments(), 0, argsFromJCOBridge[0]);
+            T2 arg2 = (argsFromJCOBridge[1] == null) ? null : NetGenericHelper.<T2>instantiate(typeArguments(), 1, argsFromJCOBridge[1]);
+            T3 arg3 = (argsFromJCOBridge[2] == null) ? null : NetGenericHelper.<T3>instantiate(typeArguments(), 2, argsFromJCOBridge[2]);
+            T4 arg4 = (argsFromJCOBridge[3] == null) ? null : NetGenericHelper.<T4>instantiate(typeArguments(), 3, argsFromJCOBridge[3]);
+            T5 arg5 = (argsFromJCOBridge[4] == null) ? null : NetGenericHelper.<T5>instantiate(typeArguments(), 4, argsFromJCOBridge[4]);
+            T6 arg6 = (argsFromJCOBridge[5] == null) ? null : NetGenericHelper.<T6>instantiate(typeArguments(), 5, argsFromJCOBridge[5]);
+            T7 arg7 = (argsFromJCOBridge[6] == null) ? null : NetGenericHelper.<T7>instantiate(typeArguments(), 6, argsFromJCOBridge[6]);
+            T8 arg8 = (argsFromJCOBridge[7] == null) ? null : NetGenericHelper.<T8>instantiate(typeArguments(), 7, argsFromJCOBridge[7]);
+            T9 arg9 = (argsFromJCOBridge[8] == null) ? null : NetGenericHelper.<T9>instantiate(typeArguments(), 8, argsFromJCOBridge[8]);
+            T10 arg10 = (argsFromJCOBridge[9] == null) ? null : NetGenericHelper.<T10>instantiate(typeArguments(), 9, argsFromJCOBridge[9]);
+            T11 arg11 = (argsFromJCOBridge[10] == null) ? null : NetGenericHelper.<T11>instantiate(typeArguments(), 10, argsFromJCOBridge[10]);
+            T12 arg12 = (argsFromJCOBridge[11] == null) ? null : NetGenericHelper.<T12>instantiate(typeArguments(), 11, argsFromJCOBridge[11]);
+            T13 arg13 = (argsFromJCOBridge[12] == null) ? null : NetGenericHelper.<T13>instantiate(typeArguments(), 12, argsFromJCOBridge[12]);
+            T14 arg14 = (argsFromJCOBridge[13] == null) ? null : NetGenericHelper.<T14>instantiate(typeArguments(), 13, argsFromJCOBridge[13]);
 
 
             if (callerInstance != null)	{
@@ -169,6 +173,10 @@ public class Action_14<T1 extends IJCOBridgeReflected, T2 extends IJCOBridgeRefl
         catch (Throwable throwableFromJCEvent)
         {
             JCOReflector.writeLog(throwableFromJCEvent);
+            // returning null would hide the failure: .NET would go on with a wrong value
+            if (throwableFromJCEvent instanceof RuntimeException) throw (RuntimeException) throwableFromJCEvent;
+            if (throwableFromJCEvent instanceof java.lang.Error) throw (java.lang.Error) throwableFromJCEvent;
+            throw new IllegalStateException(throwableFromJCEvent);
         }
     }
 
@@ -176,9 +184,51 @@ public class Action_14<T1 extends IJCOBridgeReflected, T2 extends IJCOBridgeRefl
         super((String) null); // resolved lazily below, once the anonymous-subclass type arguments are known
     }
     
+    // set when the instance is created from a lambda, which has no anonymous subclass telling the types
+    private Class<?>[] explicitTypeArguments;
+
+    private void setTypeArguments(Class<?>[] classes) {
+        explicitTypeArguments = classes;
+    }
+
+    private Class<?>[] typeArguments() {
+        return explicitTypeArguments != null ? explicitTypeArguments : NetGenericHelper.resolveTypeArguments(getClass());
+    }
+
+    /** The body of the delegate, as a lambda which can throw checked exceptions. */
+    public interface Lambda<T1 extends IJCOBridgeReflected, T2 extends IJCOBridgeReflected, T3 extends IJCOBridgeReflected, T4 extends IJCOBridgeReflected, T5 extends IJCOBridgeReflected, T6 extends IJCOBridgeReflected, T7 extends IJCOBridgeReflected, T8 extends IJCOBridgeReflected, T9 extends IJCOBridgeReflected, T10 extends IJCOBridgeReflected, T11 extends IJCOBridgeReflected, T12 extends IJCOBridgeReflected, T13 extends IJCOBridgeReflected, T14 extends IJCOBridgeReflected> {
+        void Invoke(T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7, T8 arg8, T9 arg9, T10 arg10, T11 arg11, T12 arg12, T13 arg13, T14 arg14) throws Throwable;
+    }
+
+    /**
+     * Creates the delegate from a lambda.
+     *
+     * @return the delegate which runs the lambda
+     */
+    public static <T1 extends IJCOBridgeReflected, T2 extends IJCOBridgeReflected, T3 extends IJCOBridgeReflected, T4 extends IJCOBridgeReflected, T5 extends IJCOBridgeReflected, T6 extends IJCOBridgeReflected, T7 extends IJCOBridgeReflected, T8 extends IJCOBridgeReflected, T9 extends IJCOBridgeReflected, T10 extends IJCOBridgeReflected, T11 extends IJCOBridgeReflected, T12 extends IJCOBridgeReflected, T13 extends IJCOBridgeReflected, T14 extends IJCOBridgeReflected> Action_14<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14> of(java.lang.Class<T1> typeArgumentT1, java.lang.Class<T2> typeArgumentT2, java.lang.Class<T3> typeArgumentT3, java.lang.Class<T4> typeArgumentT4, java.lang.Class<T5> typeArgumentT5, java.lang.Class<T6> typeArgumentT6, java.lang.Class<T7> typeArgumentT7, java.lang.Class<T8> typeArgumentT8, java.lang.Class<T9> typeArgumentT9, java.lang.Class<T10> typeArgumentT10, java.lang.Class<T11> typeArgumentT11, java.lang.Class<T12> typeArgumentT12, java.lang.Class<T13> typeArgumentT13, java.lang.Class<T14> typeArgumentT14,
+            final Lambda<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14> lambda) {
+        if (lambda == null) throw new IllegalArgumentException("lambda");
+        Action_14<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14> result = new Action_14<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14>() {
+            @Override
+            public void Invoke(T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7, T8 arg8, T9 arg9, T10 arg10, T11 arg11, T12 arg12, T13 arg13, T14 arg14) {
+                try {
+                    lambda.Invoke(arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12, arg13, arg14);
+                } catch (RuntimeException failureOfLambda) {
+                    throw failureOfLambda;
+                } catch (java.lang.Error failureOfLambda) {
+                    throw failureOfLambda;
+                } catch (Throwable failureOfLambda) {
+                    throw new IllegalStateException(failureOfLambda);
+                }
+            }
+        };
+        result.setTypeArguments(new Class<?>[] { typeArgumentT1, typeArgumentT2, typeArgumentT3, typeArgumentT4, typeArgumentT5, typeArgumentT6, typeArgumentT7, typeArgumentT8, typeArgumentT9, typeArgumentT10, typeArgumentT11, typeArgumentT12, typeArgumentT13, typeArgumentT14 });
+        return result;
+    }
+
     @Override
     public String getDelegateTypeName() {
-        Class<?>[] typeArguments = NetGenericHelper.resolveTypeArguments(getClass());
+        Class<?>[] typeArguments = typeArguments();
         return NetGenericHelper.buildClosedClrName(className, typeArguments) + ", "
             + (JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
     }

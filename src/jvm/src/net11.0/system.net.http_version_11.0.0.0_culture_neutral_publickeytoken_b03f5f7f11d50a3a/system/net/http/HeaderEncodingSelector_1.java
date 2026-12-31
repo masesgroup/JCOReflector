@@ -115,7 +115,7 @@ public class HeaderEncodingSelector_1<TContext extends IJCOBridgeReflected> exte
         try
         {
             java.lang.String headerName = argsFromJCOBridge[0] == null ? null : (java.lang.String)argsFromJCOBridge[0];
-            TContext context = (argsFromJCOBridge[1] == null) ? null : NetGenericHelper.<TContext>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 0, argsFromJCOBridge[1]);
+            TContext context = (argsFromJCOBridge[1] == null) ? null : NetGenericHelper.<TContext>instantiate(typeArguments(), 0, argsFromJCOBridge[1]);
 
 
             Encoding retVal = null;
@@ -129,7 +129,10 @@ public class HeaderEncodingSelector_1<TContext extends IJCOBridgeReflected> exte
         catch (Throwable throwableFromJCEvent)
         {
             JCOReflector.writeLog(throwableFromJCEvent);
-			return null;
+            // returning null would hide the failure: .NET would go on with a wrong value
+            if (throwableFromJCEvent instanceof RuntimeException) throw (RuntimeException) throwableFromJCEvent;
+            if (throwableFromJCEvent instanceof java.lang.Error) throw (java.lang.Error) throwableFromJCEvent;
+            throw new IllegalStateException(throwableFromJCEvent);
         }
     }
 
@@ -137,7 +140,7 @@ public class HeaderEncodingSelector_1<TContext extends IJCOBridgeReflected> exte
         try
         {
             java.lang.String headerName = argsFromJCOBridge[0] == null ? null : (java.lang.String)argsFromJCOBridge[0];
-            TContext context = (argsFromJCOBridge[1] == null) ? null : NetGenericHelper.<TContext>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 0, argsFromJCOBridge[1]);
+            TContext context = (argsFromJCOBridge[1] == null) ? null : NetGenericHelper.<TContext>instantiate(typeArguments(), 0, argsFromJCOBridge[1]);
 
 
             Encoding retVal = null;
@@ -151,7 +154,10 @@ public class HeaderEncodingSelector_1<TContext extends IJCOBridgeReflected> exte
         catch (Throwable throwableFromJCEvent)
         {
             JCOReflector.writeLog(throwableFromJCEvent);
-			return null;
+            // returning null would hide the failure: .NET would go on with a wrong value
+            if (throwableFromJCEvent instanceof RuntimeException) throw (RuntimeException) throwableFromJCEvent;
+            if (throwableFromJCEvent instanceof java.lang.Error) throw (java.lang.Error) throwableFromJCEvent;
+            throw new IllegalStateException(throwableFromJCEvent);
         }
     }
 
@@ -159,9 +165,51 @@ public class HeaderEncodingSelector_1<TContext extends IJCOBridgeReflected> exte
         super((String) null); // resolved lazily below, once the anonymous-subclass type arguments are known
     }
     
+    // set when the instance is created from a lambda, which has no anonymous subclass telling the types
+    private Class<?>[] explicitTypeArguments;
+
+    private void setTypeArguments(Class<?>[] classes) {
+        explicitTypeArguments = classes;
+    }
+
+    private Class<?>[] typeArguments() {
+        return explicitTypeArguments != null ? explicitTypeArguments : NetGenericHelper.resolveTypeArguments(getClass());
+    }
+
+    /** The body of the delegate, as a lambda which can throw checked exceptions. */
+    public interface Lambda<TContext extends IJCOBridgeReflected> {
+        Encoding Invoke(java.lang.String headerName, TContext context) throws Throwable;
+    }
+
+    /**
+     * Creates the delegate from a lambda.
+     *
+     * @return the delegate which runs the lambda
+     */
+    public static <TContext extends IJCOBridgeReflected> HeaderEncodingSelector_1<TContext> of(java.lang.Class<TContext> typeArgumentTContext,
+            final Lambda<TContext> lambda) {
+        if (lambda == null) throw new IllegalArgumentException("lambda");
+        HeaderEncodingSelector_1<TContext> result = new HeaderEncodingSelector_1<TContext>() {
+            @Override
+            public Encoding Invoke(java.lang.String headerName, TContext context) {
+                try {
+                    return lambda.Invoke(headerName, context);
+                } catch (RuntimeException failureOfLambda) {
+                    throw failureOfLambda;
+                } catch (java.lang.Error failureOfLambda) {
+                    throw failureOfLambda;
+                } catch (Throwable failureOfLambda) {
+                    throw new IllegalStateException(failureOfLambda);
+                }
+            }
+        };
+        result.setTypeArguments(new Class<?>[] { typeArgumentTContext });
+        return result;
+    }
+
     @Override
     public String getDelegateTypeName() {
-        Class<?>[] typeArguments = NetGenericHelper.resolveTypeArguments(getClass());
+        Class<?>[] typeArguments = typeArguments();
         return NetGenericHelper.buildClosedClrName(className, typeArguments) + ", "
             + (JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
     }

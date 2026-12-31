@@ -68,6 +68,25 @@
     (.AddRange names name-source)
     (check (= "abc" (.getValue ^NetString (aget ^objects (.ToArray names) 0))) "String element")))
 
+;; changes the list at each element: true if the loop fails instead of ending
+(defn- fails-on-change? [^Iterable items ^List_1 lst]
+  (let [iterator (.iterator items)]
+    (try
+      (while (.hasNext iterator)
+        (.next iterator)
+        (.Add lst ^IJCOBridgeReflected (Int32/valueOf 3)))
+      false
+      (catch RuntimeException _ true))))
+
+;; a failure of the .NET enumerator must not look like the end of the elements
+(defn- test-enumeration-failure []
+  (let [^List_1 lst (gs/new-generic List_1 [system.Int32])]
+    (.Add lst ^IJCOBridgeReflected (Int32/valueOf 1))
+    (.Add lst ^IJCOBridgeReflected (Int32/valueOf 2))
+    (let [^IEnumerable_1 numbers (IEnumerable_1Implementation. (.getJCOInstance lst))]
+      (check (fails-on-change? (.asIterable numbers) lst) "Typed loop: the change of the list was not reported")
+      (check (fails-on-change? numbers lst) "Untyped loop: the change of the list was not reported"))))
+
 (defn- test-java-failure []
   (let [failing (reify Iterable
                   (iterator [_] (throw (IllegalStateException. "thrown by the Java source"))))
@@ -89,6 +108,7 @@
     (test-typed-iteration)
     (test-java-source)
     (test-java-failure)
+    (test-enumeration-failure)
     (Console/WriteLine "Exiting with success")
     (Environment/Exit 0)
     (catch Throwable tre

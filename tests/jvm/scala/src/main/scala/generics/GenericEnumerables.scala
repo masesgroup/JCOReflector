@@ -40,6 +40,7 @@ object GenericEnumerables {
       testTypedIteration()
       testJavaSource()
       testJavaFailure()
+      testEnumerationFailure()
       Console.WriteLine("Exiting with success")
       Environment.Exit(0)
     } catch {
@@ -85,6 +86,34 @@ object GenericEnumerables {
     val names = new List_1[NetString]() {}
     names.AddRange(new IEnumerable_1Listener[NetString](java.util.Collections.singletonList(NetString.valueOf("abc"))) {})
     check(names.ToArray()(0).getValue == "abc", "String element")
+  }
+
+  // a failure of the .NET enumerator must not look like the end of the elements
+  private def testEnumerationFailure(): Unit = {
+    val list = new List_1[Int32]() {}
+    list.Add(Int32.valueOf(1))
+    list.Add(Int32.valueOf(2))
+    val numbers: IEnumerable_1[Int32] = new IEnumerable_1Implementation[Int32](list.getJCOInstance)
+
+    var failed = false
+    try {
+      for (item <- numbers.asIterable().asScala) list.Add(item)
+    } catch {
+      case _: RuntimeException => failed = true
+    }
+    check(failed, "Typed loop: the change of the list was not reported")
+
+    failed = false
+    try {
+      val items = numbers.iterator()
+      while (items.hasNext) {
+        items.next()
+        list.Add(Int32.valueOf(3))
+      }
+    } catch {
+      case _: RuntimeException => failed = true
+    }
+    check(failed, "Untyped loop: the change of the list was not reported")
   }
 
   private def testJavaFailure(): Unit = {

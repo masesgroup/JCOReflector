@@ -160,9 +160,51 @@ DELEGATE_RETURN_STATEMENT
         super((String) null); // resolved lazily below, once the anonymous-subclass type arguments are known
     }
     
+    // set when the instance is created from a lambda, which has no anonymous subclass telling the types
+    private Class<?>[] explicitTypeArguments;
+
+    private void setTypeArguments(Class<?>[] classes) {
+        explicitTypeArguments = classes;
+    }
+
+    private Class<?>[] typeArguments() {
+        return explicitTypeArguments != null ? explicitTypeArguments : NetGenericHelper.resolveTypeArguments(getClass());
+    }
+
+    /** The body of the delegate, as a lambda which can throw checked exceptions. */
+    public interface Lambda<GENERIC_CLASS_PARAMETERS> {
+        DELEGATE_RETURN_TYPE Invoke(DELEGATE_PARAMETERS) throws Throwable;
+    }
+
+    /**
+     * Creates the delegate from a lambda.
+     *
+     * @return the delegate which runs the lambda
+     */
+    public static <GENERIC_CLASS_PARAMETERS> PACKAGE_CLASS_NAME<GENERIC_METHOD_ARGUMENTS> of(DELEGATE_CLASS_PARAMETERS,
+            final Lambda<GENERIC_METHOD_ARGUMENTS> lambda) {
+        if (lambda == null) throw new IllegalArgumentException("lambda");
+        PACKAGE_CLASS_NAME<GENERIC_METHOD_ARGUMENTS> result = new PACKAGE_CLASS_NAME<GENERIC_METHOD_ARGUMENTS>() {
+            @Override
+            public DELEGATE_RETURN_TYPE Invoke(DELEGATE_PARAMETERS) {
+                try {
+                    return lambda.Invoke(DELEGATE_INVOKE_PARAMETERS);
+                } catch (RuntimeException failureOfLambda) {
+                    throw failureOfLambda;
+                } catch (java.lang.Error failureOfLambda) {
+                    throw failureOfLambda;
+                } catch (Throwable failureOfLambda) {
+                    throw new IllegalStateException(failureOfLambda);
+                }
+            }
+        };
+        result.setTypeArguments(new Class<?>[] { DELEGATE_CLASS_ARGUMENTS });
+        return result;
+    }
+
     @Override
     public String getDelegateTypeName() {
-        Class<?>[] typeArguments = NetGenericHelper.resolveTypeArguments(getClass());
+        Class<?>[] typeArguments = typeArguments();
         return NetGenericHelper.buildClosedClrName(className, typeArguments) + ", "
             + (JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
     }

@@ -185,7 +185,7 @@ namespace MASES.JCOReflector.Engine
                     {
                         int genericArgIndex = Array.IndexOf(item.GetGenericArguments(), parameter.ParameterType);
                         string genericConverterLine = $"{paramType} {paramName} = (argsFromJCOBridge[{paramCounter}] == null) ? null : " +
-                            $"NetGenericHelper.<{paramType}>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), {genericArgIndex}, argsFromJCOBridge[{paramCounter}]);";
+                            $"NetGenericHelper.<{paramType}>instantiate(typeArguments(), {genericArgIndex}, argsFromJCOBridge[{paramCounter}]);";
                         converterBlock.AppendLine("            " + genericConverterLine);
                     }
                     else
@@ -302,6 +302,8 @@ namespace MASES.JCOReflector.Engine
                                                 .Replace(Const.Delegates.SHORT_ASSEMBLY_CLASS_NAME, item.Assembly.GetName().Name)
                                                 .Replace(Const.Delegates.FULLYQUALIFIED_CLASS_NAME, item.FullName)
                                                 .Replace(Const.Delegates.FULLYQUALIFIED_DOCUMENTATION_CLASS_NAME, item.FullName.ConvertGenericForMicrosoftDocumentation())
+                                                .Replace(Const.Delegates.DELEGATE_CLASS_PARAMETERS, string.Join(", ", item.GetGenericArguments().Select(t => $"java.lang.Class<{t.Name}> typeArgument{t.Name}")))
+                                                .Replace(Const.Delegates.DELEGATE_CLASS_ARGUMENTS, string.Join(", ", item.GetGenericArguments().Select(t => "typeArgument" + t.Name)))
                                                 .Replace(Const.Delegates.DELEGATE_INVOKE_PARAMETERS_CONVERTER_BLOCK, converterBlockStr)
                                                 .Replace(Const.Delegates.DELEGATE_INVOKE_PARAMETERS, execParamStr)
                                                 .Replace(Const.Delegates.DELEGATE_PARAMETERS, inputParamStr)

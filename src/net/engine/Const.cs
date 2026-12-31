@@ -714,6 +714,8 @@ namespace MASES.JCOReflector.Engine
             public const string CONVERTER_BLOCK_PARAM_INDEX = "CONVERTER_BLOCK_PARAM_INDEX";
 
             public const string DELEGATE_RETURN_STATEMENT = "DELEGATE_RETURN_STATEMENT";
+            public const string DELEGATE_CLASS_PARAMETERS = "DELEGATE_CLASS_PARAMETERS";
+            public const string DELEGATE_CLASS_ARGUMENTS = "DELEGATE_CLASS_ARGUMENTS";
             public const string DELEGATE_RETURN_STATEMENTTYPE = "DELEGATE_RETURN_STATEMENTTYPE";
             public const string DELEGATE_RETURN_STATEMENT_OBJECT = "            return (retVal == null) ? null : retVal.getJCOInstance();";
             public static string DELEGATE_RETURN_STATEMENT_OBJECT_ARRAY = "            if (retVal == null) return retVal;" + Environment.NewLine +

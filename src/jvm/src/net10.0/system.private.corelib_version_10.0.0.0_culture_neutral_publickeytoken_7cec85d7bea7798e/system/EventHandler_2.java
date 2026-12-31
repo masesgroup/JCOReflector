@@ -113,8 +113,8 @@ public class EventHandler_2<TSender extends IJCOBridgeReflected, TEventArgs exte
     public final void EventRaised(java.lang.Object... argsFromJCOBridge) {
         try
         {
-            TSender sender = (argsFromJCOBridge[0] == null) ? null : NetGenericHelper.<TSender>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 0, argsFromJCOBridge[0]);
-            TEventArgs e = (argsFromJCOBridge[1] == null) ? null : NetGenericHelper.<TEventArgs>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 1, argsFromJCOBridge[1]);
+            TSender sender = (argsFromJCOBridge[0] == null) ? null : NetGenericHelper.<TSender>instantiate(typeArguments(), 0, argsFromJCOBridge[0]);
+            TEventArgs e = (argsFromJCOBridge[1] == null) ? null : NetGenericHelper.<TEventArgs>instantiate(typeArguments(), 1, argsFromJCOBridge[1]);
 
 
             if (callerInstance != null)	{
@@ -126,14 +126,18 @@ public class EventHandler_2<TSender extends IJCOBridgeReflected, TEventArgs exte
         catch (Throwable throwableFromJCEvent)
         {
             JCOReflector.writeLog(throwableFromJCEvent);
+            // returning null would hide the failure: .NET would go on with a wrong value
+            if (throwableFromJCEvent instanceof RuntimeException) throw (RuntimeException) throwableFromJCEvent;
+            if (throwableFromJCEvent instanceof java.lang.Error) throw (java.lang.Error) throwableFromJCEvent;
+            throw new IllegalStateException(throwableFromJCEvent);
         }
     }
 
     public final void DelegateInvoked(java.lang.Object... argsFromJCOBridge) {
         try
         {
-            TSender sender = (argsFromJCOBridge[0] == null) ? null : NetGenericHelper.<TSender>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 0, argsFromJCOBridge[0]);
-            TEventArgs e = (argsFromJCOBridge[1] == null) ? null : NetGenericHelper.<TEventArgs>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 1, argsFromJCOBridge[1]);
+            TSender sender = (argsFromJCOBridge[0] == null) ? null : NetGenericHelper.<TSender>instantiate(typeArguments(), 0, argsFromJCOBridge[0]);
+            TEventArgs e = (argsFromJCOBridge[1] == null) ? null : NetGenericHelper.<TEventArgs>instantiate(typeArguments(), 1, argsFromJCOBridge[1]);
 
 
             if (callerInstance != null)	{
@@ -145,6 +149,10 @@ public class EventHandler_2<TSender extends IJCOBridgeReflected, TEventArgs exte
         catch (Throwable throwableFromJCEvent)
         {
             JCOReflector.writeLog(throwableFromJCEvent);
+            // returning null would hide the failure: .NET would go on with a wrong value
+            if (throwableFromJCEvent instanceof RuntimeException) throw (RuntimeException) throwableFromJCEvent;
+            if (throwableFromJCEvent instanceof java.lang.Error) throw (java.lang.Error) throwableFromJCEvent;
+            throw new IllegalStateException(throwableFromJCEvent);
         }
     }
 
@@ -152,9 +160,51 @@ public class EventHandler_2<TSender extends IJCOBridgeReflected, TEventArgs exte
         super((String) null); // resolved lazily below, once the anonymous-subclass type arguments are known
     }
     
+    // set when the instance is created from a lambda, which has no anonymous subclass telling the types
+    private Class<?>[] explicitTypeArguments;
+
+    private void setTypeArguments(Class<?>[] classes) {
+        explicitTypeArguments = classes;
+    }
+
+    private Class<?>[] typeArguments() {
+        return explicitTypeArguments != null ? explicitTypeArguments : NetGenericHelper.resolveTypeArguments(getClass());
+    }
+
+    /** The body of the delegate, as a lambda which can throw checked exceptions. */
+    public interface Lambda<TSender extends IJCOBridgeReflected, TEventArgs extends IJCOBridgeReflected> {
+        void Invoke(TSender sender, TEventArgs e) throws Throwable;
+    }
+
+    /**
+     * Creates the delegate from a lambda.
+     *
+     * @return the delegate which runs the lambda
+     */
+    public static <TSender extends IJCOBridgeReflected, TEventArgs extends IJCOBridgeReflected> EventHandler_2<TSender, TEventArgs> of(java.lang.Class<TSender> typeArgumentTSender, java.lang.Class<TEventArgs> typeArgumentTEventArgs,
+            final Lambda<TSender, TEventArgs> lambda) {
+        if (lambda == null) throw new IllegalArgumentException("lambda");
+        EventHandler_2<TSender, TEventArgs> result = new EventHandler_2<TSender, TEventArgs>() {
+            @Override
+            public void Invoke(TSender sender, TEventArgs e) {
+                try {
+                    lambda.Invoke(sender, e);
+                } catch (RuntimeException failureOfLambda) {
+                    throw failureOfLambda;
+                } catch (java.lang.Error failureOfLambda) {
+                    throw failureOfLambda;
+                } catch (Throwable failureOfLambda) {
+                    throw new IllegalStateException(failureOfLambda);
+                }
+            }
+        };
+        result.setTypeArguments(new Class<?>[] { typeArgumentTSender, typeArgumentTEventArgs });
+        return result;
+    }
+
     @Override
     public String getDelegateTypeName() {
-        Class<?>[] typeArguments = NetGenericHelper.resolveTypeArguments(getClass());
+        Class<?>[] typeArguments = typeArguments();
         return NetGenericHelper.buildClosedClrName(className, typeArguments) + ", "
             + (JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
     }

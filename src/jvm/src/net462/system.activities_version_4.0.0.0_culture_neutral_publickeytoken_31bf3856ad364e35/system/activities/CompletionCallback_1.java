@@ -117,7 +117,7 @@ public class CompletionCallback_1<TResult extends IJCOBridgeReflected> extends J
         {
             NativeActivityContext context = argsFromJCOBridge[0] == null ? null : new NativeActivityContext(argsFromJCOBridge[0]);
             ActivityInstance completedInstance = argsFromJCOBridge[1] == null ? null : new ActivityInstance(argsFromJCOBridge[1]);
-            TResult result = (argsFromJCOBridge[2] == null) ? null : NetGenericHelper.<TResult>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 0, argsFromJCOBridge[2]);
+            TResult result = (argsFromJCOBridge[2] == null) ? null : NetGenericHelper.<TResult>instantiate(typeArguments(), 0, argsFromJCOBridge[2]);
 
 
             if (callerInstance != null)	{
@@ -129,6 +129,10 @@ public class CompletionCallback_1<TResult extends IJCOBridgeReflected> extends J
         catch (Throwable throwableFromJCEvent)
         {
             JCOReflector.writeLog(throwableFromJCEvent);
+            // returning null would hide the failure: .NET would go on with a wrong value
+            if (throwableFromJCEvent instanceof RuntimeException) throw (RuntimeException) throwableFromJCEvent;
+            if (throwableFromJCEvent instanceof java.lang.Error) throw (java.lang.Error) throwableFromJCEvent;
+            throw new IllegalStateException(throwableFromJCEvent);
         }
     }
 
@@ -137,7 +141,7 @@ public class CompletionCallback_1<TResult extends IJCOBridgeReflected> extends J
         {
             NativeActivityContext context = argsFromJCOBridge[0] == null ? null : new NativeActivityContext(argsFromJCOBridge[0]);
             ActivityInstance completedInstance = argsFromJCOBridge[1] == null ? null : new ActivityInstance(argsFromJCOBridge[1]);
-            TResult result = (argsFromJCOBridge[2] == null) ? null : NetGenericHelper.<TResult>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 0, argsFromJCOBridge[2]);
+            TResult result = (argsFromJCOBridge[2] == null) ? null : NetGenericHelper.<TResult>instantiate(typeArguments(), 0, argsFromJCOBridge[2]);
 
 
             if (callerInstance != null)	{
@@ -149,6 +153,10 @@ public class CompletionCallback_1<TResult extends IJCOBridgeReflected> extends J
         catch (Throwable throwableFromJCEvent)
         {
             JCOReflector.writeLog(throwableFromJCEvent);
+            // returning null would hide the failure: .NET would go on with a wrong value
+            if (throwableFromJCEvent instanceof RuntimeException) throw (RuntimeException) throwableFromJCEvent;
+            if (throwableFromJCEvent instanceof java.lang.Error) throw (java.lang.Error) throwableFromJCEvent;
+            throw new IllegalStateException(throwableFromJCEvent);
         }
     }
 
@@ -156,9 +164,51 @@ public class CompletionCallback_1<TResult extends IJCOBridgeReflected> extends J
         super((String) null); // resolved lazily below, once the anonymous-subclass type arguments are known
     }
     
+    // set when the instance is created from a lambda, which has no anonymous subclass telling the types
+    private Class<?>[] explicitTypeArguments;
+
+    private void setTypeArguments(Class<?>[] classes) {
+        explicitTypeArguments = classes;
+    }
+
+    private Class<?>[] typeArguments() {
+        return explicitTypeArguments != null ? explicitTypeArguments : NetGenericHelper.resolveTypeArguments(getClass());
+    }
+
+    /** The body of the delegate, as a lambda which can throw checked exceptions. */
+    public interface Lambda<TResult extends IJCOBridgeReflected> {
+        void Invoke(NativeActivityContext context, ActivityInstance completedInstance, TResult result) throws Throwable;
+    }
+
+    /**
+     * Creates the delegate from a lambda.
+     *
+     * @return the delegate which runs the lambda
+     */
+    public static <TResult extends IJCOBridgeReflected> CompletionCallback_1<TResult> of(java.lang.Class<TResult> typeArgumentTResult,
+            final Lambda<TResult> lambda) {
+        if (lambda == null) throw new IllegalArgumentException("lambda");
+        CompletionCallback_1<TResult> result = new CompletionCallback_1<TResult>() {
+            @Override
+            public void Invoke(NativeActivityContext context, ActivityInstance completedInstance, TResult result) {
+                try {
+                    lambda.Invoke(context, completedInstance, result);
+                } catch (RuntimeException failureOfLambda) {
+                    throw failureOfLambda;
+                } catch (java.lang.Error failureOfLambda) {
+                    throw failureOfLambda;
+                } catch (Throwable failureOfLambda) {
+                    throw new IllegalStateException(failureOfLambda);
+                }
+            }
+        };
+        result.setTypeArguments(new Class<?>[] { typeArgumentTResult });
+        return result;
+    }
+
     @Override
     public String getDelegateTypeName() {
-        Class<?>[] typeArguments = NetGenericHelper.resolveTypeArguments(getClass());
+        Class<?>[] typeArguments = typeArguments();
         return NetGenericHelper.buildClosedClrName(className, typeArguments) + ", "
             + (JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
     }

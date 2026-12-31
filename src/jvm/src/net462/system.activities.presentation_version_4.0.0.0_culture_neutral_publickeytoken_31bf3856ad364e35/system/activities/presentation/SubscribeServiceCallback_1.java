@@ -113,7 +113,7 @@ public class SubscribeServiceCallback_1<TServiceType extends IJCOBridgeReflected
     public final void EventRaised(java.lang.Object... argsFromJCOBridge) {
         try
         {
-            TServiceType serviceInstance = (argsFromJCOBridge[0] == null) ? null : NetGenericHelper.<TServiceType>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 0, argsFromJCOBridge[0]);
+            TServiceType serviceInstance = (argsFromJCOBridge[0] == null) ? null : NetGenericHelper.<TServiceType>instantiate(typeArguments(), 0, argsFromJCOBridge[0]);
 
 
             if (callerInstance != null)	{
@@ -125,13 +125,17 @@ public class SubscribeServiceCallback_1<TServiceType extends IJCOBridgeReflected
         catch (Throwable throwableFromJCEvent)
         {
             JCOReflector.writeLog(throwableFromJCEvent);
+            // returning null would hide the failure: .NET would go on with a wrong value
+            if (throwableFromJCEvent instanceof RuntimeException) throw (RuntimeException) throwableFromJCEvent;
+            if (throwableFromJCEvent instanceof java.lang.Error) throw (java.lang.Error) throwableFromJCEvent;
+            throw new IllegalStateException(throwableFromJCEvent);
         }
     }
 
     public final void DelegateInvoked(java.lang.Object... argsFromJCOBridge) {
         try
         {
-            TServiceType serviceInstance = (argsFromJCOBridge[0] == null) ? null : NetGenericHelper.<TServiceType>instantiate(NetGenericHelper.resolveTypeArguments(getClass()), 0, argsFromJCOBridge[0]);
+            TServiceType serviceInstance = (argsFromJCOBridge[0] == null) ? null : NetGenericHelper.<TServiceType>instantiate(typeArguments(), 0, argsFromJCOBridge[0]);
 
 
             if (callerInstance != null)	{
@@ -143,6 +147,10 @@ public class SubscribeServiceCallback_1<TServiceType extends IJCOBridgeReflected
         catch (Throwable throwableFromJCEvent)
         {
             JCOReflector.writeLog(throwableFromJCEvent);
+            // returning null would hide the failure: .NET would go on with a wrong value
+            if (throwableFromJCEvent instanceof RuntimeException) throw (RuntimeException) throwableFromJCEvent;
+            if (throwableFromJCEvent instanceof java.lang.Error) throw (java.lang.Error) throwableFromJCEvent;
+            throw new IllegalStateException(throwableFromJCEvent);
         }
     }
 
@@ -150,9 +158,51 @@ public class SubscribeServiceCallback_1<TServiceType extends IJCOBridgeReflected
         super((String) null); // resolved lazily below, once the anonymous-subclass type arguments are known
     }
     
+    // set when the instance is created from a lambda, which has no anonymous subclass telling the types
+    private Class<?>[] explicitTypeArguments;
+
+    private void setTypeArguments(Class<?>[] classes) {
+        explicitTypeArguments = classes;
+    }
+
+    private Class<?>[] typeArguments() {
+        return explicitTypeArguments != null ? explicitTypeArguments : NetGenericHelper.resolveTypeArguments(getClass());
+    }
+
+    /** The body of the delegate, as a lambda which can throw checked exceptions. */
+    public interface Lambda<TServiceType extends IJCOBridgeReflected> {
+        void Invoke(TServiceType serviceInstance) throws Throwable;
+    }
+
+    /**
+     * Creates the delegate from a lambda.
+     *
+     * @return the delegate which runs the lambda
+     */
+    public static <TServiceType extends IJCOBridgeReflected> SubscribeServiceCallback_1<TServiceType> of(java.lang.Class<TServiceType> typeArgumentTServiceType,
+            final Lambda<TServiceType> lambda) {
+        if (lambda == null) throw new IllegalArgumentException("lambda");
+        SubscribeServiceCallback_1<TServiceType> result = new SubscribeServiceCallback_1<TServiceType>() {
+            @Override
+            public void Invoke(TServiceType serviceInstance) {
+                try {
+                    lambda.Invoke(serviceInstance);
+                } catch (RuntimeException failureOfLambda) {
+                    throw failureOfLambda;
+                } catch (java.lang.Error failureOfLambda) {
+                    throw failureOfLambda;
+                } catch (Throwable failureOfLambda) {
+                    throw new IllegalStateException(failureOfLambda);
+                }
+            }
+        };
+        result.setTypeArguments(new Class<?>[] { typeArgumentTServiceType });
+        return result;
+    }
+
     @Override
     public String getDelegateTypeName() {
-        Class<?>[] typeArguments = NetGenericHelper.resolveTypeArguments(getClass());
+        Class<?>[] typeArguments = typeArguments();
         return NetGenericHelper.buildClosedClrName(className, typeArguments) + ", "
             + (JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
     }

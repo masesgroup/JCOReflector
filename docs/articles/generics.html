@@ -163,6 +163,17 @@ int count = Enumerable.Count(filtered);
 <p>An object created by .NET, such as the list returned by <code>List&lt;T&gt;.GetRange</code> or <code>Enumerable.ToList</code>, finds the classes of its type arguments from its .NET type, the first time it has to build a <code>T</code>. This works for type arguments which have a Java class: the primitive wrappers, <code>NetString</code> and the reflected classes, but not nested .NET types.</p>
 <p>Properties of type <code>T</code>, such as <code>Task_1.getResult()</code> or <code>KeyValuePair_2.getKey()</code>, build the <code>T</code> in the same way, and a <code>null</code> value stays <code>null</code>. A type argument which is <code>system.Object</code> can wrap only a .NET object: a value which the bridge returns as a Java value, such as a string or a number, cannot be read as <code>system.Object</code>.</p>
 <p>Some methods have a generic twin with the very same parameters, as <code>Task.FromException</code> and <code>Task.FromException&lt;TResult&gt;</code>. As in C#, the call without type arguments invokes the non generic method, and the overload which receives the classes invokes the generic one.</p>
+<h2 id="delegates-from-lambdas">Delegates from lambdas</h2>
+<p>A generic delegate can be created with its <code>of</code> method, which receives the class of each type argument and a lambda, instead of writing an anonymous subclass:</p>
+<pre><code class="lang-java">Func_2&lt;system.Int32, system.Boolean&gt; greaterThanOne =
+        Func_2.of(system.Int32.class, system.Boolean.class, value -&gt; system.Boolean.valueOf(value.getValue() &gt; 1));
+
+list.Sort(Comparison_1.of(system.Int32.class, (x, y) -&gt; java.lang.Integer.compare(y.getValue(), x.getValue())));
+</code></pre>
+<p>The lambda implements the nested <code>Lambda</code> interface of the delegate, which can throw checked exceptions. Kotlin and Scala pass their lambdas in the same way. In Clojure implement the interface with <code>reify</code>:</p>
+<pre><code class="lang-clojure">(Comparison_1/of system.Int32 (reify Comparison_1$Lambda
+                                (Invoke [_ x y] (compare (.getValue x) (.getValue y)))))
+</code></pre>
 <h2 id="implementing-generic-interfaces">Implementing generic interfaces</h2>
 <p>A generic interface which has a listener can be implemented in Java, as <code>IComparer&lt;T&gt;</code> through <code>IComparer_1Listener&lt;T&gt;</code>. The listener reads its type arguments from the subclass, like the generic classes and delegates, and it can be passed where the interface is expected:</p>
 <pre><code class="lang-java">try (IComparer_1Listener&lt;system.Int32&gt; comparer = new IComparer_1Listener&lt;system.Int32&gt;() {

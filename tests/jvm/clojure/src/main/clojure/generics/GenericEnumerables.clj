@@ -95,9 +95,11 @@
         received (try
                    (.AddRange lst source)
                    false
-                   (catch Exception expected
-                     (when-not (.contains (str (.getMessage expected)) "thrown by the Java source")
-                       (throw expected))
+                   (catch Throwable expected
+                     (let [description (java.io.StringWriter.)]
+                       (.printStackTrace expected (java.io.PrintWriter. description))
+                       (when-not (.contains (str description) "thrown by the Java source")
+                         (throw expected)))
                      true))]
     (check received "The Java exception was swallowed")
     (println "Expected exception received from .NET")))

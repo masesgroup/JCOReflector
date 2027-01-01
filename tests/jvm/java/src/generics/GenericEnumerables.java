@@ -119,8 +119,10 @@ public class GenericEnumerables {
         };
         try {
             new List_1<Int32>() {}.AddRange(new IEnumerable_1Listener<Int32>(failing) {});
-        } catch (Exception expected) {
-            if (!expected.getMessage().contains("thrown by the Java source")) throw expected;
+        } catch (Throwable expected) {
+            java.io.StringWriter description = new java.io.StringWriter();
+            expected.printStackTrace(new java.io.PrintWriter(description));
+            if (!description.toString().contains("thrown by the Java source")) throw expected;
             System.out.println("Expected exception received from .NET");
             return;
         }

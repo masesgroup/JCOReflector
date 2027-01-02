@@ -81,12 +81,45 @@ public class Object extends NetObject {
         }
     }
 
+    /**
+     * @param instance a {@code JCObject}, or a Java value returned by the bridge
+     */
     public Object(java.lang.Object instance) throws Throwable {
         super(instance);
         if (instance instanceof JCObject) {
             classInstance = (JCObject) instance;
-        } else
-            throw new Exception("Cannot manage object, it is not a JCObject");
+        } else if (!isValue(instance))
+            throw new Exception("Cannot manage object, it is not a JCObject or a Java value");
+    }
+
+    /**
+     * Wraps a Java value: the bridge boxes it into the corresponding .NET type.
+     *
+     * @param value a boxed primitive or a {@code java.lang.String}
+     */
+    public static Object valueOf(java.lang.Object value) throws Throwable {
+        if (!isValue(value))
+            throw new IllegalArgumentException("Not a boxed primitive or a string: " + value);
+        return new Object(value);
+    }
+
+    /**
+     * @return the Java value held by this instance
+     * @throws UnsupportedOperationException if this instance refers to a .NET object
+     */
+    public java.lang.Object getValue() {
+        java.lang.Object value = getJCOInstance();
+        if (isValue(value))
+            return value;
+        throw new UnsupportedOperationException("The instance does not hold a Java value.");
+    }
+
+    private static boolean isValue(java.lang.Object value) {
+        return value instanceof java.lang.Boolean || value instanceof java.lang.Byte
+                || value instanceof java.lang.Character || value instanceof java.lang.Short
+                || value instanceof java.lang.Integer || value instanceof java.lang.Long
+                || value instanceof java.lang.Float || value instanceof java.lang.Double
+                || value instanceof java.lang.String;
     }
 
     public Object() throws Throwable {
@@ -112,7 +145,8 @@ public class Object extends NetObject {
     }
 
     public java.lang.Object getJCOInstance() {
-        return classInstance;
+        // a Java value is held by NetObject only
+        return super.getJCOInstance();
     }
 
     public void setJCOInstance(JCObject instance) {

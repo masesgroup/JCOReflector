@@ -119,8 +119,8 @@ object GenericEnumerables {
         val failing = Iterable<Int32> { throw IllegalStateException("thrown by the Java source") }
         try {
             object : List_1<Int32>() {}.AddRange(object : IEnumerable_1Listener<Int32>(failing) {})
-        } catch (expected: Exception) {
-            if (expected.message?.contains("thrown by the Java source") != true) throw expected
+        } catch (expected: Throwable) {
+            if (!expected.stackTraceToString().contains("thrown by the Java source")) throw expected
             println("Expected exception received from .NET")
             return
         }

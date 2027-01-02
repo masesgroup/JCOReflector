@@ -123,8 +123,10 @@ object GenericEnumerables {
     try {
       new List_1[Int32]() {}.AddRange(new IEnumerable_1Listener[Int32](failing) {})
     } catch {
-      case expected: Exception =>
-        if (!expected.getMessage.contains("thrown by the Java source")) throw expected
+      case expected: Throwable =>
+        val description = new java.io.StringWriter()
+        expected.printStackTrace(new java.io.PrintWriter(description))
+        if (!description.toString.contains("thrown by the Java source")) throw expected
         println("Expected exception received from .NET")
         return
     }

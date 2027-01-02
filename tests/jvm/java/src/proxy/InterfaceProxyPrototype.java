@@ -119,8 +119,10 @@ public class InterfaceProxyPrototype {
         }) {
             try {
                 handler.createProxy("System.IDisposable, mscorlib").Invoke("Dispose");
-            } catch (Exception expected) {
-                expected.printStackTrace();
+            } catch (Throwable expected) {
+                java.io.StringWriter description = new java.io.StringWriter();
+                expected.printStackTrace(new java.io.PrintWriter(description));
+                if (!description.toString().contains("thrown by Java")) throw expected;
                 return;
             }
             throw new AssertionError("The Java exception was swallowed");
